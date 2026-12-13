@@ -1,0 +1,126 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+import type { about as Data } from '@/data/home';
+
+type Props = typeof Data;
+const { background, mobileImage, signatures, label, greeting, names, role, body, cta } = Astro.props;
+const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+---
+
+<section class="about" style={`background-image:url(${bg.src})`} aria-label={`${label}: ${names}`}>
+  <div class="container about__inner">
+    <ul class="about__signatures" aria-hidden="true">
+      {signatures.map((s) => <li><Image src={s.src} alt="" width={240} /></li>)}
+    </ul>
+
+    <div class="about__card" data-reveal="right">
+      <span class="about__label" aria-hidden="true">{label}</span>
+      <Image src={mobileImage.src} alt={mobileImage.alt} class="about__mobile-img" widths={[560]} sizes="100vw" />
+      <p class="script-word about__hi" aria-hidden="true">{greeting}</p>
+      <h2 class="about__names">
+        <em>{names}</em>
+        <span>{role}</span>
+      </h2>
+      <p>{body}</p>
+      <Button link={cta} variant="dark" size="sm" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .about {
+    position: relative;
+    padding: 90px 0 180px;
+    background-color: #f1efed;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 720px;
+  }
+  .about__inner {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .about__signatures {
+    position: absolute;
+    left: var(--gutter);
+    bottom: -120px;
+    display: flex;
+    gap: 120px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .about__signatures :global(img) {
+    width: 200px;
+  }
+  .about__card {
+    position: relative;
+    width: 380px;
+    background: #fff;
+    padding: 40px 50px 50px 40px;
+    font-size: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  }
+  .about__label {
+    position: absolute;
+    right: 14px;
+    top: 40px;
+    writing-mode: vertical-rl;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .about__hi {
+    font-size: 140px;
+    line-height: 0.8;
+    margin: 0 0 20px;
+  }
+  .about__names {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  .about__names em {
+    display: block;
+  }
+  .about__names span {
+    display: block;
+    font-weight: 300;
+    font-style: italic;
+  }
+  .about__card p:not(.script-word) {
+    margin-bottom: 24px;
+  }
+  .about__card :global(.about__mobile-img) {
+    display: none;
+  }
+  @media (max-width: 1024px) {
+    .about {
+      background-image: none !important;
+      padding: 60px 0;
+      min-height: 0;
+    }
+    .about__signatures {
+      display: none;
+    }
+    .about__inner {
+      justify-content: center;
+    }
+    .about__card {
+      width: 100%;
+      max-width: 560px;
+      padding: 30px;
+    }
+    .about__card :global(.about__mobile-img) {
+      display: block;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    .about__label {
+      display: none;
+    }
+  }
+</style>

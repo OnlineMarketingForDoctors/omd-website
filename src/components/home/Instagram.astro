@@ -1,0 +1,49 @@
+---
+/**
+ * Instagram section. The live site uses the Smash Balloon WP plugin for the
+ * post grid; that will be re-implemented with a build-time Instagram Graph API
+ * fetch (or a CMS-managed list) — see README "Open items".
+ */
+import { getImage } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+import Icon from '@/components/ui/Icon.astro';
+import type { instagram as Data } from '@/data/home';
+import brush from '@/assets/images/backgrounds/green-brush-light.png';
+
+type Props = typeof Data;
+const { eyebrow, heading, cta } = Astro.props;
+const brushImg = await getImage({ src: brush, width: 640, format: 'webp' });
+---
+
+<section class="insta" style={`--brush:url(${brushImg.src})`}>
+  <div class="container text-center" data-reveal="up">
+    <p class="script-word" aria-hidden="true">{eyebrow}</p>
+    <h2>{heading}</h2>
+    <Button link={cta} variant="dark" size="sm">
+      <Icon slot="icon-before" name="instagram" size={14} />
+    </Button>
+  </div>
+</section>
+
+<style>
+  .insta {
+    padding: 120px 0 70px;
+    background: var(--brush) top center / auto no-repeat;
+  }
+  .insta .container {
+    max-width: 760px;
+  }
+  .insta h2 {
+    font-size: 36px;
+    margin-bottom: 60px;
+  }
+  @media (max-width: 767px) {
+    .insta {
+      padding: 60px 0 40px;
+    }
+    .insta h2 {
+      font-size: 26px;
+      margin-bottom: 40px;
+    }
+  }
+</style>

@@ -1,0 +1,314 @@
+/*
+ * OMD global styles & design tokens.
+ * Values are taken from the live site's computed styles.
+ */
+@import '@fontsource-variable/montserrat';
+@import '@fontsource-variable/montserrat/wght-italic.css';
+@import '@fontsource/oswald/300.css';
+@import '@fontsource/oswald/400.css';
+
+/* Decorative script used for the large background words ("FAQ", "How", "you"…). */
+@font-face {
+  font-family: 'OMD Script';
+  src: url('/fonts/shopping-script.woff2') format('woff2');
+  font-display: swap;
+}
+
+/*
+ * Headline font slot. The live site renders headings in Montserrat.
+ * To switch to Coco Gothic once licensed webfont files are available, add an
+ * @font-face for it and put it first in --font-heading.
+ */
+:root {
+  --color-green: #00db98;
+  --color-green-bright: #00ffb3;
+  --color-green-tint: #e3f9f2;
+  --color-text: #2e2e2e;
+  --color-heading: #2e2e2e;
+  --color-muted: #b2b2b2;
+  --color-border: #c4c4c4;
+  --color-bg-soft: #f4f6f7;
+  --color-bg-white: #fdfdfd;
+  --color-black: #000;
+  --color-dark: #111;
+
+  --font-body: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+  --font-heading: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+  --font-button: 'Oswald', Arial, sans-serif;
+  --font-script: 'OMD Script', 'Brush Script MT', cursive;
+
+  --container: 1140px;
+  --gutter: 20px;
+  --section-y: 90px;
+  --shadow-card: 0 10px 20px 10px rgba(0, 0, 0, 0.25);
+  --shadow-btn: 0 10px 20px #999;
+  --header-h: 110px;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --section-y: 60px;
+    --header-h: 70px;
+  }
+}
+@media (max-width: 767px) {
+  :root {
+    --section-y: 40px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: #fff;
+  overflow-x: hidden;
+}
+
+/* Entrance animations slide in from the sides; never let them cause sideways scroll. */
+main,
+.site-footer {
+  overflow-x: clip;
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+p {
+  margin: 0 0 1.1em;
+}
+p:last-child {
+  margin-bottom: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.6em;
+}
+h1,
+h2 {
+  font-size: 2.333rem; /* 42px */
+}
+h3 {
+  font-size: 1.778rem; /* 32px */
+}
+h4 {
+  font-size: 1.333rem; /* 24px */
+}
+
+@media (max-width: 767px) {
+  h1,
+  h2,
+  h3 {
+    font-size: 28px;
+  }
+  h4 {
+    font-size: 20px;
+  }
+}
+
+strong,
+b {
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------------- */
+/* Layout helpers                                                   */
+/* ---------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section-y);
+  position: relative;
+}
+
+.bg-soft {
+  background-color: var(--color-bg-soft);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.highlight {
+  color: var(--color-green);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Large decorative script word above a heading ("FAQ", "How"…). */
+.script-word {
+  display: block;
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 108px;
+  line-height: 1;
+  color: var(--color-heading);
+  margin: 0 0 0.1em;
+  letter-spacing: 0;
+}
+@media (max-width: 767px) {
+  .script-word {
+    font-size: 72px;
+  }
+}
+
+/* Rich text from the CMS */
+.prose a {
+  color: var(--color-green);
+  font-weight: 700;
+}
+.prose a:hover {
+  text-decoration: underline;
+}
+.prose ul {
+  margin: 0 0 1.1em;
+  padding-left: 1.2em;
+}
+.prose li {
+  margin-bottom: 0.4em;
+}
+
+/* Brush-stroke background decorations */
+.brush {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---------------------------------------------------------------- */
+/* Buttons                                                          */
+/* ---------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  font-family: var(--font-button);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 20px 30px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  cursor: pointer;
+  box-shadow: var(--shadow-btn);
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+.btn--dark {
+  background: var(--color-black);
+  color: #fff;
+  border-color: #fff;
+}
+.btn--dark:hover {
+  border-color: var(--color-green);
+}
+.btn--outline {
+  background: transparent;
+  color: #000;
+  border: 2px solid var(--color-green);
+}
+.btn--outline:hover {
+  background: var(--color-green);
+  color: #fff;
+}
+.btn--green {
+  background: var(--color-green);
+  border: 2px solid var(--color-green);
+  color: #fff;
+}
+.btn--green:hover {
+  background: var(--color-green-bright);
+  border-color: var(--color-green-bright);
+}
+.btn--on-dark {
+  box-shadow: 0 10px 20px #000;
+}
+.btn--sm {
+  font-size: 16px;
+  padding: 15px 30px;
+}
+
+@media (max-width: 767px) {
+  .btn {
+    font-size: 16px;
+    padding: 15px 24px;
+  }
+}
+
+/* ---------------------------------------------------------------- */
+/* Scroll-reveal (replaces Elementor entrance animations)           */
+/* ---------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .js [data-reveal='up'] {
+    transform: translateY(40px);
+  }
+  .js [data-reveal='left'] {
+    transform: translateX(-40px);
+  }
+  .js [data-reveal='right'] {
+    transform: translateX(40px);
+  }
+  .js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}

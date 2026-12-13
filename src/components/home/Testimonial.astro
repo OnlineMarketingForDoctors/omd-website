@@ -1,0 +1,163 @@
+---
+import { getImage } from 'astro:assets';
+import Carousel from '@/components/ui/Carousel.astro';
+import Icon from '@/components/ui/Icon.astro';
+import type { testimonial as Data } from '@/data/home';
+
+type Props = typeof Data;
+const { background, heading, quote, author, role, website, video, videos } = Astro.props;
+const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+---
+
+<section class="testimonial" style={`background-image:url(${bg.src})`}>
+  <div class="container testimonial__row">
+    <div class="testimonial__quote" data-reveal="left">
+      <h2>{heading}</h2>
+      <blockquote><p set:html={quote} /></blockquote>
+    </div>
+    <div class="testimonial__author" data-reveal="right">
+      <button class="testimonial__play" type="button" data-youtube={video.id} data-youtube-title={video.title} aria-label={`Play video testimonial from ${author}`}>
+        <Icon name="play" size={22} />
+      </button>
+      <p>
+        <strong>{author}</strong><br />
+        {role}<br />
+        <a href={website.href} target="_blank" rel="noopener noreferrer">{website.label}</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="testimonial__videos">
+    <Carousel label="Client video testimonials" perView={{ desktop: 5, tablet: 2, mobile: 1 }} gap={10} autoplay={5000} pageScroll={false} theme="dark">
+      {
+        videos.map((v) => (
+          <li>
+            <button class="yt-thumb" type="button" data-youtube={v.id} data-youtube-title={v.title} aria-label={`Play ${v.title}`}>
+              <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="yt-thumb__play">
+                <Icon name="play" size={22} />
+              </span>
+            </button>
+          </li>
+        ))
+      }
+    </Carousel>
+  </div>
+</section>
+
+<style>
+  .testimonial {
+    position: relative;
+    padding: 460px 0 60px;
+    background-color: #222;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+  }
+  .testimonial::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.55) 70%);
+    pointer-events: none;
+  }
+  .testimonial > * {
+    position: relative;
+  }
+  .testimonial__row {
+    display: grid;
+    grid-template-columns: 1fr 33%;
+    gap: 60px;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  .testimonial h2 {
+    color: #fff;
+    font-size: 36px;
+    text-transform: capitalize;
+  }
+  .testimonial blockquote {
+    margin: 0;
+    font-style: italic;
+    font-weight: 400;
+  }
+  .testimonial__author {
+    text-align: center;
+    font-size: 15px;
+  }
+  .testimonial__author a {
+    color: var(--color-green);
+  }
+  .testimonial__play {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 14px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-green);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .testimonial__play:hover {
+    transform: scale(1.1);
+  }
+  .testimonial__videos {
+    padding-inline: 10px;
+  }
+  .yt-thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    background: #000;
+    cursor: pointer;
+  }
+  .yt-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+  .yt-thumb:hover img {
+    transform: scale(1.05);
+  }
+  .yt-thumb__play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 54px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    transition: background-color 0.2s;
+  }
+  .yt-thumb:hover .yt-thumb__play {
+    background: #f00;
+  }
+
+  @media (max-width: 1024px) {
+    .testimonial {
+      padding: 60px 0 30px;
+    }
+    .testimonial__row {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+  @media (max-width: 767px) {
+    .testimonial h2 {
+      font-size: 28px;
+    }
+  }
+</style>

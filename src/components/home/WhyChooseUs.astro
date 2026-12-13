@@ -1,0 +1,79 @@
+---
+import Button from '@/components/ui/Button.astro';
+import Icon from '@/components/ui/Icon.astro';
+import type { whyChooseUs as Data } from '@/data/home';
+
+type Props = typeof Data;
+const { eyebrow, heading, body, readMoreLabel, readMore, cta } = Astro.props;
+---
+
+<section class="why">
+  <div class="container">
+    <div class="text-center" data-reveal="up">
+      <p class="script-word" aria-hidden="true">{eyebrow}</p>
+      <h2 set:html={heading} />
+    </div>
+    <div class="why__body prose" set:html={body} />
+
+    <details class="why__more">
+      <summary class="btn btn--dark btn--sm">
+        {readMoreLabel}
+        <Icon name="plus" size={12} />
+      </summary>
+      <div class="why__more-body prose" set:html={readMore} />
+    </details>
+
+    <div class="text-center">
+      <Button link={cta} variant="dark" size="sm" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .why {
+    padding: 30px 0 150px;
+  }
+  .why h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  .why__body,
+  .why__more-body {
+    font-size: 16px;
+  }
+  .why__body {
+    margin-bottom: 30px;
+  }
+  .why__more {
+    margin-bottom: 20px;
+  }
+  .why__more summary {
+    list-style: none;
+    display: flex;
+    width: max-content;
+    margin: 0 auto;
+  }
+  .why__more summary::-webkit-details-marker {
+    display: none;
+  }
+  .why__more summary :global(svg) {
+    transition: transform 0.25s;
+  }
+  .why__more[open] summary :global(svg) {
+    transform: rotate(45deg);
+  }
+  .why__more-body {
+    padding: 40px 0 10px;
+  }
+  .why__more-body :global(h3) {
+    font-size: 24px;
+  }
+  @media (max-width: 767px) {
+    .why {
+      padding: 30px 0 80px;
+    }
+    .why h2 {
+      font-size: 26px;
+    }
+  }
+</style>

@@ -1,0 +1,130 @@
+---
+/**
+ * "Sold Before They Sit Down" lead-magnet popup.
+ * Same rules as the live Elementor popup: opens after `delaySeconds` for
+ * visitors who arrived from a search engine or an external site. Shown at
+ * most once per session.
+ */
+import { Image } from 'astro:assets';
+import GhlForm from '@/components/ui/GhlForm.astro';
+import type { leadPopup as Data } from '@/data/home';
+
+type Props = typeof Data;
+const { delaySeconds, referrerSources, image, heading, subheading, body, form } = Astro.props;
+---
+
+<dialog class="lead-popup" data-lead-popup data-delay={delaySeconds} data-sources={referrerSources.join(',')} aria-labelledby="lead-popup-title">
+  <button class="lead-popup__close" type="button" aria-label="Close" data-lead-close>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  <div class="lead-popup__grid">
+    <Image src={image.src} alt={image.alt} width={260} class="lead-popup__book" />
+    <div>
+      <h2 id="lead-popup-title"><strong>{heading}</strong><br />{subheading}</h2>
+      <p>{body}</p>
+    </div>
+  </div>
+  <GhlForm form={form} lazy extraAttrs={{ 'data-cookie-consent': 'true', 'data-cookie-consent-provider': 'auto' }} />
+</dialog>
+
+<style>
+  .lead-popup {
+    width: min(860px, 94vw);
+    max-width: none;
+    max-height: 92vh;
+    border: 0;
+    padding: 40px;
+    background: #fff;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+  }
+  .lead-popup::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+  }
+  .lead-popup__close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    color: var(--color-text);
+  }
+  .lead-popup__grid {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .lead-popup__grid :global(.lead-popup__book) {
+    width: 200px;
+  }
+  .lead-popup h2 {
+    font-size: 24px;
+    font-weight: 500;
+  }
+  .lead-popup h2 strong {
+    font-size: 32px;
+  }
+  .lead-popup p {
+    font-size: 16px;
+    font-weight: 400;
+  }
+  @media (max-width: 767px) {
+    .lead-popup {
+      padding: 30px 20px;
+    }
+    .lead-popup__grid {
+      grid-template-columns: 1fr;
+      text-align: center;
+      justify-items: center;
+    }
+    .lead-popup__grid :global(.lead-popup__book) {
+      width: 140px;
+    }
+    .lead-popup h2 strong {
+      font-size: 26px;
+    }
+  }
+</style>
+
+<script>
+  const SEARCH_ENGINES = /(^|\.)(google|bing|yahoo|duckduckgo|baidu|yandex|ecosia|ask)\./i;
+  const KEY = 'omd-lead-popup-seen';
+
+  const popup = document.querySelector<HTMLDialogElement>('[data-lead-popup]');
+
+  function arrivedFrom(sources: string[]): boolean {
+    if (!document.referrer) return false;
+    let ref: URL;
+    try {
+      ref = new URL(document.referrer);
+    } catch {
+      return false;
+    }
+    if (ref.host === location.host) return false;
+    const isSearch = SEARCH_ENGINES.test(ref.hostname);
+    return (sources.includes('search') && isSearch) || (sources.includes('external') && !isSearch);
+  }
+
+  if (popup && !sessionStorage.getItem(KEY)) {
+    const sources = (popup.dataset.sources || '').split(',');
+    // Remember the landing referrer for the session so the timer survives in-site navigation.
+    const qualifies = sessionStorage.getItem('omd-ext-ref') === '1' || arrivedFrom(sources);
+    if (qualifies) {
+      sessionStorage.setItem('omd-ext-ref', '1');
+      const delay = Number(popup.dataset.delay || 30) * 1000;
+      window.setTimeout(() => {
+        if (sessionStorage.getItem(KEY) || document.querySelector('dialog[open]')) return;
+        const iframe = popup.querySelector<HTMLIFrameElement>('iframe[data-src]');
+        if (iframe && !iframe.src) iframe.src = iframe.dataset.src!;
+        popup.showModal();
+        sessionStorage.setItem(KEY, '1');
+      }, delay);
+    }
+    popup.querySelector('[data-lead-close]')?.addEventListener('click', () => popup.close());
+    popup.addEventListener('click', (e) => e.target === popup && popup.close());
+  }
+</script>

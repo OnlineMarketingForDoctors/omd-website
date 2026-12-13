@@ -1,0 +1,39 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/home/Hero.astro';
+import FeaturedIn from '@/components/home/FeaturedIn.astro';
+import Intro from '@/components/home/Intro.astro';
+import Story from '@/components/home/Story.astro';
+import Paths from '@/components/home/Paths.astro';
+import Generate from '@/components/home/Generate.astro';
+import Testimonial from '@/components/home/Testimonial.astro';
+import Faq from '@/components/home/Faq.astro';
+import Resources from '@/components/home/Resources.astro';
+import About from '@/components/home/About.astro';
+import Podcast from '@/components/home/Podcast.astro';
+import StartsWithYou from '@/components/home/StartsWithYou.astro';
+import Contact from '@/components/home/Contact.astro';
+import Instagram from '@/components/home/Instagram.astro';
+import WhyChooseUs from '@/components/home/WhyChooseUs.astro';
+import LeadPopup from '@/components/home/LeadPopup.astro';
+import * as home from '@/data/home';
+---
+
+<BaseLayout seo={home.seo} ghlForms>
+  <Hero {...home.hero} />
+  <FeaturedIn {...home.featuredIn} />
+  <Intro {...home.intro} />
+  <Story {...home.story} />
+  <Paths {...home.paths} />
+  <Generate {...home.generate} />
+  <Testimonial {...home.testimonial} />
+  <Faq {...home.faq} />
+  <Resources {...home.resources} />
+  <About {...home.about} />
+  <Podcast {...home.podcast} />
+  <StartsWithYou {...home.startsWithYou} />
+  <Contact {...home.contact} />
+  <Instagram {...home.instagram} />
+  <WhyChooseUs {...home.whyChooseUs} />
+  <LeadPopup {...home.leadPopup} />
+</BaseLayout>

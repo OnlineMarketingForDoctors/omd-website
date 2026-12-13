@@ -1,0 +1,53 @@
+---
+/**
+ * GoHighLevel (LeadConnector) inline form embed — same form IDs as the live site.
+ * The shared `form_embed.js` loader is included once in BaseLayout.
+ *
+ * Pass `lazy` for forms that are hidden on load (e.g. inside a popup): the iframe
+ * src is only set when the form becomes visible, so we don't load it for nothing.
+ */
+import type { GhlForm } from '@/lib/types';
+
+interface Props {
+  form: GhlForm;
+  lazy?: boolean;
+  extraAttrs?: Record<string, string>;
+}
+const { form, lazy = false, extraAttrs = {} } = Astro.props;
+const src = `https://api.leadconnectorhq.com/widget/form/${form.id}`;
+---
+
+<div class="ghl-form" style={`min-height:${form.height}px`}>
+  <iframe
+    src={lazy ? undefined : src}
+    data-src={lazy ? src : undefined}
+    id={`inline-${form.id}`}
+    title={form.name}
+    data-layout="{'id':'INLINE'}"
+    data-trigger-type="alwaysShow"
+    data-trigger-value=""
+    data-activation-type="alwaysActivated"
+    data-activation-value=""
+    data-deactivation-type="neverDeactivate"
+    data-deactivation-value=""
+    data-form-name={form.name}
+    data-height={form.height}
+    data-layout-iframe-id={`inline-${form.id}`}
+    data-form-id={form.id}
+    loading={lazy ? undefined : 'lazy'}
+    {...extraAttrs}></iframe>
+</div>
+
+<style>
+  .ghl-form {
+    width: 100%;
+  }
+  .ghl-form iframe {
+    width: 100%;
+    height: 100%;
+    min-height: inherit;
+    border: none;
+    border-radius: 0;
+    display: block;
+  }
+</style>

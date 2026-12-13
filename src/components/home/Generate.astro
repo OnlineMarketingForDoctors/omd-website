@@ -1,0 +1,63 @@
+---
+import { getImage } from 'astro:assets';
+import Button from '@/components/ui/Button.astro';
+import type { generate as Data } from '@/data/home';
+
+type Props = typeof Data;
+const { background, heading, body, subheading, cta } = Astro.props;
+const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+---
+
+<section class="generate" style={`background-image:url(${bg.src})`}>
+  <div class="container generate__inner" data-reveal="up">
+    <h2>{heading}</h2>
+    <p>{body}</p>
+    <h3>{subheading}</h3>
+    <Button link={cta} variant="dark" onDark />
+  </div>
+</section>
+
+<style>
+  .generate {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+    background-color: #000;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+  }
+  .generate__inner {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .generate h2 {
+    color: #fff;
+    font-size: 42px;
+    max-width: 900px;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+  }
+  .generate p {
+    max-width: 90%;
+    margin-bottom: 40px;
+  }
+  .generate h3 {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  @media (max-width: 1024px) {
+    .generate {
+      min-height: 0;
+      padding: 60px 0;
+    }
+    .generate h2 {
+      font-size: 28px;
+    }
+  }
+</style>

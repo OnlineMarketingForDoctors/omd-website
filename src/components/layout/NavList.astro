@@ -1,0 +1,50 @@
+---
+/**
+ * Recursive menu list used by the desktop dropdown menu and the slide-out panel.
+ */
+import type { NavItem } from '@/lib/types';
+
+interface Props {
+  items: NavItem[];
+  variant: 'dropdown' | 'panel';
+  depth?: number;
+}
+const { items, variant, depth = 0 } = Astro.props;
+const currentPath = Astro.url.pathname;
+---
+
+<ul class:list={[variant === 'dropdown' ? 'dd' : 'pn', `depth-${depth}`]} role={depth === 0 ? undefined : 'list'}>
+  {
+    items.map((item, i) => {
+      const hasChildren = !!item.children?.length;
+      const current = item.href === currentPath;
+      const subId = `${variant}-${depth}-${i}-${item.label.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+      return (
+        <li class:list={{ 'has-children': hasChildren, current }}>
+          {item.href ? (
+            <a href={item.href} aria-current={current ? 'page' : undefined}>
+              {item.label}
+            </a>
+          ) : (
+            <span class="nolink" tabindex={variant === 'dropdown' ? 0 : undefined}>
+              {item.label}
+            </span>
+          )}
+          {hasChildren && variant === 'panel' && (
+            <button class="pn-toggle" type="button" aria-expanded="false" aria-controls={subId} data-submenu-toggle>
+              <span class="visually-hidden">Show {item.label} submenu</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          )}
+          {hasChildren && (
+            <div class="sub" id={subId}>
+              <Astro.self items={item.children!} variant={variant} depth={depth + 1} />
+            </div>
+          )}
+        </li>
+      );
+    })
+  }
+</ul>

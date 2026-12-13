@@ -1,0 +1,181 @@
+---
+import { Image, getImage } from 'astro:assets';
+import type { faq as Data } from '@/data/home';
+import whiteBrush from '@/assets/images/backgrounds/white-brush.png';
+import greenBrush from '@/assets/images/backgrounds/green-brush.png';
+
+type Props = typeof Data;
+const { eyebrow, heading, image, items } = Astro.props;
+const whiteBrushImg = await getImage({ src: whiteBrush, width: 1120, format: 'webp' });
+
+// FAQPage structured data (new — helps AI Overviews / rich results).
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((i) => ({
+    '@type': 'Question',
+    name: i.question,
+    acceptedAnswer: { '@type': 'Answer', text: i.answer },
+  })),
+};
+---
+
+<section class="faq section bg-soft" style={`--white-brush:url(${whiteBrushImg.src})`}>
+  <div class="container">
+    <div class="faq__head text-center" data-reveal="up">
+      <p class="script-word" aria-hidden="true">{eyebrow}</p>
+      <h2>{heading}</h2>
+    </div>
+
+    <div class="faq__grid">
+      <div class="faq__list" data-reveal="left">
+        {
+          items.map((item, i) => (
+            <details class="faq__item" name="home-faq" open={i === 0}>
+              <summary>
+                <span>{item.question}</span>
+                <span class="faq__icon" aria-hidden="true" />
+              </summary>
+              <div class="faq__answer prose" set:html={item.answer} />
+            </details>
+          ))
+        }
+      </div>
+      <figure class="faq__image" data-reveal="right">
+        <Image src={greenBrush} alt="" class="faq__brush" width={360} />
+        <Image src={image.src} alt={image.alt} widths={[420, 780]} sizes="(max-width: 767px) 100vw, 420px" />
+      </figure>
+    </div>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</section>
+
+<style>
+  .faq {
+    padding-top: 120px;
+  }
+  .faq::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    height: 500px;
+    background: var(--white-brush) top center / 560px auto no-repeat;
+    pointer-events: none;
+  }
+  .faq .container {
+    position: relative;
+  }
+  .faq__head {
+    max-width: 65%;
+    margin: 0 auto 40px;
+  }
+  .faq__head h2 {
+    font-size: 36px;
+  }
+  .faq__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  .faq__list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .faq__item {
+    background: #fff;
+  }
+  .faq__item summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 30px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-heading);
+    cursor: pointer;
+  }
+  .faq__item summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq__icon {
+    flex: none;
+    position: relative;
+    width: 20px;
+    height: 20px;
+    border: 1.5px solid var(--color-green);
+    border-radius: 50%;
+  }
+  .faq__icon::before,
+  .faq__icon::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 10px;
+    height: 1.5px;
+    background: var(--color-green);
+    transform: translate(-50%, -50%);
+  }
+  .faq__icon::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+    transition: opacity 0.2s;
+  }
+  .faq__item[open] .faq__icon {
+    border-color: #999;
+  }
+  .faq__item[open] .faq__icon::before {
+    background: #999;
+  }
+  .faq__item[open] .faq__icon::after {
+    opacity: 0;
+  }
+  .faq__answer {
+    padding: 0 30px 24px;
+    font-size: 16px;
+    color: #69727d;
+  }
+  .faq__answer :global(strong) {
+    color: var(--color-text);
+  }
+  .faq__image {
+    position: relative;
+    margin: 0;
+    box-shadow: var(--shadow-card);
+  }
+  .faq__image > :global(img:last-child) {
+    position: relative;
+    width: 100%;
+  }
+  .faq__image :global(.faq__brush) {
+    position: absolute;
+    left: -30px;
+    bottom: -50px;
+    width: 360px;
+  }
+  @media (max-width: 1024px) {
+    .faq {
+      padding-top: 60px;
+    }
+    .faq__head {
+      max-width: none;
+    }
+  }
+  @media (max-width: 767px) {
+    .faq__head h2 {
+      font-size: 28px;
+    }
+    .faq__grid {
+      grid-template-columns: 1fr;
+    }
+    .faq__item summary {
+      padding: 18px 20px;
+    }
+    .faq__answer {
+      padding: 0 20px 20px;
+    }
+  }
+</style>

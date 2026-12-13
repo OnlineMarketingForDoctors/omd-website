@@ -1,0 +1,71 @@
+---
+/**
+ * One shared lightbox for YouTube videos. Any element with
+ * `data-youtube="<id>"` opens it. Rendered once in BaseLayout.
+ */
+---
+
+<dialog class="video-modal" data-video-modal aria-label="Video player">
+  <button class="video-modal__close" type="button" aria-label="Close video" data-video-close>
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+      <path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  <div class="video-modal__frame" data-video-frame></div>
+</dialog>
+
+<style>
+  .video-modal {
+    width: min(1000px, 92vw);
+    max-width: none;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    overflow: visible;
+  }
+  .video-modal::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+  }
+  .video-modal__frame {
+    aspect-ratio: 16 / 9;
+    background: #000;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  .video-modal__frame :global(iframe) {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video-modal__close {
+    position: absolute;
+    top: -44px;
+    right: -4px;
+    background: none;
+    border: 0;
+    color: #fff;
+    cursor: pointer;
+    padding: 4px;
+  }
+</style>
+
+<script>
+  const modal = document.querySelector<HTMLDialogElement>('[data-video-modal]');
+  const frame = modal?.querySelector<HTMLElement>('[data-video-frame]');
+
+  if (modal && frame) {
+    const close = () => modal.close();
+    modal.addEventListener('close', () => (frame.innerHTML = ''));
+    modal.querySelector('[data-video-close]')?.addEventListener('click', close);
+    modal.addEventListener('click', (e) => e.target === modal && close());
+
+    document.addEventListener('click', (e) => {
+      const trigger = (e.target as HTMLElement).closest<HTMLElement>('[data-youtube]');
+      if (!trigger) return;
+      e.preventDefault();
+      const id = trigger.dataset.youtube!;
+      const title = trigger.dataset.youtubeTitle || 'YouTube video';
+      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${title.replace(/"/g, '&quot;')}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      modal.showModal();
+    });
+  }
+</script>

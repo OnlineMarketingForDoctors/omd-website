@@ -1,0 +1,93 @@
+---
+import { Image } from 'astro:assets';
+import GhlForm from '@/components/ui/GhlForm.astro';
+import type { contact as Data } from '@/data/home';
+import greenBrush from '@/assets/images/backgrounds/green-brush.png';
+import whiteBrush from '@/assets/images/backgrounds/white-brush.png';
+
+type Props = typeof Data;
+const { id, image, heading, body, form } = Astro.props;
+---
+
+<section id={id} class="contact section bg-soft">
+  <div class="container contact__grid">
+    <figure class="contact__image" data-reveal="left">
+      <Image src={greenBrush} alt="" class="contact__brush" width={360} />
+      <Image src={image.src} alt={image.alt} widths={[480, 560]} sizes="(max-width: 767px) 100vw, 480px" class="contact__photo" />
+    </figure>
+    <div class="contact__form" data-reveal="right">
+      <Image src={whiteBrush} alt="" class="contact__white-brush" width={600} />
+      <h2>{heading}</h2>
+      <p><strong>{body}</strong></p>
+      <GhlForm form={form} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact__grid {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    gap: 40px;
+    align-items: start;
+  }
+  .contact__image {
+    position: relative;
+    margin: 0;
+  }
+  .contact__image :global(.contact__brush) {
+    position: absolute;
+    right: -40px;
+    top: -40px;
+    width: 300px;
+  }
+  .contact__image :global(.contact__photo) {
+    position: relative;
+    width: 100%;
+    box-shadow: var(--shadow-card);
+  }
+  .contact__form {
+    position: relative;
+    text-align: center;
+  }
+  .contact__form > :global(.contact__white-brush) {
+    position: absolute;
+    left: 50%;
+    top: -40px;
+    transform: translateX(-50%);
+    width: 600px;
+    max-width: none;
+    pointer-events: none;
+  }
+  .contact__form h2,
+  .contact__form p,
+  .contact__form :global(.ghl-form) {
+    position: relative;
+  }
+  .contact__form h2 {
+    font-size: 36px;
+    text-transform: capitalize;
+  }
+  .contact__form p {
+    font-size: 15px;
+    max-width: 480px;
+    margin: 0 auto 20px;
+  }
+  @media (max-width: 1024px) {
+    .contact__grid {
+      grid-template-columns: 1fr;
+    }
+    .contact__image {
+      max-width: 560px;
+      margin-inline: auto;
+    }
+  }
+  @media (max-width: 767px) {
+    .contact__form h2 {
+      font-size: 28px;
+    }
+    .contact__form > :global(.contact__white-brush) {
+      width: 100%;
+    }
+  }
+</style>

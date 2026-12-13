@@ -1,0 +1,24 @@
+---
+import type { Link } from '@/lib/types';
+
+interface Props {
+  link: Link;
+  variant?: 'dark' | 'outline' | 'green';
+  size?: 'md' | 'sm';
+  onDark?: boolean;
+  class?: string;
+}
+const { link, variant = 'dark', size = 'md', onDark = false, class: className } = Astro.props;
+const external = link.newTab || /^https?:\/\//.test(link.href);
+---
+
+<a
+  href={link.href}
+  class:list={['btn', `btn--${variant}`, { 'btn--sm': size === 'sm', 'btn--on-dark': onDark }, className]}
+  target={external && link.newTab ? '_blank' : undefined}
+  rel={external && link.newTab ? 'noopener noreferrer' : undefined}
+>
+  <slot name="icon-before" />
+  {link.label}
+  <slot />
+</a>

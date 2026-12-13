@@ -1,0 +1,184 @@
+---
+/**
+ * Lightweight, dependency-free carousel (CSS scroll-snap + small script).
+ * Replaces Elementor's Swiper-based image/nested carousels.
+ *
+ * Children are rendered as slides: wrap each slide in an element with
+ * class="carousel__slide" (or use <li> inside the default slot).
+ */
+interface Props {
+  label: string;
+  perView?: { desktop: number; tablet?: number; mobile?: number };
+  gap?: number;
+  /** Autoplay interval in ms (0 = off). Pauses on hover/focus. */
+  autoplay?: number;
+  arrows?: boolean;
+  /** Advance a full page (true) or a single slide (false). */
+  pageScroll?: boolean;
+  theme?: 'light' | 'dark' | 'green';
+  class?: string;
+}
+const {
+  label,
+  perView = { desktop: 4 },
+  gap = 30,
+  autoplay = 0,
+  arrows = true,
+  pageScroll = true,
+  theme = 'light',
+  class: className,
+} = Astro.props;
+const { desktop, tablet = Math.min(2, desktop), mobile = 1 } = perView;
+---
+
+<div
+  class:list={['carousel', `carousel--${theme}`, className]}
+  role="region"
+  aria-roledescription="carousel"
+  aria-label={label}
+  data-carousel
+  data-autoplay={autoplay || undefined}
+  data-page-scroll={pageScroll ? 'true' : 'false'}
+  style={`--pv-d:${desktop};--pv-t:${tablet};--pv-m:${mobile};--gap:${gap}px`}
+>
+  {
+    arrows && (
+      <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Previous slides" data-prev>
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+          <path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    )
+  }
+  <ul class="carousel__track" data-track>
+    <slot />
+  </ul>
+  {
+    arrows && (
+      <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Next slides" data-next>
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+          <path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    )
+  }
+</div>
+
+<style>
+  .carousel {
+    --pv: var(--pv-d);
+    position: relative;
+    min-width: 0;
+    padding-inline: 44px;
+  }
+  @media (max-width: 1024px) {
+    .carousel {
+      --pv: var(--pv-t);
+    }
+  }
+  @media (max-width: 767px) {
+    .carousel {
+      --pv: var(--pv-m);
+      padding-inline: 36px;
+    }
+  }
+  .carousel__track {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - (var(--pv) - 1) * var(--gap)) / var(--pv));
+    gap: var(--gap);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .carousel__track::-webkit-scrollbar {
+    display: none;
+  }
+  .carousel__track > :global(*) {
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+  .carousel__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.2s;
+  }
+  .carousel__arrow:hover {
+    color: var(--color-green);
+  }
+  .carousel--dark .carousel__arrow {
+    color: #fff;
+  }
+  .carousel--green .carousel__arrow {
+    color: var(--color-green);
+  }
+  .carousel__arrow--prev {
+    left: 0;
+  }
+  .carousel__arrow--next {
+    right: 0;
+  }
+</style>
+
+<script>
+  function initCarousel(root: HTMLElement) {
+    const track = root.querySelector<HTMLElement>('[data-track]');
+    if (!track) return;
+    const prev = root.querySelector<HTMLButtonElement>('[data-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-next]');
+    const pageScroll = root.dataset.pageScroll === 'true';
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const step = () => {
+      const first = track.firstElementChild as HTMLElement | null;
+      if (!first) return track.clientWidth;
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      return pageScroll ? track.clientWidth + gap : first.offsetWidth + gap;
+    };
+    const atEnd = () => track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+    const atStart = () => track.scrollLeft <= 4;
+
+    const go = (dir: 1 | -1) => {
+      if (dir === 1 && atEnd()) track.scrollTo({ left: 0 });
+      else if (dir === -1 && atStart()) track.scrollTo({ left: track.scrollWidth });
+      else track.scrollBy({ left: dir * step() });
+    };
+    prev?.addEventListener('click', () => go(-1));
+    next?.addEventListener('click', () => go(1));
+
+    const interval = Number(root.dataset.autoplay || 0);
+    if (interval && !reduceMotion) {
+      let timer: number | undefined;
+      let paused = false;
+      const start = () => {
+        stop();
+        timer = window.setInterval(() => !paused && go(1), interval);
+      };
+      const stop = () => timer && window.clearInterval(timer);
+      root.addEventListener('mouseenter', () => (paused = true));
+      root.addEventListener('mouseleave', () => (paused = false));
+      root.addEventListener('focusin', () => (paused = true));
+      root.addEventListener('focusout', () => (paused = false));
+      // Only run while on screen.
+      new IntersectionObserver(([e]) => (e.isIntersecting ? start() : stop())).observe(root);
+    }
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach(initCarousel);
+</script>
