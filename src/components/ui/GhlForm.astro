@@ -5,6 +5,9 @@
  *
  * Pass `lazy` for forms that are hidden on load (e.g. inside a popup): the iframe
  * src is only set when the form becomes visible, so we don't load it for nothing.
+ *
+ * Never add loading="lazy" to the iframe: form_embed.js moves it off-screen
+ * (left:-9999px) until the form reports it has loaded, so a lazy iframe never loads.
  */
 import type { GhlForm } from '@/lib/types';
 
@@ -34,7 +37,6 @@ const src = `https://api.leadconnectorhq.com/widget/form/${form.id}`;
     data-height={form.height}
     data-layout-iframe-id={`inline-${form.id}`}
     data-form-id={form.id}
-    loading={lazy ? undefined : 'lazy'}
     {...extraAttrs}></iframe>
 </div>
 

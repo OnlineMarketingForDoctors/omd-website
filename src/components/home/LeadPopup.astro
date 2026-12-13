@@ -51,6 +51,9 @@ const { delaySeconds, referrerSources, image, heading, subheading, body, form } 
     cursor: pointer;
     color: var(--color-text);
   }
+  .lead-popup__close:focus:not(:focus-visible) {
+    outline: none;
+  }
   .lead-popup__grid {
     display: grid;
     grid-template-columns: 200px 1fr;
