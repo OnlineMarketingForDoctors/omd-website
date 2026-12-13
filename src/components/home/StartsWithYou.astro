@@ -13,13 +13,14 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
     <h2>
       {heading} <span class="starts__script">{script}</span>
     </h2>
-    <h3>{subheading}</h3>
+    <h4>{subheading}</h4>
     <p>{body}</p>
     <Button link={cta} variant="dark" onDark />
   </div>
 </section>
 
 <style>
+  /* Live: #7f6b063b — overlay black at 30% */
   .starts {
     position: relative;
     min-height: 100vh;
@@ -32,6 +33,11 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
     background-size: cover;
     color: #fff;
     overflow: hidden;
+  }
+  @media (min-width: 1025px) {
+    .starts {
+      background-attachment: fixed;
+    }
   }
   .starts::before {
     content: '';
@@ -51,7 +57,8 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
     position: relative;
     color: #fff;
     font-size: 72px;
-    margin: 0 0 120px;
+    line-height: 1.2;
+    margin: 0 0 60px;
   }
   .starts__script {
     font-family: var(--font-script);
@@ -59,31 +66,48 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
     font-size: 500%;
     line-height: 0;
   }
-  .starts h3 {
+  .starts h4 {
+    max-width: 65%;
     color: #fff;
     font-size: 24px;
-    margin-bottom: 24px;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin: 0 0 40px;
   }
   .starts p {
     max-width: 65%;
-    margin-bottom: 40px;
+    margin: 0 0 20px;
   }
   @media (max-width: 1024px) {
     .starts {
       min-height: 0;
-      padding: 80px 0;
+      padding: 60px 0;
     }
     .starts h2 {
-      font-size: 44px;
-      margin-bottom: 60px;
+      margin-bottom: 30px;
+    }
+    .starts h4 {
+      max-width: none;
+      margin-bottom: 30px;
     }
     .starts p {
       max-width: none;
     }
   }
+  @media (max-width: 991px) {
+    /* Live theme: heading spans become blocks at 300% */
+    .starts__script {
+      display: block;
+      font-size: 300% !important;
+      line-height: 1;
+    }
+  }
   @media (max-width: 767px) {
+    .starts {
+      padding: 40px 0;
+    }
     .starts h2 {
-      font-size: 32px;
+      margin-bottom: 20px;
     }
   }
 </style>

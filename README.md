@@ -79,9 +79,9 @@ To switch headings to Coco Gothic, add licensed `.woff2` files to `public/fonts/
 
 ## Open items
 
-- **Instagram feed:** the live site uses the Smash Balloon WordPress plugin. The section is
-  built (heading + follow button) and the post grid will come back via the Instagram Graph API
-  at build time, or a Sanity-managed list.
+- **Instagram feed:** the grid matches the live Smash Balloon layout, but shows a snapshot of the
+  4 latest posts (Dec 2026) stored in `src/assets/images/instagram/` + `src/data/home.ts`.
+  To keep it current: fetch via the Instagram Graph API at build time, or manage the list in Sanity.
 - **Site search:** the header search posts to `/search/?q=`, which doesn't exist until the
   search page is built (WordPress search used `/?s=`).
 - **Hero video** (`public/videos/baaps-2026.mp4`, 7 MB) is served from the repo. Consider moving

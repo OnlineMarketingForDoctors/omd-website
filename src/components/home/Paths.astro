@@ -9,10 +9,10 @@ const { heading, body, cards } = Astro.props;
 ---
 
 <section class="paths">
-  <Image src={arrowDown} alt="" class="paths__arrow" width={120} />
+  <Image src={arrowDown} alt="" class="paths__arrow" width={240} />
   <div class="container">
     <div class="paths__head text-center" data-reveal="up">
-      <h2>{heading}</h2>
+      <h2 class="h-section">{heading}</h2>
       <div class="paths__body" set:html={body} />
     </div>
 
@@ -22,9 +22,9 @@ const { heading, body, cards } = Astro.props;
           <article class="path" data-reveal={i ? 'right' : 'left'}>
             <Image src={c.image.src} alt={c.image.alt} widths={[560, 795]} sizes="(max-width: 767px) 100vw, 560px" class="path__img" />
             <div class="path__body">
-              <h3>
+              <h4 class="path__title">
                 {c.title} <span class="highlight">{c.highlight}</span>
-              </h3>
+              </h4>
               <p>{c.body}</p>
               <Button link={c.cta} variant="dark" />
             </div>
@@ -36,6 +36,7 @@ const { heading, body, cards } = Astro.props;
 </section>
 
 <style>
+  /* Live: #efbf916 */
   .paths {
     position: relative;
     background: #fff;
@@ -44,15 +45,17 @@ const { heading, body, cards } = Astro.props;
   .paths__arrow {
     width: 120px;
     margin: 0 auto 40px;
-    position: relative;
-    top: -1px;
   }
   .paths__head {
-    max-width: 760px;
-    margin: 0 auto 50px;
+    margin: 0 auto 20px;
+  }
+  .paths__head h2 {
+    margin: 0 0 20px;
   }
   .paths__body {
-    font-size: 16px;
+    max-width: 65%;
+    margin: 0 auto;
+    font-size: 18px;
   }
   .paths__grid {
     display: grid;
@@ -67,37 +70,55 @@ const { heading, body, cards } = Astro.props;
   }
   .path__img {
     width: 100%;
-    aspect-ratio: 795 / 580;
-    object-fit: cover;
+    height: auto;
   }
   .path__body {
-    padding: 30px 50px 40px;
+    padding: 30px 40px 40px;
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
     flex: 1;
   }
-  .path__body h3 {
+  .path__title {
     font-size: 24px;
-    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin: 0 0 20px;
   }
   .path__body p {
     font-size: 16px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
   }
   .path__body :global(.btn) {
     margin-top: auto;
   }
+  @media (max-width: 1024px) {
+    .paths {
+      padding: 60px 0;
+    }
+    .paths__arrow {
+      display: none;
+    }
+    .paths__head h2 {
+      margin-bottom: 10px;
+    }
+    .paths__body {
+      max-width: none;
+    }
+    .paths__grid {
+      gap: 20px;
+    }
+  }
   @media (max-width: 767px) {
     .paths {
-      padding-bottom: 40px;
+      padding: 40px 0;
     }
     .paths__grid {
       grid-template-columns: 1fr;
     }
     .path__body {
-      padding: 24px 20px 30px;
+      padding: 30px 20px 30px;
     }
   }
 </style>

@@ -12,9 +12,9 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
   <div class="container podcast__grid">
     <div class="podcast__copy" data-reveal="left">
       <p class="script-word" aria-hidden="true">{eyebrow}</p>
-      <h2><span class="visually-hidden">{eyebrow}: </span>{heading}</h2>
+      <h2 class="h-section"><span class="visually-hidden">{eyebrow}: </span>{heading}</h2>
       <p>{body}</p>
-      <Button link={cta} variant="dark" size="sm" />
+      <Button link={cta} variant="dark" />
     </div>
     <div class="podcast__media" data-reveal="right">
       <Image src={image.src} alt={image.alt} width={360} />
@@ -23,28 +23,38 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
 </section>
 
 <style>
+  /* Live: #579b03e2 — background photo with a #E3F9F2 overlay (Elementor default 50%) */
   .podcast {
+    position: relative;
     padding: 90px 0 60px;
-    background-color: var(--color-green-tint);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
   }
+  .podcast::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--color-green-tint);
+    opacity: 0.5;
+  }
   .podcast__grid {
+    position: relative;
     display: grid;
-    grid-template-columns: 55% 45%;
+    grid-template-columns: minmax(0, 60fr) minmax(0, 40fr); /* flex-shrink result of live 100% + 67% */
     align-items: center;
-    gap: 40px;
+    gap: 60px;
+    margin-block: -20px 10px;
+  }
+  .podcast .script-word {
+    margin: 0 0 20px;
   }
   .podcast h2 {
-    font-size: 36px;
-    text-transform: capitalize;
-    max-width: 560px;
+    margin: 0 0 30px;
   }
   .podcast__copy > p:not(.script-word) {
-    font-size: 15px;
-    max-width: 560px;
-    margin-bottom: 30px;
+    font-size: 18px;
+    margin-bottom: 20px;
   }
   .podcast__media {
     display: flex;
@@ -52,20 +62,32 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
   }
   .podcast__media :global(img) {
     width: 360px;
+    max-width: 100%;
+  }
+  @media (max-width: 1024px) {
+    .podcast {
+      padding: 60px 0 30px;
+    }
+    .podcast__grid {
+      gap: 30px;
+      margin-block: 0;
+    }
+    .podcast .script-word,
+    .podcast h2 {
+      margin-bottom: 10px;
+    }
   }
   @media (max-width: 767px) {
     .podcast {
-      padding: 40px 0;
+      padding: 70px 0 10px;
     }
     .podcast__grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
       text-align: center;
     }
-    .podcast h2 {
-      font-size: 28px;
-    }
-    .podcast__media :global(img) {
-      width: 240px;
+    .podcast__copy :global(.btn) {
+      margin-bottom: 30px;
     }
   }
 </style>

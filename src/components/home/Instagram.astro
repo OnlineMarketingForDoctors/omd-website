@@ -1,49 +1,143 @@
 ---
 /**
- * Instagram section. The live site uses the Smash Balloon WP plugin for the
- * post grid; that will be re-implemented with a build-time Instagram Graph API
- * fetch (or a CMS-managed list) — see README "Open items".
+ * Instagram section. Replaces the Smash Balloon WP feed: same layout
+ * (4 square posts; 2 on tablet, 1 on mobile; 20px gap) from a post list in
+ * the content data. See README "Open items" for keeping it fresh.
  */
-import { getImage } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
 import Icon from '@/components/ui/Icon.astro';
 import type { instagram as Data } from '@/data/home';
 import brush from '@/assets/images/backgrounds/green-brush-light.png';
 
 type Props = typeof Data;
-const { eyebrow, heading, cta } = Astro.props;
-const brushImg = await getImage({ src: brush, width: 640, format: 'webp' });
+const { eyebrow, heading, cta, posts } = Astro.props;
+const brushImg = await getImage({ src: brush, format: 'webp' });
 ---
 
 <section class="insta" style={`--brush:url(${brushImg.src})`}>
-  <div class="container text-center" data-reveal="up">
-    <p class="script-word" aria-hidden="true">{eyebrow}</p>
-    <h2>{heading}</h2>
-    <Button link={cta} variant="dark" size="sm">
-      <Icon slot="icon-before" name="instagram" size={14} />
-    </Button>
+  <div class="container">
+    <div class="insta__head text-center" data-reveal="up">
+      <p class="script-word" aria-hidden="true">{eyebrow}</p>
+      <h2 class="insta__title">{heading}</h2>
+    </div>
+
+    <ul class="insta__grid" aria-label="Latest Instagram posts">
+      {
+        posts.map((p) => (
+          <li>
+            <a href={p.href} target="_blank" rel="noopener noreferrer" class="insta__post">
+              <Image src={p.image.src} alt={p.image.alt} widths={[320, 640]} sizes="(max-width: 767px) 100vw, (max-width: 1024px) 50vw, 270px" />
+              {p.type !== 'image' && (
+                <span class="insta__type" aria-hidden="true">
+                  {p.type === 'video' ? (
+                    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+                  ) : (
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3h12a2 2 0 0 1 2 2v12h-2V5H7z M3 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="currentColor" /></svg>
+                  )}
+                </span>
+              )}
+              <span class="insta__hover" aria-hidden="true"><Icon name="instagram" size={28} /></span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="text-center">
+      <Button link={cta} variant="dark">
+        <Icon slot="icon-before" name="instagram" size={16} />
+      </Button>
+    </div>
   </div>
 </section>
 
 <style>
+  /* Live: #3f53e292 + Smash Balloon feed (4 cols, 1:1, 20px gap) */
   .insta {
     padding: 120px 0 70px;
     background: var(--brush) top center / auto no-repeat;
   }
-  .insta .container {
-    max-width: 760px;
+  .insta__head {
+    max-width: 65%;
+    margin: 0 auto;
   }
-  .insta h2 {
+  .insta__head .script-word {
+    margin: 0 0 20px;
+  }
+  .insta__title {
     font-size: 36px;
-    margin-bottom: 60px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 40px;
+  }
+  .insta__grid {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .insta__post {
+    position: relative;
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #eee;
+  }
+  .insta__post :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .insta__type {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #fff;
+    filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.6));
+  }
+  .insta__hover {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .insta__post:hover .insta__hover,
+  .insta__post:focus-visible .insta__hover {
+    opacity: 1;
+  }
+  .insta :global(.btn) {
+    margin-top: 20px;
+  }
+  @media (max-width: 1024px) {
+    .insta {
+      padding: 90px 0 40px;
+    }
+    .insta__head {
+      max-width: none;
+    }
+    .insta__head .script-word {
+      margin-bottom: 10px;
+    }
+    .insta__title {
+      margin-bottom: 30px;
+    }
+    .insta__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
   @media (max-width: 767px) {
     .insta {
-      padding: 60px 0 40px;
+      padding: 70px 0 20px;
     }
-    .insta h2 {
-      font-size: 26px;
-      margin-bottom: 40px;
+    .insta__grid {
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>

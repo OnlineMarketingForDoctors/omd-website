@@ -41,6 +41,7 @@
   --gutter: 20px;
   --section-y: 90px;
   --shadow-card: 0 10px 20px 10px rgba(0, 0, 0, 0.25);
+  --shadow-photo: 0 10px 20px 10px rgba(0, 0, 0, 0.15);
   --shadow-btn: 0 10px 20px #999;
   --header-h: 110px;
 }
@@ -130,15 +131,20 @@ h3 {
 h4 {
   font-size: 1.333rem; /* 24px */
 }
+/* Section headings on the live site are 36px, capitalised, line-height 1.2. */
+.h-section {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
 
-@media (max-width: 767px) {
-  h1,
-  h2,
-  h3 {
-    font-size: 28px;
-  }
-  h4 {
-    font-size: 20px;
+/* Live theme: every h1–h3 is 28px up to 991px wide (overrides section sizes). */
+@media (max-width: 991px) {
+  main section h1,
+  main section h2,
+  main section h3 {
+    font-size: 28px !important;
   }
 }
 
@@ -198,9 +204,9 @@ b {
   margin: 0 0 0.1em;
   letter-spacing: 0;
 }
-@media (max-width: 767px) {
+@media (max-width: 991px) {
   .script-word {
-    font-size: 72px;
+    font-size: 84px;
   }
 }
 
@@ -242,7 +248,7 @@ b {
   letter-spacing: 2px;
   text-transform: uppercase;
   text-align: center;
-  padding: 20px 30px;
+  padding: 20px 60px;
   border: 1px solid transparent;
   border-radius: 0;
   cursor: pointer;
@@ -276,17 +282,17 @@ b {
   border-color: var(--color-green-bright);
 }
 .btn--on-dark {
-  box-shadow: 0 10px 20px #000;
+  box-shadow: 0 0 10px #000;
 }
+/* Kept for API compatibility; the live theme uses one button size. */
 .btn--sm {
-  font-size: 16px;
-  padding: 15px 30px;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 991px) {
   .btn {
     font-size: 16px;
-    padding: 15px 24px;
+    padding: 15px 30px;
+    margin-bottom: 5px;
   }
 }
 

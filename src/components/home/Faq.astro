@@ -7,6 +7,7 @@ import greenBrush from '@/assets/images/backgrounds/green-brush.png';
 type Props = typeof Data;
 const { eyebrow, heading, image, items } = Astro.props;
 const whiteBrushImg = await getImage({ src: whiteBrush, width: 1120, format: 'webp' });
+const greenBrushImg = await getImage({ src: greenBrush, width: 720, format: 'webp' });
 
 // FAQPage structured data (new — helps AI Overviews / rich results).
 const faqSchema = {
@@ -20,11 +21,11 @@ const faqSchema = {
 };
 ---
 
-<section class="faq section bg-soft" style={`--white-brush:url(${whiteBrushImg.src})`}>
+<section class="faq bg-soft" style={`--white-brush:url(${whiteBrushImg.src});--green-brush:url(${greenBrushImg.src})`}>
   <div class="container">
     <div class="faq__head text-center" data-reveal="up">
       <p class="script-word" aria-hidden="true">{eyebrow}</p>
-      <h2>{heading}</h2>
+      <h2 class="h-section">{heading}</h2>
     </div>
 
     <div class="faq__grid">
@@ -42,7 +43,6 @@ const faqSchema = {
         }
       </div>
       <figure class="faq__image" data-reveal="right">
-        <Image src={greenBrush} alt="" class="faq__brush" width={360} />
         <Image src={image.src} alt={image.alt} widths={[420, 780]} sizes="(max-width: 767px) 100vw, 420px" />
       </figure>
     </div>
@@ -51,14 +51,16 @@ const faqSchema = {
 </section>
 
 <style>
+  /* Live: #27dd752d */
   .faq {
-    padding-top: 120px;
+    position: relative;
+    padding: 120px 0 90px;
+    background-color: var(--color-bg-soft);
   }
   .faq::before {
     content: '';
     position: absolute;
-    inset: 0 0 auto;
-    height: 500px;
+    inset: 0;
     background: var(--white-brush) top center / 560px auto no-repeat;
     pointer-events: none;
   }
@@ -67,21 +69,23 @@ const faqSchema = {
   }
   .faq__head {
     max-width: 65%;
-    margin: 0 auto 40px;
+    margin: 0 auto 20px;
+  }
+  .faq__head .script-word {
+    margin-bottom: 20px;
   }
   .faq__head h2 {
-    font-size: 36px;
+    margin: 0;
   }
   .faq__grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
   }
   .faq__list {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 15px;
   }
   .faq__item {
     background: #fff;
@@ -91,7 +95,7 @@ const faqSchema = {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 15px;
     padding: 20px 30px;
     font-size: 16px;
     font-weight: 700;
@@ -134,48 +138,50 @@ const faqSchema = {
     opacity: 0;
   }
   .faq__answer {
-    padding: 0 30px 24px;
+    padding: 0 30px 20px;
     font-size: 16px;
-    color: #69727d;
-  }
-  .faq__answer :global(strong) {
-    color: var(--color-text);
   }
   .faq__image {
     position: relative;
     margin: 0;
-    box-shadow: var(--shadow-card);
+    padding: 60px 0 60px 40px;
+    background: var(--green-brush) bottom left / 50% auto no-repeat;
   }
-  .faq__image > :global(img:last-child) {
-    position: relative;
+  .faq__image :global(img) {
     width: 100%;
-  }
-  .faq__image :global(.faq__brush) {
-    position: absolute;
-    left: -30px;
-    bottom: -50px;
-    width: 360px;
+    box-shadow: var(--shadow-photo);
   }
   @media (max-width: 1024px) {
     .faq {
-      padding-top: 60px;
+      padding: 90px 0 60px;
     }
     .faq__head {
       max-width: none;
+      margin-bottom: 20px;
+    }
+    .faq__head .script-word {
+      margin-bottom: 10px;
+    }
+    .faq__image {
+      padding: 0 0 30px 30px;
     }
   }
   @media (max-width: 767px) {
-    .faq__head h2 {
-      font-size: 28px;
+    .faq {
+      padding: 70px 0 40px;
     }
     .faq__grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 30px;
     }
     .faq__item summary {
-      padding: 18px 20px;
+      padding: 20px;
     }
     .faq__answer {
       padding: 0 20px 20px;
+    }
+    .faq__image {
+      padding: 0 30px 30px;
     }
   }
 </style>

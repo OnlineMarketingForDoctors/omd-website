@@ -7,22 +7,22 @@ import greenBrush from '@/assets/images/backgrounds/green-brush.png';
 type Props = typeof Data;
 const { id, heading, blocks } = Astro.props;
 const whiteBrushImg = await getImage({ src: whiteBrush, width: 720, format: 'webp' });
+const greenBrushImg = await getImage({ src: greenBrush, width: 720, format: 'webp' });
 ---
 
-<section id={id} class="story section bg-soft" style={`--white-brush:url(${whiteBrushImg.src})`}>
+<section id={id} class="story bg-soft" style={`--white-brush:url(${whiteBrushImg.src});--green-brush:url(${greenBrushImg.src})`}>
   <div class="container">
-    <h2 class="story__heading text-center" data-reveal="up">{heading}</h2>
+    <h2 class="story__heading h-section text-center" data-reveal="up">{heading}</h2>
 
     {
       blocks.map((b, i) => (
-        <div class:list={['story__row', { 'story__row--reverse': i % 2 === 1 }]}>
+        <div class:list={['story__row', i % 2 ? 'story__row--image-first' : 'story__row--text-first']}>
           <div class="story__text prose" data-reveal={i % 2 ? 'right' : 'left'}>
-            {b.heading && <h3 class="story__subheading">{b.heading}</h3>}
+            {b.heading && <h4 class="story__subheading">{b.heading}</h4>}
             <Fragment set:html={b.body} />
           </div>
           <figure class="story__image" data-reveal={i % 2 ? 'left' : 'right'}>
-            <Image src={b.image.src} alt={b.image.alt} widths={[400, 780]} sizes="(max-width: 767px) 100vw, 400px" />
-            {i % 2 === 0 && <Image src={greenBrush} alt="" class="story__brush" width={300} />}
+            <Image src={b.image.src} alt={b.image.alt} widths={[500, 780]} sizes="(max-width: 767px) 100vw, 530px" />
           </figure>
         </div>
       ))
@@ -31,90 +31,101 @@ const whiteBrushImg = await getImage({ src: whiteBrush, width: 720, format: 'web
 </section>
 
 <style>
+  /* Live: #39e5ea83 and its row containers */
   .story {
+    padding: 90px 0;
     background-image: var(--white-brush);
     background-position: top center;
     background-repeat: no-repeat;
     background-size: 360px auto;
   }
   .story__heading {
-    margin-bottom: 50px;
+    text-transform: none;
+    margin: 0 0 40px;
   }
   .story__row {
-    display: grid;
-    grid-template-columns: 55% 45%;
-    align-items: start;
-    margin-bottom: 60px;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 40px;
   }
   .story__row:last-child {
     margin-bottom: 0;
   }
+  .story__text,
+  .story__image {
+    flex: 1 1 0;
+    min-width: 0;
+  }
   .story__text {
     position: relative;
-    z-index: 1;
     border: 1px solid var(--color-border);
-    padding: 40px 80px 40px 40px;
-    font-size: 16px;
+    font-size: 18px;
   }
   .story__subheading {
-    font-size: 22px;
-    margin-bottom: 24px;
+    font-size: 24px;
+    margin: 0 0 30px;
   }
   .story__image {
     position: relative;
-    margin: 60px 0 0 -20px;
-    z-index: 2;
-    box-shadow: var(--shadow-card);
-    aspect-ratio: 400 / 452;
-    background: #fff;
+    margin: 0;
   }
-  .story__image > :global(img:first-child) {
+  .story__image :global(img) {
+    position: relative;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  .story__image :global(.story__brush) {
-    position: absolute;
-    left: -30px;
-    bottom: -40px;
-    width: 300px;
-    z-index: -1;
+    box-shadow: var(--shadow-photo);
   }
 
-  /* Reverse rows: image on the left, text on the right */
-  .story__row--reverse {
-    grid-template-columns: 45% 55%;
+  /* Text left, image right (rows 1 & 3) */
+  .story__row--text-first .story__text {
+    z-index: 2;
+    margin-right: -60px;
+    padding: 40px 100px 40px 40px;
   }
-  .story__row--reverse .story__text {
-    grid-column: 2;
-    grid-row: 1;
+  .story__row--text-first .story__image {
     margin-top: 60px;
+    padding: 0 0 60px 40px;
+  }
+  .story__row--text-first .story__image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--green-brush) bottom left / 360px auto no-repeat;
+  }
+
+  /* Image left, text right (rows 2 & 4) */
+  .story__row--image-first .story__image {
+    order: -1;
+  }
+  .story__row--image-first .story__text {
+    margin: 60px 0 0 -40px;
     padding: 40px 40px 40px 80px;
   }
-  .story__row--reverse .story__image {
-    grid-column: 1;
-    grid-row: 1;
-    margin: 0 -20px 0 0;
-  }
 
+  @media (max-width: 1024px) {
+    .story {
+      padding: 60px 0;
+    }
+    .story__heading {
+      margin-bottom: 10px;
+    }
+  }
   @media (max-width: 767px) {
-    .story__row,
-    .story__row--reverse {
-      grid-template-columns: 1fr;
-      margin-bottom: 40px;
+    .story {
+      padding: 40px 0;
     }
-    .story__text,
-    .story__row--reverse .story__text {
-      grid-column: 1;
-      grid-row: 1;
+    /* Image always above the text on phones */
+    .story__row {
+      flex-direction: column;
+      margin-bottom: 0;
+    }
+    .story__row .story__image {
+      order: -1;
       margin: 0;
-      padding: 30px 24px;
+      padding: 0;
     }
-    .story__image,
-    .story__row--reverse .story__image {
-      grid-column: 1;
-      grid-row: 2;
-      margin: 20px 0 0;
+    .story__row .story__text {
+      margin: 0;
+      padding: 30px;
     }
   }
 </style>

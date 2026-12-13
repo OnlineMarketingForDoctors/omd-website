@@ -7,25 +7,25 @@ type Props = typeof Data;
 const { heading, subheading, icon, points, clientLogos } = Astro.props;
 ---
 
-<section class="intro section">
+<section class="intro">
   <div class="container">
     <div class="intro__head text-center" data-reveal="up">
-      <h2>{heading}</h2>
-      <h3 class="intro__sub">{subheading}</h3>
+      <h2 class="h-section">{heading}</h2>
+      <h4 class="intro__sub">{subheading}</h4>
     </div>
 
     <ul class="intro__points">
       {
         points.map((p) => (
           <li data-reveal="up">
-            <Image src={icon.src} alt={icon.alt} width={64} />
+            <Image src={icon.src} alt={icon.alt} width={70} />
             <span>{p}</span>
           </li>
         ))
       }
     </ul>
 
-    <Carousel label="Clinics we work with" perView={{ desktop: 5, tablet: 2, mobile: 1 }} gap={30} autoplay={2500} pageScroll={false}>
+    <Carousel label="Clinics we work with" perView={{ desktop: 5, tablet: 2, mobile: 1 }} gap={30} autoplay={5000}>
       {
         clientLogos.map((logo) => (
           <li class="intro__logo">
@@ -38,60 +38,83 @@ const { heading, subheading, icon, points, clientLogos } = Astro.props;
 </section>
 
 <style>
+  /* Live: #7440f31b */
+  .intro {
+    padding: 60px 0;
+  }
   .intro__head h2 {
-    font-size: 36px;
-    max-width: 760px;
-    margin: 0 auto 24px;
+    max-width: 65%;
+    margin: 0 auto 20px;
   }
   .intro__sub {
     font-size: 24px;
-    margin-bottom: 50px;
+    font-weight: 700;
+    margin: 0 0 40px;
   }
   .intro__points {
     list-style: none;
-    margin: 0 0 60px;
+    margin: 0 0 20px;
     padding: 0;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
+    gap: 60px;
   }
   .intro__points li {
     display: flex;
-    gap: 16px;
+    gap: 10px;
     align-items: flex-start;
     font-size: 16px;
   }
   .intro__points :global(img) {
-    width: 64px;
+    width: 70px;
     flex: none;
   }
   .intro__logo {
     display: grid;
     place-items: center;
-    height: 140px;
+    height: 100%;
   }
   .intro__logo :global(img) {
-    max-height: 120px;
+    max-height: 150px;
     width: auto;
     max-width: 100%;
     object-fit: contain;
   }
   @media (max-width: 1024px) {
+    .intro {
+      padding: 60px 0 30px;
+    }
+    .intro__head h2 {
+      max-width: none;
+      margin-bottom: 10px;
+    }
     .intro__points {
-      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-bottom: 30px;
     }
   }
   @media (max-width: 767px) {
-    .intro__head h2 {
-      font-size: 28px;
+    .intro {
+      padding: 40px 0 0;
     }
     .intro__sub {
-      font-size: 20px;
-      margin-bottom: 30px;
+      margin-bottom: 10px;
     }
     .intro__points {
       grid-template-columns: 1fr;
-      gap: 20px;
+      gap: 0;
+      margin-bottom: 0;
+    }
+    .intro__points li {
+      font-size: 18px;
+      align-items: center;
+    }
+    .intro__points :global(img) {
+      width: 10%;
+      min-width: 36px;
+    }
+    .intro__points span {
+      padding-left: 10px;
     }
   }
 </style>

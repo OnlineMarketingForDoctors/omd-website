@@ -10,25 +10,29 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
 
 <section class="about" style={`background-image:url(${bg.src})`} aria-label={`${label}: ${names}`}>
   <div class="container about__inner">
-    <ul class="about__signatures" aria-hidden="true">
-      {signatures.map((s) => <li><Image src={s.src} alt="" width={240} /></li>)}
-    </ul>
-
-    <div class="about__card" data-reveal="right">
-      <span class="about__label" aria-hidden="true">{label}</span>
-      <Image src={mobileImage.src} alt={mobileImage.alt} class="about__mobile-img" widths={[560]} sizes="100vw" />
-      <p class="script-word about__hi" aria-hidden="true">{greeting}</p>
-      <h2 class="about__names">
-        <em>{names}</em>
-        <span>{role}</span>
-      </h2>
-      <p>{body}</p>
-      <Button link={cta} variant="dark" size="sm" />
+    <div class="about__col" data-reveal="right">
+      <div class="about__card">
+        <span class="about__label" aria-hidden="true">{label}</span>
+        <p class="about__hi" aria-hidden="true">{greeting}</p>
+        <p class="about__names">
+          <strong><em>{names}</em></strong><br />
+          <em>{role}</em>
+        </p>
+        <p>{body}</p>
+        <p><Button link={cta} variant="dark" /></p>
+        <Image src={mobileImage.src} alt={mobileImage.alt} class="about__mobile-img" widths={[560, 767]} sizes="100vw" />
+      </div>
     </div>
+    {
+      signatures.map((s, i) => (
+        <Image src={s.src} alt="" class:list={['about__signature', { 'about__signature--second': i > 0 }]} width={s.src.width} />
+      ))
+    }
   </div>
 </section>
 
 <style>
+  /* Live: #14f6cb2c */
   .about {
     position: relative;
     padding: 90px 0 180px;
@@ -36,90 +40,85 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
     background-position: top center;
     background-repeat: no-repeat;
     background-size: cover;
-    min-height: 720px;
+  }
+  @media (min-width: 1025px) {
+    .about {
+      background-attachment: fixed;
+    }
   }
   .about__inner {
-    position: relative;
     display: flex;
-    justify-content: flex-end;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
   }
-  .about__signatures {
-    position: absolute;
-    left: var(--gutter);
-    bottom: -120px;
-    display: flex;
-    gap: 120px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  .about__signatures :global(img) {
-    width: 200px;
+  .about__col {
+    width: 40%;
   }
   .about__card {
     position: relative;
-    width: 380px;
     background: #fff;
-    padding: 40px 50px 50px 40px;
-    font-size: 15px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    padding: 40px 40px 10px;
+    font-size: 18px;
   }
   .about__label {
     position: absolute;
-    right: 14px;
+    right: 0;
     top: 40px;
-    writing-mode: vertical-rl;
-    font-size: 14px;
-    letter-spacing: 2px;
+    font-weight: 500;
     text-transform: uppercase;
+    transform: rotate(90deg);
+    transform-origin: center;
   }
   .about__hi {
-    font-size: 140px;
-    line-height: 0.8;
-    margin: 0 0 20px;
+    font-family: var(--font-script);
+    font-size: 120px;
+    line-height: 1;
   }
-  .about__names {
-    font-size: 16px;
-    font-weight: 700;
-    margin-bottom: 20px;
-  }
-  .about__names em {
-    display: block;
-  }
-  .about__names span {
-    display: block;
-    font-weight: 300;
-    font-style: italic;
-  }
-  .about__card p:not(.script-word) {
-    margin-bottom: 24px;
+  .about__card p {
+    margin: 0 0 18px;
   }
   .about__card :global(.about__mobile-img) {
     display: none;
   }
+  .about :global(.about__signature) {
+    align-self: center;
+    width: auto;
+    max-width: 100%;
+  }
+  .about :global(.about__signature--second) {
+    margin-top: -20px;
+  }
+
   @media (max-width: 1024px) {
     .about {
-      background-image: none !important;
       padding: 60px 0;
-      min-height: 0;
     }
-    .about__signatures {
-      display: none;
+  }
+  @media (max-width: 767px) {
+    .about {
+      padding: 0;
+      background-image: none !important;
     }
-    .about__inner {
-      justify-content: center;
+    .about .container {
+      padding: 0;
+    }
+    .about__col {
+      width: 100%;
     }
     .about__card {
-      width: 100%;
-      max-width: 560px;
-      padding: 30px;
+      padding: 0 20px 40px;
+    }
+    .about__label {
+      display: none;
     }
     .about__card :global(.about__mobile-img) {
       display: block;
       width: 100%;
-      margin-bottom: 20px;
+      margin-top: -20px;
+      box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.15);
     }
-    .about__label {
+    .about :global(.about__signature) {
       display: none;
     }
   }

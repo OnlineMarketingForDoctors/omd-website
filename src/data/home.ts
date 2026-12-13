@@ -28,6 +28,10 @@ import sigSteven from '@/assets/images/home/signature-steven.png';
 import podcastImg from '@/assets/images/home/podcast.png';
 import teamImg from '@/assets/images/home/team.jpg';
 import soldBook from '@/assets/images/home/sold-before-they-sit-down.png';
+import ig1 from '@/assets/images/instagram/DgwyLE9Clrf.webp';
+import ig2 from '@/assets/images/instagram/DguRHfsCaaE.webp';
+import ig3 from '@/assets/images/instagram/DgrgDfUC00K.webp';
+import ig4 from '@/assets/images/instagram/DgpBJQVDUKq.webp';
 
 import testimonialBg from '@/assets/images/backgrounds/testimonial-bg.jpg';
 import generateBg from '@/assets/images/backgrounds/generate-bg.jpg';
@@ -314,6 +318,16 @@ export const instagram = {
   eyebrow: 'Follow Us',
   heading: 'Follow Us On Instagram For Daily Inspiration & Exclusive Updates!',
   cta: { label: 'Follow on Instagram', href: 'https://www.instagram.com/onlinemarketingfordoctors/', newTab: true } as Link,
+  /**
+   * Latest posts, snapshotted from the live site's Instagram feed (Dec 2026).
+   * Static for now; will be refreshed from the Instagram API or managed in Sanity.
+   */
+  posts: [
+    { href: 'https://www.instagram.com/reel/DgwyLE9Clrf/', type: 'video', image: { src: ig1, alt: '“Hair loss is not just an aesthetic problem.” After years of performing hair restoration procedures…' } },
+    { href: 'https://www.instagram.com/p/DguRHfsCaaE/', type: 'image', image: { src: ig2, alt: 'Four years together and another Christmas worth celebrating! This December, we had the pleasure of catching up with Belinda from Allmedic…' } },
+    { href: 'https://www.instagram.com/reel/DgrgDfUC00K/', type: 'video', image: { src: ig3, alt: 'A fully booked clinic today doesn’t guarantee financial stability tomorrow…' } },
+    { href: 'https://www.instagram.com/p/DgpBJQVDUKq/', type: 'carousel', image: { src: ig4, alt: 'If our passports could talk, they would have quite a few stories to tell about 2026!…' } },
+  ] as { href: string; type: 'image' | 'video' | 'carousel'; image: Img }[],
 };
 
 export const whyChooseUs = {

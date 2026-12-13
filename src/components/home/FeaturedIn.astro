@@ -10,7 +10,7 @@ const { heading, href, logos } = Astro.props;
 <section class="featured">
   <div class="container featured__grid">
     <h2 class="featured__title" data-reveal="up">{heading}</h2>
-    <Carousel label={heading} perView={{ desktop: 4, tablet: 3, mobile: 2 }} gap={30} autoplay={3000} theme="green">
+    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={false} class="featured__carousel">
       {
         logos.map((logo) => (
           <li class="featured__logo">
@@ -25,14 +25,15 @@ const { heading, href, logos } = Astro.props;
 </section>
 
 <style>
+  /* Live: #3e859b0b — title column 30%, carousel 70%, arrows hidden, logos greyscale */
   .featured {
     background: var(--color-bg-white);
-    padding: 60px 0;
+    padding: 40px 0 0;
   }
   .featured__grid {
     display: grid;
-    grid-template-columns: 240px minmax(0, 1fr);
-    gap: 30px;
+    grid-template-columns: 30% minmax(0, 70%);
+    gap: 20px;
     align-items: center;
   }
   .featured__title {
@@ -41,10 +42,14 @@ const { heading, href, logos } = Astro.props;
     text-transform: uppercase;
     margin: 0;
   }
+  .featured :global(.featured__carousel) {
+    padding-inline: 0;
+  }
   .featured__logo a {
     display: grid;
     place-items: center;
-    height: 100px;
+    height: 100%;
+    min-height: 90px;
   }
   .featured__logo :global(img) {
     max-height: 80px;
@@ -52,17 +57,27 @@ const { heading, href, logos } = Astro.props;
     max-width: 100%;
     object-fit: contain;
     filter: grayscale(100%);
-    opacity: 0.85;
-    transition: filter 0.3s, opacity 0.3s;
   }
-  .featured__logo a:hover :global(img) {
-    filter: none;
-    opacity: 1;
-  }
-  @media (max-width: 767px) {
+  @media (max-width: 1024px) {
+    .featured {
+      padding: 60px 0 0;
+    }
     .featured__grid {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .featured__title {
       text-align: center;
+    }
+  }
+  @media (max-width: 767px) {
+    .featured {
+      padding: 40px 0 0;
+    }
+    .featured__grid {
+      gap: 10px;
+    }
+    .featured :global(.featured__carousel) {
+      padding-inline: 30px;
     }
   }
 </style>

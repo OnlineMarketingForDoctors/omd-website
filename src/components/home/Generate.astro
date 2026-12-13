@@ -12,12 +12,13 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
   <div class="container generate__inner" data-reveal="up">
     <h2>{heading}</h2>
     <p>{body}</p>
-    <h3>{subheading}</h3>
+    <h4>{subheading}</h4>
     <Button link={cta} variant="dark" onDark />
   </div>
 </section>
 
 <style>
+  /* Live: #3b72e86d */
   .generate {
     min-height: 100vh;
     display: flex;
@@ -29,6 +30,11 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
     background-size: cover;
     color: #fff;
   }
+  @media (min-width: 1025px) {
+    .generate {
+      background-attachment: fixed;
+    }
+  }
   .generate__inner {
     text-align: center;
     display: flex;
@@ -38,18 +44,18 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
   .generate h2 {
     color: #fff;
     font-size: 42px;
-    max-width: 900px;
     text-transform: capitalize;
-    margin-bottom: 30px;
+    margin: 0 0 40px;
   }
   .generate p {
     max-width: 90%;
-    margin-bottom: 40px;
+    margin: 0 0 20px;
   }
-  .generate h3 {
+  .generate h4 {
     color: #fff;
     font-size: 24px;
-    margin-bottom: 30px;
+    font-weight: 500;
+    margin: 0 0 30px;
   }
   @media (max-width: 1024px) {
     .generate {
@@ -57,7 +63,15 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
       padding: 60px 0;
     }
     .generate h2 {
-      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .generate p {
+      max-width: none;
+    }
+  }
+  @media (max-width: 767px) {
+    .generate {
+      padding: 40px 0;
     }
   }
 </style>
