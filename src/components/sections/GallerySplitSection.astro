@@ -1,0 +1,124 @@
+---
+/**
+ * Grey split row: heading on the left, cross-fading photo slider with a
+ * quote over it on the right.
+ */
+import { Image } from 'astro:assets';
+import { imgProps } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  heading?: string;
+  images?: Img[];
+  quote?: string;
+  anchorId?: string;
+}
+const { heading, images = [], quote, anchorId } = Astro.props;
+---
+
+<section id={anchorId} class="gsplit">
+  <div class="gsplit__text">
+    {heading && <h2 class="gsplit__heading" set:html={headingHtml(heading)} />}
+  </div>
+  <div class="gsplit__media" data-fade-slider>
+    {
+      images.map((img, i) => (
+        <Image {...imgProps(img, 960)} class:list={['gsplit__slide', { 'is-active': i === 0 }]} sizes="(max-width: 992px) 100vw, 50vw" />
+      ))
+    }
+    {
+      quote && (
+        <blockquote class="gsplit__quote">
+          <p>
+            <em>{quote}</em>
+          </p>
+        </blockquote>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .gsplit {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+  }
+  .gsplit__text,
+  .gsplit__media {
+    flex: 0 0 50%;
+  }
+  .gsplit__text {
+    text-align: center;
+  }
+  .gsplit__heading {
+    display: inline-block;
+    margin: 0;
+    padding: 30px 30px 0;
+    border-top: 1px solid #2b2b2b;
+    font-size: 20px !important;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  .gsplit__media {
+    position: relative;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: #000;
+  }
+  .gsplit__media :global(.gsplit__slide) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s;
+  }
+  .gsplit__media :global(.gsplit__slide.is-active) {
+    opacity: 1;
+  }
+  .gsplit__quote {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    z-index: 2;
+    margin: 0;
+    padding: 0 80px;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 24px;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+  }
+  @media (max-width: 992px) {
+    .gsplit {
+      flex-direction: column;
+    }
+    .gsplit__text,
+    .gsplit__media {
+      flex-basis: auto;
+      width: 100%;
+    }
+    .gsplit__text {
+      padding: 60px 0 30px;
+    }
+    .gsplit__quote {
+      padding: 0 30px;
+      font-size: 20px;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-fade-slider]').forEach((slider) => {
+    const slides = slider.querySelectorAll<HTMLElement>('.gsplit__slide');
+    if (slides.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let i = 0;
+    setInterval(() => {
+      slides[i].classList.remove('is-active');
+      i = (i + 1) % slides.length;
+      slides[i].classList.add('is-active');
+    }, 4000);
+  });
+</script>

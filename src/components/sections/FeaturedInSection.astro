@@ -1,0 +1,9 @@
+---
+/** Shared block: same content and design as the homepage (FeaturedIn). */
+import FeaturedIn from '@/components/home/FeaturedIn.astro';
+import { getHome } from '@/lib/sanity';
+
+const home = await getHome();
+---
+
+<FeaturedIn {...home.featuredIn} />

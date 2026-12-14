@@ -1,0 +1,71 @@
+import { defineArrayMember, defineField, defineType } from 'sanity';
+import { DocumentIcon } from '@sanity/icons/Document';
+import { sectionTypes } from '../sections';
+import { HEADING_HELP } from '../sections/helpers';
+
+/** A standard inner page: banner + a list of sections (page builder). */
+export const page = defineType({
+  name: 'page',
+  title: 'Page',
+  type: 'document',
+  icon: DocumentIcon,
+  groups: [
+    { name: 'content', title: 'Content', default: true },
+    { name: 'banner', title: 'Banner' },
+    { name: 'seo', title: 'SEO' },
+  ],
+  fields: [
+    defineField({ name: 'title', type: 'string', group: 'content', validation: (r) => r.required(), description: 'Used in the breadcrumb and the Studio.' }),
+    defineField({
+      name: 'slug',
+      type: 'slug',
+      group: 'content',
+      options: { source: 'title' },
+      validation: (r) => r.required(),
+      description: 'The URL path, e.g. "about-us" → /about-us/. Use "/" for nested paths (e.g. "services/seo").',
+    }),
+    defineField({
+      name: 'headerTheme',
+      title: 'Header colour',
+      type: 'string',
+      group: 'content',
+      options: { list: [{ title: 'White (over a dark banner)', value: 'light' }, { title: 'Dark (over a light banner)', value: 'dark' }], layout: 'radio' },
+      initialValue: 'light',
+    }),
+    defineField({ name: 'podcastBar', title: 'Show the podcast bar', type: 'boolean', group: 'content', initialValue: true }),
+    defineField({
+      name: 'sections',
+      type: 'array',
+      group: 'content',
+      of: sectionTypes.map((t) => defineArrayMember({ type: t.name })),
+    }),
+
+    defineField({
+      name: 'banner',
+      type: 'object',
+      group: 'banner',
+      options: { collapsible: false },
+      fields: [
+        defineField({ name: 'image', type: 'imageWithAlt', validation: (r) => r.required() }),
+        defineField({ name: 'scriptWord', title: 'Script word', type: 'string', description: 'Handwritten word above the heading, e.g. "Hey!".' }),
+        defineField({ name: 'heading', type: 'text', rows: 3, description: HEADING_HELP }),
+        defineField({ name: 'bigHighlight', title: 'Enlarge the highlighted words', type: 'boolean', initialValue: false }),
+        defineField({ name: 'text', type: 'text', rows: 3, description: 'Small text under the heading. New lines are kept.' }),
+        defineField({ name: 'badge', type: 'imageWithAlt', description: 'Optional image under the heading (e.g. Google rating).' }),
+        defineField({ name: 'align', type: 'string', options: { list: ['center', 'left'], layout: 'radio', direction: 'horizontal' }, initialValue: 'center' }),
+        defineField({
+          name: 'fit',
+          title: 'Image fit',
+          type: 'string',
+          options: { list: [{ title: 'Fill (crop)', value: 'cover' }, { title: 'Whole image', value: 'contain' }], layout: 'radio', direction: 'horizontal' },
+          initialValue: 'cover',
+        }),
+        defineField({ name: 'hideText', title: 'Hide the text (the image already contains it)', type: 'boolean', initialValue: false }),
+        defineField({ name: 'contentTop', title: 'Text position (% from top)', type: 'number', initialValue: 50, validation: (r) => r.min(10).max(90) }),
+      ],
+    }),
+
+    defineField({ name: 'seo', type: 'seo', group: 'seo' }),
+  ],
+  preview: { select: { title: 'title', slug: 'slug.current', media: 'banner.image' }, prepare: ({ title, slug, media }) => ({ title, subtitle: `/${slug ?? ''}/`, media }) },
+});

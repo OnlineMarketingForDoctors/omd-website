@@ -1,0 +1,109 @@
+---
+/**
+ * Full-height fixed photo, optionally with a white card on the right
+ * ("About · One word… Persistence").
+ */
+import { bgImage } from '@/lib/image';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  image?: Img;
+  label?: string;
+  intro?: string;
+  scriptWord?: string;
+  body?: string;
+  cardSide?: 'right' | 'center';
+  goldMobile?: boolean;
+  anchorId?: string;
+}
+const { image, label, intro, scriptWord, body, cardSide = 'right', goldMobile = false, anchorId } = Astro.props;
+const bg = image ? await bgImage(image, 1920) : undefined;
+const hasCard = !!(body || scriptWord || intro);
+---
+
+<section
+  id={anchorId}
+  class:list={['photo-card', `photo-card--${cardSide}`, { 'photo-card--empty': !hasCard, 'photo-card--gold': goldMobile }]}
+  style={bg ? `--bg:url(${bg})` : undefined}
+  role={hasCard ? undefined : 'img'}
+  aria-label={hasCard ? undefined : image?.alt || undefined}
+>
+  {
+    hasCard && (
+      <div class="container photo-card__inner">
+        <div class="photo-card__card longform" data-label={label || undefined} data-reveal>
+          {intro && <p>{intro}</p>}
+          {scriptWord && (
+            <p>
+              <span class="script photo-card__script">{scriptWord}</span>
+            </p>
+          )}
+          {body && <Fragment set:html={body} />}
+        </div>
+      </div>
+    )
+  }
+</section>
+
+<style>
+  .photo-card {
+    position: relative;
+    height: 120vh;
+    display: flex;
+    align-items: center;
+    background-color: #333;
+    background-image: var(--bg, none);
+    background-size: cover;
+    background-position: center 70px;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  .photo-card__inner {
+    max-width: calc(1190px + var(--gutter) * 2);
+    display: flex;
+    justify-content: flex-end;
+  }
+  .photo-card--center .photo-card__inner {
+    justify-content: center;
+  }
+  .photo-card__card {
+    position: relative;
+    width: calc(50% - 20px);
+    background: #fff;
+    padding: 50px 50px 20px;
+  }
+  .photo-card__card p {
+    margin-bottom: 30px;
+  }
+  .photo-card__card[data-label]::before {
+    content: attr(data-label);
+    position: absolute;
+    right: 30px;
+    top: 10px;
+    text-transform: uppercase;
+    font-family: var(--font-button);
+    transform: rotate(-90deg);
+    transform-origin: right bottom;
+  }
+  .longform .photo-card__script {
+    font-size: 100px;
+  }
+  @media (max-width: 992px) {
+    .photo-card {
+      height: auto;
+      padding: 60px 0;
+      background-attachment: scroll;
+      background-position: center;
+    }
+    .photo-card--empty {
+      padding: 180px 0;
+    }
+    .photo-card--gold {
+      background: linear-gradient(45deg, #cbaa4f, #f7ea70, #7c5b18);
+    }
+    .photo-card__card {
+      width: 100%;
+      padding: 40px 30px 10px;
+    }
+  }
+</style>

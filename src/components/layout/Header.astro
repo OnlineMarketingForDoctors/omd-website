@@ -4,14 +4,24 @@ import NavList from './NavList.astro';
 import Icon from '@/components/ui/Icon.astro';
 import { getSite } from '@/lib/sanity';
 import logoDark from '@/assets/images/brand/logo-omd-dark.svg';
+import logoWhite from '@/assets/images/brand/logo-omd-white.svg';
 
+interface Props {
+  /**
+   * home: dark text in a pill (homepage). light: white logo/text over a dark
+   * page banner, black when scrolled. dark: dark logo/text over a light banner.
+   */
+  theme?: 'home' | 'light' | 'dark';
+}
+const { theme = 'home' } = Astro.props;
 const { mainNav, mobileNav, moreNav, secondaryNav, site } = await getSite();
+const logo = theme === 'light' ? logoWhite : logoDark;
 ---
 
-<header class="site-header" data-header>
+<header class:list={['site-header', `site-header--${theme}`]} data-header>
   <div class="site-header__inner">
     <a href="/" class="site-header__logo" aria-label={`${site.name} – home`}>
-      <Image src={logoDark} alt={site.name} width={230} height={80} loading="eager" fetchpriority="high" />
+      <Image src={logo} alt={site.name} width={288} height={100} loading="eager" fetchpriority="high" />
     </a>
 
     <nav class="site-header__nav" aria-label="Main">
@@ -79,12 +89,57 @@ const { mainNav, mobileNav, moreNav, secondaryNav, site } = await getSite();
     gap: 20px;
   }
   .site-header__logo img {
-    width: 230px;
-    height: auto;
-    transition: width 0.4s;
+    height: 100px;
+    width: auto;
+    transition: height 0.4s;
   }
   .is-scrolled .site-header__logo img {
-    width: 120px;
+    height: 40px;
+  }
+
+  /* Inner pages (live theme defaults): plain menu, no pill */
+  .site-header--light,
+  .site-header--dark {
+    --hdr-fg: #fff;
+  }
+  .site-header--dark {
+    --hdr-fg: #2e2e2e;
+  }
+  .site-header--light.is-scrolled {
+    background: #000;
+    padding: 15px 120px;
+    box-shadow: none;
+  }
+  .site-header--dark.is-scrolled {
+    background: #f5f5f5;
+    padding: 15px 120px;
+    box-shadow: none;
+  }
+  .site-header--light .pill,
+  .site-header--dark .pill {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  .site-header--light .pill__home,
+  .site-header--dark .pill__home,
+  .site-header--light .pill :global(.dd.depth-0 > li > a),
+  .site-header--light .pill :global(.dd.depth-0 > li > .nolink),
+  .site-header--dark .pill :global(.dd.depth-0 > li > a),
+  .site-header--dark .pill :global(.dd.depth-0 > li > .nolink),
+  .site-header--light .site-header__actions .icon-btn,
+  .site-header--light .site-header__actions .text-btn,
+  .site-header--dark .site-header__actions .icon-btn,
+  .site-header--dark .site-header__actions .text-btn {
+    color: var(--hdr-fg);
+  }
+  .site-header--light .pill :global(.dd.depth-0 > li > a:hover),
+  .site-header--light .pill :global(.dd.depth-0 > li.current > a) {
+    border-bottom-color: #fff;
+  }
+  .site-header--dark .pill :global(.dd.depth-1),
+  .site-header--dark .pill :global(.dd.depth-2) {
+    background: rgba(0, 0, 0, 0.1);
   }
   .site-header__actions {
     justify-self: end;
@@ -344,14 +399,15 @@ const { mainNav, mobileNav, moreNav, secondaryNav, site } = await getSite();
     .site-header.is-scrolled {
       padding-inline: 30px;
     }
-    .site-header__logo img {
-      width: 180px;
-    }
+
   }
   @media (max-width: 1024px) {
     .site-header,
     .site-header.is-scrolled {
       padding: 8px 15px;
+    }
+    .site-header--home,
+    .site-header--home.is-scrolled {
       background: var(--color-bg-soft);
     }
     .site-header__inner {
@@ -360,9 +416,15 @@ const { mainNav, mobileNav, moreNav, secondaryNav, site } = await getSite();
     .site-header__nav {
       display: none;
     }
-    .site-header__logo img,
+    .site-header__logo img {
+      height: 80px;
+    }
     .is-scrolled .site-header__logo img {
-      width: 140px;
+      height: 40px;
+    }
+    .site-header--light.is-scrolled,
+    .site-header--dark.is-scrolled {
+      padding: 5px 15px;
     }
     .desktop-only {
       display: none !important;

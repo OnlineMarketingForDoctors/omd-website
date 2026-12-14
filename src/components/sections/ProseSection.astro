@@ -1,0 +1,58 @@
+---
+/**
+ * Long-form text block (founder pages). Optional soft background image at
+ * the top (desktop), narrow (80%) or full-width text column.
+ */
+import { bgImage } from '@/lib/image';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  background?: Img;
+  width?: 'narrow' | 'full';
+  tone?: 'white' | 'grey' | 'black';
+  body?: string;
+  anchorId?: string;
+}
+const { background, width = 'narrow', tone = 'white', body = '', anchorId } = Astro.props;
+const bg = background ? await bgImage(background, 1920) : undefined;
+---
+
+<section id={anchorId} class:list={['prose-sec', `prose-sec--${tone}`, { dark: tone === 'black' }]} style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="container prose-sec__inner">
+    <div class:list={['longform', 'prose-sec__body', `prose-sec__body--${width}`]} set:html={body} />
+  </div>
+</section>
+
+<style>
+  .prose-sec {
+    padding: 150px 0 120px;
+    background-color: #fff;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% auto;
+  }
+  .prose-sec--grey {
+    background-color: #f4f6f7;
+  }
+  .prose-sec--black {
+    background-color: #000;
+    color: #fff;
+  }
+  .prose-sec__inner {
+    max-width: calc(1190px + var(--gutter) * 2);
+  }
+  .prose-sec__body--narrow {
+    width: calc(80% - 8px);
+    margin-inline: auto;
+  }
+  @media (max-width: 992px) {
+    .prose-sec {
+      padding: 60px 0 30px;
+      background-image: none;
+    }
+    .prose-sec__body--narrow {
+      width: 100%;
+    }
+  }
+</style>

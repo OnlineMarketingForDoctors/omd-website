@@ -8,10 +8,17 @@ import { faqItem, office, socialLink, youtubeVideo } from './objects/misc';
 import { siteSettings } from './documents/siteSettings';
 import { navigation } from './documents/navigation';
 import { homePage } from './documents/homePage';
+import { page } from './documents/page';
+import { clientTestimonial, teamMember } from './documents/people';
+import { buttonLink, mediaText, pageText } from './objects/pageText';
+import { sectionTypes } from './sections';
 
 export const schemaTypes = [
   // documents
   homePage,
+  page,
+  teamMember,
+  clientTestimonial,
   siteSettings,
   navigation,
   // objects
@@ -25,6 +32,10 @@ export const schemaTypes = [
   socialLink,
   faqItem,
   youtubeVideo,
+  pageText,
+  mediaText,
+  buttonLink,
+  ...sectionTypes,
 ];
 
 /** Documents that exist exactly once (fixed IDs). */

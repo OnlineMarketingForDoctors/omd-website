@@ -18,10 +18,14 @@ import { JSDOM } from 'jsdom';
 import { apiVersion, dataset, projectId } from '../env';
 import * as home from './content/home';
 import * as site from './content/site';
+import { pages, pageDocs } from './content/pages';
 import type { AssetRef, Img, Link, NavItem } from './types';
 
 const DRY = process.argv.includes('--dry');
+/** --only=pages seeds the inner pages (+ the podcast setting) without touching the homepage/settings/navigation. */
+const ONLY = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
 const ASSETS = join(dirname(fileURLToPath(import.meta.url)), 'assets');
+const MEDIA = join(dirname(fileURLToPath(import.meta.url)), 'media');
 
 const client = createClient({
   projectId,
@@ -59,13 +63,25 @@ function resolveAsset(ref: AssetRef): string {
 
 const uploaded = new Map<string, string>();
 async function upload(ref: AssetRef, kind: 'image' | 'file' = 'image'): Promise<string> {
-  const path = resolveAsset(ref);
+  return uploadPath(resolveAsset(ref), kind);
+}
+async function uploadPath(path: string, kind: 'image' | 'file' = 'image'): Promise<string> {
   if (uploaded.has(path)) return uploaded.get(path)!;
   if (DRY) {
     uploaded.set(path, `dry-${basename(path)}`);
     return uploaded.get(path)!;
   }
-  const doc = await client.assets.upload(kind, createReadStream(path), { filename: basename(path) });
+  // Sanity occasionally answers a large upload with a 502: try up to 3 times.
+  let doc: { _id: string } | undefined;
+  for (let attempt = 1; !doc; attempt++) {
+    try {
+      doc = await client.assets.upload(kind, createReadStream(path), { filename: basename(path) });
+    } catch (err) {
+      if (attempt >= 3) throw err;
+      console.warn(`  ! upload failed (${(err as Error).message.slice(0, 80)}), retrying ${basename(path)}`);
+      await new Promise((r) => setTimeout(r, 3000 * attempt));
+    }
+  }
   console.log(`  ↑ ${kind} ${basename(path)} → ${doc._id}`);
   uploaded.set(path, doc._id);
   return doc._id;
@@ -108,6 +124,78 @@ const blockType = Schema.compile({
 
 const rich = (html: string | undefined) =>
   html ? htmlToBlocks(html, blockType, { parseHtml: (h) => new JSDOM(h).window.document, keyGenerator: key }) : undefined;
+
+// Long-form page text (pageText): same block config as cms/schemaTypes/objects/pageText.ts
+const pageBlockType = Schema.compile({
+  name: 'seedPage',
+  types: [
+    {
+      name: 'pageText',
+      type: 'array',
+      of: [
+        {
+          type: 'block',
+          styles: ['normal', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'center'].map((value) => ({ title: value, value })),
+          lists: [{ title: 'Bullet', value: 'bullet' }, { title: 'Numbered', value: 'number' }],
+          marks: {
+            decorators: ['strong', 'em', 'underline', 'script'].map((value) => ({ title: value, value })),
+            annotations: [{ name: 'link', type: 'object', fields: [{ name: 'href', type: 'string' }, { name: 'newTab', type: 'boolean' }] }],
+          },
+        },
+      ],
+    },
+  ],
+}).get('pageText');
+
+const pageRules = [
+  {
+    // <span class="script"> → handwritten script decorator
+    deserialize(el: Node, next: (nodes: NodeList) => unknown) {
+      const e = el as HTMLElement;
+      if (e.tagName?.toLowerCase() === 'span' && e.classList?.contains('script')) {
+        return { _type: '__decorator', name: 'script', children: next(e.childNodes) };
+      }
+      // <p class="text-center"> → "Centred, larger text" style
+      if (e.tagName?.toLowerCase() === 'p' && e.classList?.contains('text-center')) {
+        return { _type: 'block', style: 'center', markDefs: [], children: next(e.childNodes) };
+      }
+      return undefined;
+    },
+  },
+];
+const pageRich = (h: string) =>
+  htmlToBlocks(h, pageBlockType, { parseHtml: (x) => new JSDOM(x).window.document, keyGenerator: key, rules: pageRules as never });
+
+/**
+ * Resolve the page-builder seed helpers (cms/seed/types.ts) into Sanity values:
+ * img() → image, html() → richText, prose() → pageText, media() → file.
+ */
+async function resolveSeed(value: unknown): Promise<unknown> {
+  if (Array.isArray(value)) return (await Promise.all(value.map(resolveSeed))).filter((v) => v !== undefined);
+  if (!value || typeof value !== 'object') return value;
+  const v = value as Record<string, unknown>;
+  if ('__img' in v) {
+    return { _type: 'imageWithAlt', asset: { _type: 'reference', _ref: await upload({ __asset: v.__img as string }) }, alt: (v.alt as string) || undefined };
+  }
+  if ('__html' in v) return rich(v.__html as string);
+  if ('__media' in v) {
+    const path = join(MEDIA, v.__media as string);
+    if (!existsSync(path)) {
+      console.warn(`  ! media not found, skipped: ${v.__media}`);
+      return undefined;
+    }
+    return { _type: 'file', asset: { _type: 'reference', _ref: await uploadPath(path, 'file') } };
+  }
+  if ('__prose' in v) {
+    const parts = await Promise.all(
+      (v.__prose as unknown[]).map(async (p) => (typeof p === 'string' ? pageRich(p) : [await resolveSeed(p)])),
+    );
+    return parts.flat();
+  }
+  const out: Record<string, unknown> = {};
+  for (const [k, x] of Object.entries(v)) out[k] = await resolveSeed(x);
+  return out;
+}
 
 const ghlForm = (f: { id: string; name: string; height: number }) => ({ _type: 'ghlForm', name: f.name, formId: f.id, height: f.height });
 const yt = (v: { id: string; title: string }) => ({ _type: 'youtubeVideo', videoId: v.id, title: v.title });
@@ -287,15 +375,37 @@ async function buildHomePage() {
 }
 
 /* ------------------------------------------------------------------ */
+async function buildPages() {
+  const docs = [];
+  for (const d of pageDocs) docs.push(await resolveSeed(d));
+  for (const p of pages) {
+    const { slug, ...rest } = p as { slug: string } & Record<string, unknown>;
+    docs.push(await resolveSeed({ _type: 'page', ...rest, slug: { _type: 'slug', current: slug } }));
+  }
+  return docs as Record<string, unknown>[];
+}
+
+/** Podcast bar setting: patched in, so other site settings edited in the Studio are kept. */
+async function podcastPatch() {
+  return {
+    label: 'Listen to our latest podcast episode',
+    title: '#170: Why Patient Experience Will Decide Which Clinics Win in AI Era',
+    audio: await resolveSeed({ __media: 'podcast-170.mp3' }),
+  };
+}
+
 async function main() {
-  console.log(`Seeding ${projectId}/${dataset}${DRY ? ' (dry run)' : ''}`);
-  const docs = [await buildSiteSettings(), buildNavigation(), await buildHomePage()].map((d) => withKeys(JSON.parse(JSON.stringify(d))));
+  console.log(`Seeding ${projectId}/${dataset}${DRY ? ' (dry run)' : ''}${ONLY ? ` (only ${ONLY})` : ''}`);
+  const base = ONLY === 'pages' ? [] : [await buildSiteSettings(), buildNavigation(), await buildHomePage()];
+  const docs = [...base, ...(await buildPages())].map((d) => withKeys(JSON.parse(JSON.stringify(d))));
+  const podcast = withKeys(JSON.parse(JSON.stringify(await podcastPatch())));
   if (DRY) {
-    console.log(JSON.stringify(docs, null, 2));
+    console.log(JSON.stringify({ docs, podcast }, null, 2));
     return;
   }
   const tx = client.transaction();
   docs.forEach((d) => tx.createOrReplace(d));
+  tx.patch('siteSettings', (p) => p.set({ latestPodcast: podcast }));
   await tx.commit();
   console.log(`✓ Wrote ${docs.map((d) => d._id).join(', ')} (${uploaded.size} assets)`);
 }

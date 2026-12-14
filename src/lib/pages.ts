@@ -1,0 +1,146 @@
+/**
+ * Inner pages (`page` documents): banner + page-builder sections.
+ *
+ * Section data is passed to components almost as stored. One generic pass
+ * turns Sanity image/file references into { src, width, height, alt } and
+ * Portable Text arrays into HTML, so section components stay simple.
+ */
+import { sanityClient } from 'sanity:client';
+import { toHTML, type PortableTextComponents } from '@portabletext/to-html';
+import type { PortableTextBlock } from '@portabletext/types';
+import { ptComponents } from './sanity';
+import { projectId, dataset } from '../../cms/env';
+import type { Img, SeoMeta } from './types';
+
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+const PAGES_QUERY = `*[_type == "page" && defined(slug.current)]{
+  _id, title, "slug": slug.current, headerTheme, podcastBar, banner,
+  "seo": seo{ title, description, "ogImage": ogImage.asset->url },
+  sections[]{
+    ...,
+    testimonials[]->,
+    departments[]{ ..., members[]-> }
+  }
+}`;
+
+/* ------------------------------------------------------------------ */
+/* Assets                                                              */
+/* ------------------------------------------------------------------ */
+const CDN = `https://cdn.sanity.io`;
+
+/** image-<hash>-<w>x<h>-<ext> → CDN URL + size (no extra request needed). */
+export function imageFromRef(ref: string, alt = ''): Img | undefined {
+  const m = /^image-([a-f0-9]+)-(\d+)x(\d+)-(\w+)$/.exec(ref);
+  if (!m) return undefined;
+  const [, hash, w, h, ext] = m;
+  return { src: `${CDN}/images/${projectId}/${dataset}/${hash}-${w}x${h}.${ext}`, width: +w, height: +h, alt };
+}
+const fileFromRef = (ref: string) => {
+  const m = /^file-([a-f0-9]+)-(\w+)$/.exec(ref);
+  return m ? `${CDN}/files/${projectId}/${dataset}/${m[1]}.${m[2]}` : undefined;
+};
+
+/* ------------------------------------------------------------------ */
+/* Rich text                                                           */
+/* ------------------------------------------------------------------ */
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Heading convention: **words** → highlighted <strong>, new line → <br>. */
+export const headingHtml = (s: string | undefined | null) =>
+  s ? esc(s.trim()).replace(/\*\*(.+?)\*\*/gs, '<strong>$1</strong>').replace(/\n/g, '<br>') : '';
+
+/** CDN image URL at a given width (Sanity resizes and picks WebP/AVIF). */
+export const cdnUrl = (img: Img, width: number) => `${img.src}?w=${Math.min(width, img.width)}&auto=format&fit=max`;
+const imgTag = (img: Img, width: number, cls = '') => {
+  const w = Math.min(width, img.width);
+  const h = Math.round((img.height * w) / img.width);
+  return `<img src="${cdnUrl(img, w * 2)}" width="${w}" height="${h}" alt="${esc(img.alt)}" loading="lazy" decoding="async"${cls ? ` class="${cls}"` : ''}>`;
+};
+
+const pageComponents: PortableTextComponents = {
+  ...ptComponents,
+  marks: {
+    ...ptComponents.marks,
+    underline: ({ children }) => `<u>${children}</u>`,
+    script: ({ children }) => `<span class="script">${children}</span>`,
+  },
+  block: {
+    blockquote: ({ children }) => `<p class="pull-quote">${children}</p>`,
+    center: ({ children }) => `<p class="text-center">${children}</p>`,
+  },
+  types: {
+    mediaText: ({ value }) => {
+      const img = value.image?.asset?._ref ? imageFromRef(value.image.asset._ref, value.image.alt ?? '') : undefined;
+      const body = Array.isArray(value.body) ? toHTML(value.body, { components: ptComponents }) : '';
+      const cite = value.cite ? `<p class="media-text__cite">${esc(value.cite)}</p>` : '';
+      return `<div class="media-text media-text--${value.imageSide === 'left' ? 'left' : 'right'}"><div class="media-text__body">${body}${cite}</div>${
+        img ? `<figure class="media-text__image">${imgTag(img, 440)}</figure>` : ''
+      }</div>`;
+    },
+    buttonLink: ({ value }) =>
+      `<p class="longform-button"><a class="btn btn--${value.style ?? 'dark'}" href="${esc(value.href ?? '#')}">${esc(value.label ?? '')}</a></p>`,
+  },
+};
+
+export const pageText = (blocks: PortableTextBlock[] | undefined | null) => (blocks?.length ? toHTML(blocks, { components: pageComponents }) : '');
+
+/* ------------------------------------------------------------------ */
+/* Generic resolution                                                  */
+/* ------------------------------------------------------------------ */
+const RICH_TYPES = new Set(['block', 'mediaText', 'buttonLink']);
+
+function resolve(value: any): any {
+  if (Array.isArray(value)) {
+    if (value.some((v) => v && RICH_TYPES.has(v._type))) return pageText(value);
+    return value.map(resolve).filter((v) => v != null);
+  }
+  if (value && typeof value === 'object') {
+    const ref: string | undefined = value.asset?._ref;
+    if (ref?.startsWith('image-')) return imageFromRef(ref, value.alt ?? '');
+    if (ref?.startsWith('file-')) return fileFromRef(ref);
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, resolve(v)]));
+  }
+  return value;
+}
+
+/* ------------------------------------------------------------------ */
+export interface PageBanner {
+  image: Img;
+  scriptWord?: string;
+  heading?: string;
+  bigHighlight?: boolean;
+  text?: string;
+  badge?: Img;
+  align?: 'center' | 'left';
+  fit?: 'cover' | 'contain';
+  hideText?: boolean;
+  contentTop?: number;
+}
+export interface PageData {
+  title: string;
+  slug: string;
+  headerTheme: 'light' | 'dark';
+  podcastBar: boolean;
+  banner: PageBanner;
+  seo: SeoMeta;
+  sections: (Record<string, any> & { _type: string; _key: string })[];
+}
+
+let pagesPromise: Promise<PageData[]> | undefined;
+export const getPages = () => (pagesPromise ??= loadPages());
+
+async function loadPages(): Promise<PageData[]> {
+  const docs: any[] = await sanityClient.fetch(PAGES_QUERY);
+  return docs
+    .filter((d) => !d._id.startsWith('drafts.'))
+    .map((d) => ({
+      title: d.title,
+      slug: d.slug.replace(/^\/+|\/+$/g, ''),
+      headerTheme: d.headerTheme === 'dark' ? 'dark' : 'light',
+      podcastBar: d.podcastBar !== false,
+      banner: resolve(d.banner ?? {}),
+      seo: { title: d.seo?.title || d.title, description: d.seo?.description ?? '', ogImage: d.seo?.ogImage },
+      sections: resolve(d.sections ?? []),
+    }));
+}

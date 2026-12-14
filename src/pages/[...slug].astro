@@ -1,0 +1,51 @@
+---
+/**
+ * Inner pages from Sanity (`page` documents): banner + sections.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageBanner from '@/components/page/PageBanner.astro';
+import Sections from '@/components/sections/Sections.astro';
+import { getPages, headingHtml, type PageData } from '@/lib/pages';
+import { getSite } from '@/lib/sanity';
+
+export async function getStaticPaths() {
+  const pages = await getPages();
+  return pages.map((page) => ({ params: { slug: page.slug }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: PageData };
+const { site } = await getSite();
+const b = page.banner;
+const text = b.text
+  ? b.text
+      .split('\n')
+      .map((l) => l.replace(/&/g, '&amp;').replace(/</g, '&lt;'))
+      .join('<br>')
+  : undefined;
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', site.url).href },
+    { '@type': 'ListItem', position: 2, name: page.title, item: new URL(`/${page.slug}/`, site.url).href },
+  ],
+};
+const needsGhl = page.sections.some((s) => s._type === 'ghlFormSection');
+---
+
+<BaseLayout seo={page.seo} headerTheme={page.headerTheme} podcastBar={page.podcastBar} schema={[breadcrumbSchema]} ghlForms={needsGhl}>
+  <PageBanner
+    image={b.image}
+    scriptWord={b.scriptWord}
+    heading={headingHtml(b.heading)}
+    text={text ? `<p>${text}</p>` : undefined}
+    badge={b.badge}
+    bigHighlight={b.bigHighlight}
+    breadcrumb={page.title}
+    align={b.align}
+    fit={b.fit}
+    hideText={b.hideText}
+    contentTop={b.contentTop}
+  />
+  <Sections sections={page.sections} />
+</BaseLayout>

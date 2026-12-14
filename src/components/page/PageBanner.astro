@@ -1,0 +1,181 @@
+---
+/**
+ * Inner-page banner (live theme `.banner`): full-height photo with centred
+ * white text, optional script word and badge, and the breadcrumb at the bottom.
+ */
+import { Image } from 'astro:assets';
+import { bgImage, imgProps } from '@/lib/image';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  image: Img;
+  scriptWord?: string;
+  /** Heading HTML (inline: <strong> = green underlined, <br> allowed). */
+  heading?: string;
+  /** Paragraph HTML below the heading. */
+  text?: string;
+  badge?: Img;
+  /** Enlarge the highlighted (<strong>) words to 130% (founder pages). */
+  bigHighlight?: boolean;
+  breadcrumb: string;
+  align?: 'center' | 'left';
+  fit?: 'cover' | 'contain';
+  /** Visually hide the text (when the photo already contains it). Kept for SEO/screen readers. */
+  hideText?: boolean;
+  /** Vertical position of the text block, % from top (live default 50). */
+  contentTop?: number;
+}
+const { image, scriptWord, heading, text, badge, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
+const bg = await bgImage(image, 1920);
+---
+
+<div
+  class:list={['banner', `banner--${align}`, `banner--${fit}`, { 'banner--big-highlight': bigHighlight }]}
+  style={`background-image:url(${bg});--content-top:${contentTop}%`}
+  role="img"
+  aria-label={image.alt || undefined}
+>
+  <div class:list={['banner__content', { 'visually-hidden': hideText }]}>
+    <div class="container banner__inner">
+      {scriptWord && <p class="banner__script">{scriptWord}</p>}
+      {heading && <h1 set:html={heading} />}
+      {text && <div class="banner__text" set:html={text} />}
+      {badge && <Image {...imgProps(badge)} class="banner__badge" />}
+    </div>
+  </div>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="/">Home</a> » <span aria-current="page">{breadcrumb}</span>
+    </div>
+  </nav>
+</div>
+
+<style>
+  .banner {
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    min-height: 760px;
+    background-color: #000;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff;
+  }
+  .banner--contain {
+    background-color: #fff;
+    background-size: contain;
+    background-position: center -60px;
+    background-attachment: scroll;
+  }
+  .banner__content {
+    position: absolute;
+    top: var(--content-top);
+    left: 50%;
+    z-index: 4;
+    width: 100%;
+    margin-top: 50px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 20px;
+  }
+  .banner--left .banner__content {
+    text-align: left;
+  }
+  .banner__inner {
+    max-width: calc(1190px + var(--gutter) * 2);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .banner__inner {
+      animation: banner-zoom 2s both;
+    }
+    @keyframes banner-zoom {
+      from {
+        opacity: 0;
+        transform: scale3d(0.3, 0.3, 0.3);
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+  }
+  .banner h1 {
+    color: #fff;
+    font-size: 42px;
+    line-height: 1.3;
+    margin: 0 0 30px;
+  }
+  .banner h1 :global(strong) {
+    color: var(--color-green);
+    text-decoration: underline;
+  }
+  .banner--big-highlight h1 :global(strong) {
+    font-size: 130%;
+  }
+  .banner__script {
+    font-family: var(--font-script);
+    font-size: 120px;
+    line-height: 1;
+    margin: 0 0 30px;
+  }
+  .banner__text :global(p) {
+    margin: 0 0 30px;
+  }
+  .banner__text :global(a) {
+    color: #b2b2b2;
+  }
+  .banner :global(.banner__badge) {
+    display: block;
+    margin: 0 auto 30px;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+  }
+  .breadcrumb {
+    position: absolute;
+    left: 0;
+    bottom: 20px;
+    z-index: 5;
+    width: 100%;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 15px;
+    color: #fff;
+  }
+  .breadcrumb a {
+    color: #fff;
+  }
+  .banner--contain .breadcrumb,
+  .banner--contain .breadcrumb a {
+    color: #2e2e2e;
+  }
+
+  @media (max-width: 991px) {
+    .banner {
+      height: auto;
+      min-height: 0;
+      padding: 120px 0 60px;
+      background-attachment: scroll;
+    }
+    .banner__content {
+      position: static;
+      transform: none;
+      margin-top: 0;
+      font-size: 18px;
+    }
+    .banner h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    .banner h1 :global(strong) {
+      font-size: 100% !important;
+    }
+    .banner :global(.banner__badge) {
+      max-width: 60%;
+    }
+    .banner--contain {
+      min-height: 50vw;
+    }
+  }
+</style>

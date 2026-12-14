@@ -1,0 +1,175 @@
+---
+/**
+ * Fixed bottom bar on inner pages: "Listen to our latest podcast episode".
+ * Content from Sanity → Site settings → Latest podcast.
+ */
+interface Props {
+  label: string;
+  title: string;
+  audioUrl: string;
+}
+const { label, title, audioUrl } = Astro.props;
+---
+
+<div class="podcast-bar" data-podcast-bar>
+  <div class="podcast-bar__left">{label}</div>
+  <div class="podcast-bar__center" aria-live="off">
+    <div class="podcast-bar__title"><span>{title}</span></div>
+  </div>
+  <div class="podcast-bar__right">
+    <audio src={audioUrl} preload="none" data-audio></audio>
+    <button type="button" class="pb-btn" aria-label="Play podcast episode" data-play>
+      <svg class="pb-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"></path></svg>
+      <svg class="pb-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"></path></svg>
+    </button>
+    <span class="pb-time" data-current>00:00</span>
+    <input class="pb-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek" data-seek />
+    <span class="pb-time" data-duration>00:00</span>
+    <button type="button" class="pb-btn" aria-label="Mute" data-mute>
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9zM16.5 12a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z" fill="currentColor"></path></svg>
+    </button>
+  </div>
+</div>
+
+<style>
+  /* Live: theme .podcast-bar */
+  .podcast-bar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 45;
+    width: 100%;
+    height: 40px;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    background: #000;
+    color: #888;
+    line-height: 40px;
+    font-size: 15px;
+  }
+  .podcast-bar__left {
+    text-transform: uppercase;
+  }
+  .podcast-bar__center {
+    position: relative;
+    height: 40px;
+    overflow: hidden;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+  }
+  .podcast-bar__title {
+    position: absolute;
+    left: 0;
+    width: 150%;
+    white-space: nowrap;
+    animation: pb-marquee 8s linear infinite;
+  }
+  @keyframes pb-marquee {
+    0% {
+      left: 0;
+    }
+    100% {
+      left: -100%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .podcast-bar__title {
+      animation: none;
+      position: static;
+      width: auto;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+  .podcast-bar__right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    font-size: 11px;
+  }
+  .pb-btn {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #fff;
+    cursor: pointer;
+  }
+  .pb-pause,
+  .is-playing .pb-play {
+    display: none;
+  }
+  .is-playing .pb-pause {
+    display: block;
+  }
+  .pb-progress {
+    flex: 1;
+    min-width: 40px;
+    height: 10px;
+    accent-color: #fff;
+    cursor: pointer;
+  }
+  .pb-time {
+    font-variant-numeric: tabular-nums;
+  }
+  @media (max-width: 991px) {
+    .podcast-bar {
+      padding: 0 15px;
+      grid-template-columns: 5fr 7fr;
+    }
+    .podcast-bar__left {
+      display: none;
+    }
+  }
+  @media (max-width: 767px) {
+    .pb-time {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const fmt = (t: number) => {
+    if (!isFinite(t)) return '00:00';
+    const m = Math.floor(t / 60);
+    const s = Math.floor(t % 60);
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  };
+  document.querySelectorAll<HTMLElement>('[data-podcast-bar]').forEach((bar) => {
+    const audio = bar.querySelector<HTMLAudioElement>('[data-audio]')!;
+    const play = bar.querySelector<HTMLButtonElement>('[data-play]')!;
+    const seek = bar.querySelector<HTMLInputElement>('[data-seek]')!;
+    const cur = bar.querySelector<HTMLElement>('[data-current]')!;
+    const dur = bar.querySelector<HTMLElement>('[data-duration]')!;
+    const mute = bar.querySelector<HTMLButtonElement>('[data-mute]')!;
+    play.addEventListener('click', () => (audio.paused ? audio.play() : audio.pause()));
+    audio.addEventListener('play', () => {
+      bar.classList.add('is-playing');
+      play.setAttribute('aria-label', 'Pause podcast episode');
+    });
+    audio.addEventListener('pause', () => {
+      bar.classList.remove('is-playing');
+      play.setAttribute('aria-label', 'Play podcast episode');
+    });
+    audio.addEventListener('loadedmetadata', () => (dur.textContent = fmt(audio.duration)));
+    audio.addEventListener('timeupdate', () => {
+      cur.textContent = fmt(audio.currentTime);
+      if (audio.duration) seek.value = String((audio.currentTime / audio.duration) * 100);
+    });
+    seek.addEventListener('input', () => {
+      if (audio.duration) audio.currentTime = (Number(seek.value) / 100) * audio.duration;
+    });
+    mute.addEventListener('click', () => {
+      audio.muted = !audio.muted;
+      mute.setAttribute('aria-label', audio.muted ? 'Unmute' : 'Mute');
+      mute.style.opacity = audio.muted ? '0.5' : '1';
+    });
+  });
+</script>

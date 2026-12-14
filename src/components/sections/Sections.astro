@@ -1,0 +1,56 @@
+---
+/**
+ * Renders a page's sections (Sanity page builder) in order.
+ * Each `_type` maps to the component of the same name.
+ */
+import '@/styles/longform.css';
+import FeaturedInSection from './FeaturedInSection.astro';
+import FoundersSection from './FoundersSection.astro';
+import ClientsSaySection from './ClientsSaySection.astro';
+import LinkTilesSection from './LinkTilesSection.astro';
+import ProseSection from './ProseSection.astro';
+import PhotoCardSection from './PhotoCardSection.astro';
+import TextBlockSection from './TextBlockSection.astro';
+import CtaSection from './CtaSection.astro';
+import NumberedValueSection from './NumberedValueSection.astro';
+import GallerySplitSection from './GallerySplitSection.astro';
+import ClientTestimonialsSection from './ClientTestimonialsSection.astro';
+import VideoGallerySection from './VideoGallerySection.astro';
+import TeamSection from './TeamSection.astro';
+import IntroStatsSection from './IntroStatsSection.astro';
+import LogosStorySection from './LogosStorySection.astro';
+import AlternatingRowsSection from './AlternatingRowsSection.astro';
+import MissionVisionSection from './MissionVisionSection.astro';
+
+interface Props {
+  sections: ({ _type: string; _key: string } & Record<string, any>)[];
+}
+const { sections } = Astro.props;
+
+const components: Record<string, any> = {
+  featuredInSection: FeaturedInSection,
+  foundersSection: FoundersSection,
+  clientsSaySection: ClientsSaySection,
+  linkTilesSection: LinkTilesSection,
+  proseSection: ProseSection,
+  photoCardSection: PhotoCardSection,
+  textBlockSection: TextBlockSection,
+  ctaSection: CtaSection,
+  numberedValueSection: NumberedValueSection,
+  gallerySplitSection: GallerySplitSection,
+  clientTestimonialsSection: ClientTestimonialsSection,
+  videoGallerySection: VideoGallerySection,
+  teamSection: TeamSection,
+  introStatsSection: IntroStatsSection,
+  logosStorySection: LogosStorySection,
+  alternatingRowsSection: AlternatingRowsSection,
+  missionVisionSection: MissionVisionSection,
+};
+---
+
+{
+  sections.map((s) => {
+    const Component = components[s._type];
+    return Component ? <Component {...s} /> : null;
+  })
+}

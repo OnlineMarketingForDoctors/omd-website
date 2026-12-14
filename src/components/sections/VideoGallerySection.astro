@@ -1,0 +1,95 @@
+---
+/**
+ * Video carousel (Steven's speaking events): two videos per view, each with
+ * its title above. Plays inline; the poster shows until played.
+ */
+import Carousel from '@/components/ui/Carousel.astro';
+import YouTubeEmbed from '@/components/ui/YouTubeEmbed.astro';
+import { cdnUrl, headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  heading?: string;
+  videos?: { _key: string; title?: string; video?: string; videoUrl?: string; youtubeId?: string; poster?: Img }[];
+  anchorId?: string;
+}
+const { heading, videos = [], anchorId } = Astro.props;
+---
+
+<section id={anchorId} class="vgal">
+  <div class="container vgal__inner">
+    {heading && <h2 class="vgal__heading" set:html={headingHtml(heading)} />}
+    <Carousel label="Speaking events" perView={{ desktop: 2, tablet: 2, mobile: 1 }} gap={10} pageScroll={false}>
+      {
+        videos.map((v) => (
+          <li class="carousel__slide vgal__slide">
+            {v.title && <h3 class="vgal__title">{v.title}</h3>}
+            {v.youtubeId ? (
+              <YouTubeEmbed id={v.youtubeId} title={v.title} />
+            ) : (
+              <video
+                class="vgal__video"
+                src={v.video ?? v.videoUrl}
+                controls
+                preload="none"
+                playsinline
+                controlslist="nodownload"
+                poster={v.poster ? cdnUrl(v.poster, 1200) : undefined}
+                aria-label={v.title}
+              />
+            )}
+          </li>
+        ))
+      }
+    </Carousel>
+  </div>
+</section>
+
+<style>
+  .vgal {
+    padding: 0 0 120px;
+    background: #fff;
+  }
+  .vgal__inner {
+    max-width: calc(1190px + var(--gutter) * 2);
+  }
+  .vgal__heading {
+    text-align: center;
+    font-weight: 500;
+    margin: 0 0 40px;
+  }
+  .vgal__heading :global(strong) {
+    color: var(--color-green);
+    text-decoration: underline;
+  }
+  .vgal__slide {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 10px;
+  }
+  .vgal__slide {
+    align-items: center;
+  }
+  .vgal__title {
+    font-size: 16px !important;
+    font-weight: 500;
+    text-align: center;
+    margin: 0 0 15px;
+    max-width: 430px;
+  }
+  /* The talks are filmed on phones: portrait 9:16. */
+  .vgal__video {
+    width: 100%;
+    max-width: 430px;
+    aspect-ratio: 9 / 16;
+    background: #000;
+    object-fit: cover;
+  }
+  @media (max-width: 992px) {
+    .vgal {
+      padding-bottom: 30px;
+    }
+
+  }
+</style>

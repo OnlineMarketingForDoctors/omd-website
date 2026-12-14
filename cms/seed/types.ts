@@ -53,3 +53,24 @@ export interface SeoMeta {
   ogImage?: string;
   canonical?: string;
 }
+
+/* ------------------------------------------------------------------ */
+/* Page-builder seed helpers (resolved by seed.ts)                     */
+/* ------------------------------------------------------------------ */
+/** An image in cms/seed/assets (give the extension). */
+export const img = (path: string, alt = '') => ({ __img: path, alt });
+/** Simple rich text (richText type) from HTML. */
+export const html = (h: string) => ({ __html: h });
+/** Long-form rich text (pageText type): HTML strings and inline blocks. */
+export const prose = (...parts: (string | Record<string, unknown>)[]) => ({ __prose: parts });
+/** A large file in cms/seed/media (gitignored). Skipped if missing. */
+export const media = (path: string) => ({ __media: path });
+export const ref = (id: string) => ({ _type: 'reference', _ref: id });
+export const mediaText = (body: string, image: ReturnType<typeof img>, imageSide: 'left' | 'right' = 'right', cite?: string) => ({
+  _type: 'mediaText',
+  body: html(body),
+  image,
+  imageSide,
+  cite,
+});
+export const button = (label: string, href: string, style: 'dark' | 'green' | 'outline' = 'dark') => ({ _type: 'buttonLink', label, href, style });

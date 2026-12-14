@@ -14,6 +14,13 @@
   font-display: swap;
 }
 
+/* Serif italic used for the big numbers and pull quotes on long-form pages. */
+@font-face {
+  font-family: 'Didot Italic';
+  src: url('/fonts/didot-italic.woff2') format('woff2');
+  font-display: swap;
+}
+
 /*
  * Headline font slot. The live site renders headings in Montserrat.
  * To switch to Coco Gothic once licensed webfont files are available, add an
@@ -36,6 +43,7 @@
   --font-heading: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
   --font-button: 'Oswald', Arial, sans-serif;
   --font-script: 'OMD Script', 'Brush Script MT', cursive;
+  --font-serif: 'Didot Italic', 'Bodoni 72', Didot, 'Times New Roman', serif;
 
   --container: 1140px;
   --gutter: 20px;

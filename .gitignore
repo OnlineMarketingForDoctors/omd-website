@@ -20,3 +20,6 @@ pnpm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Large seed media (audio/video), uploaded to Sanity by the seed script
+cms/seed/media/

@@ -1,0 +1,193 @@
+---
+/**
+ * "What other surgeons say about us": alternating testimonial cards (text,
+ * portrait with signature) each followed by its YouTube video.
+ */
+import { Image } from 'astro:assets';
+import YouTubeEmbed from '@/components/ui/YouTubeEmbed.astro';
+import { imgProps } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+import quoteIcon from '@/assets/images/icons/quote.png';
+import greyBg from '@/assets/images/backgrounds/testimonials-grey-bg.jpg';
+import whiteBg from '@/assets/images/backgrounds/testimonials-white-bg.jpg';
+import { getImage } from 'astro:assets';
+
+interface Testimonial {
+  _id: string;
+  title: string;
+  quote?: string;
+  credit?: string;
+  photo?: Img;
+  signature?: Img;
+  youtubeId?: string;
+}
+interface Props {
+  heading?: string;
+  testimonials?: Testimonial[];
+  anchorId?: string;
+}
+const { heading, testimonials = [], anchorId } = Astro.props;
+const [grey, white] = await Promise.all([getImage({ src: greyBg, width: 1920, format: 'webp' }), getImage({ src: whiteBg, width: 1920, format: 'webp' })]);
+---
+
+<div id={anchorId} class="ctest">
+  {
+    testimonials.map((t, i) => {
+      const flip = i % 2 === 1;
+      return (
+        <section class:list={['ctest__row', { 'ctest__row--grey': !flip, 'ctest__row--flip': flip }]} style={`--bg:url(${flip ? white.src : grey.src})`}>
+          <div class="container ctest__inner">
+            {i === 0 && heading && (
+              <h2 class="ctest__heading">
+                <Fragment set:html={headingHtml(heading)} />
+                <Image src={quoteIcon} alt="" width={88} height={59} class="ctest__quote-icon" />
+              </h2>
+            )}
+            <div class="ctest__item">
+              <div class="ctest__text longform" data-reveal>
+                <h3 class="ctest__title">
+                  <strong>{t.title}</strong>
+                </h3>
+                {t.quote && <div class="ctest__quote" set:html={t.quote} />}
+                {t.credit && <p class="ctest__credit" set:html={t.credit.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>')} />}
+              </div>
+              <div class="ctest__person">
+                {t.photo && <Image {...imgProps(t.photo, 260)} class="ctest__photo" />}
+                {t.signature && <Image {...imgProps(t.signature, 260)} class="ctest__signature" />}
+              </div>
+            </div>
+            {t.youtubeId && <YouTubeEmbed id={t.youtubeId} title={`${t.title} – video testimonial`} class="ctest__video" />}
+          </div>
+        </section>
+      );
+    })
+  }
+</div>
+
+<style>
+  .ctest__row {
+    padding: 150px 0 120px;
+    background-color: #fff;
+    background-image: var(--bg);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% auto;
+  }
+  .ctest__row--grey {
+    background-color: #f4f6f7;
+  }
+  .ctest__inner {
+    max-width: calc(1190px + var(--gutter) * 2);
+  }
+  .ctest__heading {
+    position: relative;
+    display: inline-block;
+    margin: 0 0 40px;
+    font-size: 32px;
+    font-weight: 500;
+  }
+  .ctest__heading :global(strong) {
+    color: var(--color-green);
+    text-decoration: underline;
+  }
+  .ctest__heading :global(.ctest__quote-icon) {
+    position: absolute;
+    right: -90px;
+    top: -60px;
+  }
+  .ctest__item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 0 0 80px;
+  }
+  .ctest__row:last-child .ctest__item {
+    margin-bottom: 0;
+  }
+  .ctest__text {
+    position: relative;
+    flex: 0 0 calc(65% - 14px);
+    margin-top: 120px;
+    font-size: 16px;
+  }
+  .ctest__person {
+    flex: 0 0 calc(25% - 30px);
+    position: relative;
+  }
+  .ctest__row--flip .ctest__person {
+    order: -1;
+  }
+  /* Decorative outline box behind the text, running off the edge. */
+  .ctest__text::after {
+    content: '';
+    position: absolute;
+    border: 1px solid #bbdcd0;
+    width: 500%;
+    height: calc(100% + 60px);
+    top: -45px;
+    right: -250px;
+    pointer-events: none;
+  }
+  .ctest__row--flip .ctest__text::after {
+    right: auto;
+    left: -250px;
+  }
+  .ctest__title {
+    font-size: 20px;
+    margin: 0 0 30px;
+  }
+  .ctest__title strong {
+    color: inherit;
+    text-decoration: none;
+  }
+  .ctest__quote :global(p) {
+    font-style: italic;
+  }
+  .ctest__credit {
+    font-size: 15px;
+  }
+  .ctest__person :global(.ctest__photo) {
+    box-shadow: 0 30px 30px #ccc;
+    margin-bottom: 30px;
+  }
+  .ctest__person :global(.ctest__signature) {
+    transform: translateX(50%);
+  }
+  .ctest__row--flip .ctest__person :global(.ctest__signature) {
+    transform: translateX(-50%);
+  }
+  .ctest__inner :global(.ctest__video) {
+    position: relative;
+    z-index: 1;
+    margin-top: 40px;
+  }
+  @media (max-width: 992px) {
+    .ctest__row {
+      padding: 60px 0 30px;
+      background-image: none;
+    }
+    .ctest__item {
+      flex-direction: column;
+      margin: 0;
+    }
+    .ctest__text,
+    .ctest__person {
+      flex-basis: auto;
+      width: 100%;
+      margin-top: 0;
+    }
+    .ctest__row--flip .ctest__person {
+      order: 0;
+    }
+    .ctest__text::after,
+    .ctest__heading :global(.ctest__quote-icon) {
+      display: none;
+    }
+    .ctest__person :global(.ctest__signature),
+    .ctest__row--flip .ctest__person :global(.ctest__signature) {
+      transform: none;
+    }
+  }
+</style>

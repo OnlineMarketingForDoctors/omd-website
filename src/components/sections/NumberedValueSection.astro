@@ -1,0 +1,187 @@
+---
+/**
+ * How We Roll: one numbered value. Layouts:
+ *  photo – white centred text over a full-height fixed photo
+ *  split – text beside an image, on white (soft brush background at the top)
+ *  black – white centred text on black
+ *  list  – photo background with numbered white cards
+ */
+import { Image } from 'astro:assets';
+import { bgImage, imgProps } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  number?: string;
+  heading?: string;
+  headingSize?: 'large' | 'medium';
+  body?: string;
+  variant?: 'photo' | 'split' | 'black' | 'list';
+  background?: Img;
+  image?: Img;
+  items?: string[];
+  anchorId?: string;
+}
+const { number, heading, headingSize = 'medium', body, variant = 'photo', background, image, items = [], anchorId } = Astro.props;
+const bg = background ? await bgImage(background, 1920) : undefined;
+const H = headingSize === 'large' ? 'h2' : 'h3';
+const dark = variant !== 'split';
+---
+
+<section id={anchorId} class:list={['value', `value--${variant}`, { dark }]} style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="container value__inner">
+    <div class="value__text longform" data-reveal>
+      {number && <p class="value__number"><span>{number}</span></p>}
+      {heading && <H set:html={headingHtml(heading)} />}
+      {body && <div class="value__body" set:html={body} />}
+    </div>
+    {variant === 'split' && image && (
+      <div class="value__image" data-reveal>
+        <Image {...imgProps(image)} sizes="(max-width: 991px) 100vw, 560px" />
+      </div>
+    )}
+    {variant === 'list' && items.length > 0 && (
+      <ol class="value__cards">
+        {items.map((item, i) => (
+          <li class="value__card">
+            <span class="value__card-num">
+              <span>{i + 1}</span>
+            </span>
+            <strong>{item}</strong>
+          </li>
+        ))}
+      </ol>
+    )}
+  </div>
+</section>
+
+<style>
+  .value {
+    position: relative;
+    background-color: #fff;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    font-size: 24px;
+  }
+  .value__inner {
+    max-width: calc(1190px + var(--gutter) * 2);
+  }
+  .value__text.longform {
+    font-size: 24px;
+  }
+  .value__body :global(p) {
+    margin: 0 0 30px;
+  }
+  .value__number {
+    margin: 0 0 30px;
+  }
+  .value__number span {
+    font-family: var(--font-serif);
+    font-size: 100px;
+    line-height: 1;
+    border-bottom: 1px solid currentColor;
+  }
+
+  /* photo: full-height fixed photo, text centred in the middle */
+  .value--photo {
+    height: 120vh;
+    background-attachment: fixed;
+    background-position: center top;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+  }
+  .value--black {
+    background-color: #000;
+    padding: 150px 0 120px;
+    text-align: center;
+    color: #fff;
+  }
+  .value--list {
+    padding: 150px 0;
+    text-align: center;
+    color: #fff;
+  }
+  .value--split {
+    padding: 150px 0 120px;
+    background-size: 100% auto;
+    background-position: center top;
+  }
+  .value--split .value__inner {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+  }
+  .value--split .value__text,
+  .value--split .value__image {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .value--split .value__number span {
+    border-color: #2e2e2e;
+  }
+
+  .value__cards {
+    list-style: none;
+    margin: 40px auto 0;
+    padding: 0;
+    width: calc(60% - 16px);
+    font-size: 18px;
+    color: #2e2e2e;
+  }
+  .value__card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 50px 40px 20px;
+    margin: 0 0 20px;
+    box-shadow: 0 30px 30px #ccc;
+    text-transform: uppercase;
+    text-align: left;
+    transition: transform 0.3s;
+  }
+  .value__card:hover {
+    transform: scale(1.05);
+  }
+  .value__card-num {
+    flex: 0 0 calc(25% - 30px);
+    margin: 0 40px 30px 0;
+    text-align: center;
+  }
+  .value__card-num span {
+    font-family: var(--font-serif);
+    font-size: 60px;
+    line-height: 1;
+    border-bottom: 1px solid #2e2e2e;
+  }
+  .value__card strong {
+    margin-bottom: 30px;
+  }
+
+  @media (max-width: 991px) {
+    .value--photo {
+      height: auto;
+      background-attachment: scroll;
+    }
+    .value--photo,
+    .value--list,
+    .value--black {
+      padding: 60px 0 30px;
+    }
+    .value--split {
+      padding: 60px 0 30px;
+      background-image: none;
+    }
+    .value--split .value__inner {
+      flex-direction: column;
+      gap: 40px;
+    }
+    .value__cards {
+      width: 100%;
+    }
+  }
+</style>

@@ -8,6 +8,10 @@ export const structure: StructureResolver = (S) =>
     .title('Content')
     .items([
       S.listItem().title('Home page').id('homePage').icon(HomeIcon).child(S.document().schemaType('homePage').documentId('homePage')),
+      S.documentTypeListItem('page').title('Pages'),
+      S.divider(),
+      S.documentTypeListItem('teamMember').title('Team members'),
+      S.documentTypeListItem('clientTestimonial').title('Client testimonials'),
       S.divider(),
       S.listItem().title('Navigation').id('navigation').icon(MenuIcon).child(S.document().schemaType('navigation').documentId('navigation')),
       S.listItem().title('Site settings').id('siteSettings').icon(CogIcon).child(S.document().schemaType('siteSettings').documentId('siteSettings')),

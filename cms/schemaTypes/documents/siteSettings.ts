@@ -8,6 +8,7 @@ export const siteSettings = defineType({
   icon: CogIcon,
   groups: [
     { name: 'general', title: 'General', default: true },
+    { name: 'podcast', title: 'Podcast bar' },
     { name: 'tracking', title: 'Tracking & forms' },
     { name: 'footer', title: 'Footer & offices' },
   ],
@@ -15,6 +16,19 @@ export const siteSettings = defineType({
     defineField({ name: 'name', title: 'Site name', type: 'string', group: 'general', validation: (r) => r.required() }),
     defineField({ name: 'url', title: 'Live site URL', type: 'url', group: 'general', validation: (r) => r.required() }),
     defineField({ name: 'phone', title: 'Header "Call" link (mobile)', type: 'link', group: 'general' }),
+
+    defineField({
+      name: 'latestPodcast',
+      title: 'Latest podcast episode',
+      description: 'Plays in the black bar fixed to the bottom of inner pages.',
+      type: 'object',
+      group: 'podcast',
+      fields: [
+        defineField({ name: 'label', type: 'string', initialValue: 'Listen to our latest podcast episode' }),
+        defineField({ name: 'title', title: 'Episode title', type: 'string' }),
+        defineField({ name: 'audio', title: 'Audio file (MP3)', type: 'file', options: { accept: 'audio/*' } }),
+      ],
+    }),
 
     defineField({
       name: 'tracking',
