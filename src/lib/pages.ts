@@ -20,7 +20,7 @@ const PAGES_QUERY = `*[_type == "page" && defined(slug.current)]{
   sections[]{
     ...,
     testimonials[]->,
-    departments[]{ ..., members[]-> }
+    departments[]{ ..., members[]{ role, "member": member-> } }
   }
 }`;
 

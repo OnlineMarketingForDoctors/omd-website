@@ -1,3 +1,76 @@
 ---
-/** TODO */
+/** "Ready to grow your clinic?": heading, short text, buttons and small print. */
+import { headingHtml } from '@/lib/pages';
+import { bgImage } from '@/lib/image';
+import type { Img, Link } from '@/lib/types';
+
+interface Props {
+  heading?: string;
+  body?: string;
+  buttons?: Link[];
+  note?: string;
+  background?: Img;
+  tone?: 'white' | 'grey';
+  anchorId?: string;
+}
+const { heading, body, buttons = [], note, background, tone = 'white', anchorId } = Astro.props;
+const bg = background ? await bgImage(background, 1200) : undefined;
 ---
+
+<section id={anchorId} class:list={['cta', `cta--${tone}`]} style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="container">
+    {heading && <h2 class="h-section cta__heading" set:html={headingHtml(heading)} />}
+    {body && <p class="cta__body">{body}</p>}
+    {
+      buttons.length > 0 && (
+        <p class="cta__buttons">
+          {buttons.map((b, i) => (
+            <a class:list={['btn', i === 0 ? 'btn--dark' : 'btn--green']} href={b.href}>
+              {b.label}
+            </a>
+          ))}
+        </p>
+      )
+    }
+    {note && <p class="cta__note">{note}</p>}
+  </div>
+</section>
+
+<style>
+  .cta {
+    padding: 90px 0 150px;
+    text-align: center;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: center top;
+  }
+  .cta--grey {
+    background-color: #f4f6f7;
+  }
+  .cta__heading {
+    margin: 0 0 20px;
+  }
+  .cta__body {
+    max-width: 55%;
+    margin: 0 auto 30px;
+  }
+  .cta__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 0 20px;
+  }
+  .cta__note {
+    font-size: 15px;
+    margin: 0;
+  }
+  @media (max-width: 1024px) {
+    .cta {
+      padding: 60px 0 90px;
+    }
+    .cta__body {
+      max-width: none;
+    }
+  }
+</style>

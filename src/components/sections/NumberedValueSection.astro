@@ -20,15 +20,16 @@ interface Props {
   background?: Img;
   image?: Img;
   items?: string[];
+  darkText?: boolean;
   anchorId?: string;
 }
-const { number, heading, headingSize = 'medium', body, variant = 'photo', background, image, items = [], anchorId } = Astro.props;
+const { number, heading, headingSize = 'medium', body, variant = 'photo', background, image, items = [], darkText = false, anchorId } = Astro.props;
 const bg = background ? await bgImage(background, 1920) : undefined;
 const H = headingSize === 'large' ? 'h2' : 'h3';
-const dark = variant !== 'split';
+const dark = variant !== 'split' && !darkText;
 ---
 
-<section id={anchorId} class:list={['value', `value--${variant}`, { dark }]} style={bg ? `--bg:url(${bg})` : undefined}>
+<section id={anchorId} class:list={['value', `value--${variant}`, { dark, 'value--dark-text': darkText }]} style={bg ? `--bg:url(${bg})` : undefined}>
   <div class="container value__inner">
     <div class="value__text longform" data-reveal>
       {number && <p class="value__number"><span>{number}</span></p>}
@@ -94,6 +95,12 @@ const dark = variant !== 'split';
     align-items: center;
     text-align: center;
     color: #fff;
+  }
+  .value--dark-text {
+    color: #2e2e2e;
+  }
+  .value--dark-text .value__number span {
+    border-color: #2e2e2e;
   }
   .value--black {
     background-color: #000;
@@ -169,7 +176,13 @@ const dark = variant !== 'split';
     }
     .value--photo,
     .value--list,
-    .value--black {
+    .value--dark-text {
+    color: #2e2e2e;
+  }
+  .value--dark-text .value__number span {
+    border-color: #2e2e2e;
+  }
+  .value--black {
       padding: 60px 0 30px;
     }
     .value--split {

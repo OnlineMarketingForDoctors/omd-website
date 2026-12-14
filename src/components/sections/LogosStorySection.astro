@@ -1,3 +1,145 @@
 ---
-/** TODO */
+/** "How We Started": intro, grid of press logos beside a captioned photo, closing text. */
+import { Image } from 'astro:assets';
+import { bgImage, imgProps, imgPropsByHeight } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+import greenBrush from '@/assets/images/backgrounds/green-brush.png';
+
+interface Props {
+  heading?: string;
+  body?: string;
+  logos?: Img[];
+  logosHref?: string;
+  image?: Img;
+  caption?: string;
+  closing?: string;
+  background?: Img;
+  tone?: 'white' | 'grey';
+  anchorId?: string;
+}
+const { heading, body, logos = [], logosHref, image, caption, closing, background, tone = 'grey', anchorId } = Astro.props;
+const bg = background ? await bgImage(background, 800) : undefined;
 ---
+
+<section id={anchorId} class:list={['lstory', `lstory--${tone}`]} style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="container">
+    {heading && <h2 class="h-section lstory__heading" set:html={headingHtml(heading)} />}
+    {body && <div class="lstory__intro" set:html={body} />}
+    <div class="lstory__row">
+      <ul class="lstory__logos">
+        {
+          logos.map((l) => (
+            <li>
+              {logosHref ? (
+                <a href={logosHref}>
+                  <Image {...imgPropsByHeight(l, 40)} />
+                </a>
+              ) : (
+                <Image {...imgPropsByHeight(l, 40)} />
+              )}
+            </li>
+          ))
+        }
+      </ul>
+      {
+        image && (
+          <figure class="lstory__figure" style={`--brush:url(${greenBrush.src})`} data-reveal="right">
+            <Image {...imgProps(image, 560)} sizes="(max-width: 767px) 100vw, 480px" />
+            {caption && <figcaption>{caption}</figcaption>}
+          </figure>
+        )
+      }
+    </div>
+    {closing && <div class="lstory__closing" set:html={closing} />}
+  </div>
+</section>
+
+<style>
+  .lstory {
+    padding: 90px 0;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: 50% -90px;
+    background-size: 35% auto;
+    text-align: center;
+  }
+  .lstory--grey {
+    background-color: #f4f6f7;
+  }
+  .lstory__heading {
+    margin: 0 0 20px;
+  }
+  .lstory__intro {
+    max-width: 95%;
+    margin: 0 auto 40px;
+  }
+  .lstory__row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .lstory__logos {
+    flex: 1 1 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 20px;
+    align-items: center;
+  }
+  .lstory__logos li {
+    display: flex;
+    justify-content: center;
+  }
+  .lstory__logos :global(img) {
+    max-height: 40px;
+    width: auto;
+    max-width: 100%;
+    filter: grayscale(100%);
+  }
+  .lstory__figure {
+    flex: 1 1 0;
+    margin: 0;
+    padding: 0 0 0 40px;
+    background: var(--brush) no-repeat bottom left / 50% auto;
+  }
+  .lstory__figure :global(img) {
+    box-shadow: var(--shadow-photo);
+    margin: 0 auto;
+  }
+  .lstory__figure figcaption {
+    padding: 10px 0 0 40%;
+    font-size: 15px;
+    font-style: italic;
+  }
+  .lstory__closing {
+    max-width: 65%;
+    margin: 40px auto 0;
+    font-size: 15px;
+  }
+  @media (max-width: 1024px) {
+    .lstory {
+      padding: 60px 0;
+    }
+  }
+  @media (max-width: 767px) {
+    .lstory__row {
+      flex-direction: column;
+      gap: 40px;
+    }
+    .lstory__logos :global(img) {
+      max-height: 30px;
+    }
+    .lstory__figure {
+      padding: 0;
+    }
+    .lstory__figure figcaption {
+      padding-left: 0;
+    }
+    .lstory__closing {
+      max-width: none;
+    }
+  }
+</style>

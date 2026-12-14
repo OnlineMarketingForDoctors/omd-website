@@ -1,3 +1,278 @@
 ---
-/** TODO */
+/**
+ * Heading + intro, then rows alternating media (photo or YouTube video) and
+ * text. Variants: plain, numbered (01/02/03 badges), card (outlined text box
+ * overlapping the photo). Optional "Read more" with hidden text.
+ */
+import { Image } from 'astro:assets';
+import YouTubeEmbed from '@/components/ui/YouTubeEmbed.astro';
+import { bgImage, imgProps } from '@/lib/image';
+import { cdnUrl, headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+import arrowDark from '@/assets/images/icons/arrow-down.png';
+import arrowWhite from '@/assets/images/icons/arrow-down-white.png';
+
+interface Row {
+  _key: string;
+  image?: Img;
+  youtubeId?: string;
+  caption?: string;
+  heading?: string;
+  body?: string;
+}
+interface Props {
+  tone?: 'light' | 'grey' | 'dark';
+  variant?: 'plain' | 'numbered' | 'card';
+  arrow?: boolean;
+  heading?: string;
+  intro?: string;
+  rows?: Row[];
+  moreLabel?: string;
+  moreHeading?: string;
+  more?: string;
+  background?: Img;
+  anchorId?: string;
+  _key?: string;
+}
+const { tone = 'light', variant = 'plain', arrow = true, heading, intro, rows = [], moreLabel, moreHeading, more, background, anchorId, _key } = Astro.props;
+const bg = background ? await bgImage(background, 1920) : undefined;
+const arrowImg = tone === 'grey' ? arrowWhite : arrowDark;
 ---
+
+<section id={anchorId} class:list={['alt', `alt--${tone}`, `alt--${variant}`]} style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="container">
+    <div class="alt__head">
+      {arrow && <Image src={arrowImg} alt="" width={120} class="alt__arrow" />}
+      {heading && <h2 class="h-section alt__heading" set:html={headingHtml(heading)} />}
+      {intro && <div class="alt__intro" set:html={intro} />}
+    </div>
+    {
+      rows.map((r, i) => (
+        <div class:list={['alt__row', { 'alt__row--flip': i % 2 === 1 }]}>
+          <div class="alt__media" data-reveal={i % 2 ? 'right' : 'left'}>
+            {r.youtubeId ? (
+              <YouTubeEmbed id={r.youtubeId} title={r.heading} thumb={r.image ? cdnUrl(r.image, 1200) : undefined} class="alt__video" />
+            ) : (
+              r.image && <Image {...imgProps(r.image, 640)} sizes="(max-width: 767px) 100vw, 540px" class="alt__img" />
+            )}
+            {r.caption && <p class="alt__caption">{r.caption}</p>}
+          </div>
+          <div class="alt__text" data-reveal={i % 2 ? 'left' : 'right'}>
+            {variant === 'numbered' && <span class="alt__num">{String(i + 1).padStart(2, '0')}</span>}
+            {r.heading && <h3 class="alt__row-heading">{r.heading}</h3>}
+            {r.body && <div class="alt__body" set:html={r.body} />}
+          </div>
+        </div>
+      ))
+    }
+    {
+      more && (
+        <details class="alt__more">
+          <summary>{moreLabel || 'Read more'}</summary>
+          <div class="alt__more-body">
+            {moreHeading && <h4>{moreHeading}</h4>}
+            <Fragment set:html={more} />
+          </div>
+        </details>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .alt {
+    padding: 0 0 90px;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: 10% 90px;
+  }
+  .alt--grey {
+    background-color: #f4f6f7;
+    background-image: var(--bg, none), linear-gradient(180deg, #f4f6f7 0%, #fff 100%);
+    background-position: top center;
+    background-size: 100% auto, auto;
+  }
+  .alt--card {
+    background-color: #eff1f2;
+    background-position: top center;
+    background-size: cover;
+  }
+  .alt--dark {
+    background-color: #000;
+    color: #fff;
+  }
+  .alt__head {
+    text-align: center;
+  }
+  .alt__head :global(.alt__arrow) {
+    margin: 0 auto 40px;
+    width: 120px;
+    height: auto;
+  }
+  .alt__heading {
+    margin: 0 0 40px;
+  }
+  .alt__intro {
+    max-width: 80%;
+    margin: -20px auto 40px;
+  }
+  .alt__intro :global(p) {
+    margin: 0 0 20px;
+  }
+  .alt__row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-top: 20px;
+  }
+  .alt__row + .alt__row {
+    margin-top: 40px;
+  }
+  .alt__row--flip .alt__media {
+    order: 2;
+  }
+  .alt__media,
+  .alt__text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .alt__media :global(.alt__img),
+  .alt__media :global(.alt__video) {
+    box-shadow: var(--shadow-photo);
+    width: 100%;
+  }
+  .alt__caption {
+    margin: 10px 0 0;
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+  }
+  .alt__body :global(p) {
+    margin: 0 0 20px;
+  }
+  .alt__body :global(a) {
+    color: inherit;
+    box-shadow: inset 0 -4px 0 0 #ffd0cc;
+  }
+  .alt__num {
+    display: inline-block;
+    margin: 0 0 15px;
+    padding: 4px 10px;
+    font-weight: 700;
+    font-size: 20px;
+    color: #2e2e2e;
+    background: linear-gradient(90deg, rgba(0, 219, 152, 0.55), rgba(0, 219, 152, 0.25));
+    border-radius: 40% 60% 50% 45%;
+  }
+  .alt__row-heading {
+    font-size: 20px !important;
+    font-weight: 700;
+    margin: 0 0 20px;
+    padding: 0 0 12px;
+    box-shadow: 0 20px 20px -20px rgba(0, 0, 0, 0.15);
+  }
+
+  /* card: outlined text box overlapping the photo */
+  .alt--card .alt__row {
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 0;
+  }
+  .alt--card .alt__row + .alt__row {
+    margin-top: 40px;
+  }
+  .alt--card .alt__text {
+    position: relative;
+    z-index: 1;
+    border: 1px solid #c4c4c4;
+    background: #fff;
+    padding: 40px;
+    margin: 60px 0 0 -40px;
+  }
+  .alt--card .alt__row--flip .alt__text {
+    margin: 0 -40px 0 0;
+  }
+  .alt--card .alt__row--flip .alt__media {
+    margin-top: 60px;
+  }
+  .alt--card .alt__row-heading {
+    font-size: 36px !important;
+    text-transform: capitalize;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .alt__more {
+    margin: 40px auto 0;
+    max-width: 900px;
+  }
+  .alt__more summary {
+    width: 200px;
+    margin: 0 auto;
+    padding: 12px 0;
+    list-style: none;
+    cursor: pointer;
+    text-align: center;
+    font-family: var(--font-button);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+    box-shadow: 0 10px 20px #ccc;
+  }
+  .alt__more summary::-webkit-details-marker {
+    display: none;
+  }
+  .alt__more[open] summary {
+    display: none;
+  }
+  .alt__more-body {
+    padding-top: 40px;
+  }
+  .alt__more-body :global(h3),
+  .alt__more-body h4 {
+    font-size: 24px !important;
+    margin: 30px 0 20px;
+  }
+  .alt__more-body :global(p) {
+    margin: 0 0 20px;
+  }
+  .alt__more-body :global(a) {
+    color: var(--color-green);
+    font-weight: 700;
+  }
+  @media (max-width: 1024px) {
+    .alt__row,
+    .alt--card .alt__row {
+      gap: 30px;
+    }
+  }
+  @media (max-width: 767px) {
+    .alt {
+      padding-bottom: 40px;
+    }
+    .alt__intro {
+      max-width: none;
+    }
+    .alt__row,
+    .alt--card .alt__row {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .alt__row--flip .alt__media {
+      order: 0;
+    }
+    .alt--card .alt__text,
+    .alt--card .alt__row--flip .alt__text {
+      margin: 0;
+      padding: 30px 20px;
+    }
+    .alt--card .alt__row--flip .alt__media {
+      margin-top: 0;
+    }
+    .alt--card .alt__row-heading {
+      font-size: 28px !important;
+    }
+  }
+</style>

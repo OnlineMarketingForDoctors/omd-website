@@ -1,3 +1,141 @@
 ---
-/** TODO */
+/**
+ * Script word + heading + text, either plain (centred) or in a white card,
+ * with optional "Read more" text and a button.
+ */
+import { bgImage } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img, Link } from '@/lib/types';
+
+interface Props {
+  scriptWord?: string;
+  heading?: string;
+  variant?: 'plain' | 'card';
+  body?: string;
+  moreLabel?: string;
+  more?: string;
+  button?: Link;
+  background?: Img;
+  tone?: 'white' | 'grey';
+  anchorId?: string;
+  _key?: string;
+}
+const { scriptWord, heading, variant = 'plain', body, moreLabel, more, button, background, tone = 'white', anchorId, _key } = Astro.props;
+const bg = background ? await bgImage(background, 1200) : undefined;
+const moreId = `more-${_key ?? 'tb'}`;
 ---
+
+<section id={anchorId} class:list={['tb', `tb--${variant}`, `tb--${tone}`]} style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="container">
+    <div class="tb__head">
+      {scriptWord && <span class="script-word">{scriptWord}</span>}
+      {heading && <h2 class="tb__heading" set:html={headingHtml(heading)} />}
+    </div>
+    <div class="tb__box" data-reveal>
+      {body && <div class="tb__body" set:html={body} />}
+      {
+        more && (
+          <>
+            <div class="tb__more" id={moreId} hidden set:html={more} />
+            <p class="tb__toggle">
+              <button type="button" aria-expanded="false" aria-controls={moreId} data-more-toggle>
+                {moreLabel || 'Read more'}
+              </button>
+            </p>
+          </>
+        )
+      }
+      {
+        button && (
+          <p class="tb__button">
+            <a class="btn btn--dark" href={button.href}>
+              {button.label}
+            </a>
+          </p>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .tb {
+    padding: 90px 0 60px;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: 50% 0;
+    background-size: 35% auto;
+    text-align: center;
+  }
+  .tb--grey {
+    background-color: #f4f6f7;
+  }
+  .tb__head {
+    margin-bottom: 30px;
+  }
+  .tb__heading {
+    font-weight: 500;
+    margin: 0;
+  }
+  .tb__heading :global(strong) {
+    font-weight: 700;
+    color: var(--color-green);
+    text-decoration: underline;
+  }
+  .tb__box {
+    padding: 0 8%;
+  }
+  .tb--card .tb__box {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 40px 60px;
+    background: #fff;
+    box-shadow: var(--shadow-photo);
+  }
+  .tb__body :global(p),
+  .tb__more :global(p) {
+    margin: 0 0 25px;
+  }
+  .tb__body :global(a),
+  .tb__more :global(a) {
+    color: inherit;
+    box-shadow: inset 0 -4px 0 0 #ffd0cc;
+  }
+  .tb__toggle button {
+    all: unset;
+    cursor: pointer;
+    text-decoration: underline;
+    text-transform: uppercase;
+    font-size: 15px;
+  }
+  .tb__toggle button:focus-visible {
+    outline: 2px solid var(--color-green);
+  }
+  .tb__button {
+    margin: 30px 0 0;
+  }
+  @media (max-width: 1024px) {
+    .tb {
+      padding: 30px 0;
+      background-position: 0 0;
+    }
+    .tb__box {
+      padding: 0;
+    }
+    .tb--card .tb__box {
+      padding: 30px 20px;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-more-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = document.getElementById(btn.getAttribute('aria-controls') ?? '');
+      if (!target) return;
+      const open = btn.getAttribute('aria-expanded') === 'true';
+      target.hidden = open;
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  });
+</script>

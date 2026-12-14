@@ -1,9 +1,12 @@
 ---
-/** Shared block: same content and design as the homepage (Testimonial). */
+/** Shared block: same content and design as the homepage testimonial; the heading can differ per page. */
 import Testimonial from '@/components/home/Testimonial.astro';
 import { getHome } from '@/lib/sanity';
 
+interface Props {
+  heading?: string;
+}
 const home = await getHome();
 ---
 
-<Testimonial {...home.testimonial} />
+<Testimonial {...home.testimonial} heading={Astro.props.heading || home.testimonial.heading} />

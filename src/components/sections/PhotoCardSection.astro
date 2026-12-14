@@ -14,16 +14,17 @@ interface Props {
   body?: string;
   cardSide?: 'right' | 'center';
   goldMobile?: boolean;
+  variant?: 'fixed' | 'framed';
   anchorId?: string;
 }
-const { image, label, intro, scriptWord, body, cardSide = 'right', goldMobile = false, anchorId } = Astro.props;
+const { image, label, intro, scriptWord, body, cardSide = 'right', goldMobile = false, variant = 'fixed', anchorId } = Astro.props;
 const bg = image ? await bgImage(image, 1920) : undefined;
 const hasCard = !!(body || scriptWord || intro);
 ---
 
 <section
   id={anchorId}
-  class:list={['photo-card', `photo-card--${cardSide}`, { 'photo-card--empty': !hasCard, 'photo-card--gold': goldMobile }]}
+  class:list={['photo-card', `photo-card--${cardSide}`, `photo-card--${variant}`, { 'photo-card--empty': !hasCard, 'photo-card--gold': goldMobile }]}
   style={bg ? `--bg:url(${bg})` : undefined}
   role={hasCard ? undefined : 'img'}
   aria-label={hasCard ? undefined : image?.alt || undefined}
@@ -31,6 +32,7 @@ const hasCard = !!(body || scriptWord || intro);
   {
     hasCard && (
       <div class="container photo-card__inner">
+        <div class="photo-card__frame">
         <div class="photo-card__card longform" data-label={label || undefined} data-reveal>
           {intro && <p>{intro}</p>}
           {scriptWord && (
@@ -39,6 +41,7 @@ const hasCard = !!(body || scriptWord || intro);
             </p>
           )}
           {body && <Fragment set:html={body} />}
+        </div>
         </div>
       </div>
     )
@@ -66,9 +69,11 @@ const hasCard = !!(body || scriptWord || intro);
   .photo-card--center .photo-card__inner {
     justify-content: center;
   }
+  .photo-card__frame {
+    width: calc(50% - 20px);
+  }
   .photo-card__card {
     position: relative;
-    width: calc(50% - 20px);
     background: #fff;
     padding: 50px 50px 20px;
   }
@@ -84,6 +89,26 @@ const hasCard = !!(body || scriptWord || intro);
     font-family: var(--font-button);
     transform: rotate(-90deg);
     transform-origin: right bottom;
+  }
+  /* framed: shorter photo band, white outline frame behind an offset card */
+  .photo-card--framed {
+    height: auto;
+    padding: 90px 0;
+    background-attachment: scroll;
+    background-position: center;
+  }
+  .photo-card--framed .photo-card__frame {
+    border: 1px solid #fff;
+    padding: 30px 0;
+  }
+  .photo-card--framed .photo-card__card {
+    margin: 0 -20px 0 20px;
+    padding: 40px 40px 10px;
+    font-size: 16px;
+  }
+  .photo-card--framed .photo-card__card :global(p),
+  .photo-card--framed .photo-card__card :global(ol) {
+    margin-bottom: 20px;
   }
   .longform .photo-card__script {
     font-size: 100px;
@@ -101,9 +126,15 @@ const hasCard = !!(body || scriptWord || intro);
     .photo-card--gold {
       background: linear-gradient(45deg, #cbaa4f, #f7ea70, #7c5b18);
     }
-    .photo-card__card {
+    .photo-card__frame {
       width: 100%;
+    }
+    .photo-card__card {
       padding: 40px 30px 10px;
+    }
+    .photo-card--framed .photo-card__card {
+      margin: 0 -10px 0 10px;
+      padding: 30px 20px 10px;
     }
   }
 </style>

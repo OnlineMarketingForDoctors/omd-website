@@ -12,7 +12,7 @@ export const teamMember = defineType({
     defineField({ name: 'fullName', title: 'Full name', type: 'string' }),
     defineField({ name: 'role', type: 'string' }),
     defineField({ name: 'photo', type: 'imageWithAlt', description: 'Square-ish portrait on a plain background.' }),
-    defineField({ name: 'bioHeading', title: 'Bio heading', type: 'string' }),
+    defineField({ name: 'signature', type: 'imageWithAlt', description: 'Handwritten signature shown in the pop-up.' }),
     defineField({ name: 'bio', type: 'richText', description: 'Shown in the pop-up when the card is clicked.' }),
   ],
   preview: { select: { title: 'name', subtitle: 'role', media: 'photo' } },

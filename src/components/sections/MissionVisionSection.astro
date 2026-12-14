@@ -1,3 +1,83 @@
 ---
-/** TODO */
+/** Two photo cards with a white inner frame (OMD Mission / OMD Vision). */
+import { bgImage } from '@/lib/image';
+import type { Img } from '@/lib/types';
+
+interface Props {
+  heading?: string;
+  cards?: { _key: string; title: string; body?: string; image?: Img }[];
+  anchorId?: string;
+}
+const { heading, cards = [], anchorId } = Astro.props;
+const bgs = await Promise.all(cards.map((c) => (c.image ? bgImage(c.image, 800) : undefined)));
 ---
+
+<section id={anchorId} class="mv">
+  <div class="container">
+    {heading && <h2 class="h-section mv__heading">{heading}</h2>}
+    <div class="mv__grid">
+      {
+        cards.map((c, i) => (
+          <article class="mv__card" style={bgs[i] ? `background-image:url(${bgs[i]})` : undefined} data-reveal>
+            <div class="mv__frame">
+              <h3 class="mv__title">{c.title}</h3>
+              {c.body && <p>{c.body}</p>}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .mv {
+    padding: 90px 0;
+    background: #fff;
+  }
+  .mv__heading {
+    text-align: center;
+  }
+  .mv__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+  .mv__card {
+    padding: 20px;
+    border: 1px solid #c4c4c4;
+    box-shadow: var(--shadow-photo);
+    background-color: #333;
+    background-size: cover;
+    background-position: top center;
+    color: #fff;
+    text-align: center;
+  }
+  .mv__frame {
+    height: 100%;
+    border: 1px solid #fff;
+    padding: 360px 40px 40px;
+  }
+  .mv__title {
+    color: #fff;
+    font-size: 24px !important;
+    font-weight: 700;
+    margin: 0 0 15px;
+  }
+  .mv__frame p {
+    font-size: 15px;
+    margin: 0;
+  }
+  @media (max-width: 767px) {
+    .mv {
+      padding: 40px 0;
+    }
+    .mv__grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    .mv__frame {
+      padding-top: 240px;
+    }
+  }
+</style>

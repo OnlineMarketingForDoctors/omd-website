@@ -1,3 +1,326 @@
 ---
-/** TODO */
+/**
+ * "Meet Our Stars": department tabs of team cards. Each card opens a pop-up
+ * with the member's photo, signature and bio.
+ */
+import { Image } from 'astro:assets';
+import { bgImage, imgProps } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+
+interface Member {
+  _id: string;
+  name: string;
+  role?: string;
+  photo?: Img;
+  signature?: Img;
+  bio?: string;
+}
+interface Props {
+  scriptWord?: string;
+  heading?: string;
+  departments?: { _key: string; name: string; members?: { role?: string; member?: Member }[] }[];
+  background?: Img;
+  tone?: 'white' | 'grey';
+  anchorId?: string;
+  _key?: string;
+}
+const { scriptWord, heading, departments = [], background, tone = 'white', anchorId, _key = 'team' } = Astro.props;
+const bg = background ? await bgImage(background, 800) : undefined;
+const tabs = departments.map((d) => ({ ...d, members: (d.members ?? []).filter((m) => m.member) }));
+const people = new Map<string, Member>();
+tabs.forEach((t) => t.members.forEach((m) => people.set(m.member!._id, m.member!)));
+const cardBgs = new Map<string, string>();
+for (const p of people.values()) if (p.photo) cardBgs.set(p._id, await bgImage(p.photo, 560));
+const uid = (s: string) => `${_key}-${s}`.replace(/[^a-zA-Z0-9_-]/g, '');
 ---
+
+<section id={anchorId} class:list={['team', `team--${tone}`]} style={bg ? `--bg:url(${bg})` : undefined} data-team>
+  <div class="container">
+    <div class="team__head">
+      {scriptWord && <span class="script-word">{scriptWord}</span>}
+      {heading && <h2 class="team__heading" set:html={headingHtml(heading)} />}
+    </div>
+    <div class="team__tabs" role="tablist" aria-label="Departments">
+      {
+        tabs.map((t, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={uid(`tab-${i}`)}
+            aria-controls={uid(`panel-${i}`)}
+            aria-selected={i === 0 ? 'true' : 'false'}
+            tabindex={i === 0 ? 0 : -1}
+            data-tab
+          >
+            {t.name}
+          </button>
+        ))
+      }
+    </div>
+    {
+      tabs.map((t, i) => (
+        <div class="team__panel" role="tabpanel" id={uid(`panel-${i}`)} aria-labelledby={uid(`tab-${i}`)} hidden={i !== 0} data-panel>
+          <ul class:list={['team__grid', { 'team__grid--3': t.members.length === 3 }]}>
+            {t.members.map(({ role, member }) => (
+              <li>
+                <button
+                  type="button"
+                  class="team__card"
+                  style={cardBgs.get(member!._id) ? `background-image:url(${cardBgs.get(member!._id)})` : undefined}
+                  data-open={uid(`bio-${member!._id}`)}
+                  aria-haspopup="dialog"
+                >
+                  <span class="team__label">
+                    <strong>{member!.name}</strong>
+                    <span>{role || member!.role}</span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+
+  {
+    [...people.values()].map((p) => (
+      <dialog class="bio" id={uid(`bio-${p._id}`)} aria-label={`About ${p.name}`}>
+        <button type="button" class="bio__close" aria-label="Close" data-close>
+          ×
+        </button>
+        <div class="bio__inner">
+          <div class="bio__media">
+            {p.photo && <Image {...imgProps(p.photo, 400)} class="bio__photo" loading="lazy" />}
+            {p.signature && <Image {...imgProps(p.signature, 220)} class="bio__sig" loading="lazy" />}
+          </div>
+          <div class="bio__text">
+            {p.bio && <div class="bio__quote" set:html={p.bio} />}
+            <p class="bio__name">
+              <strong>{p.name}</strong>
+            </p>
+            {p.role && <p class="bio__role">{p.role}</p>}
+          </div>
+        </div>
+      </dialog>
+    ))
+  }
+</section>
+
+<style>
+  .team {
+    padding: 90px 0;
+    text-align: center;
+    background-image: var(--bg, none);
+    background-repeat: no-repeat;
+    background-position: 50% 0;
+    background-size: 35% auto;
+  }
+  .team--grey {
+    background-color: #f4f6f7;
+    padding-top: 120px;
+  }
+  .team__heading {
+    font-weight: 500;
+    margin: 0 0 30px;
+  }
+  .team__heading :global(strong) {
+    font-weight: 700;
+    color: var(--color-green);
+    text-decoration: underline;
+  }
+  .team__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 40px;
+    margin: 0 0 40px;
+  }
+  .team__tabs button {
+    all: unset;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #2e2e2e;
+    border-bottom: 1px solid #ddd;
+    transition: background 0.2s, color 0.2s;
+  }
+  .team__tabs button[aria-selected='true'],
+  .team__tabs button:hover {
+    background: #222;
+    color: #fff;
+    border-color: transparent;
+  }
+  .team__tabs button:focus-visible {
+    outline: 2px solid var(--color-green);
+  }
+  .team__grid {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 855px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .team__grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .team__card {
+    all: unset;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    padding: 200px 10px 10px;
+    cursor: pointer;
+    background-color: #ddd;
+    background-size: cover;
+    background-position: top center;
+    box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+  }
+  .team__card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #000;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .team__card:hover::before,
+  .team__card:focus-visible::before {
+    opacity: 0.3;
+  }
+  .team__card:focus-visible {
+    outline: 2px solid var(--color-green);
+  }
+  .team__label {
+    position: relative;
+    width: 100%;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.81);
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .team__label strong,
+  .team__label span {
+    display: block;
+  }
+
+  .bio {
+    width: min(760px, 92vw);
+    max-width: none;
+    padding: 0;
+    border: 0;
+    box-shadow: 2px 8px 23px 3px rgba(0, 0, 0, 0.2);
+    text-align: left;
+  }
+  .bio::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+  }
+  .bio__close {
+    all: unset;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    font-size: 28px;
+    line-height: 30px;
+    cursor: pointer;
+  }
+  .bio__inner {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+  }
+  .bio__media {
+    flex: 0 0 33%;
+  }
+  .bio__media :global(.bio__photo) {
+    box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  .bio__quote {
+    font-size: 18px;
+  }
+  .bio__quote :global(p) {
+    margin: 0 0 20px;
+  }
+  .bio__quote :global(a) {
+    color: var(--color-green);
+  }
+  .bio__name,
+  .bio__role {
+    margin: 0;
+    font-size: 16px;
+  }
+  @media (max-width: 1024px) {
+    .team {
+      padding: 60px 0;
+      background-position: 0 0;
+    }
+    .team__grid {
+      max-width: none;
+    }
+  }
+  @media (max-width: 767px) {
+    .team__tabs {
+      gap: 5px;
+    }
+    .team__grid,
+    .team__grid--3 {
+      grid-template-columns: 1fr 1fr;
+    }
+    .bio__inner {
+      flex-direction: column;
+      padding: 30px;
+    }
+    .bio__media {
+      max-width: 240px;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-team]').forEach((root) => {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-tab]')];
+    const select = (tab: HTMLButtonElement) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(t.getAttribute('aria-controls') ?? '');
+        if (panel) panel.hidden = !on;
+      });
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(t));
+      t.addEventListener('keydown', (e) => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!d) return;
+        const next = tabs[(i + d + tabs.length) % tabs.length];
+        select(next);
+        next.focus();
+      });
+    });
+    root.querySelectorAll<HTMLButtonElement>('[data-open]').forEach((btn) =>
+      btn.addEventListener('click', () => (document.getElementById(btn.dataset.open!) as HTMLDialogElement | null)?.showModal()),
+    );
+    root.querySelectorAll<HTMLDialogElement>('dialog').forEach((dlg) => {
+      dlg.querySelector('[data-close]')?.addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => {
+        if (e.target === dlg) dlg.close();
+      });
+    });
+  });
+</script>

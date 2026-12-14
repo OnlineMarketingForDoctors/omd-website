@@ -48,7 +48,7 @@ export const howWeRoll = {
       'black'),
     value('7', 'WE LOVE **OUR CLIENTS**', 'medium',
       'You’re the reason we exist. You help us create meaningful change in this world. We’re obsessive about customer happiness, responding to emails and working non-stop to make sure you feel as valued,<br>respected and appreciated as you truly are.',
-      'photo', { background: img('pages/how-we-roll/love-clients-bg.jpg') }),
+      'photo', { background: img('pages/how-we-roll/love-clients-bg.jpg'), darkText: true }),
     value('8', 'WE\'RE NOT FOR **EVERYONE**', 'medium',
       'Our sense of humour is off-beat and our sense of optimism is unstoppable. We’re irreverent and straight-shooting. We take a strong stand for kindness. We take our work seriously, but not ourselves.',
       'black'),

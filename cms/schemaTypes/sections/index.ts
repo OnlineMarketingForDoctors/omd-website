@@ -27,11 +27,17 @@ const sharedNote = (what: string) =>
 
 export const featuredInSection = section('featuredInSection', 'As featured in (shared)', [sharedNote('As featured in')], { title: 'note' });
 export const foundersSection = section('foundersSection', 'Founders card (shared)', [sharedNote('About')], { title: 'note' });
-export const clientsSaySection = section('clientsSaySection', 'Client testimonial (shared)', [sharedNote('Testimonial')], { title: 'note' });
+export const clientsSaySection = section(
+  'clientsSaySection',
+  'Client testimonial (shared)',
+  [sharedNote('Testimonial'), str('heading', 'Heading on this page', 'Optional: replaces the Home page heading here.')],
+  { title: 'heading' },
+);
 
 /* Generic sections ---------------------------------------------------- */
 export const linkTilesSection = section('linkTilesSection', 'Link tiles ("dive deeper")', [
   str('heading', 'Heading'),
+  bool('fullWidth', 'Full width tiles', 'Tiles run edge to edge instead of inside the page width.'),
   list('tiles', 'Tiles', [str('label', 'Label'), str('href', 'URL'), img('image', 'Background image')]),
 ]);
 
@@ -57,12 +63,15 @@ export const photoCardSection = section(
     str('scriptWord', 'Script word'),
     prose('body', 'Card text', 'Leave empty for a photo-only break.'),
     choice('cardSide', 'Card position', ['right', 'center'], 'right'),
+    choice('variant', 'Style', ['fixed', 'framed'], 'fixed', 'fixed = full-height fixed photo · framed = shorter photo band with an outlined frame behind the card.'),
     bool('goldMobile', 'Gold gradient on mobile', 'Mobile shows a gold gradient instead of the photo.'),
   ],
   { title: 'scriptWord', media: 'image' },
 );
 
 export const textBlockSection = section('textBlockSection', 'Heading and text', [
+  img('background', 'Background decoration', 'Shown at the top of the section.'),
+  choice('tone', 'Background colour', ['white', 'grey'], 'white'),
   str('scriptWord', 'Script word'),
   heading(),
   choice('variant', 'Style', ['plain', 'card'], 'plain', 'Card = white box with shadow.'),
@@ -73,6 +82,8 @@ export const textBlockSection = section('textBlockSection', 'Heading and text', 
 ]);
 
 export const ctaSection = section('ctaSection', 'Call to action', [
+  img('background', 'Background decoration', 'Shown at the top of the section.'),
+  choice('tone', 'Background colour', ['white', 'grey'], 'white'),
   heading(),
   txt('body', 'Text', 2),
   list('buttons', 'Buttons', 'link'),
@@ -90,6 +101,7 @@ export const numberedValueSection = section(
     rich('body', 'Text'),
     choice('variant', 'Layout', ['photo', 'split', 'black', 'list'], 'photo', 'photo = white text over a full-height photo · split = text beside an image · black = white text on black · list = photo background with numbered cards.'),
     img('background', 'Background image'),
+    bool('darkText', 'Dark text', 'Use for a light background photo.'),
     img('image', 'Side image (split layout)'),
     list('items', 'Numbered cards (list layout)', 'string'),
   ],
@@ -121,16 +133,33 @@ export const videoGallerySection = section('videoGallerySection', 'Video gallery
 
 /* Team ---------------------------------------------------------------- */
 export const teamSection = section('teamSection', 'Team (tabs)', [
+  img('background', 'Background decoration', 'Shown at the top of the section.'),
+  choice('tone', 'Background colour', ['white', 'grey'], 'white'),
   str('scriptWord', 'Script word'),
   heading(),
   list('departments', 'Tabs', [
     str('name', 'Tab name'),
-    defineField({ name: 'members', type: 'array', of: [{ type: 'reference', to: [{ type: 'teamMember' }] }] }),
+    defineField({
+      name: 'members',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          fields: [
+            defineField({ name: 'member', type: 'reference', to: [{ type: 'teamMember' }], validation: (r) => r.required() }),
+            str('role', 'Role on the card', 'Optional: overrides the member\'s role in this tab.'),
+          ],
+          preview: { select: { title: 'member.name', subtitle: 'role', media: 'member.photo' } },
+        },
+      ],
+    }),
   ]),
 ]);
 
 /* About Us ------------------------------------------------------------ */
 export const introStatsSection = section('introStatsSection', 'Intro with stats', [
+  img('background', 'Background decoration', 'Shown at the top of the section.'),
+  choice('tone', 'Background colour', ['white', 'grey'], 'white'),
   img('image', 'Image'),
   heading(),
   rich('body', 'Text'),
@@ -138,6 +167,8 @@ export const introStatsSection = section('introStatsSection', 'Intro with stats'
 ]);
 
 export const logosStorySection = section('logosStorySection', 'Story with press logos', [
+  img('background', 'Background decoration', 'Shown at the top of the section.'),
+  choice('tone', 'Background colour', ['white', 'grey'], 'white'),
   heading(),
   rich('body', 'Intro text'),
   list('logos', 'Logos', 'imageWithAlt'),
@@ -149,6 +180,7 @@ export const logosStorySection = section('logosStorySection', 'Story with press 
 
 export const alternatingRowsSection = section('alternatingRowsSection', 'Alternating rows', [
   choice('tone', 'Background', ['light', 'grey', 'dark'], 'light'),
+  img('background', 'Background decoration', 'Shown at the top of the section.'),
   choice('variant', 'Row style', ['plain', 'numbered', 'card'], 'plain'),
   bool('arrow', 'Show arrow above heading', undefined, true),
   heading(),
@@ -166,6 +198,7 @@ export const alternatingRowsSection = section('alternatingRowsSection', 'Alterna
 ]);
 
 export const missionVisionSection = section('missionVisionSection', 'Mission & vision cards', [
+  str('heading', 'Heading (optional)'),
   list('cards', 'Cards', [str('title', 'Title'), txt('body', 'Text'), img('image', 'Background image')]),
 ]);
 

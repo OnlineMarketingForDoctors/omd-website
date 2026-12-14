@@ -8,10 +8,11 @@ import type { Img } from '@/lib/types';
 
 interface Props {
   heading?: string;
+  fullWidth?: boolean;
   tiles?: { _key?: string; label: string; href: string; image?: Img }[];
   anchorId?: string;
 }
-const { heading, tiles = [], anchorId } = Astro.props;
+const { heading, fullWidth = false, tiles = [], anchorId } = Astro.props;
 const bgs = await Promise.all(tiles.map((t) => (t.image ? bgImage(t.image, 800) : undefined)));
 ---
 
@@ -25,7 +26,7 @@ const bgs = await Promise.all(tiles.map((t) => (t.image ? bgImage(t.image, 800) 
       </div>
     )
   }
-  <div class="container tiles__inner">
+  <div class:list={fullWidth ? 'tiles__full' : 'container tiles__inner'}>
     <ul class="tiles__grid">
       {
         tiles.map((t, i) => (

@@ -1,3 +1,141 @@
 ---
-/** TODO */
+/** "Global Reach. Local Expertise.": image beside text, then a row of stats with icons. */
+import { Image } from 'astro:assets';
+import { bgImage, imgProps } from '@/lib/image';
+import { headingHtml } from '@/lib/pages';
+import type { Img } from '@/lib/types';
+import greenBrush from '@/assets/images/backgrounds/green-brush.png';
+import whiteBrush from '@/assets/images/backgrounds/white-brush.png';
+
+interface Props {
+  image?: Img;
+  heading?: string;
+  body?: string;
+  stats?: { _key: string; icon?: Img; value: string; label: string }[];
+  background?: Img;
+  tone?: 'white' | 'grey';
+  anchorId?: string;
+}
+const { image, heading, body, stats = [], anchorId } = Astro.props;
+void bgImage;
 ---
+
+<section id={anchorId} class="istats">
+  <div class="container">
+    <div class="istats__row">
+      {
+        image && (
+          <div class="istats__media" style={`--brush:url(${greenBrush.src})`} data-reveal="left">
+            <Image {...imgProps(image, 600)} sizes="(max-width: 767px) 100vw, 540px" />
+          </div>
+        )
+      }
+      <div class="istats__text" style={`--brush:url(${whiteBrush.src})`} data-reveal="right">
+        {heading && <h2 class="h-section" set:html={headingHtml(heading)} />}
+        {body && <div class="istats__body" set:html={body} />}
+      </div>
+    </div>
+    {
+      stats.length > 0 && (
+        <ul class="istats__stats">
+          {stats.map((s) => (
+            <li>
+              {s.icon && <img src={s.icon.src} alt="" width="45" height="45" loading="lazy" />}
+              <h3 class="istats__value">{s.value}</h3>
+              <p>{s.label}</p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .istats {
+    padding: 90px 0 60px;
+  }
+  .istats__row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+  }
+  .istats__media,
+  .istats__text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .istats__media {
+    padding: 60px 0 0 40px;
+    background: var(--brush) no-repeat top left / 50% auto;
+  }
+  .istats__media :global(img) {
+    box-shadow: var(--shadow-photo);
+  }
+  .istats__text {
+    background: var(--brush) no-repeat top center / 100% auto;
+  }
+  .istats__text h2 {
+    margin: 0 0 20px;
+  }
+  .istats__body :global(p) {
+    margin: 0 0 20px;
+  }
+  .istats__stats {
+    list-style: none;
+    margin: 60px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+    text-align: center;
+  }
+  .istats__stats img {
+    margin: 0 auto 10px;
+    width: 45px;
+    height: auto;
+  }
+  .istats__value {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+  .istats__stats p {
+    font-size: 16px;
+    margin: 0;
+  }
+  @media (max-width: 1024px) {
+    .istats {
+      padding: 60px 0 30px;
+    }
+    .istats__row {
+      gap: 20px;
+    }
+    .istats__stats {
+      gap: 30px;
+    }
+  }
+  @media (max-width: 767px) {
+    .istats {
+      padding: 40px 0 10px;
+    }
+    .istats__row {
+      flex-direction: column-reverse;
+    }
+    .istats__media {
+      padding: 30px 30px 0;
+      margin-bottom: 40px;
+    }
+    .istats__text {
+      text-align: center;
+    }
+    .istats__stats {
+      grid-template-columns: 1fr 1fr;
+      gap: 30px 0;
+      margin-top: 30px;
+    }
+    .istats__value {
+      font-size: 24px !important;
+    }
+  }
+</style>
