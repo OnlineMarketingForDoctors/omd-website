@@ -70,23 +70,23 @@
 .longform ol li {
   margin-left: 20px;
 }
-.longform p a,
-.longform li a {
+.longform p a:not(.btn),
+.longform li a:not(.btn) {
   color: inherit;
   box-shadow: inset 0 -4px 0 0 #ffd0cc;
   transition: background-color 0.2s;
 }
-.longform p a:hover,
-.longform li a:hover {
+.longform p a:not(.btn):hover,
+.longform li a:not(.btn):hover {
   background-color: #ffd0cc;
 }
-.dark .longform p a,
-.dark .longform li a,
-.longform.dark p a {
+.dark .longform p a:not(.btn),
+.dark .longform li a:not(.btn),
+.longform.dark p a:not(.btn) {
   box-shadow: inset 0 -4px 0 0 #006647;
 }
-.dark .longform p a:hover,
-.longform.dark p a:hover {
+.dark .longform p a:not(.btn):hover,
+.longform.dark p a:not(.btn):hover {
   background-color: #006647;
 }
 .dark,
