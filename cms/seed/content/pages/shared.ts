@@ -10,4 +10,4 @@ export const tile = {
   resourcesAlt: { label: 'INCREDIBLE RESOURCES', href: '/shop/', image: img('tiles/incredible-resources.jpg', 'Incredible resources') },
   portfolio: { label: 'VIEW OUR PORTFOLIO', href: '/our-work/', image: img('tiles/view-our-shop.jpg', 'View our portfolio') },
 };
-export const linkTiles = (...tiles: (typeof tile)[keyof typeof tile][]) => ({ _type: 'linkTilesSection', heading: DIVE_DEEPER, tiles });
+export const linkTiles = (...tiles: (typeof tile)[keyof typeof tile][]) => ({ _type: 'linkTilesSection', heading: DIVE_DEEPER, fullWidth: true, tiles });

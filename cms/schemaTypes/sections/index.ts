@@ -37,7 +37,7 @@ export const clientsSaySection = section(
 /* Generic sections ---------------------------------------------------- */
 export const linkTilesSection = section('linkTilesSection', 'Link tiles ("dive deeper")', [
   str('heading', 'Heading'),
-  bool('fullWidth', 'Full width tiles', 'Tiles run edge to edge instead of inside the page width.'),
+  bool('fullWidth', 'Full width tiles', 'Tiles run edge to edge instead of inside the page width.', true),
   list('tiles', 'Tiles', [str('label', 'Label'), str('href', 'URL'), img('image', 'Background image')]),
 ]);
 
