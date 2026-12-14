@@ -1,9 +1,10 @@
 ---
 import Button from '@/components/ui/Button.astro';
 import Icon from '@/components/ui/Icon.astro';
-import type { whyChooseUs as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['whyChooseUs'];
 const { eyebrow, heading, body, readMoreLabel, readMore, cta } = Astro.props;
 ---
 

@@ -1,10 +1,11 @@
 ---
 import { Image, getImage } from 'astro:assets';
-import type { faq as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 import whiteBrush from '@/assets/images/backgrounds/white-brush.png';
 import greenBrush from '@/assets/images/backgrounds/green-brush.png';
 
-type Props = typeof Data;
+type Props = HomeData['faq'];
 const { eyebrow, heading, image, items } = Astro.props;
 const whiteBrushImg = await getImage({ src: whiteBrush, width: 1120, format: 'webp' });
 const greenBrushImg = await getImage({ src: greenBrush, width: 720, format: 'webp' });
@@ -43,7 +44,7 @@ const faqSchema = {
         }
       </div>
       <figure class="faq__image" data-reveal="right">
-        <Image src={image.src} alt={image.alt} widths={[420, 780]} sizes="(max-width: 767px) 100vw, 420px" />
+        <Image {...imgProps(image)} widths={[420, 780]} sizes="(max-width: 767px) 100vw, 420px" />
       </figure>
     </div>
   </div>

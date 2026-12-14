@@ -1,9 +1,10 @@
 ---
 import { Image } from 'astro:assets';
 import Carousel from '@/components/ui/Carousel.astro';
-import type { featuredIn as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['featuredIn'];
 const { heading, href, logos } = Astro.props;
 ---
 
@@ -15,7 +16,7 @@ const { heading, href, logos } = Astro.props;
         logos.map((logo) => (
           <li class="featured__logo">
             <a href={href} aria-label={`${logo.alt} – media coverage`}>
-              <Image src={logo.src} alt={logo.alt} height={80} />
+              <Image {...imgPropsByHeight(logo, 80)} />
             </a>
           </li>
         ))

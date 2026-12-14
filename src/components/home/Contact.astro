@@ -1,11 +1,12 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import GhlForm from '@/components/ui/GhlForm.astro';
-import type { contact as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 import greenBrush from '@/assets/images/backgrounds/green-brush.png';
 import whiteBrush from '@/assets/images/backgrounds/white-brush.png';
 
-type Props = typeof Data;
+type Props = HomeData['contact'];
 const { id, image, heading, body, form } = Astro.props;
 const greenBrushImg = await getImage({ src: greenBrush, width: 720, format: 'webp' });
 const whiteBrushImg = await getImage({ src: whiteBrush, width: 1120, format: 'webp' });
@@ -14,7 +15,7 @@ const whiteBrushImg = await getImage({ src: whiteBrush, width: 1120, format: 'we
 <section id={id} class="contact bg-soft" style={`--green-brush:url(${greenBrushImg.src});--white-brush:url(${whiteBrushImg.src})`}>
   <div class="container contact__grid">
     <figure class="contact__image" data-reveal="left">
-      <Image src={image.src} alt={image.alt} widths={[560, 1120]} sizes="(max-width: 767px) 100vw, 530px" />
+      <Image {...imgProps(image)} widths={[560, 1120]} sizes="(max-width: 767px) 100vw, 530px" />
     </figure>
     <div class="contact__form" data-reveal="right">
       <h2 class="h-section">{heading}</h2>

@@ -5,7 +5,8 @@ import Footer from '@/components/layout/Footer.astro';
 import Tracking from '@/components/layout/Tracking.astro';
 import VideoModal from '@/components/ui/VideoModal.astro';
 import type { SeoMeta } from '@/lib/types';
-import { localBusinessSchema, site } from '@/data/site';
+import { getSite } from '@/lib/sanity';
+import { localBusinessSchema } from '@/lib/structuredData';
 
 interface Props {
   seo: SeoMeta;
@@ -13,6 +14,7 @@ interface Props {
   ghlForms?: boolean;
 }
 const { seo, ghlForms = false } = Astro.props;
+const { site } = await getSite();
 const canonical = seo.canonical ?? new URL(Astro.url.pathname, site.url).href;
 const ogImage = seo.ogImage ? new URL(seo.ogImage, site.url).href : undefined;
 ---
@@ -45,7 +47,7 @@ const ogImage = seo.ogImage ? new URL(seo.ogImage, site.url).href : undefined;
 
     <link rel="preload" href="/fonts/shopping-script.woff2" as="font" type="font/woff2" crossorigin />
 
-    {localBusinessSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    {localBusinessSchema(site.url).map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 
     <script is:inline>
       document.documentElement.classList.add('js');

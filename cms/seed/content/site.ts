@@ -5,7 +5,7 @@
  * URLs mirror the live WordPress site so existing links/SEO keep working as
  * other pages are migrated.
  */
-import type { GhlForm, Link, NavItem, Office, SocialLink } from '@/lib/types';
+import type { GhlForm, Link, NavItem, Office, SocialLink } from '../types';
 
 export const site = {
   name: 'Online Marketing For Doctors',

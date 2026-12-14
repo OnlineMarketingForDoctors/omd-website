@@ -7,10 +7,11 @@
 import { Image, getImage } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
 import Icon from '@/components/ui/Icon.astro';
-import type { instagram as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 import brush from '@/assets/images/backgrounds/green-brush-light.png';
 
-type Props = typeof Data;
+type Props = HomeData['instagram'];
 const { eyebrow, heading, cta, posts } = Astro.props;
 const brushImg = await getImage({ src: brush, format: 'webp' });
 ---
@@ -27,7 +28,7 @@ const brushImg = await getImage({ src: brush, format: 'webp' });
         posts.map((p) => (
           <li>
             <a href={p.href} target="_blank" rel="noopener noreferrer" class="insta__post">
-              <Image src={p.image.src} alt={p.image.alt} widths={[320, 640]} sizes="(max-width: 767px) 100vw, (max-width: 1024px) 50vw, 270px" />
+              <Image {...imgProps(p.image)} widths={[320, 640]} sizes="(max-width: 767px) 100vw, (max-width: 1024px) 50vw, 270px" />
               {p.type !== 'image' && (
                 <span class="insta__type" aria-hidden="true">
                   {p.type === 'video' ? (

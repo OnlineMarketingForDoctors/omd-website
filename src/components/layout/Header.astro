@@ -2,8 +2,10 @@
 import { Image } from 'astro:assets';
 import NavList from './NavList.astro';
 import Icon from '@/components/ui/Icon.astro';
-import { mainNav, mobileNav, moreNav, secondaryNav, site } from '@/data/site';
+import { getSite } from '@/lib/sanity';
 import logoDark from '@/assets/images/brand/logo-omd-dark.svg';
+
+const { mainNav, mobileNav, moreNav, secondaryNav, site } = await getSite();
 ---
 
 <header class="site-header" data-header>

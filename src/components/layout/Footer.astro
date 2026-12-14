@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Icon from '@/components/ui/Icon.astro';
-import { footer, offices, site, social } from '@/data/site';
+import { getSite } from '@/lib/sanity';
 import logoWhite from '@/assets/images/brand/logo-omd-white.svg';
 import footerTopBg from '@/assets/images/backgrounds/footer-top-bg.png';
 import footerBottomBg from '@/assets/images/backgrounds/footer-bottom-bg.jpg';
@@ -9,6 +9,7 @@ import tiktok from '@/assets/images/icons/tiktok.png';
 import xIcon from '@/assets/images/icons/x.png';
 import { getImage } from 'astro:assets';
 
+const { footer, offices, site, social } = await getSite();
 const topBg = await getImage({ src: footerTopBg, format: 'webp', width: 1920 });
 const bottomBg = await getImage({ src: footerBottomBg, format: 'webp', width: 1920 });
 

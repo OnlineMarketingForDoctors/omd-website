@@ -16,7 +16,9 @@ import Contact from '@/components/home/Contact.astro';
 import Instagram from '@/components/home/Instagram.astro';
 import WhyChooseUs from '@/components/home/WhyChooseUs.astro';
 import LeadPopup from '@/components/home/LeadPopup.astro';
-import * as home from '@/data/home';
+import { getHome } from '@/lib/sanity';
+
+const home = await getHome();
 ---
 
 <BaseLayout seo={home.seo} ghlForms>
@@ -35,5 +37,5 @@ import * as home from '@/data/home';
   <Contact {...home.contact} />
   <Instagram {...home.instagram} />
   <WhyChooseUs {...home.whyChooseUs} />
-  <LeadPopup {...home.leadPopup} />
+  {home.leadPopup.enabled && <LeadPopup {...home.leadPopup} />}
 </BaseLayout>

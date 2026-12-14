@@ -1,11 +1,12 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
-import type { podcast as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['podcast'];
 const { background, eyebrow, heading, body, image, cta } = Astro.props;
-const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+const bg = { src: await bgImage(background) };
 ---
 
 <section class="podcast" style={`background-image:url(${bg.src})`}>
@@ -17,7 +18,7 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
       <Button link={cta} variant="dark" />
     </div>
     <div class="podcast__media" data-reveal="right">
-      <Image src={image.src} alt={image.alt} width={360} />
+      <Image {...imgProps(image, 360)} />
     </div>
   </div>
 </section>

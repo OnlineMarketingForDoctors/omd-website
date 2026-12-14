@@ -4,51 +4,43 @@
  * Every section is a typed object. In the Sanity phase this file is replaced
  * by a GROQ query against the `homePage` document; component props stay the same.
  */
-import type { ImageMetadata } from 'astro';
-import type { FaqItem, Img, Link, RichText, SeoMeta, YouTubeVideo } from '@/lib/types';
+import { asset, type FaqItem, type Img, type Link, type RichText, type SeoMeta, type YouTubeVideo } from '../types';
 import { ghlForms } from './site';
 
 // Images ----------------------------------------------------------------------
-import heroPoster from '@/assets/images/home/hero-video-poster.webp';
-import googleRating from '@/assets/images/home/google-rating.png';
-import brushTick from '@/assets/images/icons/brush-tick.png';
-import story1 from '@/assets/images/home/story-1.jpg';
-import story2 from '@/assets/images/home/story-2.png';
-import story3 from '@/assets/images/home/story-3.jpg';
-import story4 from '@/assets/images/home/story-4.jpg';
-import pathHire from '@/assets/images/home/path-hire-us.png';
-import pathDiy from '@/assets/images/home/path-diy.jpg';
-import faqImage from '@/assets/images/home/faq.png';
-import resWebinar from '@/assets/images/home/resource-webinar.png';
-import resSales from '@/assets/images/home/resource-sales-guide.png';
-import resTv from '@/assets/images/home/resource-omd-tv.png';
-import founders from '@/assets/images/home/founders.jpg';
-import sigHuyen from '@/assets/images/home/signature-huyen.png';
-import sigSteven from '@/assets/images/home/signature-steven.png';
-import podcastImg from '@/assets/images/home/podcast.png';
-import teamImg from '@/assets/images/home/team.jpg';
-import soldBook from '@/assets/images/home/sold-before-they-sit-down.png';
-import ig1 from '@/assets/images/instagram/DgwyLE9Clrf.webp';
-import ig2 from '@/assets/images/instagram/DguRHfsCaaE.webp';
-import ig3 from '@/assets/images/instagram/DgrgDfUC00K.webp';
-import ig4 from '@/assets/images/instagram/DgpBJQVDUKq.webp';
+const heroPoster = asset('home/hero-video-poster.webp');
+const googleRating = asset('home/google-rating.png');
+const brushTick = asset('icons/brush-tick.png');
+const story1 = asset('home/story-1.jpg');
+const story2 = asset('home/story-2.png');
+const story3 = asset('home/story-3.jpg');
+const story4 = asset('home/story-4.jpg');
+const pathHire = asset('home/path-hire-us.png');
+const pathDiy = asset('home/path-diy.jpg');
+const faqImage = asset('home/faq.png');
+const resWebinar = asset('home/resource-webinar.png');
+const resSales = asset('home/resource-sales-guide.png');
+const resTv = asset('home/resource-omd-tv.png');
+const founders = asset('home/founders.jpg');
+const sigHuyen = asset('home/signature-huyen.png');
+const sigSteven = asset('home/signature-steven.png');
+const podcastImg = asset('home/podcast.png');
+const teamImg = asset('home/team.jpg');
+const soldBook = asset('home/sold-before-they-sit-down.png');
+const ig1 = asset('instagram/DgwyLE9Clrf.webp');
+const ig2 = asset('instagram/DguRHfsCaaE.webp');
+const ig3 = asset('instagram/DgrgDfUC00K.webp');
+const ig4 = asset('instagram/DgpBJQVDUKq.webp');
 
-import testimonialBg from '@/assets/images/backgrounds/testimonial-bg.jpg';
-import generateBg from '@/assets/images/backgrounds/generate-bg.jpg';
-import aboutBg from '@/assets/images/backgrounds/about-bg.jpg';
-import podcastBg from '@/assets/images/backgrounds/podcast-bg.jpg';
-import startsBg from '@/assets/images/backgrounds/starts-with-you-bg.jpg';
+const testimonialBg = asset('backgrounds/testimonial-bg.jpg');
+const generateBg = asset('backgrounds/generate-bg.jpg');
+const aboutBg = asset('backgrounds/about-bg.jpg');
+const podcastBg = asset('backgrounds/podcast-bg.jpg');
+const startsBg = asset('backgrounds/starts-with-you-bg.jpg');
 
-// Press & client logos are loaded by folder so adding a logo = dropping a file.
-const pressFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/images/press/*', { eager: true });
-const clientFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/images/clients/*', { eager: true });
-
-const byName = (files: Record<string, { default: ImageMetadata }>, order: string[], labels: Record<string, string>): Img[] =>
-  order.map((name) => {
-    const key = Object.keys(files).find((k) => k.split('/').pop()!.replace(/\.[^.]+$/, '') === name);
-    if (!key) throw new Error(`Logo not found: ${name}`);
-    return { src: files[key].default, alt: labels[name] ?? name };
-  });
+// Press & client logos: file names in cms/seed/assets/press|clients.
+const byName = (folder: string, order: string[], labels: Record<string, string>): Img[] =>
+  order.map((name) => ({ src: asset(`${folder}/${name}`), alt: labels[name] ?? name }));
 
 const DISCOVERY_CALL = '/discovery-call-booking/';
 
@@ -70,7 +62,7 @@ export const hero = {
   body: '<p>We help clinics attract and convert more qualified patients through a proven, data-driven marketing system – with clear tracking from enquiry to booked procedures, so you can see what is driving real growth.</p><p><strong>Find out if our system is the right fit for your clinic.</strong></p>' as RichText,
   primaryCta: { label: 'Book a strategy Call', href: DISCOVERY_CALL } as Link,
   secondaryCta: { label: 'Learn More', href: '#more' } as Link,
-  video: { src: '/videos/baaps-2026.mp4', poster: { src: heroPoster, alt: 'BAAPS video' } as Img },
+  video: { src: asset('videos/baaps-2026.mp4'), poster: { src: heroPoster, alt: 'BAAPS video' } as Img },
   rating: { image: { src: googleRating, alt: 'Google Rating 5.0 – See all our reviews' } as Img, href: '/testimonials/' },
 };
 
@@ -78,7 +70,7 @@ export const featuredIn = {
   heading: 'As Featured In',
   href: '/media-coverage/',
   logos: byName(
-    pressFiles,
+    'press',
     ['london-insider', 'daily-mail-uk', 'forbes', 'entrepreneur', 'herald-sun', 'business-insider', 'globe-mail-canada', 'smart-company', 'msn', 'marketing-mag', 'spe', 'thrive-global', 'psp', 'new-york-weekly', 'ceo-weekly', 'mashable'],
     {
       'london-insider': 'London Insider',
@@ -112,7 +104,7 @@ export const intro = {
     'Delivering a minimum 3X return — every $1 invested, $3+ back',
   ],
   clientLogos: byName(
-    clientFiles,
+    'clients',
     ['harley-street-eye-centre', 'mans-matters', 'british-face-clinic', 'cambridge-clear-beauty', 'victoria-house-clinic', 'ullas-facial-plastic-surgery', 'bb-clinic-uk', 'hr-plastic-surgery', 'symmetry-clinic', 'delta-clinics', 'paul-wilson', 'manaf-khatib', 'uk-hand-wrist-surgery', 'fortes-clinic', 'head2neck', 'the-vision-surgeon', 'ukaaps-capsco', 'save-minds', 'mindful-space-ireland', 'tajmeel-clinic'],
     {
       'harley-street-eye-centre': 'The Harley Street Eye Centre',

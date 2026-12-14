@@ -7,15 +7,33 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "seed": "tsx cms/seed/seed.ts",
+    "seed:dry": "tsx cms/seed/seed.ts --dry"
   },
   "dependencies": {
+    "@astrojs/react": "^7.1.10",
     "@fontsource-variable/montserrat": "^5.3.1",
     "@fontsource/oswald": "^5.3.1",
-    "astro": "^7.5.1"
+    "@portabletext/to-html": "^6.0.0",
+    "@sanity/astro": "^4.1.2",
+    "@sanity/client": "^8.18.0",
+    "@sanity/vision": "^7.0.0",
+    "astro": "^7.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.0.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@portabletext/block-tools": "^6.0.11",
+    "@sanity/schema": "^7.0.0",
+    "@types/jsdom": "^30.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.3.0",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   },
   "engines": {

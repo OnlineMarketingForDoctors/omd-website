@@ -1,11 +1,12 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
-import type { about as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['about'];
 const { background, mobileImage, signatures, label, greeting, names, role, body, cta } = Astro.props;
-const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+const bg = { src: await bgImage(background) };
 ---
 
 <section class="about" style={`background-image:url(${bg.src})`} aria-label={`${label}: ${names}`}>
@@ -20,12 +21,12 @@ const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
         </p>
         <p>{body}</p>
         <p><Button link={cta} variant="dark" /></p>
-        <Image src={mobileImage.src} alt={mobileImage.alt} class="about__mobile-img" widths={[560, 767]} sizes="100vw" />
+        <Image {...imgProps(mobileImage)} class="about__mobile-img" widths={[560, 767]} sizes="100vw" />
       </div>
     </div>
     {
       signatures.map((s, i) => (
-        <Image src={s.src} alt="" class:list={['about__signature', { 'about__signature--second': i > 0 }]} width={s.src.width} />
+        <Image {...imgProps(s)} alt="" class:list={['about__signature', { 'about__signature--second': i > 0 }]} />
       ))
     }
   </div>

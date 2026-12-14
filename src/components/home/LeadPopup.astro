@@ -7,9 +7,10 @@
  */
 import { Image } from 'astro:assets';
 import GhlForm from '@/components/ui/GhlForm.astro';
-import type { leadPopup as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['leadPopup'];
 const { delaySeconds, referrerSources, image, heading, subheading, body, form } = Astro.props;
 ---
 
@@ -20,7 +21,7 @@ const { delaySeconds, referrerSources, image, heading, subheading, body, form } 
     </svg>
   </button>
   <div class="lead-popup__grid">
-    <Image src={image.src} alt={image.alt} width={260} class="lead-popup__book" />
+    <Image {...imgProps(image, 260)} class="lead-popup__book" />
     <div>
       <h2 id="lead-popup-title"><strong>{heading}</strong><br />{subheading}</h2>
       <p>{body}</p>

@@ -8,21 +8,21 @@
  * `position="head"` renders the head snippets, `position="body"` the
  * <noscript> fallbacks + widgets that belong at the end of <body>.
  */
-import { tracking } from '@/data/site';
+import { getSite } from '@/lib/sanity';
 
 interface Props {
   position: 'head' | 'body-start' | 'body-end';
 }
 const { position } = Astro.props;
-const { gtmId, metaPixelId, ghlChatWidgetId } = tracking;
+const { gtmId, metaPixelId, ghlChatWidgetId } = (await getSite()).tracking;
 ---
 
 {
   position === 'head' && (
     <>
-      <link rel="preconnect" href="https://www.googletagmanager.com" />
+      {gtmId && <link rel="preconnect" href="https://www.googletagmanager.com" />}
       {/* Google Tag Manager */}
-      <script is:inline define:vars={{ gtmId }}>
+      {gtmId && <script is:inline define:vars={{ gtmId }}>
         (function (w, d, s, l, i) {
           w[l] = w[l] || [];
           w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
@@ -33,9 +33,9 @@ const { gtmId, metaPixelId, ghlChatWidgetId } = tracking;
           j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
           f.parentNode.insertBefore(j, f);
         })(window, document, 'script', 'dataLayer', gtmId);
-      </script>
+      </script>}
       {/* Meta Pixel */}
-      <script is:inline define:vars={{ metaPixelId }}>
+      {metaPixelId && <script is:inline define:vars={{ metaPixelId }}>
         !(function (f, b, e, v, n, t, s) {
           if (f.fbq) return;
           n = f.fbq = function () {
@@ -54,7 +54,7 @@ const { gtmId, metaPixelId, ghlChatWidgetId } = tracking;
         })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', metaPixelId);
         fbq('track', 'PageView');
-      </script>
+      </script>}
     </>
   )
 }

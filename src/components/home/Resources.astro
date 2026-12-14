@@ -1,9 +1,10 @@
 ---
 import { Image } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
-import type { resources as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['resources'];
 const { eyebrow, heading, body, items } = Astro.props;
 ---
 
@@ -22,7 +23,7 @@ const { eyebrow, heading, body, items } = Astro.props;
         items.map((r) => (
           <li class="resource" data-reveal="up">
             <a href={r.cta.href} class="resource__img" tabindex="-1" aria-hidden="true">
-              <Image src={r.image.src} alt={r.image.alt} width={423} />
+              <Image {...imgProps(r.image, 423)} />
             </a>
             <h4 class="resource__title">
               <strong class="highlight">{r.highlight}</strong> {r.title}

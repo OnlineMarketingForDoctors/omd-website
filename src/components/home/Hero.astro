@@ -2,9 +2,10 @@
 import { Image, getImage } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
 import Icon from '@/components/ui/Icon.astro';
-import type { hero as HeroData } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof HeroData;
+type Props = HomeData['hero'];
 const { heading, body, primaryCta, secondaryCta, video, rating } = Astro.props;
 // Painted brush-stroke frame behind the video (live: video-mask.webp).
 import heroBrush from '@/assets/images/backgrounds/hero-video-brush.webp';
@@ -36,13 +37,13 @@ const brush = await getImage({ src: heroBrush, format: 'webp' });
           aria-label={video.poster.alt}
           data-video></video>
         <button class="hero__poster" type="button" aria-label="Play video" data-play>
-          <Image src={video.poster.src} alt={video.poster.alt} widths={[560, 1120]} sizes="(max-width: 767px) 100vw, 600px" loading="eager" />
+          <Image {...imgProps(video.poster)} widths={[560, 1120]} sizes="(max-width: 767px) 100vw, 600px" loading="eager" />
           <span class="hero__play"><Icon name="play" size={34} /></span>
         </button>
       </div>
       </div>
       <a href={rating.href} class="hero__rating">
-        <Image src={rating.image.src} alt={rating.image.alt} width={418} />
+        <Image {...imgProps(rating.image, 418)} />
       </a>
     </div>
   </div>

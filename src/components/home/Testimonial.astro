@@ -2,11 +2,12 @@
 import { getImage } from 'astro:assets';
 import Carousel from '@/components/ui/Carousel.astro';
 import Icon from '@/components/ui/Icon.astro';
-import type { testimonial as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['testimonial'];
 const { background, heading, quote, author, role, website, video, videos } = Astro.props;
-const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+const bg = { src: await bgImage(background) };
 ---
 
 <section class="testimonial" style={`background-image:url(${bg.src})`}>

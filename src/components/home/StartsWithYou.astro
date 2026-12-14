@@ -1,11 +1,12 @@
 ---
 import { getImage } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
-import type { startsWithYou as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = typeof Data;
+type Props = HomeData['startsWithYou'];
 const { background, heading, script, subheading, body, cta } = Astro.props;
-const bg = await getImage({ src: background.src, width: 1920, format: 'webp' });
+const bg = { src: await bgImage(background) };
 ---
 
 <section class="starts" style={`background-image:url(${bg.src})`}>

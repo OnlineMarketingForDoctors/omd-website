@@ -1,21 +1,14 @@
 /**
  * Shared content types.
  *
- * These mirror the document/object shapes we will define in Sanity later
- * (see docs/sanity-plan.md). Components only ever receive these types, so the
- * data source (static files today, Sanity queries tomorrow) can be swapped
- * without touching any markup.
+ * Components only receive these shapes; src/lib/sanity.ts maps Sanity
+ * documents onto them.
  */
-import type { ImageMetadata } from 'astro';
-
-/**
- * A local image (astro:assets). In the Sanity phase this widens to include
- * Sanity image assets, rendered through a small adapter component.
- */
-export type ImageSource = ImageMetadata;
-
+/** A content image from Sanity: CDN URL plus intrinsic size (for astro:assets). */
 export interface Img {
-  src: ImageSource;
+  src: string;
+  width: number;
+  height: number;
   alt: string;
 }
 

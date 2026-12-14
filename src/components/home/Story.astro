@@ -1,10 +1,11 @@
 ---
 import { Image, getImage } from 'astro:assets';
-import type { story as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 import whiteBrush from '@/assets/images/backgrounds/white-brush.png';
 import greenBrush from '@/assets/images/backgrounds/green-brush.png';
 
-type Props = typeof Data;
+type Props = HomeData['story'];
 const { id, heading, blocks } = Astro.props;
 const whiteBrushImg = await getImage({ src: whiteBrush, width: 720, format: 'webp' });
 const greenBrushImg = await getImage({ src: greenBrush, width: 720, format: 'webp' });
@@ -22,7 +23,7 @@ const greenBrushImg = await getImage({ src: greenBrush, width: 720, format: 'web
             <Fragment set:html={b.body} />
           </div>
           <figure class="story__image" data-reveal={i % 2 ? 'left' : 'right'}>
-            <Image src={b.image.src} alt={b.image.alt} widths={[500, 780]} sizes="(max-width: 767px) 100vw, 530px" />
+            <Image {...imgProps(b.image)} widths={[500, 780]} sizes="(max-width: 767px) 100vw, 530px" />
           </figure>
         </div>
       ))

@@ -1,10 +1,11 @@
 ---
 import { Image } from 'astro:assets';
 import Button from '@/components/ui/Button.astro';
-import type { paths as Data } from '@/data/home';
+import type { HomeData } from '@/lib/sanity';
+import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 import arrowDown from '@/assets/images/icons/arrow-down.png';
 
-type Props = typeof Data;
+type Props = HomeData['paths'];
 const { heading, body, cards } = Astro.props;
 ---
 
@@ -20,7 +21,7 @@ const { heading, body, cards } = Astro.props;
       {
         cards.map((c, i) => (
           <article class="path" data-reveal={i ? 'right' : 'left'}>
-            <Image src={c.image.src} alt={c.image.alt} widths={[560, 795]} sizes="(max-width: 767px) 100vw, 560px" class="path__img" />
+            <Image {...imgProps(c.image)} widths={[560, 795]} sizes="(max-width: 767px) 100vw, 560px" class="path__img" />
             <div class="path__body">
               <h4 class="path__title">
                 {c.title} <span class="highlight">{c.highlight}</span>
