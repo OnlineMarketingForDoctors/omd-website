@@ -58,8 +58,14 @@ const arrowImg = tone === 'grey' ? arrowWhite : arrowDark;
             {r.caption && <p class="alt__caption">{r.caption}</p>}
           </div>
           <div class="alt__text" data-reveal={i % 2 ? 'left' : 'right'}>
-            {variant === 'numbered' && <span class="alt__num">{String(i + 1).padStart(2, '0')}</span>}
-            {r.heading && <h3 class="alt__row-heading">{r.heading}</h3>}
+            {variant === 'numbered' ? (
+              <div class="alt__badge">
+                <span class="alt__num">{String(i + 1).padStart(2, '0')}</span>
+                {r.heading && <h3 class="alt__row-heading">{r.heading}</h3>}
+              </div>
+            ) : (
+              r.heading && <h3 class="alt__row-heading">{r.heading}</h3>
+            )}
             {r.body && <div class="alt__body" set:html={r.body} />}
           </div>
         </div>
@@ -164,8 +170,20 @@ const arrowImg = tone === 'grey' ? arrowWhite : arrowDark;
     background: linear-gradient(90deg, rgba(0, 219, 152, 0.55), rgba(0, 219, 152, 0.25));
     border-radius: 40% 60% 50% 45%;
   }
+  /* numbered: badge + heading in a white box with a soft bottom shadow */
+  .alt__badge {
+    background: #fff;
+    padding: 15px 20px 5px;
+    margin: 0 0 20px;
+    box-shadow: 0 20px 20px -20px rgba(0, 0, 0, 0.15);
+  }
+  .alt__badge .alt__row-heading {
+    box-shadow: none;
+    padding: 0;
+    margin: 0 0 10px;
+  }
   .alt__row-heading {
-    font-size: 20px !important;
+    font-size: 24px !important;
     font-weight: 700;
     margin: 0 0 20px;
     padding: 0 0 12px;
@@ -214,6 +232,7 @@ const arrowImg = tone === 'grey' ? arrowWhite : arrowDark;
     cursor: pointer;
     text-align: center;
     font-family: var(--font-button);
+    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 2px;
     background: #000;
@@ -243,6 +262,9 @@ const arrowImg = tone === 'grey' ? arrowWhite : arrowDark;
     font-weight: 700;
   }
   @media (max-width: 1024px) {
+    .alt__head :global(.alt__arrow) {
+      display: none;
+    }
     .alt__row,
     .alt--card .alt__row {
       gap: 30px;
@@ -260,8 +282,13 @@ const arrowImg = tone === 'grey' ? arrowWhite : arrowDark;
       flex-direction: column;
       align-items: stretch;
     }
+    /* phones: text first, then the photo/video */
+    .alt__media,
     .alt__row--flip .alt__media {
-      order: 0;
+      order: 2;
+    }
+    .alt--card .alt__row-heading {
+      text-align: center;
     }
     .alt--card .alt__text,
     .alt--card .alt__row--flip .alt__text {

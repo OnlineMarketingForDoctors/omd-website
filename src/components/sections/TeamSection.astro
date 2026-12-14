@@ -142,6 +142,7 @@ const uid = (s: string) => `${_key}-${s}`.replace(/[^a-zA-Z0-9_-]/g, '');
     cursor: pointer;
     padding: 10px 20px;
     font-size: 15px;
+    text-align: center;
     font-weight: 700;
     text-transform: uppercase;
     color: #2e2e2e;
@@ -274,12 +275,25 @@ const uid = (s: string) => `${_key}-${s}`.replace(/[^a-zA-Z0-9_-]/g, '');
     }
   }
   @media (max-width: 767px) {
+    .team--white {
+      background-color: #f4f6f7;
+    }
+    /* phones: tabs stacked full width, one card per row (as live) */
     .team__tabs {
-      gap: 5px;
+      flex-direction: column;
+      gap: 0;
+    }
+    .team__tabs button {
+      padding: 12px 10px;
+      font-size: 18px;
     }
     .team__grid,
     .team__grid--3 {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
+    }
+    .team__card {
+      min-height: 360px;
+      padding-top: 280px;
     }
     .bio__inner {
       flex-direction: column;

@@ -1,9 +1,9 @@
 ---
-/** Shared block: same content and design as the homepage (FeaturedIn). */
+/** Shared block: same content and design as the homepage "As featured in" (with slider arrows, as on the live inner pages). */
 import FeaturedIn from '@/components/home/FeaturedIn.astro';
 import { getHome } from '@/lib/sanity';
 
 const home = await getHome();
 ---
 
-<FeaturedIn {...home.featuredIn} />
+<FeaturedIn {...home.featuredIn} arrows />

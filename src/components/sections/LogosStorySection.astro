@@ -5,6 +5,7 @@ import { bgImage, imgProps, imgPropsByHeight } from '@/lib/image';
 import { headingHtml } from '@/lib/pages';
 import type { Img } from '@/lib/types';
 import greenBrush from '@/assets/images/backgrounds/green-brush.png';
+import Carousel from '@/components/ui/Carousel.astro';
 
 interface Props {
   heading?: string;
@@ -26,6 +27,21 @@ const bg = background ? await bgImage(background, 800) : undefined;
   <div class="container">
     {heading && <h2 class="h-section lstory__heading" set:html={headingHtml(heading)} />}
     {body && <div class="lstory__intro" set:html={body} />}
+    {
+      logos.length > 0 && (
+        <div class="lstory__slider">
+          <Carousel label="Media coverage" perView={{ desktop: 3, tablet: 3, mobile: 3 }} gap={30} autoplay={5000} pageScroll={false} theme="green">
+            {logos.map((l) => (
+              <li class="carousel__slide lstory__slide">
+                <a href={logosHref ?? undefined}>
+                  <Image {...imgPropsByHeight(l, 40)} />
+                </a>
+              </li>
+            ))}
+          </Carousel>
+        </div>
+      )
+    }
     <div class="lstory__row">
       <ul class="lstory__logos">
         {
@@ -124,7 +140,30 @@ const bg = background ? await bgImage(background, 800) : undefined;
       padding: 60px 0;
     }
   }
+  .lstory__slider {
+    display: none;
+  }
+  .lstory__slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+  }
+  .lstory__slide :global(img) {
+    max-height: 40px;
+    width: auto;
+    max-width: 100%;
+    filter: grayscale(100%);
+  }
   @media (max-width: 767px) {
+    /* phones: the logo grid becomes a slider (as live) */
+    .lstory__slider {
+      display: block;
+      margin: 0 0 40px;
+    }
+    .lstory__logos {
+      display: none;
+    }
     .lstory__row {
       flex-direction: column;
       gap: 40px;

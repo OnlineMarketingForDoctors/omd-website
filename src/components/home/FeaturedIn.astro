@@ -4,14 +4,14 @@ import Carousel from '@/components/ui/Carousel.astro';
 import type { HomeData } from '@/lib/sanity';
 import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = HomeData['featuredIn'];
-const { heading, href, logos } = Astro.props;
+type Props = HomeData['featuredIn'] & { /** Show prev/next arrows (inner pages). */ arrows?: boolean };
+const { heading, href, logos, arrows = false } = Astro.props;
 ---
 
 <section class="featured">
   <div class="container featured__grid">
     <h2 class="featured__title" data-reveal="up">{heading}</h2>
-    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={false} class="featured__carousel">
+    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={arrows} theme="green" class="featured__carousel">
       {
         logos.map((logo) => (
           <li class="featured__logo">
@@ -38,7 +38,7 @@ const { heading, href, logos } = Astro.props;
     align-items: center;
   }
   .featured__title {
-    font-size: 24px;
+    font-size: 24px !important;
     font-weight: 500;
     text-transform: uppercase;
     margin: 0;

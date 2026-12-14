@@ -32,7 +32,7 @@ const logo = theme === 'light' ? logoWhite : logoDark;
     </nav>
 
     <div class="site-header__actions">
-      <div class="search" data-search>
+      <div class="search desktop-only" data-search>
         <button class="icon-btn" type="button" aria-label="Search" aria-expanded="false" aria-controls="site-search" data-search-toggle>
           <Icon name="search" size={18} />
         </button>
@@ -251,6 +251,12 @@ const logo = theme === 'light' ? logoWhite : logoDark;
     text-transform: uppercase;
     color: var(--color-text);
     cursor: pointer;
+  }
+  /* Keep icons at their size: the global svg max-width rule let flexbox squeeze them to 0 on phones. */
+  .icon-btn :global(svg),
+  .text-btn :global(svg) {
+    flex: none;
+    max-width: none;
   }
   .search {
     position: relative;

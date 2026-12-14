@@ -196,5 +196,15 @@ const dark = variant !== 'split' && !darkText;
     .value__cards {
       width: 100%;
     }
+    /* phones: number centred on top, label underneath (as live) */
+    .value__card {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .value__card-num {
+      flex: none;
+      align-self: stretch;
+      margin: 0 0 40px;
+    }
   }
 </style>
