@@ -881,7 +881,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script desktop-only\">W</span> <strong>WHAT YOU WILL GET FROM<br/>\nOUR GOOGLE ADS SERVICES</strong></h4><ul data-list=\"check\">\n<li>Keyword research</li>\n<li>Set up ad campaign groups &amp; structure</li>\n<li>Ad scheduling and targeting</li>\n<li>Landing pages &amp; split testing</li>\n<li>Bidding for ads</li>\n<li>Monitor analytics for bids, site &amp; conversion</li>\n<li>Ongoing development of bid tactics</li>\n<li>Add and subtract terms from the keyword list</li>\n<li>Refinement of landing pages &amp; ad copy</li>\n<li>A monthly written report on analytics</li>\n<li>Recommendations &amp; planning for coming months</li>\n<li>Introduce additional paid channels (as appropriate)</li>\n</ul>"
+       "<h4><span class=\"script-xl desktop-only\">W</span> <strong>WHAT YOU WILL GET FROM<br/>\nOUR GOOGLE ADS SERVICES</strong></h4><ul data-list=\"check\">\n<li>Keyword research</li>\n<li>Set up ad campaign groups &amp; structure</li>\n<li>Ad scheduling and targeting</li>\n<li>Landing pages &amp; split testing</li>\n<li>Bidding for ads</li>\n<li>Monitor analytics for bids, site &amp; conversion</li>\n<li>Ongoing development of bid tactics</li>\n<li>Add and subtract terms from the keyword list</li>\n<li>Refinement of landing pages &amp; ad copy</li>\n<li>A monthly written report on analytics</li>\n<li>Recommendations &amp; planning for coming months</li>\n<li>Introduce additional paid channels (as appropriate)</li>\n</ul>"
       ]
      },
      "style": {
@@ -4330,7 +4330,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"

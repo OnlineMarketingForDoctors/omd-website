@@ -8,7 +8,7 @@
    "__wp": "wp-content/uploads/2022/10/videography-banner.jpg",
    "alt": "Medical Video Marketing for Doctors, Surgeons & Healthcare Practices"
   },
-  "heading": "Videography For **Medical\n\nPractices And Clinics**",
+  "heading": "Videography For **Medical\nPractices And Clinics**",
   "text": "We Help Medical Professionals Take Their Marketing to the Next\nLevel with Exceptional Medical Videography Services.",
   "button": {
    "_type": "link",
@@ -2436,6 +2436,135 @@
             "alt": "dr hodgkinson logo"
            },
            "displayWidth": 521,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k9603e379e6",
+              "prop": "flex",
+              "value": "1 1 auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4f445d6133",
+              "prop": "display",
+              "value": "flex"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k468682e644",
+              "prop": "min-height",
+              "value": "400px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ke8b93e9544",
+              "prop": "display",
+              "value": "flex",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc43c289ef0",
+              "prop": "align-items",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k46bdbd7c9c",
+              "prop": "justify-content",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb8365384d1",
+              "prop": "width",
+              "value": "100%",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kbc3fa1540e",
+              "prop": "min-height",
+              "value": "400px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k0cab624816",
+              "prop": "background",
+              "value": "rgba(0,0,0,0)",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kbc1a676fa3",
+              "prop": "transition",
+              "value": "background-color .5s",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k31305ea0d8",
+              "prop": "background-color",
+              "value": "rgba(0,0,0,.3)",
+              "target": ".limg__open:hover"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k951a501b2e",
+              "prop": "opacity",
+              "value": "0",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k15c858da86",
+              "prop": "transition",
+              "value": "opacity .5s",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k990ad71b09",
+              "prop": "max-width",
+              "value": "360px",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "keecbf0b93a",
+              "prop": "opacity",
+              "value": "1",
+              "target": ".limg__open:hover img, .limg__open:focus-visible img"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k5404bdc379",
+              "prop": "min-height",
+              "value": "260px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k39354d90a5",
+              "prop": "min-height",
+              "value": "260px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k99d573c82b",
+              "prop": "max-width",
+              "value": "80%",
+              "target": "img"
+             }
+            ]
+           },
            "popup": {
             "title": "Dr Hodgkinson",
             "videos": [
@@ -2498,6 +2627,135 @@
             "alt": "lumiere logo"
            },
            "displayWidth": 887,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kf08b10be77",
+              "prop": "flex",
+              "value": "1 1 auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kf0a8f6328a",
+              "prop": "display",
+              "value": "flex"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka519fbcde9",
+              "prop": "min-height",
+              "value": "400px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc0e10d0b8a",
+              "prop": "display",
+              "value": "flex",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k1c6613ae31",
+              "prop": "align-items",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kd48222d520",
+              "prop": "justify-content",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc7887283a1",
+              "prop": "width",
+              "value": "100%",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4d14636d46",
+              "prop": "min-height",
+              "value": "400px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k8f0c7e8ba1",
+              "prop": "background",
+              "value": "rgba(0,0,0,0)",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kcc8ab28d1c",
+              "prop": "transition",
+              "value": "background-color .5s",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5929007abf",
+              "prop": "background-color",
+              "value": "rgba(0,0,0,.3)",
+              "target": ".limg__open:hover"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2a31b7a4e3",
+              "prop": "opacity",
+              "value": "0",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ke68492324d",
+              "prop": "transition",
+              "value": "opacity .5s",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2218017f46",
+              "prop": "max-width",
+              "value": "360px",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka97af1217e",
+              "prop": "opacity",
+              "value": "1",
+              "target": ".limg__open:hover img, .limg__open:focus-visible img"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kdfc78d539c",
+              "prop": "min-height",
+              "value": "260px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5226505cda",
+              "prop": "min-height",
+              "value": "260px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6f3a7bafd6",
+              "prop": "max-width",
+              "value": "80%",
+              "target": "img"
+             }
+            ]
+           },
            "popup": {
             "title": "Lumiere Beauty Clinic",
             "videos": [
@@ -2583,6 +2841,135 @@
             "alt": "my cosmetic clinic logo"
            },
            "displayWidth": 223,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k6d1a4ea47d",
+              "prop": "flex",
+              "value": "1 1 auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k23b70d86ed",
+              "prop": "display",
+              "value": "flex"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k10e4077e3e",
+              "prop": "min-height",
+              "value": "400px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc3caa48003",
+              "prop": "display",
+              "value": "flex",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k753c4f7e1f",
+              "prop": "align-items",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5b510fdc8b",
+              "prop": "justify-content",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7aa9d95c09",
+              "prop": "width",
+              "value": "100%",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6cb2c4be17",
+              "prop": "min-height",
+              "value": "400px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k01cdc1680c",
+              "prop": "background",
+              "value": "rgba(0,0,0,0)",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k822eb08f69",
+              "prop": "transition",
+              "value": "background-color .5s",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kd36c85ea53",
+              "prop": "background-color",
+              "value": "rgba(0,0,0,.3)",
+              "target": ".limg__open:hover"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k0ad794640a",
+              "prop": "opacity",
+              "value": "0",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ke2c94916e5",
+              "prop": "transition",
+              "value": "opacity .5s",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4505285d5b",
+              "prop": "max-width",
+              "value": "360px",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka4bcb11190",
+              "prop": "opacity",
+              "value": "1",
+              "target": ".limg__open:hover img, .limg__open:focus-visible img"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kdac2992222",
+              "prop": "min-height",
+              "value": "260px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kdc7a503478",
+              "prop": "min-height",
+              "value": "260px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka67912858e",
+              "prop": "max-width",
+              "value": "80%",
+              "target": "img"
+             }
+            ]
+           },
            "popup": {
             "title": "My Cosmetic Clinic",
             "videos": [
@@ -2640,6 +3027,135 @@
             "alt": "vasectomy australia logo"
            },
            "displayWidth": 310,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k76a24ac781",
+              "prop": "flex",
+              "value": "1 1 auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc90b7d87bd",
+              "prop": "display",
+              "value": "flex"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kf1ba611af4",
+              "prop": "min-height",
+              "value": "400px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k07809e2a73",
+              "prop": "display",
+              "value": "flex",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7a5a9998b6",
+              "prop": "align-items",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2c48e470da",
+              "prop": "justify-content",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k591a7c2a36",
+              "prop": "width",
+              "value": "100%",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k0487355008",
+              "prop": "min-height",
+              "value": "400px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb97073f20a",
+              "prop": "background",
+              "value": "rgba(0,0,0,0)",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k27cda5f927",
+              "prop": "transition",
+              "value": "background-color .5s",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6da21ebe22",
+              "prop": "background-color",
+              "value": "rgba(0,0,0,.3)",
+              "target": ".limg__open:hover"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kaf662fc8f3",
+              "prop": "opacity",
+              "value": "0",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k74401a3c83",
+              "prop": "transition",
+              "value": "opacity .5s",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k439d86ddb7",
+              "prop": "max-width",
+              "value": "360px",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k42d447bf40",
+              "prop": "opacity",
+              "value": "1",
+              "target": ".limg__open:hover img, .limg__open:focus-visible img"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kbfefbfda3f",
+              "prop": "min-height",
+              "value": "260px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k37efa0b20b",
+              "prop": "min-height",
+              "value": "260px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4164209715",
+              "prop": "max-width",
+              "value": "80%",
+              "target": "img"
+             }
+            ]
+           },
            "popup": {
             "title": "Vasectomy Australia",
             "videos": [
@@ -2710,6 +3226,135 @@
             "alt": "arthritiscare logo"
            },
            "displayWidth": 260,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k38be14d60f",
+              "prop": "flex",
+              "value": "1 1 auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k376035639a",
+              "prop": "display",
+              "value": "flex"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6c2a23e93c",
+              "prop": "min-height",
+              "value": "400px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k8c24b630c7",
+              "prop": "display",
+              "value": "flex",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kfce38e4ddf",
+              "prop": "align-items",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb19a896f6f",
+              "prop": "justify-content",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k96404c3c2c",
+              "prop": "width",
+              "value": "100%",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k20a50658e1",
+              "prop": "min-height",
+              "value": "400px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k3e3a7312c4",
+              "prop": "background",
+              "value": "rgba(0,0,0,0)",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k3f912eaced",
+              "prop": "transition",
+              "value": "background-color .5s",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb127ede163",
+              "prop": "background-color",
+              "value": "rgba(0,0,0,.3)",
+              "target": ".limg__open:hover"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k8b2e983d69",
+              "prop": "opacity",
+              "value": "0",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2239d2f8fb",
+              "prop": "transition",
+              "value": "opacity .5s",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k80d39f87aa",
+              "prop": "max-width",
+              "value": "360px",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kf3022b98f3",
+              "prop": "opacity",
+              "value": "1",
+              "target": ".limg__open:hover img, .limg__open:focus-visible img"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k4972223425",
+              "prop": "min-height",
+              "value": "260px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k43d6574e71",
+              "prop": "min-height",
+              "value": "260px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k08cb6a81df",
+              "prop": "max-width",
+              "value": "80%",
+              "target": "img"
+             }
+            ]
+           },
            "popup": {
             "title": "arthritisCARE",
             "videos": [
@@ -2772,6 +3417,135 @@
             "alt": "ashbrooke logo"
            },
            "displayWidth": 246,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k4095575928",
+              "prop": "flex",
+              "value": "1 1 auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kbba8a924d3",
+              "prop": "display",
+              "value": "flex"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6fecb9e5b8",
+              "prop": "min-height",
+              "value": "400px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k0f0b46345c",
+              "prop": "display",
+              "value": "flex",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5f00060320",
+              "prop": "align-items",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k33d18fa41b",
+              "prop": "justify-content",
+              "value": "center",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k619d4a5e44",
+              "prop": "width",
+              "value": "100%",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k31b00720eb",
+              "prop": "min-height",
+              "value": "400px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2afc5abc74",
+              "prop": "background",
+              "value": "rgba(0,0,0,0)",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k0f22bceb6a",
+              "prop": "transition",
+              "value": "background-color .5s",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kbae129b438",
+              "prop": "background-color",
+              "value": "rgba(0,0,0,.3)",
+              "target": ".limg__open:hover"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k084f630d5d",
+              "prop": "opacity",
+              "value": "0",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kd8f910b546",
+              "prop": "transition",
+              "value": "opacity .5s",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kff0e62256a",
+              "prop": "max-width",
+              "value": "360px",
+              "target": "img"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k58c09ea868",
+              "prop": "opacity",
+              "value": "1",
+              "target": ".limg__open:hover img, .limg__open:focus-visible img"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k6ec558dde2",
+              "prop": "min-height",
+              "value": "260px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc219bbdf77",
+              "prop": "min-height",
+              "value": "260px",
+              "target": ".limg__open"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7bf81fe025",
+              "prop": "max-width",
+              "value": "80%",
+              "target": "img"
+             }
+            ]
+           },
            "popup": {
             "title": "Ashbrooke Cosmetic Surgery",
             "videos": [
@@ -2917,7 +3691,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"

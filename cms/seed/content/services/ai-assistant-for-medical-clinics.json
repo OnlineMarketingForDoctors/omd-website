@@ -9,11 +9,30 @@
    "alt": "AI Assistant For Medical Clinics | Online Marketing For Doctors"
   },
   "heading": "Automatic Follow-Ups.\nImmediate AI Responses.\nIncrease Bookings.",
-  "text": "Online Marketing For Doctors Provide\nReal Solutions For Real Practices\nNever miss a patient lead again. Our AI system nurtures your enquiries across SMS, Email, WhatsApp and Voice calls 24/7.\nWatch How OMD AI Helps Clinics\nBoost Bookings and Cut Costs",
+  "text": "Never miss a patient lead again. Our AI system nurtures your enquiries across SMS, Email, WhatsApp and Voice calls 24/7.",
+  "kicker": "Online Marketing For Doctors Provide\nReal Solutions For Real Practices",
   "button": {
    "_type": "link",
    "label": "Book a Free Demo Session",
    "href": "#book"
+  },
+  "button2": {
+   "_type": "link",
+   "label": "See Case Studies",
+   "href": "#cs"
+  },
+  "video": {
+   "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2025/09/Enhanced-Omd-Ai-Promo-Desktop-Version-26082025.mp4",
+   "poster": {
+    "__wp": "wp-content/uploads/2025/09/Screenshot-2025-09-05-081032.png",
+    "alt": ""
+   },
+   "mobileUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2025/09/Enhanced-Omd-Ai-Promo-Mobile-Version-26082025.mp4",
+   "mobilePoster": {
+    "__wp": "wp-content/uploads/2025/09/Screenshot-2025-09-05-081055.png",
+    "alt": ""
+   },
+   "caption": "Watch How OMD AI Helps Clinics\nBoost Bookings and Cut Costs"
   }
  },
  "sections": [
@@ -154,6 +173,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k70cbe2e4f0",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k9020867a97",
         "prop": "font-size",
         "value": "18px",
@@ -268,6 +294,13 @@
             "_key": "k852035b257",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k50aecc71d2",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -412,6 +445,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k991ac86f62",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "kc8b53aaf0f",
             "prop": "font-size",
             "value": "18px",
@@ -553,6 +593,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k698d7b3f98",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k0e97e1ff6a",
             "prop": "font-size",
             "value": "18px",
@@ -691,6 +738,13 @@
             "_key": "k852035b257",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0b3be07069",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -1047,6 +1101,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k9263cfe483",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "kcd6ead9a36",
         "prop": "font-size",
         "value": "18px",
@@ -1169,6 +1230,13 @@
           "_key": "kf1b807d0c1",
           "prop": "max-width",
           "value": "100%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka3cfda7ab6",
+          "prop": "font-weight",
+          "value": "600",
+          "target": "p strong, li strong"
          },
          {
           "_type": "cssRule",
@@ -1496,6 +1564,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "ke5751c3628",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "kee62551ddb",
         "prop": "font-size",
         "value": "18px",
@@ -1618,6 +1693,13 @@
           "_key": "kf1b807d0c1",
           "prop": "max-width",
           "value": "100%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k87d4e8ed84",
+          "prop": "font-weight",
+          "value": "600",
+          "target": "p strong, li strong"
          },
          {
           "_type": "cssRule",
@@ -1967,6 +2049,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k0b549558e2",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k8acaa3f5ef",
         "prop": "font-size",
         "value": "18px",
@@ -2252,6 +2341,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k979d583a59",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k9cd8b08206",
             "prop": "font-size",
             "value": "18px",
@@ -2434,6 +2530,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k1c50ee8073",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "kb2915628e6",
             "prop": "font-size",
             "value": "18px",
@@ -2587,6 +2690,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd823eaa889",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -2749,6 +2859,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2cb780cae4",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -2967,6 +3084,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "ke6c02eeba6",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "kff8b2faa0b",
             "prop": "font-size",
             "value": "18px",
@@ -3120,6 +3244,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k81fe270254",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -3282,6 +3413,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k23f7daf85d",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -3478,6 +3616,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k487e60b3f9",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k06ccb07709",
         "prop": "font-size",
         "value": "18px",
@@ -3550,6 +3695,13 @@
         "_key": "kf1b807d0c1",
         "prop": "max-width",
         "value": "100%"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc5c714ef48",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
        },
        {
         "_type": "cssRule",
@@ -3958,6 +4110,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k10f380276f",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k89003f1cc2",
         "prop": "font-size",
         "value": "18px",
@@ -4127,6 +4286,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kf35fc47b5c",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k789d49b91e",
             "prop": "font-size",
             "value": "18px",
@@ -4243,6 +4409,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2b92b39114",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -4365,6 +4538,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kee1b882e25",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k7fa8c7e8a4",
             "prop": "font-size",
             "value": "18px",
@@ -4481,6 +4661,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k69013ac4cd",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -4798,6 +4985,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k22b9d638ed",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k596436e9c3",
         "prop": "font-size",
         "value": "18px",
@@ -4993,6 +5187,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k9fbe011126",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k0f23e2ba70",
                 "prop": "font-size",
                 "value": "18px",
@@ -5056,6 +5257,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3783071ade",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -5379,6 +5587,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k389498f7b4",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "kd27f8017fa",
                 "prop": "font-size",
                 "value": "18px",
@@ -5442,6 +5657,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9ff3b000ee",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -5765,6 +5987,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k0f16d942e8",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k634a03ab0b",
                 "prop": "font-size",
                 "value": "18px",
@@ -5828,6 +6057,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8e80f54354",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -6050,6 +6286,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k6700a356d5",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k4b60f2c3ca",
         "prop": "font-size",
         "value": "18px",
@@ -6209,7 +6452,8 @@
       "value": "0px"
      }
     ]
-   }
+   },
+   "anchorId": "cs"
   },
   {
    "_type": "layoutSection",
@@ -6341,6 +6585,13 @@
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k45b290c8d9",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
        },
        {
         "_type": "cssRule",
@@ -6645,6 +6896,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kf4c8b5ab47",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "ke3b9277df2",
             "prop": "font-size",
             "value": "18px",
@@ -6790,6 +7048,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k7ade87aa24",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k247c046116",
             "prop": "font-size",
             "value": "15px",
@@ -6854,6 +7119,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8e6632c790",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -7185,6 +7457,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k035bbef53b",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k82ef406e0d",
             "prop": "font-size",
             "value": "18px",
@@ -7330,6 +7609,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kea25b97461",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "ke1438367aa",
             "prop": "font-size",
             "value": "15px",
@@ -7394,6 +7680,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd482699aa1",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -7763,6 +8056,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kd919c90325",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "kcb987282a3",
             "prop": "font-size",
             "value": "18px",
@@ -7908,6 +8208,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k1f2b99297c",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "kf420162130",
             "prop": "font-size",
             "value": "15px",
@@ -7972,6 +8279,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7b5d63329f",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -8376,6 +8690,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k0fbecf3e86",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "ke45e328a7b",
         "prop": "font-size",
         "value": "18px",
@@ -8623,6 +8944,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k31d62ab148",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "kd128a79414",
             "prop": "font-size",
             "value": "18px",
@@ -8768,6 +9096,13 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k17529fef92",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k76b28a8834",
             "prop": "font-size",
             "value": "15px",
@@ -8832,6 +9167,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k55deb50559",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -9212,6 +9554,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k43e3cfb3b6",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "k0a113d015a",
         "prop": "font-size",
         "value": "18px",
@@ -9370,6 +9719,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k13a69cd577",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "kaf8217fcd9",
                 "prop": "font-size",
                 "value": "18px",
@@ -9489,6 +9845,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k81b2497c90",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -9617,6 +9980,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k5c7785d0da",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -9754,6 +10124,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k68c9f32b41",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k1bc17dba60",
                 "prop": "font-size",
                 "value": "18px",
@@ -9873,6 +10250,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "kd7bbf0d267",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -10001,6 +10385,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k2c5a226c40",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k18b1a2f2d4",
                 "prop": "font-size",
                 "value": "16px",
@@ -10113,6 +10504,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "kc3c225b436",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -10235,6 +10633,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k6f5b135b7f",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -10366,6 +10771,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k07a7506845",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k5b7f1025c1",
                 "prop": "font-size",
                 "value": "16px",
@@ -10485,6 +10897,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "kabd6f9a65e",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -10615,6 +11034,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k390631a4c6",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -10999,6 +11425,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k7a6cc77bd4",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k28fe5dec15",
                 "prop": "font-size",
                 "value": "16px",
@@ -11363,6 +11796,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "kc49ca01b4d",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k7205377122",
                 "prop": "font-size",
                 "value": "16px",
@@ -11724,6 +12164,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k1c7cb6f4af",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -12108,6 +12555,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k37b8cc1e6b",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k918e1ac6ec",
                 "prop": "font-size",
                 "value": "16px",
@@ -12489,6 +12943,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k437bcb782e",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "ke4b26343e8",
                 "prop": "font-size",
                 "value": "16px",
@@ -12853,6 +13314,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k21f563075b",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k9b5ee8082d",
                 "prop": "font-size",
                 "value": "16px",
@@ -13197,6 +13665,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "kb5dc91f2b0",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -13564,6 +14039,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "kd7ff454fd8",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k6290ded996",
                 "prop": "font-size",
                 "value": "16px",
@@ -13676,6 +14158,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k1a293ed25d",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -13798,6 +14287,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k712961190b",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -14043,6 +14539,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k76a143da84",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -14376,6 +14879,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k1954232713",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "kddf79a1373",
                 "prop": "font-size",
                 "value": "16px",
@@ -14703,6 +15213,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k50cefb3c5b",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -15036,6 +15553,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "kf5aa7e0d7d",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "ke43132ba30",
                 "prop": "font-size",
                 "value": "16px",
@@ -15363,6 +15887,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k099afdd404",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -15696,6 +16227,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "ke9392ad096",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "kaac211d28f",
                 "prop": "font-size",
                 "value": "16px",
@@ -16026,6 +16564,13 @@
                },
                {
                 "_type": "cssRule",
+                "_key": "k6947300d0b",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
+               },
+               {
+                "_type": "cssRule",
                 "_key": "k7c0f9b12e6",
                 "prop": "font-size",
                 "value": "16px",
@@ -16353,6 +16898,13 @@
                 "_key": "kf1b807d0c1",
                 "prop": "max-width",
                 "value": "100%"
+               },
+               {
+                "_type": "cssRule",
+                "_key": "k4fd354d923",
+                "prop": "font-weight",
+                "value": "600",
+                "target": "p strong, li strong"
                },
                {
                 "_type": "cssRule",
@@ -16992,6 +17544,13 @@
        },
        {
         "_type": "cssRule",
+        "_key": "k9f471a37b4",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
         "_key": "kd8c043d0b4",
         "prop": "font-size",
         "value": "18px",
@@ -17074,6 +17633,13 @@
             "_key": "kf1b807d0c1",
             "prop": "max-width",
             "value": "100%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb3cb57b2b5",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
            },
            {
             "_type": "cssRule",
@@ -17350,7 +17916,8 @@
       "target": "> .lbox__container, > .lsec__container"
      }
     ]
-   }
+   },
+   "anchorId": "book"
   },
   {
    "_type": "layoutSection",
@@ -17859,7 +18426,8 @@
    "layout": {
     "direction": "row",
     "directionMobile": "column"
-   }
+   },
+   "anchorId": "prefooter"
   }
  ]
 }

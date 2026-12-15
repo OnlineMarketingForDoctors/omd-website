@@ -14,6 +14,13 @@
    "_type": "link",
    "label": "Book a Free Strategy Call",
    "href": "/discovery-call-booking/"
+  },
+  "video": {
+   "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/james-nadin-testimonial-2.mp4",
+   "poster": {
+    "__wp": "wp-content/uploads/2021/08/james-nadin-testimonial-poster.jpg",
+    "alt": ""
+   }
   }
  },
  "sections": [
@@ -1865,7 +1872,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">See</span><br/>\nTHE RESULTS WE\u2019VE GOT FOR <strong>OUR CLIENTS</strong></h3>"
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">See</span><br/>\nTHE RESULTS WE\u2019VE GOT FOR <strong>OUR CLIENTS</strong></h3>"
       ]
      },
      "style": {

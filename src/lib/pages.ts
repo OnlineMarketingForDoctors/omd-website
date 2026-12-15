@@ -142,6 +142,9 @@ export interface PageBanner {
   text?: string;
   badge?: Img;
   button?: { label: string; href: string };
+  button2?: { label: string; href: string };
+  kicker?: string;
+  video?: { file?: string; url?: string; poster?: Img; mobileFile?: string; mobileUrl?: string; mobilePoster?: Img; caption?: string };
   align?: 'center' | 'left';
   fit?: 'cover' | 'contain';
   hideText?: boolean;

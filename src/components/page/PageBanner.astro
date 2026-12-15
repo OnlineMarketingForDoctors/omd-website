@@ -16,6 +16,11 @@ interface Props {
   text?: string;
   badge?: Img;
   button?: { label: string; href: string };
+  button2?: { label: string; href: string };
+  /** Small line above the heading (new lines kept). */
+  kicker?: string;
+  /** Optional video beside the text (two-column banner). */
+  video?: { file?: string; url?: string; poster?: Img; mobileFile?: string; mobileUrl?: string; mobilePoster?: Img; caption?: string };
   /** Enlarge the highlighted (<strong>) words to 130% (founder pages). */
   bigHighlight?: boolean;
   breadcrumb: string;
@@ -26,8 +31,12 @@ interface Props {
   /** Vertical position of the text block, % from top (live default 50). */
   contentTop?: number;
 }
-const { image, scriptWord, heading, text, badge, button, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
+const { image, scriptWord, heading, text, badge, button, button2, kicker, video, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
 const bg = await bgImage(image, 1920);
+const vSrc = video?.file || video?.url;
+const vMob = video?.mobileFile || video?.mobileUrl;
+const poster = (p?: Img, w = 1200) => (p?.src ? `${p.src}?w=${w}&auto=format` : undefined);
+const buttons = [button, button2].filter((x): x is { label: string; href: string } => !!x?.label);
 ---
 
 <div
@@ -37,18 +46,32 @@ const bg = await bgImage(image, 1920);
   aria-label={image.alt || undefined}
 >
   <div class:list={['banner__content', { 'visually-hidden': hideText }]}>
-    <div class="container banner__inner">
-      {scriptWord && <p class="banner__script">{scriptWord}</p>}
-      {heading && <h1 set:html={heading} />}
-      {text && <div class="banner__text" set:html={text} />}
-      {badge && <Image {...imgProps(badge)} class="banner__badge" />}
+    <div class:list={['container', 'banner__inner', { 'banner__split': vSrc }]}>
+      <div class="banner__main">
+        {kicker && <p class="banner__kicker" set:html={kicker.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>')} />}
+        {scriptWord && <p class="banner__script">{scriptWord}</p>}
+        {heading && <h1 set:html={heading} />}
+        {text && <div class="banner__text" set:html={text} />}
+        {badge && <Image {...imgProps(badge)} class="banner__badge" />}
+        {
+          buttons.length > 0 && (
+            <p class="banner__button">
+              {buttons.map((bt) => (
+                <a class="btn btn--white-border" href={bt.href}>
+                  {bt.label}
+                </a>
+              ))}
+            </p>
+          )
+        }
+      </div>
       {
-        button && (
-          <p class="banner__button">
-            <a class="btn btn--white-border" href={button.href}>
-              {button.label}
-            </a>
-          </p>
+        vSrc && (
+          <div class="banner__media">
+            <video class:list={['banner__video', { 'banner__video--desktop': vMob }]} src={vSrc} poster={poster(video?.poster)} controls preload="none" playsinline />
+            {vMob && <video class="banner__video banner__video--mobile" src={vMob} poster={poster(video?.mobilePoster, 700)} controls preload="none" playsinline />}
+            {video?.caption && <p class="banner__caption" set:html={video.caption.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>')} />}
+          </div>
         )
       }
     </div>
@@ -131,6 +154,34 @@ const bg = await bgImage(image, 1920);
     line-height: 1;
     margin: 0 0 30px;
   }
+  .banner__kicker {
+    margin: 0 0 20px;
+  }
+  .banner__button .btn + .btn {
+    margin-left: 10px;
+  }
+  .banner__split {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  .banner__split > * {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .banner__video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #000;
+  }
+  .banner__video--mobile {
+    display: none;
+  }
+  .banner__caption {
+    margin: 30px 0 0;
+    font-style: italic;
+  }
   .banner__text :global(p) {
     margin: 0 0 30px;
   }
@@ -185,6 +236,20 @@ const bg = await bgImage(image, 1920);
     }
     .banner :global(.banner__badge) {
       max-width: 60%;
+    }
+    .banner__split {
+      flex-direction: column;
+    }
+    .banner__button .btn + .btn {
+      margin: 10px 0 0;
+    }
+    .banner__video--desktop {
+      display: none;
+    }
+    .banner__video--mobile {
+      display: block;
+      max-width: 360px;
+      margin: 0 auto;
     }
     .banner--contain {
       min-height: calc(56vw + 150px);

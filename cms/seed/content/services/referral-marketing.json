@@ -8,7 +8,7 @@
    "__wp": "wp-content/uploads/2022/10/referral-marketing-banner.jpg",
    "alt": "Referral Marketing for Doctors & Surgeon Practices"
   },
-  "heading": "Referral Marketing For **Medical\n\nPractices And Healthcare Professionals**",
+  "heading": "Referral Marketing For **Medical\nPractices And Healthcare Professionals**",
   "text": "Implement this little known but effective marketing strategy called the Dream 100\nReferrals that will generate as many new patients as you can possibly handle.",
   "button": {
    "_type": "link",
@@ -3530,7 +3530,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
