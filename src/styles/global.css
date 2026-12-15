@@ -292,6 +292,30 @@ b {
 .btn--on-dark {
   box-shadow: 0 0 10px #000;
 }
+/* Live theme .btn-white-border: black with a white outline (dark shadow in dark areas). */
+.btn--white-border,
+.btn--whiteBorder {
+  background: #000;
+  color: #fff;
+  border: 1px solid #fff;
+}
+.btn--white-border:hover,
+.btn--whiteBorder:hover {
+  border-color: var(--color-green);
+}
+.btn--green-border {
+  background: none;
+  color: #000;
+  border: 2px solid var(--color-green);
+}
+.btn--green-border:hover {
+  background: var(--color-green);
+  color: #fff;
+}
+.banner .btn,
+.dark .btn {
+  box-shadow: 0 10px 20px #000;
+}
 /* Kept for API compatibility; the live theme uses one button size. */
 .btn--sm {
 }

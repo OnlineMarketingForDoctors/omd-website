@@ -1,0 +1,1280 @@
+{
+ "slug": "website-audit",
+ "title": "Website Audit | Online Marketing For Doctors",
+ "pageTitle": "Website Audit",
+ "description": "Enhance your medical website's performance with our audit. Optimize for success, attract patients, and boost visibility. Get started today!",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/09/default-banner.jpg",
+   "alt": "Website Audit | Online Marketing For Doctors"
+  },
+  "heading": "**5 STEP WEBSITE PERFORMANCE AUDIT CHECK**",
+  "text": "Order Your Website Performance Audit Check Now for a Refundable $99",
+  "button": {
+   "_type": "link",
+   "label": "SIGN ME UP FOR THIS WEBSITE PERFORMANCE AUDIT CHECK",
+   "href": "/?add-to-cart=12220"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>HAVE YOU EVER ASKED <strong>YOURSELF</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "HAVE YOU EVER ASKED YOURSELF"
+    },
+    {
+     "_key": "kd004a9a654",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<ul data-list=\"check\">\n<li>How is my website performing compared to my closest competitors?\n</li>\n<li>Does my website really have what it takes to generate more traffic and leads to my practice?\n</li>\n<li>Does my website sound like every other practice out there?\n</li>\n<li>How can I generate more leads through my website &amp; reduce relying on referrals?\n</li>\n<li>How does my website look on different browsers and mobile devices? Is it mobile friendly?\n</li>\n<li>How is my website\u2019s loading speed compared to other websites in the industry?\n</li>\n<li>Is it being penalised by Google on search results because of slow speed loading?</li>\n</ul><p><strong>You\u2019re in the RIGHT place!</strong></p>"
+      ]
+     },
+     "label": "How is my website performing compared to my closest competit"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "HAVE YOU EVER ASKED YOURSELF",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>HERE\u2019S HOW IT <strong>WORKS</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "HERE\u2019S HOW IT WORKS"
+    },
+    {
+     "_key": "k29c83ddbd8",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>We begin working before we even meet; by analysing your target market and check out your website as if we were a potential prospect. Once we meet on a phone call, we will ask you some questions to better understand your goals and challenges.</p><p>Once we have a good snapshot of your business, we will give you a website performance audit so you can increase your visibility online and generate more visitors and potential patients and customers to your website.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     },
+     "label": "We begin working before we even meet; by analysing your targ"
+    },
+    {
+     "_key": "k017901dbf7",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     },
+     "_type": "layoutVideo",
+     "youtubeId": "i9UweaLhAzo"
+    },
+    {
+     "_key": "k86319940a0",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><em>Click to hear how we increased the performance of Orthotic Solutions Podiatry website and their practice\u2019s marketing</em></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "Click to hear how we increased the performance of Orthotic S"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/main-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "HERE\u2019S HOW IT WORKS",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>HERE IS OUR <strong>5 STEP</strong> AUDIT CHECK</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "HERE IS OUR 5 STEP AUDIT CHECK"
+    },
+    {
+     "_key": "k1d553b405c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>1. Review your website traffic and identify why your website is not getting more traffic.</p><p>2. Review your website lead generation capability and identify reasons why the website is not generating as many leads as it could.</p><p>3. Assess your website\u2019s marketing positioning and your core differences compared to other competing organisations</p><p>4. Review your website general user experience based on industry best design practices.</p><p>5. Test your website speed loading and mobile friendliness on different browsers and mobile devices</p>"
+      ]
+     },
+     "label": "1. Review your website traffic and identify why your website"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "HERE IS OUR 5 STEP AUDIT CHECK",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>HERE IS OUR FULL LIST OF <strong>DELIVERABLES</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "HERE IS OUR FULL LIST OF DELIVERABLES"
+    },
+    {
+     "_key": "kb5c274a81b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<ul data-list=\"check\">\n<li>List of reasons why your website is not ranking and gaining traffic as well as it could be</li>\n<li>Technical and content issues that are preventing you from reaching your target audience</li>\n<li>List of reasons why the website is not generating as many leads as it could be</li>\n<li>The user experience elements on your website that are preventing users from choosing you over your competitors</li>\n<li>Test the user experience of your website on different browsers and mobile devices</li>\n<li>Test your website loading speed to see how slow your website is on desktop and mobile devices</li>\n</ul>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     },
+     "label": "List of reasons why your website is not ranking and gaining "
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k02124ec3d1",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k9c0536c065",
+       "children": [
+        {
+         "_key": "k6ae06f365c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h6><strong>MEN'S HEALTH PHYSICIAN</strong></h6><p><em>\u201cGosh I have been so busy, with many new patients. So your work has really been a great success for me. Thank you!! I really appreciate that you are going the extra mile with my website. The bookings are up again, which is good news! Thank you once again for everything and for your terrific work.\u201d</em></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "MEN'S HEALTH PHYSICIAN"
+        },
+        {
+         "_key": "ke9ef052a21",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Dr Rob King, Men's Health Physician, Owner</p>"
+          ]
+         },
+         "label": "Dr Rob King, Men's Health Physician, Owner"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 63.793,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k96c096eec3",
+          "prop": "left",
+          "value": "-2710px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k64ad977f91",
+          "prop": "width",
+          "value": "3700px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f74a96965",
+          "prop": "height",
+          "value": "329px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "MEN'S HEALTH PHYSICIAN"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k6290849383",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb22089ecda",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3fc6c98e14",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5060e6c245",
+       "children": [
+        {
+         "_key": "k478408b166",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/dr-rob-king.jpg",
+          "alt": "dr rob king"
+         },
+         "displayWidth": 260
+        },
+        {
+         "_key": "k07b8b86ea7",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Rob-King.png",
+          "alt": "Rob King"
+         },
+         "displayWidth": 193
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k4f9d178f44",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k9ba14eda66",
+       "children": [
+        {
+         "_key": "k4d573ff522",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h6><strong>AMY GAJJAR</strong></h6><p><em>\u201cHuyen and her lovely, competent team helped develop my new website. Throughout the process, Huyen has been extremely helpful, timely, efficient and attentive to our project. Her team were also very approachable, friendly and never hesitant in helping with the development of the website and making suggestions with any changes that needed to be made along the way to create the desired website. I would highly recommend Huyen and her team\u201d </em></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "AMY GAJJAR"
+        },
+        {
+         "_key": "kfdb9ee7158",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>DR. AMY GAJJAR / Integrative Medical Doctor</p>"
+          ]
+         },
+         "label": "DR. AMY GAJJAR / Integrative Medical Doctor"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 63.793,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k96c096eec3",
+          "prop": "left",
+          "value": "-2710px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k64ad977f91",
+          "prop": "width",
+          "value": "3700px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k311e4a3609",
+          "prop": "height",
+          "value": "383px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "AMY GAJJAR"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k6bd7c9d55b",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd92b7c553f",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k329b8864c1",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k72ef49cd8a",
+       "children": [
+        {
+         "_key": "kbf8ed7099d",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/dr-amy-gajjar.jpg",
+          "alt": "dr amy gajjar"
+         },
+         "displayWidth": 260
+        },
+        {
+         "_key": "kaf8d94cf3a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/Amy-Gajjar.png",
+          "alt": "dr amy gajjar"
+         },
+         "displayWidth": 227
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "AMY GAJJAR",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/main-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "HERE IS OUR FULL LIST OF DELIVERABLES",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WHAT ARE THE POSSIBLE <strong>OUTCOMES?</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "WHAT ARE THE POSSIBLE OUTCOMES?"
+    },
+    {
+     "_key": "k33f6695db0",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<ul data-list=\"check\">\n<li>You will love the website performance audit we provide you, and we can talk about working together to improve your website\u2019s performance. (Most common outcome). We will also deduct your $99 audit check fee against any new fees.</li>\n<li>If you like the audit (you will love it) you are under no obligation to use us our agency to implement the changes resulting from the audit. If this is the case, we will wish you luck, and we are glad that we could help.</li>\n<li>100% Satisfaction Guaranteed \u2013 If you don\u2019t like the audit in any way we will refund you the deposit. No quibbles!</li>\n</ul>"
+      ]
+     },
+     "label": "You will love the website performance audit we provide you, "
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "WHAT ARE THE POSSIBLE OUTCOMES?",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>HOWEVER\u2026 THERE IS A <strong>SMALL CATCH</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "HOWEVER\u2026 THERE IS A SMALL CATCH"
+    },
+    {
+     "_key": "kd76681381d",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><strong>You must meet certain criteria. Here it is\u2026 </strong></p><ul data-list=\"check\">\n<li>You have to work within a healthcare related business. We only help people in this niche.</li>\n<li>Your business must be over $500,000 in annual revenue.</li>\n<li>You must be willing and open to change. We do charge a $99 completely refundable deposit if you are not satisfied with the audit check. We don\u2019t care about your deposit; it is simply designed to filter out people that are NOT serious.</li>\n<li>We review the audit with you face to face, or via Google Hang Out or Skype video. We will send you the audit document only after the review. We do not send audits ahead of a review call.</li>\n</ul><p>That\u2019s it! Those are all of our requirements. You\u2019ll get no pressure from us to become a client, because we let the value of our work speak for itself.</p><p>The bottom line is that we\u2019ll provide you an amazing website performance audit check, which you can deploy yourself. After that, you might want to become a client, or not. We won\u2019t pressure you either way. Interested?</p>"
+      ]
+     },
+     "label": "You must meet certain criteria. Here it is\u2026"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "HOWEVER\u2026 THERE IS A SMALL CATCH",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE ONLY CHARGE A SMALL<br/>\nREFUNDABLE DEPOSIT OF <strong>$99</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "WE ONLY CHARGE A SMALL"
+    },
+    {
+     "_key": "k0656f06a58",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>Which of course leads you to wonder, why would you do all this work for just $99?</p><p>Well, in the interest of full transparency, this is how we get our best clients. A good percentage of the people that do this audit check will end up asking us to help them out.</p><p>We tell you this because we don\u2019t want any surprises. And rather than try to convince you how great it is, we\u2019d rather just help you in advance by reviewing your current situation and give you a customised audit for your business. So that\u2019s our \u201chidden motivation\u201d for doing this.</p><p><strong>STOP! If you are not working within a healthcare related business, or you do not want to make some major changes to grow your business\u2026 please do not click the button below. We unfortunately have to be selective on who we help. </strong></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     },
+     "label": "Which of course leads you to wonder, why would you do all th"
+    },
+    {
+     "_key": "k0ca5149f47",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS WEBSITE PERFORMANCE AUDIT CHECK",
+        "href": "/?add-to-cart=12220",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "SIGN ME UP FOR THIS WEBSITE PERFORMANCE AUDIT CHECK"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "WE ONLY CHARGE A SMALL",
+   "_type": "layoutSection"
+  }
+ ]
+}

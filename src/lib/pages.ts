@@ -64,6 +64,21 @@ const pageComponents: PortableTextComponents = {
     ...ptComponents.marks,
     underline: ({ children }) => `<u>${children}</u>`,
     script: ({ children }) => `<span class="script">${children}</span>`,
+    scriptXL: ({ children }) => `<span class="script script--xl">${children}</span>`,
+    serif: ({ children }) => `<span class="serif-num">${children}</span>`,
+    green: ({ children }) => `<span class="text-green">${children}</span>`,
+    large: ({ children }) => `<span class="text-large">${children}</span>`,
+    small: ({ children }) => `<span class="text-small">${children}</span>`,
+    usd: ({ children }) => `<span class="cur cur--usd">${children}</span>`,
+    gbp: ({ children }) => `<span class="cur cur--gbp">${children}</span>`,
+    aud: ({ children }) => `<span class="cur cur--aud">${children}</span>`,
+    eur: ({ children }) => `<span class="cur cur--eur">${children}</span>`,
+  },
+  list: {
+    check: ({ children }) => `<ul class="check-list">${children}</ul>`,
+  },
+  listItem: {
+    check: ({ children }) => `<li>${children}</li>`,
   },
   block: {
     blockquote: ({ children }) => `<p class="pull-quote">${children}</p>`,
@@ -78,6 +93,20 @@ const pageComponents: PortableTextComponents = {
         img ? `<figure class="media-text__image">${imgTag(img, 440)}</figure>` : ''
       }</div>`;
     },
+    inlineImage: ({ value }) => {
+      const img = value.image?.asset?._ref ? imageFromRef(value.image.asset._ref, value.image.alt ?? '') : undefined;
+      if (!img) return '';
+      const w = value.width ? Math.min(value.width, img.width) : Math.min(img.width, 1200);
+      const tag = imgTag(img, w, `inline-img inline-img--${value.align ?? 'none'}`);
+      return value.href ? `<a href="${esc(value.href)}" class="inline-img-link">${tag}</a>` : tag;
+    },
+    videoEmbed: ({ value }) => {
+      if (value.youtubeId)
+        return `<div class="yt-embed" data-yt-embed="${esc(value.youtubeId)}"><button type="button" class="yt-embed__btn" aria-label="Play video"><img src="https://i.ytimg.com/vi/${esc(value.youtubeId)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></button></div>`;
+      const src = value.file?.asset?._ref ? fileFromRef(value.file.asset._ref) : value.url;
+      const poster = value.poster?.asset?._ref ? imageFromRef(value.poster.asset._ref) : undefined;
+      return src ? `<video class="inline-video" src="${esc(src)}" controls preload="none" playsinline${poster ? ` poster="${cdnUrl(poster, 1200)}"` : ''}></video>` : '';
+    },
     buttonLink: ({ value }) =>
       `<p class="longform-button"><a class="btn btn--${value.style ?? 'dark'}" href="${esc(value.href ?? '#')}">${esc(value.label ?? '')}</a></p>`,
   },
@@ -88,7 +117,7 @@ export const pageText = (blocks: PortableTextBlock[] | undefined | null) => (blo
 /* ------------------------------------------------------------------ */
 /* Generic resolution                                                  */
 /* ------------------------------------------------------------------ */
-const RICH_TYPES = new Set(['block', 'mediaText', 'buttonLink']);
+const RICH_TYPES = new Set(['block', 'mediaText', 'buttonLink', 'inlineImage', 'videoEmbed']);
 
 function resolve(value: any): any {
   if (Array.isArray(value)) {
@@ -112,6 +141,7 @@ export interface PageBanner {
   bigHighlight?: boolean;
   text?: string;
   badge?: Img;
+  button?: { label: string; href: string };
   align?: 'center' | 'left';
   fit?: 'cover' | 'contain';
   hideText?: boolean;

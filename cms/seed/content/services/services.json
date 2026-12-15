@@ -1,0 +1,2279 @@
+{
+ "slug": "services",
+ "title": "Digital Marketing Services for Medical & Healthcare Practices",
+ "pageTitle": "Services",
+ "description": "We are passionate about solving problems with clarity, simplicity and honesty. Discover our range of marketing services for medical practices. Learn more.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/10/services-banner.jpg",
+   "alt": "Digital Marketing Services for Medical & Healthcare Practices"
+  },
+  "heading": "Our **Services**",
+  "text": null
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><em>Services</em><br/>\nFULL RANGE OF <strong>ONLINE MARKETING<br/>\nSERVICES</strong> FOR YOUR MEDICAL PRACTICE</h2><p>We are passionate about solving problems with clarity, simplicity and honesty.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Services"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kd004a9a654",
+     "children": [
+      {
+       "_key": "k2c442da3f0",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kfa4f35282c",
+         "children": [
+          {
+           "_key": "kf30a1b804b",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/digital-marketing-strategy.png",
+            "alt": "online marketing for doctors services"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k664b141111",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Digital Marketing<br/>\nStrategy</h4><p>Our digital marketing strategies put your practice in front of the right people at the right time\u2014when they\u2019re ready to book an appointment.</p><p><a href=\"/digital-marketing-strategy/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Digital Marketing"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Digital Marketing"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kfe386c8b73",
+         "children": [
+          {
+           "_key": "kca460c85af",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/web-design-development.png",
+            "alt": "web design and development for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kb5b6442b8a",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Web Design &amp;<br/>\nDevelopment</h4><p>Our team of highly trained medical website designers understand what elements are needed to build a professional quality website that turns visitors into patients.</p><p><a href=\"/medical-web-design/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Web Design &"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Web Design &"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kbb51f930d7",
+         "children": [
+          {
+           "_key": "k6dcb9e4b25",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/google-advertising.png",
+            "alt": "google advertising for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k7812045612",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Google<br/>\nAdvertising</h4><p>We designed our agency to solve the core challenges medical practices face when they attempt to run a profitable Google Ads campaign.</p><p><a href=\"/medical-paid-advertising/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Google"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Google"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Digital Marketing",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k92f524d13f",
+     "children": [
+      {
+       "_key": "k45ecd8e278",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kab1b69c110",
+         "children": [
+          {
+           "_key": "k1be73d3f82",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/facebook-instagram-advertising.png",
+            "alt": "facebook and instagram advertising for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k66408d8d27",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Facebook &amp;<br/>\nInstagram Advertising</h4><p>We have developed a proven track record of running profitable Facebook Ads campaigns for a wide range of Medical Practices.</p><p><a href=\"/facebook-instagram-advertising/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Facebook &"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Facebook &"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kabca0c0f81",
+         "children": [
+          {
+           "_key": "k5d52480ace",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/seo.png",
+            "alt": "seo for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kc069ea3abe",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Search Engine<br/>\nOptimisation (SEO)</h4><p>Our proven methodology has consistently demonstrated that using these techniques will drive visitors to your website, increase brand recognition and generate more sales and leads for your practice.</p><p><a href=\"/medical-seo-services/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Search Engine"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Search Engine"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k3758ff679c",
+         "children": [
+          {
+           "_key": "kf9c71bb8cf",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
+            "alt": "sales funnels for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k2dd7217bc0",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Sales<br/>\nFunnel</h4><p>We can be your reliable online marketing expert \u2013 available on demand \u2013 who could recommend specific solutions to attract and convert prospects and then put those recommendations into practice.</p><p><a href=\"/medical-sales-funnel/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Sales"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Sales"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Facebook &",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k346a857843",
+     "children": [
+      {
+       "_key": "k5621f40a3f",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k810f3d2547",
+         "children": [
+          {
+           "_key": "k8e6f8abe8d",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/content-marketing.png",
+            "alt": "content marketing for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kca4eab0886",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Content<br/>\nMarketing</h4><p>Yep, content is everywhere. Which is why it\u2019s so important to have a content marketing strategy that aligns your content with your core values and each of your audiences\u2019 wants, needs, and unique, preferred ways of consuming content.</p><p><a href=\"/medical-content-marketing/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Content"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Content"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k39b37d287a",
+         "children": [
+          {
+           "_key": "k2e8bb2c549",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/reputation-building.png",
+            "alt": "reputation building for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kc9584e1b7f",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Reputation Building<br/>\n(PR Services)</h4><p>We monitor, address, and mitigate social media mentions, reviews, and search engine results in order to enhance your practice\u2019s online positive image.</p><p><a href=\"/reputation-building/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Reputation Building"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Reputation Building"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k18a46818bf",
+         "children": [
+          {
+           "_key": "k5b12d503cb",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/email-marketing.png",
+            "alt": "email marketing for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kae84a90d4d",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Email<br/>\nMarketing</h4><p>Email Marketing is meant to build loyalty, trust, or brand awareness and ultimately generate business for you. Not only does email generate more visitors, but it also generates more sales.</p><p><a href=\"/medical-email-marketing/\">Learn More</a></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Email"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Email"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k20af1d633d",
+          "prop": "margin-top",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Content",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k95455279b5",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k3cf3d502eb",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcd155b5068",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc1d9b1594e",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5af9777c1c",
+       "children": [
+        {
+         "_key": "kf1ad634e5c",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/online-presence-analysis.png",
+          "alt": "Online Presence Analysis for doctors"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kb7c4d1bfca",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Online Presence Analysis</h4><p>Conducting a comprehensive online presence analysis for your business is essential for developing a powerful first impression on your web page. Knowing what your business looks like for those in search of your product or services allows you to understand the effectiveness of your online presence in communicating your brand to the public.</p><p><a href=\"/medical-online-presence-analysis/\">Learn More</a></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Online Presence Analysis"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Online Presence Analysis"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k497fc4278a",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3a31099940",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd3e3542bcc",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka8892fb7e5",
+        "prop": "margin-top",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k20af1d633d",
+        "prop": "margin-top",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Online Presence Analysis",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Services",
+   "_type": "layoutSection",
+   "anchorId": "services"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><em>Practices</em><br/>\nTYPES OF PRACTICES <strong>WE CAN HELP</strong></h3><p>We are here to help any medical practice that is looking to automate, grow and scale its practice.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Practices"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k29c83ddbd8",
+     "children": [
+      {
+       "_key": "k1db3f1ee51",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>PLASTIC<br/>\nSURGEONS</h3><p>We help medical and plastic surgeons generate new patients online through our proven 7 step marketing framework for less than the cost of an entry-level marketing employee.</p><p><a href=\"/plastic-surgeon-marketing/\">LEARN MORE</a></p>"
+        ]
+       },
+       "label": "PLASTIC",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k82114fb341",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/08/cosmetic-plastic-surgeons.png",
+        "alt": "online marketing for plastic surgeons"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k017901dbf7",
+     "children": [
+      {
+       "_key": "k12f8c3acab",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kafd92de21b",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/online-marketing-for-orthopaedic-surgeons.png",
+        "alt": "online marketing for orthopaedic surgeons"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5cefbbab78",
+       "children": [
+        {
+         "_key": "kd44d732726",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>ORTHOPAEDIC SURGEONS</h3><p>Reach a bigger audience in a way that is cost-effective and measurable. We help you find more customers for less with modern marketing methods. Get to know your audience personally and add loyal patients to your growing list.</p><p><a href=\"/orthopaedic-surgeons/\">LEARN MORE</a></p>"
+          ]
+         },
+         "label": "ORTHOPAEDIC SURGEONS"
+        },
+        {
+         "_key": "k5af73073ee",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k67cf700a42",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k41234f2481",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/online-marketing-for-orthopaedic-surgeons.png",
+          "alt": "online marketing for orthopaedic surgeons"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "ORTHOPAEDIC SURGEONS"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k86319940a0",
+     "children": [
+      {
+       "_key": "kde926a6d5c",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>RHEUMATOLOGISTS</h3><p>The aging population combined with an increase in rheumatologic diseases means many people are searching for Rheumatologists. We make sure they find you by positioning your business in the places they are looking.</p><p><a href=\"/dermatologists/\">LEARN MORE</a></p>"
+        ]
+       },
+       "label": "RHEUMATOLOGISTS",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k3debba5983",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/online-marketing-for-rheumatologists.png",
+        "alt": "online marketing for rheumatologists"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kc3c845b896",
+     "children": [
+      {
+       "_key": "k46c6bb406e",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kc421d27207",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/dermatology-.png",
+        "alt": "online marketing for dermatologists"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k09ecdf8f82",
+       "children": [
+        {
+         "_key": "k3459990ef5",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>DERMATOLOGISTS</h3><p>Dermatology is a competitive field, and it is vital that you show potential clients why you should be considered over another clinic. Our expert team will help communicate the benefits of your service while also ensuring you are easily found online by those who are already looking for your services.</p><p><a href=\"/dermatologists/\">LEARN MORE</a></p>"
+          ]
+         },
+         "label": "DERMATOLOGISTS"
+        },
+        {
+         "_key": "kd241eea364",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k53773e05a8",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kab9cdd6bd6",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/dermatology-.png",
+          "alt": "online marketing for dermatologists"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "DERMATOLOGISTS"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kadcafa156d",
+     "children": [
+      {
+       "_key": "k423598004a",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>VASCULAR SURGEONS</h3><p>Over the past decade, the internet has completely transformed the process of how people seek out medical information and make treatment decisions. For vascular practices, this trend represents a massive opportunity to reach a much wider audience and drive more conversions, all while reducing costs. </p><p><a href=\"/vein-surgeons/\">LEARN MORE</a></p>"
+        ]
+       },
+       "label": "VASCULAR SURGEONS",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k1fb8412abc",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/vein-surgeons.png",
+        "alt": "online marketing for vein surgeons"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k22425af882",
+     "children": [
+      {
+       "_key": "k3d98e3b50e",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ka2efbafea8",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/online-marketing-for-weight-loss-surgeons.png",
+        "alt": "online marketing for weight loss surgeons"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7f66d77a96",
+       "children": [
+        {
+         "_key": "k40dee053d2",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>WEIGHT LOSS SURGEONS</h3><p>There is no shortage of people looking for ways to create the figure they most desire. With our help, we can put your clinic in front of them, exhibiting the benefits of your service to not only satisfy their needs but also to grow your customer base.</p>"
+          ]
+         },
+         "label": "WEIGHT LOSS SURGEONS"
+        },
+        {
+         "_key": "kd7ba1c7fb8",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k0d2232326c",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k89a13d158b",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/online-marketing-for-weight-loss-surgeons.png",
+          "alt": "online marketing for weight loss surgeons"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "WEIGHT LOSS SURGEONS"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "ka7c828a9b6",
+     "children": [
+      {
+       "_key": "kd4e1b7d644",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>OPHTHALMOLOGISTS</h3><p>A strong digital marketing campaign is one of the most important tools you need to grow your eye care practice. People can access the internet almost anywhere from a wide range of devices. If your eye care practice doesn\u2019t have a full-scale digital marketing strategy that establishes credibility, builds relations and converts patients, your competitors will get all of your business. At OMD, we are dedicated to helping your eye care practice grow by providing a wide range of digital marketing services tailored towards your business goals, your patients\u2019 needs, and your location.</p><p><a href=\"/ophthalmology-marketing/\">LEARN MORE</a></p>"
+        ]
+       },
+       "label": "OPHTHALMOLOGISTS",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k571e31367d",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/eye-surgeons.png",
+        "alt": "online marketing for eye surgeons"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kcc4f67c7fa",
+     "children": [
+      {
+       "_key": "k41d0d6d453",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kaba9231095",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/chiropractors.png",
+        "alt": "online marketing for chiropractors"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k8ad04ad7fc",
+       "children": [
+        {
+         "_key": "ka84809a37b",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>CHIROPRACTORS</h3><p>As more chiropractors open practices, it\u2019s more important than ever to ensure your practice stands out and connects with potential patients. Today, the majority of people search for chiropractors online before booking an appointment, so a strong online presence is an excellent way to stand out and grow your practice. OMD can help you create that presence.</p><p><a href=\"/chiropractors/\">LEARN MORE</a></p>"
+          ]
+         },
+         "label": "CHIROPRACTORS"
+        },
+        {
+         "_key": "k17a57319d7",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb4ecb3a058",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k5a355b82fa",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/chiropractors.png",
+          "alt": "online marketing for chiropractors"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "CHIROPRACTORS"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k543de3df34",
+     "children": [
+      {
+       "_key": "kf57af46f03",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>MEN &amp; WOMEN HEALTH<br/>\nDOCTORS</h3><p>If you are a Men/Women Health Doctor, the Internet should be one of your best friends and marketing allies. The vast majority of adults search for health and wellness information online. Many of these people may be on the road looking for medical help in their neighbourhoods right now.  Make sure they find you first.</p><p><a href=\"/men-women-health-doctors/\">LEARN MORE</a></p>"
+        ]
+       },
+       "label": "MEN & WOMEN HEALTH",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k2a2defb024",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/mens-womens-health-doctors.png",
+        "alt": "online marketing for men and women health doctors"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k4ae7147008",
+     "children": [
+      {
+       "_key": "k8220026fde",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k746094243f",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/dentists.png",
+        "alt": "online marketing for dentists"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7cbeacb556",
+       "children": [
+        {
+         "_key": "k17247ecb18",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>DENTISTS</h3><p>As a dental care provider, you need a constant flow of new patients to stay in the black and enjoy a positive ROI. This means attracting new customers from all demographics. And in areas where dental practices are competing fiercely for these patients, Internet marketing becomes even more vital.</p><p><a href=\"/dental-marketing/\">LEARN MORE</a></p>"
+          ]
+         },
+         "label": "DENTISTS"
+        },
+        {
+         "_key": "ke2ca66273e",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k719885151e",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kb3da1237a9",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/dentists.png",
+          "alt": "online marketing for dentists"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "DENTISTS"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kba17d02c99",
+     "children": [
+      {
+       "_key": "k2e8cceb869",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>VET PRACTICES</h3><p>We have designed our marketing services to generate awareness, drive traffic, and help you connect with the pet owners in your community. We strive to deliver the best possible results, and we work closely with our clients to keep them in the loop so they\u2019re always aware of the status of their campaign.</p><p><a href=\"/veterinary-seo/\">LEARN MORE</a></p>"
+        ]
+       },
+       "label": "VET PRACTICES",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k91bb30febf",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/vet-practices.png",
+        "alt": "online marketing for vet practices"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k5b0939e042",
+     "children": [
+      {
+       "_key": "k05a7bad084",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k01096276a6",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/gp-practices.png",
+        "alt": "online marketing for general practices"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k73a6fa8cca",
+       "children": [
+        {
+         "_key": "k2e9ef380af",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>GP PRACTICES</h3><p>At this very moment, people are looking online for an excellent General Practitioner (GP) in your area. Let\u2019s make sure that they find your website first. Online Marketing for Doctors is the one place for medical centres to outsource all their online marketing and grow their practice\u2014systematically, profitably, and without effort by you or your staff.</p><p><a href=\"/gp-practice-marketing/\">LEARN MORE</a></p>"
+          ]
+         },
+         "label": "GP PRACTICES"
+        },
+        {
+         "_key": "k13069eb73f",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0380d2a65",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k3411fb8242",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/gp-practices.png",
+          "alt": "online marketing for general practices"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "GP PRACTICES"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k94532033d5",
+     "children": [
+      {
+       "_key": "k9076a167e8",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>OTHER DOCTORS,<br/>\nSURGEONS &amp; ALLIED HEALTH CARE<br/>\nPROFESSIONALS</h3><p>The healthcare consumer has become empowered through the information available on the internet, and this access to information has influenced the way they make health-related decisions. This opens up a great channel for communicating with your potential and existing patients. We know how to make optimal use of this digital marketing to the advantage of your practice.</p>"
+        ]
+       },
+       "label": "OTHER DOCTORS,",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k9033192b00",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/other-doctors.png",
+        "alt": "online marketing for doctors"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "OTHER DOCTORS,",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/benefits-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k76419e80cb",
+      "prop": "background-color",
+      "value": "rgb(223, 248, 239)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Practices",
+   "_type": "layoutSection",
+   "anchorId": "practices"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k46df99c8ee",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k6228562087",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k56ee5921ca",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "k77439450e4",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

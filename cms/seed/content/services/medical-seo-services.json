@@ -1,0 +1,3189 @@
+{
+ "slug": "medical-seo-services",
+ "title": "Medical SEO Services for Doctors, Surgeons & Healthcare Specialists",
+ "pageTitle": "Search Engine Optimisation",
+ "description": "Our High Performing proven medical SEO services can increase the ranking & site traffic for medical or healthcare practices. Call OMD to get started.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/10/seo-banner.jpg",
+   "alt": "Medical SEO Services for Doctors, Surgeons & Healthcare Specialists"
+  },
+  "heading": "**Medical SEO Services**",
+  "text": "Your patients deserve the best \u2013 so does your practice. Get the expertise\nof a dedicated medical SEO partner. Don\u2019t settle for anything less.",
+  "button": {
+   "_type": "link",
+   "label": "Book a FREE discovery call",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><span class=\"script-xl\">Seo</span><br/>\n<strong>SEO SERVICES</strong> FOR MEDICAL AND<br/>\nHEALTHCARE PRACTICES</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Seo"
+    },
+    {
+     "_key": "kd004a9a654",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>There isn\u2019t an SEO company on earth that doesn\u2019t guarantee that they can get your website to the first page of Google rankings.</p><p>But being ranked on the first page doesn\u2019t guarantee success. It\u2019s great to be getting more website traffic courtesy of improved search rankings, but unless the traffic is converting into paying customers the improved search ranking is next to worthless.</p><p>At Online Marketing For Doctors, our primary focus is how much revenue and profit we can drive to your practice.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     },
+     "label": "There isn\u2019t an SEO company on earth that doesn\u2019t guarantee t"
+    },
+    {
+     "_key": "k92f524d13f",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4>Our Signature <strong>9 Step</strong> High-Performance SEO Process:</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "Our Signature 9 Step High-Performance SEO Process:"
+    },
+    {
+     "_key": "k5621f40a3f",
+     "children": [
+      {
+       "_key": "k8e6f8abe8d",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/9-step.png",
+        "alt": "9 step"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k2e8bb2c549",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>1. SEO Consultation</p><p>2. SEO Audit</p><p>3. Website Design &amp; Conversion Review</p><p>4. Comprehensive Keyword Research</p><p>5. Competitor Analysis</p><p>6. On-Page Optimisation</p><p>7. Off-Page Optimisation: Website Promotion</p><p>8. Content Marketing</p><p>9. Reporting &amp; Analysis </p>"
+        ]
+       },
+       "label": "1. SEO Consultation",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "1. SEO Consultation",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Seo",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">What</span><br/>\nWHAT EXACTLY DOES <strong>ONLINE MARKETING</strong><br/>\nFOR DOCTORS DO FOR YOU?</h3><p>Our company is based in Sydney, and we have built a strong reputation throughout Australia for consistently<br/>\nproducing outstanding results for our clients.<br/>\nOur strategies are to:</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_key": "ke20e39ed58",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "ka48665465e",
+       "children": [
+        {
+         "_key": "k1db3f1ee51",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Drive</span></h4><p>Drive <strong>increased enquiries &amp; sales</strong> for our clients via organic traffic in the major search engines (Google, Bing etcetera)</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Drive"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Drive"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf84f74ed99",
+       "children": [
+        {
+         "_key": "k82114fb341",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Win</span></h4><p>Help you to <strong>win market share</strong> from your main competitors by improving organic search engine rankings</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Win"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Win"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4c91dfbbf8",
+       "children": [
+        {
+         "_key": "k0972a054cc",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Sustain</span></h4><p>Create a <strong>sustainable SEO strategy</strong> that will withstand Google updates because we use ethical tactics.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Sustain"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Sustain"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3bb6778994",
+       "children": [
+        {
+         "_key": "k7adfb132b6",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Secure</span></h4><p>Guarantee that your website is <strong>secured in our hands</strong> and you will be free from any Google penalty stress caused by dubious \u201cblack hat\u201d SEO tactics and constant Google algorithm update</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Secure"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Secure"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Drive",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WHY <strong>SEARCH ENGINE OPTIMISATION?</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WHY SEARCH ENGINE OPTIMISATION?"
+    },
+    {
+     "_key": "k1d553b405c",
+     "label": "92.96% of global traffic comes from Google search, Google Im",
+     "_type": "layoutHtml",
+     "html": "<style>.graph{position:relative;}.graph-list{text-align: center;}.graph-list>div{max-width:260px;position:absolute;}.graph-list-1{left:0;top:350px;}.graph-list-2{left:290px;top:70px;}.graph-list-3{left:580px;top:280px;}.graph-list-4{left:870px;top:0;}.graph-list strong{color:#00DB98;font-size:1.2em;}@media screen and (max-width: 1200px){.graph-list>div{max-width:22%;font-size: 15px;}}@media screen and (max-width: 1200px){.graph-list-1{left:0;top:80%;}}@media screen and (max-width: 1200px){.graph-list-2{left:25%;top:15%;}}@media screen and (max-width: 1200px){.graph-list-3{left:50%;top:65%;}}@media screen and (max-width: 1200px){.graph-list-4{left:75%;top:0;}}</style><div class=\"graph\">\n<svg id=\"Layer_1\" style=\"enable-background:new 0 0 1160 450;\" version=\"1.1\" viewbox=\"0 0 1160 450\" x=\"0px\" xml:space=\"preserve\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" y=\"0px\">\n<style type=\"text/css\">\n\t.st0{fill:#00DB98;}\n\t.st1{fill:none;stroke:#00DB98;stroke-width:2;stroke-miterlimit:10;}\n</style>\n<circle class=\"st0\" cx=\"130\" cy=\"327.5\" r=\"7.5\"></circle>\n<circle class=\"st0\" cx=\"420\" cy=\"197.5\" r=\"7.5\"></circle>\n<circle class=\"st0\" cx=\"710\" cy=\"257.5\" r=\"7.5\"></circle>\n<circle class=\"st0\" cx=\"1000\" cy=\"127.5\" r=\"7.5\"></circle>\n<polyline class=\"st1\" points=\"132,327 419,198 711,258 1000,127 \"></polyline>\n</svg>\n<div class=\"graph-list\">\n<div class=\"graph-list-1 animated bounceIn duration2 eds-on-scroll\"><strong>92.96%</strong> of global traffic comes from Google search, Google Images, and Google Maps.<br/><em>(Sparktoro)</em></div>\n<div class=\"graph-list-2 animated bounceIn duration2 eds-on-scroll\">SEO drives <strong>1000%+</strong> more traffic than organic social media.<br/><em>(BrightEdge)</em></div>\n<div class=\"graph-list-3 animated bounceIn duration2 eds-on-scroll\">There are an estimated <strong>3.5</strong> billion searches on Google each day.<br/><em>(Internet Live Stats)</em></div>\n<div class=\"graph-list-4 animated bounceIn duration2 eds-on-scroll\"><strong>76%</strong> of people searching for something nearby visit a business within a day.<br/><em>(Think With Google)</em></div>\n</div>\n</div>"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WHY SEARCH ENGINE OPTIMISATION?",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k12c7c35db5",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 48.276,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1433a842b2",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0958b085ba",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k37161f4edc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script desktop-only\">C</span> <strong>CUSTOMER STORY</strong></h4><p>Despite having a well-known reputation in the medical industry, Dr Darryl Hodgkinson was suddenly facing a rise in younger and more aggressive plastic surgeons who claimed to be experts in everything, which were currently dominating Google and social media with their ads and SEO rankings.</p><p>At OMD we managed to dominate the organic SEO results of mega competitive keywords such as facelift Sydney, blepharoplasty Sydney, eyelid surgery Sydney and nose surgery Sydney. As a result, organic SEO traffic has gone up significantly by 113%. Conversion has increased by 95%.</p><p><em>\"The number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\"</em></p><p><strong>Dr Darryl Hodgkinson</strong></p>",
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/Daryl-Hodgkinson.png",
+         "alt": "Daryl Hodgkinson"
+        },
+        "align": "none",
+        "width": 512
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "C",
+     "width": 48.276,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/01/customer-story-dr-hodgkinson-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k471e7c74c9",
+      "prop": "min-height",
+      "value": "120vh"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2ea3b3ff90",
+      "prop": "background-attachment",
+      "value": "fixed"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6a1ca8da5b",
+      "prop": "min-height",
+      "value": "0"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k89ea6eba29",
+      "prop": "background-attachment",
+      "value": "scroll"
+     }
+    ]
+   },
+   "label": "C",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Why?</span><br/>\nWORKING <strong>WITH US</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Why?"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k33f6695db0",
+     "children": [
+      {
+       "_key": "kc45a1d3f83",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k37c350ecba",
+         "children": [
+          {
+           "_key": "k8171f9a666",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/only-proven-practices.png",
+            "alt": "only proven practices"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k4a1d9547a8",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Only Proven Practices</h4><p>We offer a proven \u201cHigh Performance\u201d SEO strategy and process designed specifically for medical practices that bring and deliver successful campaigns to our clients.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Only Proven Practices"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Only Proven Practices"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k9636c4155e",
+         "children": [
+          {
+           "_key": "kbf029d55b8",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/pays-for-itself.png",
+            "alt": "pays for itself"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kff176af433",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>It Pays For Itself</h4><p>You will get back your return on investment back within 6 months of commencing a campaign with us. Our SEO package will pay for itself multiple times. You might get into profit there earlier than that, it depends on how competitive your niches are.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "It Pays For Itself"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "It Pays For Itself"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k31ae86304a",
+         "children": [
+          {
+           "_key": "k60dbb0330e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/sustainable-approach.png",
+            "alt": "sustainable approach"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "ka498409f38",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>A Sustainable<br/>\nApproach</h4><p>A sustainable approach that helps build your website, stay resilient to search engine algorithm changes and updates.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "A Sustainable"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "A Sustainable"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Only Proven Practices",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "ke6131c26b2",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kca15940f1f",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 13.793,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kea181aea16",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k772b2938b8",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4487e58ea9",
+       "children": [
+        {
+         "_key": "kfaf5ce06eb",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/over-deliver.png",
+          "alt": "over deliver"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k6718598c9f",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>We Over-Deliver</h4><p>Besides SEO, we will also enhance your website usability for patients and prospects while increasing conversion rates to maximise patient generation.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "We Over-Deliver"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "We Over-Deliver"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3d655e95bf",
+       "children": [
+        {
+         "_key": "k666eac592a",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/trust.png",
+          "alt": "trust"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k6ea8bc5f61",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>You Can Trust Us</h4><p>We treat our clients\u2019 websites like our own and will promote and protect them with care and responsibility</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "You Can Trust Us"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "You Can Trust Us"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf47c5e53a2",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 13.793,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8545d4f50e",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k33e7f5c51b",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "We Over-Deliver",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "Why?",
+   "_type": "layoutSection",
+   "anchorId": "services"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>OUR SUCCESSFUL <strong>CASE STUDIES</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6c7b3fb68a",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "OUR SUCCESSFUL CASE STUDIES"
+    },
+    {
+     "_key": "kd76681381d",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k35e7890761",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "_type": "layoutShared",
+     "which": "caseStudies"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "OUR SUCCESSFUL CASE STUDIES",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k0656f06a58",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k9882b9d282",
+       "children": [
+        {
+         "_key": "k2164c46194",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cThe number of requests for consultations is at least double"
+        },
+        {
+         "_key": "k6340c39745",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Darryl Hodgkinson </strong><br/>\nM.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon<br/>\nOwner of Double Bay Day Surgery</p>"
+          ]
+         },
+         "label": "Dr Darryl Hodgkinson"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf8a6556b54",
+          "prop": "left",
+          "value": "-1510px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9efcbbb89a",
+          "prop": "width",
+          "value": "2200px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1e5fdd3a9c",
+          "prop": "height",
+          "value": "356px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cThe number of requests for consultations is at least double"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5567fd9e3d",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf9b8db8a95",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k68182cb398",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kcdeb135aaf",
+       "children": [
+        {
+         "_key": "kc4faa866d5",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/dr-hodgkinson-testimonial.jpg",
+          "alt": "dr hodgkinson testimonial"
+         },
+         "displayWidth": 560
+        },
+        {
+         "_key": "k4845ebe88c",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Daryl-Hodgkinson.png",
+          "alt": "Daryl Hodgkinson"
+         },
+         "displayWidth": 512
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k48d39fbf1e",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k237b339dd8",
+       "children": [
+        {
+         "_key": "k34cf268087",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/naveen-somia-testimonial.jpg",
+          "alt": "naveen somia testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k0622e1dc84",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cOver the last 12 months, we have increased the web traffic by over 100% and also increased the conversion by over 100%.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cOver the last 12 months, we have increased the web traffic "
+        },
+        {
+         "_key": "k2b04c0aac6",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Naveen Somia </strong><br/>\nMBBS, PhD, FRACS Plastic Surgeon</p>"
+          ]
+         },
+         "label": "Dr Naveen Somia"
+        },
+        {
+         "_key": "kbc1e635549",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Naveen-Somia.png",
+          "alt": "Naveen Somia"
+         },
+         "displayWidth": 332
+        },
+        {
+         "_key": "kc45fae639a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/mark-attalla-testimonial.jpg",
+          "alt": "mark attalla testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k14a26e73e4",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe found that we are spending almost one-fourth of our previous budget and getting double the conversion which is a great deal to achieve in a short period of time.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe found that we are spending almost one-fourth of our prev"
+        },
+        {
+         "_key": "k3e2058f61c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Mark Attalla</strong><br/>\nCosmetic Surgeon<br/>\nOwner of Chelsea Cosmetics</p>"
+          ]
+         },
+         "label": "Dr Mark Attalla"
+        },
+        {
+         "_key": "k048c9e9791",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Mark-Attalla.png",
+          "alt": "Mark Attalla"
+         },
+         "displayWidth": 329
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cOver the last 12 months, we have increased the web traffic "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k0f1431afb4",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k86523d504e",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k690a8d6ce7",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k360b760d21",
+       "children": [
+        {
+         "_key": "ka885383237",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/michael-yunaev-testimonial.jpg",
+          "alt": "michael yunaev testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k1d6b98702c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe\u2019ve seen a significant increase in our website traffic by over 200%, we\u2019ve gone from having 12 enquiries to anywhere from 50 to 100 enquiries in a month, while consistently filling our list times at the hospital.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+        },
+        {
+         "_key": "kb74913006c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Michael Yunaev</strong><br/>\nCosmetic Surgeon,<br/>\nSpecialist Breast (Oncoplastic)</p>"
+          ]
+         },
+         "label": "Dr Michael Yunaev"
+        },
+        {
+         "_key": "kb0e9a27cb6",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Michael-Yunaev.png",
+          "alt": "Michael Yunaev"
+         },
+         "displayWidth": 371
+        },
+        {
+         "_key": "k0c61a73edc",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/james-nadin-testimonial.jpg",
+          "alt": "james nadin testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k75576d68d5",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cEnquiries have gone crazy and the number of enquiries has increased three-fold ever since they started 6 months ago. The team and Huyen have been very responsive to support us along the way with our IT problems, they are very thorough and results-driven with their work. We would highly recommend them.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cEnquiries have gone crazy and the number of enquiries has i"
+        },
+        {
+         "_key": "kd5635f748b",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>James Nadin</strong><br/>\nCEO of ICCM &amp; Crown Clinic</p>"
+          ]
+         },
+         "label": "James Nadin"
+        },
+        {
+         "_key": "k79a98d9b67",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/James-Nadin.png",
+          "alt": "James Nadin"
+         },
+         "displayWidth": 340
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cOver the last 12 months, we have increased the web traffic ",
+     "_type": "layoutBox"
+    },
+    {
+     "_key": "kf5ecd5e932",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k8b93fdbaa2",
+       "children": [
+        {
+         "_key": "k6ab7064efe",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/12/lumiere-beauty-clinic-testimonial-1.jpg",
+          "alt": "lumiere beauty clinic testimonial"
+         },
+         "displayWidth": 440
+        },
+        {
+         "_key": "k0c35e3171a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/11/christy-xuan-signature.png",
+          "alt": "christy xuan signature"
+         },
+         "displayWidth": 310
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k21eba3531d",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc0ee5ab275",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd69319d5b4",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k1b1d66429a",
+       "children": [
+        {
+         "_key": "k3e639a1f55",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe've seen a significant increase in our website traffic and enquiries by over 300%, with an obvious uptake in new patient enquiries and conversions coming through the clinic. We've seen a complete turnaround in our online presence in several spaces that we are advertising in.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe've seen a significant increase in our website traffic an"
+        },
+        {
+         "_key": "kb710b21622",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Ms Christy Xuan</strong><br/>\nOwner of Lumiere Beauty Clinic</p>"
+          ]
+         },
+         "label": "Ms Christy Xuan"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k084949ab02",
+          "prop": "right",
+          "value": "-1990px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k893092bac9",
+          "prop": "left",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8803b7b72b",
+          "prop": "width",
+          "value": "2800px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f74a96965",
+          "prop": "height",
+          "value": "329px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cWe've seen a significant increase in our website traffic an"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cWe've seen a significant increase in our website traffic an",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_key": "kff1e5251ab",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2 data-align=\"center\">Grow Your Practice with High-Impact<br/>\nMedical <strong>SEO Strategies</strong></h2><p data-align=\"center\">At <a href=\"/about-us/\">Online Marketing for Doctors</a>, we specialise in revolutionising digital<br/>\nfootprints for medical professionals through unparalleled SEO expertise.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k3b6e839189",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "more": {
+      "__parts": [
+       "<p>In today's digitally-driven world, an effective online presence and high visibility on search engines is critical for healthcare providers to reach and engage with patients. Our tailored local search and medical SEO services are expertly designed to make your medical practice website stand out, push your practice above the competition, drive organic traffic, and bring in new patients.</p><h2>What is Medical SEO Marketing for Healthcare Professionals?</h2><p>SEO (Search Engine Optimisation) marketing for medical professionals is the strategic process of optimising a healthcare website to improve its visibility and ranking on major search engines like Google. By implementing a combination of local SEO strategies as well as on-page and off-page SEO techniques, medical practitioners can ensure that their websites appear prominently on search engines when potential patients search for relevant healthcare services.</p><p>As medical SEO specialists, we understand the unique challenges and requirements of the healthcare industry. Our team of seasoned SEO experts collaborates closely with medical professionals to craft bespoke technical and local search strategies tailored to their specialties, target demographics, and geographical locations.</p><h2>9 Steps for High-Performance Healthcare Search Engine Optimisation</h2><h3>SEO Consultation</h3><p>Our SEO consultation process is personalised and thorough, ensuring we understand your practice's unique needs and goals to develop a tailored strategy for success.</p><h3>Comprehensive Website Audit</h3><p>We conduct a thorough <a href=\"/website-audit/\">medical practice website audit</a> to assess its current SEO status, identifying areas for improvement and optimisation for search engines.</p><h3>Competitor Analysis</h3><p>Our competitor analysis process delves deep into the digital landscape of your industry, providing valuable insights to refine your SEO strategy and outperform the competition.</p><h3>Keyword Research and Analysis</h3><p>Our team identifies high-value keywords relevant to your healthcare business or medical practice and target audience, optimising your website's content for each search engine to enhance visibility for these keywords.</p><h3>On-Page SEO for Medical Websites</h3><p>We optimise your healthcare business website's structure, content, and metadata to align with SEO best practices and improve its relevance to each search engine.</p><h3>Off-Page Optimisation and Link Building</h3><p>We employ strategic link-building techniques to enhance your website's authority and credibility, driving organic traffic and improving search rankings.</p><h3>Content Creation and Marketing</h3><p>Engaging and informative content is crucial for attracting and retaining patients. We create compelling content based on search queries and optimised for search engine optimisation to establish your expertise and attract organic traffic.</p><h3>Local Medical SEO Strategies</h3><p>For medical practices targeting local patients, we implement local SEO strategies such as Google My Business optimisation, Google Maps, local directory listings, and geo-targeted content optimisation for search engines like Google.</p><h3>Performance Monitoring and Reporting</h3><p>Our technical SEO team provides regular reports and analytics to track the effectiveness of our SEO strategies and Google rankings, allowing for continuous optimisation and improvement.</p>",
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/10/9-step.png",
+         "alt": "9 Steps for High-Performance Healthcare Search Engine Optimisation | Medical SEO Services | Medical Marketing Specialists | Online Marketing for Doctors"
+        },
+        "align": "center",
+        "width": 560
+       },
+       "<h2>The Benefits of SEO Marketing for Healthcare Professionals</h2><h3>More Visibility on Search Engines for Your Medical Website</h3><p>A robust search engine optimisation and local SEO strategy ensures that your practice is prominently featured in search engine results, making it easier for patients to find you when they're in need of medical services.</p><h3>More New Patients at Your Door</h3><p>Through technical SEO and optimising your website for relevant keywords and phrases, you attract qualified leads actively seeking the services you offer, leading to higher conversion rates and patient acquisition.</p><h3>Improved Patient Trust and Credibility</h3><p>A top-ranking position in search engine results instil confidence in potential patients, signalling credibility and expertise in your field.</p><h3>Cost-Effective Marketing for Healthcare Professionals</h3><p>Compared to traditional marketing methods, search engine optimisation offers a cost-effective solution for the medical industry with long-term benefits, delivering a higher return on investment (ROI) over time.</p><h3>More Local Patients through Geographical Targeting</h3><p>Local SEO techniques enable medical practices to target patients in specific geographical areas, ensuring maximum relevance for local queries on major search engines.</p><h2><strong>WHY SEARCH ENGINE OPTIMISATION?</strong></h2><p>92.96% of global traffic comes from Google search, Google Images, and Google Maps.</p><p><em>(Sparktoro)</em></p><p>SEO drives 1000%+ more traffic than organic social media.</p><p><em>(BrightEdge</em>\u00a0<em>)</em></p><p>There are an estimated 3.5 billion searches on Google each day.</p><p><em>(Internet Live Stats)</em></p><p>76% of people searching for something nearby visit a business within a day.</p><p><em>(Think With Google)</em></p><h2>Why Choose Online Marketing for Doctors as Your Medical SEO Partner?</h2><h3>Exclusive Focus on Healthcare</h3><p>Unlike general digital agencies, we specialise exclusively in medical search engine optimisation, allowing us to provide tailored solutions that cater to the unique needs and challenges of healthcare professionals.</p><h3>Proven Track Record of Success in Medical SEO</h3><p>With a history of delivering tangible results and business growth for medical practices worldwide, we have established ourselves as leaders in the field of medical SEO.</p><h3>Deep Understanding of Regulatory Compliance</h3><p>We prioritise compliance with healthcare regulations such as HIPAA and GDPR, ensuring that our healthcare SEO strategies adhere to the highest standards of data security and patient privacy.</p><h3>Extensive Experience Across Medical Specialties and Geographical Locations</h3><p>Our team has worked with healthcare professionals in diverse specialties and regions, including Australia, the UK, and the USA, giving us valuable insights into local market dynamics, best practice SEO for medical websites, and patient goals.</p><h3>Transparent and Collaborative Approach</h3><p>We believe in open communication and collaboration with our clients, keeping them informed every step of the way and involving them in the decision-making process.</p><p>Elevate your medical practice to new heights with Online Marketing for Doctor\u2019s cutting-edge healthcare SEO solutions. <a href=\"/contact-us/\">Contact us</a> today to schedule a FREE consultation on SEO for medical websites or to get a <a href=\"/website-audit/\">performance audit</a> and take the first step towards unlocking your practice's full potential online.</p><h2>Comprehensive Digital Solutions for Healthcare Practices</h2><p>We understand that successful digital marketing goes beyond just SEO strategy and organic search results. That's why we offer comprehensive solutions tailored specifically to the needs of healthcare practices. From building stunning medical websites to implementing cutting-edge digital marketing strategies, we're your one-stop destination for all things digital.</p><h3>Medical Websites</h3><p>Our team of experienced <a href=\"/medical-web-design/\">medical web designers and developers</a> specialises in creating visually appealing, user-friendly medical websites that showcase your practice's unique offerings and expertise in top search results.</p><h3>Digital Marketing Strategies</h3><p>We work closely with each client to develop customised<a href=\"/digital-marketing-strategy/\"> digital marketing strategies</a> tailored to their goals, target audience, and budget. Whether it's increasing brand awareness, driving patient engagement, improving organic search results, or boosting online visibility in search results, we've got you covered.</p><h3>Content Creation</h3><p>From blog posts and articles to social media updates and videos, our team of <a href=\"/medical-content-marketing/\">content marketing specialists</a> craft engaging, informative content that resonates with your target audience, improves rankings in Google rankings and search results, and positions your practice as a trusted authority in your field.</p><h3>Google Advertising and PPC</h3><p>Harness the power of <a href=\"/medical-paid-advertising/\">Google Advertising</a> and PPC (Pay-Per-Click) campaigns to reach potential patients and bring them to your medical website at the precise moment they're searching for a healthcare practice or services.</p><h3>Facebook and Instagram Marketing</h3><p>With billions of active users, <a href=\"/facebook-instagram-advertising/\">Facebook and Instagram marketing</a> offers unparalleled opportunities for your healthcare practice to connect with patients and build meaningful relationships.</p><h3>Referral Marketing</h3><p>Our <a href=\"/referral-marketing/\">referral marketing strategies</a> for health services are designed to incentivise existing patients and professional contacts to refer their friends and colleagues to your practice, resulting in a steady stream of high-quality leads.</p><h3>Patient Generation Blueprints</h3><p>Our<a href=\"/patient-generation-blueprint/\"> patient generation blueprints</a> provide a roadmap for attracting and retaining patients across multiple channels, from digital advertising and social media to email marketing and referral programs.</p><h3>App Development</h3><p>Streamline communication between your practice and your patients. Our team of developers specialises in building intuitive, <a href=\"/app-development-services/\">feature-rich mobile apps</a> that enhance patient engagement and loyalty.</p><h3>Sales Funnel Development</h3><p>Our <a href=\"/medical-sales-funnel/\">sales funnel development services</a> help you map out the entire patient journey, from initial awareness to final conversion, optimising each touchpoint for maximum impact, website traffic, and converting leads into loyal customers.</p><h3>Reputation Management</h3><p>Our <a href=\"/reputation-building/\">reputation management services</a> help you monitor and manage online reviews, testimonials, and social media mentions to ensure that your practice maintains a positive image and attracts new patients.</p><h3>Email Marketing</h3><p>Stay top-of-mind with your patients and nurture relationships with targeted <a href=\"/medical-email-marketing/\">email marketing campaigns</a>. Our email marketing experts craft personalised messages that drive website traffic, engagement and loyalty.</p><h3>Online Presence Analysis</h3><p>Our <a href=\"/medical-online-presence-analysis/\">online presence analysis</a> provides valuable insights into your website's performance, SEO rankings, social media presence, and more, empowering you to make informed decisions about your digital strategy.</p><h3>Photography and Videography</h3><p>Our <a href=\"/photography/\">photography</a> and <a href=\"/videography/\">videography</a> services specialise in capturing stunning images and videos that showcase your practice, staff, and facilities in the best possible light.</p><h3>CRM for Medical Practices</h3><p>Our <a href=\"/crm-for-medical-practices/\">CRM solutions</a> are tailored specifically to the needs of healthcare practices, providing tools for managing patient interactions, appointments, follow-ups, and more, all in one convenient platform.</p><h2>FAQs</h2><h3>Why is SEO important for medical professionals?</h3><p>Medical SEO strategy enhances online visibility in search results as well as boosting credibility, website traffic, and patient acquisition for medical practices and the healthcare industry, ensuring they remain competitive in today's digital landscape.</p><h3>How long does it take to see results from medical SEO?</h3><p>While medical results may vary depending on various factors, including the competitiveness of keywords and the state of the website, significant improvements can typically be observed in search engine rankings and local SEO rankings within 3-6 months of implementing a medical website SEO strategy. You can <a href=\"/case-studies/\">see our case studies here</a>.</p><h3>What sets Online Marketing for Doctors apart from other SEO agencies?</h3><p>We specialise exclusively in medical marketing services including healthcare SEO services, boasting a proven track record of success, in-depth understanding of regulatory compliance requirements, and extensive experience working with healthcare professionals across various specialties in Australia, UK, and USA.</p><h3>Do you guarantee first-page rankings or search results on Google?</h3><p>No honest digital marketing agency can guarantee specific search rankings due to the dynamic nature of search engine algorithms. However, we strive to achieve top positions through ethical healthcare SEO strategy and practices and have <a href=\"/case-studies/\">the results to show our method works</a>.</p><h3>How do you ensure compliance with healthcare regulations in SEO strategies?</h3><p>Our team includes dedicated medical website SEO experts with a deep understanding of healthcare regulations, ensuring that all healthcare SEO services and content adhere to AHPRA,TGA, HIPAA, GDPR, and other relevant regulatory requirements.</p><h3>Can you provide examples of successful healthcare SEO campaigns for medical practices?</h3><p>Yes, we have <a href=\"/case-studies/\">numerous case studies and testimonials</a> showcasing our successful medical website SEO campaigns and healthcare SEO services for medical practices across various specialties and geographical locations.</p>"
+      ]
+     },
+     "moreLabel": "Read More",
+     "label": "Grow Your Practice with High-Impact"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "Grow Your Practice with High-Impact",
+   "_type": "layoutSection",
+   "anchorId": "skip"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>STILL HAVE SOME <strong>QUESTIONS?</strong></h3><p>If you are running a digital marketing campaign and somehow it hasn't worked well, why don\u2019t you schedule a Private Performance Audit Check with us today? So we can show you how it works and give you a clear roadmap on how to double your number of patients in the next 12 months?</p>",
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER",
+        "href": "/website-audit/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "STILL HAVE SOME QUESTIONS?"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k61fd74a907",
+      "prop": "background-color",
+      "value": "rgb(255, 243, 242)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "STILL HAVE SOME QUESTIONS?",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k5224d3b294",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k157e8a0f0f",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k4a6c7e57ef",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "k04cd33e885",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

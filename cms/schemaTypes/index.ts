@@ -9,14 +9,17 @@ import { siteSettings } from './documents/siteSettings';
 import { navigation } from './documents/navigation';
 import { homePage } from './documents/homePage';
 import { page } from './documents/page';
+import { sharedContent } from './documents/sharedContent';
 import { clientTestimonial, teamMember } from './documents/people';
-import { buttonLink, mediaText, pageText } from './objects/pageText';
+import { buttonLink, inlineImage, mediaText, pageText, videoEmbed } from './objects/pageText';
+import { layoutTypes } from './sections/layout';
 import { sectionTypes } from './sections';
 
 export const schemaTypes = [
   // documents
   homePage,
   page,
+  sharedContent,
   teamMember,
   clientTestimonial,
   siteSettings,
@@ -35,8 +38,11 @@ export const schemaTypes = [
   pageText,
   mediaText,
   buttonLink,
+  inlineImage,
+  videoEmbed,
+  ...layoutTypes,
   ...sectionTypes,
 ];
 
 /** Documents that exist exactly once (fixed IDs). */
-export const singletonTypes = new Set(['homePage', 'siteSettings', 'navigation']);
+export const singletonTypes = new Set(['homePage', 'siteSettings', 'navigation', 'sharedContent']);

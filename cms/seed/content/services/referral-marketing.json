@@ -1,0 +1,3869 @@
+{
+ "slug": "referral-marketing",
+ "title": "Referral Marketing for Doctors & Surgeon Practices",
+ "pageTitle": "Referral Marketing",
+ "description": "Discover the potential of referral marketing for your medical practice. Harness patient referrals for sustainable growth. Join us today!",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2022/10/referral-marketing-banner.jpg",
+   "alt": "Referral Marketing for Doctors & Surgeon Practices"
+  },
+  "heading": "Referral Marketing For **Medical\n\nPractices And Healthcare Professionals**",
+  "text": "Implement this little known but effective marketing strategy called the Dream 100\nReferrals that will generate as many new patients as you can possibly handle.",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A DISCOVERY CALL WITH US",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k5f758b8f90",
+     "children": [
+      {
+       "_key": "k79a12a4d7d",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><em>\"We have received positive feedback from our visits to GPs organised by OMD, they managed to book 7 GP visits for us in the first 2 weeks. GP marketing is 100% critical in terms of growing the practices.</em></p><p><em><strong>There are no hiccups in OMD process, they are very responsive in communicating with us via text messages, emails and phone calls to notify us on the booked meetings.</strong></em></p><p><em>They came up with the 12 month campaign plan called Dream 100 Referrals to target the best GPs in the suburbs that we would like to speak to and they follow up with these GPs via emails, faxes, and mails consistently. They call the GPs the day before and the day of the meetings to make sure the GP representatives show up for these appointments.</em></p><p><em>In general, so far we are happy with the website and online presence that OMD set up and the OMD performance in SEO, Google Ads and referral marketing campaign.\"</em></p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k30fe3ecdc1",
+          "prop": "margin-bottom",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "\"We have received positive feedback from our visits to GPs o"
+      },
+      {
+       "_key": "k7f61ca1d28",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><strong>Dr Hugh Stephen Winters</strong><br/>\nNeurologist and Owner of Cura Medical Specialists</p>"
+        ]
+       },
+       "label": "Dr Hugh Stephen Winters"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 63.793,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "after": [
+       {
+        "_type": "cssRule",
+        "_key": "k85b4d9839d",
+        "prop": "content",
+        "value": "\"\""
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4c323a3cf0",
+        "prop": "position",
+        "value": "absolute"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k76a1a2a5b9",
+        "prop": "top",
+        "value": "-45px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5015bab9ec",
+        "prop": "right",
+        "value": "-250px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9daeb2fdb1",
+        "prop": "bottom",
+        "value": "-15px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k96c096eec3",
+        "prop": "left",
+        "value": "-2710px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k64ad977f91",
+        "prop": "width",
+        "value": "3700px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k13617c6b6c",
+        "prop": "height",
+        "value": "662px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7c2da418ce",
+        "prop": "background-position",
+        "value": "0% 0%"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka8b72b3d8f",
+        "prop": "background-repeat",
+        "value": "repeat"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k937420ccdb",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3384129bfc",
+        "prop": "font-family",
+        "value": "Montserrat, sans-serif"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3e999a8f9f",
+        "prop": "font-weight",
+        "value": "300"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka594afea42",
+        "prop": "line-height",
+        "value": "27px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke4494eb9c3",
+        "prop": "opacity",
+        "value": "1"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b4919b6fa",
+        "prop": "border-top",
+        "value": "1px solid rgb(187, 220, 208)"
+       }
+      ],
+      "afterMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     },
+     "label": "\"We have received positive feedback from our visits to GPs o"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k673a3fa328",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 6.897,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k88f45744d8",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kfe3eaab007",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k1302b95e69",
+     "children": [
+      {
+       "_key": "k61d85c167e",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/dr-stephen-winters.jpg",
+        "alt": "dr stephen winters"
+       },
+       "displayWidth": 260
+      },
+      {
+       "_key": "k3fb9d2232e",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/hugh-stephen-winters.png",
+        "alt": "hugh stephen winters"
+       },
+       "displayWidth": 260
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 22.414,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "flex-start",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/12/webinar-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "\"We have received positive feedback from our visits to GPs o",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>ARE YOU UNHAPPY WITH THE SMALL NUMBER<br/>\nOF DOCTORS REFERRING TO YOUR <strong>PRACTICE?</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "ARE YOU UNHAPPY WITH THE SMALL NUMBER"
+    },
+    {
+     "_key": "ke20e39ed58",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "ka48665465e",
+       "children": [
+        {
+         "_key": "k1db3f1ee51",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k56cec4e413",
+            "prop": "box-shadow",
+            "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/referral-marketing.jpg",
+          "alt": "referral marketing"
+         },
+         "displayWidth": 428
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 36.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k82114fb341",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<ul data-list=\"check\">\n<li>Are you a new practice and need to establish relationships with local doctors for referrals but have no idea where to start?</li>\n<li>Are you unhappy about the quality of referrals doctors are sending you?</li>\n<li>Are these referrals inconsistent, sometimes slow and often non-existent?</li>\n</ul><p>We have had the opportunity to implement a dynamic and impactful referral strategy for some of our medical practice clients with incredible results. This is a unique and game-changing strategy that will grow your practice faster than many other marketing strategies.</p>"
+        ]
+       },
+       "label": "Are you a new practice and need to establish relationships w",
+       "width": 57.931,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 60,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Are you a new practice and need to establish relationships w",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "ARE YOU UNHAPPY WITH THE SMALL NUMBER",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>THE DREAM <strong>100 REFERRALS</strong> STRATEGY</h2><h4>Build a consistent and effective nurturing campaign to bring more<br/>\nreferrals from GPs &amp; other specialists to your practice.</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "THE DREAM 100 REFERRALS STRATEGY"
+    },
+    {
+     "_key": "k35c00f9484",
+     "children": [
+      {
+       "_key": "k193c791758",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>Most of the GPs out there are not ready to refer patients to a new practice right now, therefore, you need a persistent, long-term plan to build up awareness with your prospective referring doctors to start receiving patient referrals from them.</p><p>The goal of the Dream 100 is to take the best suited prospective referring doctors from \u201cI\u2019ve never heard of this practice\u201d to \u201cWhat is this practice I keep hearing about?\u201d to \u201cI think I\u2019ve heard of that practice\u201d to \u201cYes, I\u2019ve heard of that practice\u201d to \u201cYes, I do refer my patients to that practice.\u201d</p>"
+        ]
+       },
+       "label": "Most of the GPs out there are not ready to refer patients to",
+       "width": 36.897,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kd63542cc50",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/referral-marketing-for-medical-practices.png",
+        "alt": "referral marketing for medical practices"
+       },
+       "displayWidth": 672,
+       "width": 57.931,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 60,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Most of the GPs out there are not ready to refer patients to",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "THE DREAM 100 REFERRALS STRATEGY",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>WHO ARE YOUR DREAM <strong>100 REFERRING DOCTORS?</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WHO ARE YOUR DREAM 100 REFERRING DOCTORS?"
+    },
+    {
+     "_key": "k65081cb028",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kae39fcf498",
+       "children": [
+        {
+         "_key": "k52a0d21c06",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k56cec4e413",
+            "prop": "box-shadow",
+            "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/referral-marketing-for-practices.jpg",
+          "alt": "referral marketing for practices"
+         },
+         "displayWidth": 428
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 36.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k4745814a97",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>They are the top 100 (or 20 or 30) potential referring doctors in your area that would bring you enough patients to keep your practice happily operating with no other sources of patients.</p><p>The \"dream\" referring doctors will make up 60%\u201380% of your referred patients. It\u2019s the 80/20 rule in action: \u201c80% of your results come from only 20% of your GP partners.\u201d</p><p>As part of this strategy, we create clever, fun and engaging marketing materials and nurture them to your targeted GPs consistently through multiple channels such as emails, direct mail, social media, SMS, and even phone calls.</p>"
+        ]
+       },
+       "label": "They are the top 100 (or 20 or 30) potential referring docto",
+       "width": 57.931,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 60,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "They are the top 100 (or 20 or 30) potential referring docto",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "WHO ARE YOUR DREAM 100 REFERRING DOCTORS?",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>THE DREAM<br/>\n100 STRATEGY IN 6 STEPS</h2><h4>The Dream 100 Strategy helps you focus your efforts on doctors<br/>\nthat will have the biggest impact on your bottom line.</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "THE DREAM"
+    },
+    {
+     "_key": "k33f6695db0",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE CREATE A PLAN</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WE CREATE A PLAN"
+    },
+    {
+     "_key": "ke6131c26b2",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kca15940f1f",
+       "children": [
+        {
+         "_key": "k9ead4f019e",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/keeping-it-simple-1.png",
+          "alt": "keeping it simple"
+         },
+         "displayWidth": 158
+        },
+        {
+         "_key": "k5d606b6850",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Keeping it<br/>\nSimple</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Keeping it"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "label": "Keeping it"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4487e58ea9",
+       "children": [
+        {
+         "_key": "kfaf5ce06eb",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/avoiding-bottlenecks.png",
+          "alt": "Avoiding Bottlenecks And Confusion"
+         },
+         "displayWidth": 158
+        },
+        {
+         "_key": "k6718598c9f",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Avoiding Bottlenecks<br/>\nAnd Confusion</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Avoiding Bottlenecks"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "label": "Avoiding Bottlenecks"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3d655e95bf",
+       "children": [
+        {
+         "_key": "k666eac592a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/letting-plan-evolve.png",
+          "alt": "Letting Our Plan Evolve With Experience"
+         },
+         "displayWidth": 158
+        },
+        {
+         "_key": "k6ea8bc5f61",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Letting Our Plan Evolve<br/>\nWith Experience</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Letting Our Plan Evolve"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "label": "Letting Our Plan Evolve"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Keeping it",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/referral-marketing-step-1-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7898660046",
+      "prop": "background-color",
+      "value": "rgb(167, 234, 215)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k6733d634c8",
+      "prop": "content",
+      "value": "\"01\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k600de698ac",
+      "prop": "top",
+      "value": "440.875px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcc8a70b04b",
+      "prop": "right",
+      "value": "3057.8px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka7c6b7aded",
+      "prop": "bottom",
+      "value": "260.891px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b6dcb92d6",
+      "prop": "left",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1649934411",
+      "prop": "width",
+      "value": "112.203px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kb3108d14f7",
+      "prop": "color",
+      "value": "rgb(183, 244, 227)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "THE DREAM",
+   "_type": "layoutSection",
+   "anchorId": "step1"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE IDENTIFY THE IDEAL GP PROFILE</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6c7b3fb68a",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WE IDENTIFY THE IDEAL GP PROFILE"
+    },
+    {
+     "_key": "kd76681381d",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k93958fa624",
+        "prop": "padding-bottom",
+        "value": "30px"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/10/referral-markating-for-doctors-1.png",
+      "alt": "referral markating for doctors"
+     },
+     "displayWidth": 960
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/green-black-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k1409fc005f",
+      "prop": "content",
+      "value": "\"02\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k183f96bf0e",
+      "prop": "top",
+      "value": "383.188px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc562574c86",
+      "prop": "right",
+      "value": "3042.31px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke71b3c77e0",
+      "prop": "bottom",
+      "value": "203.203px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b6dcb92d6",
+      "prop": "left",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee990f221d",
+      "prop": "width",
+      "value": "127.688px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3b3f35ccad",
+      "prop": "color",
+      "value": "rgb(62, 62, 62)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WE IDENTIFY THE IDEAL GP PROFILE",
+   "_type": "layoutSection",
+   "anchorId": "step2"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE CREATE THE DREAM LIST</h3><h4>We identify the top 100 GPs of interest (could be 20, 30, or 50)<br/>\n quality over quantity.  We include the following contact details:</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WE CREATE THE DREAM LIST"
+    },
+    {
+     "_key": "k98b4524920",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k9882b9d282",
+       "children": [
+        {
+         "_key": "k2164c46194",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Contact-Person-Name-and-title.png",
+          "alt": "referral marketing"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "k6340c39745",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Contact Person Name<br/>\n&amp; Title</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Contact Person Name"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Contact Person Name"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5567fd9e3d",
+       "children": [
+        {
+         "_key": "k7b312439f4",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Practice-name.png",
+          "alt": "referral marketing for doctors surgeons"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "k83fb358140",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Practice<br/>\nName</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Practice"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Practice"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kcdeb135aaf",
+       "children": [
+        {
+         "_key": "kc4faa866d5",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Phone-Fax-Number-Email-and-Mailing-Address.png",
+          "alt": "referral marketing for surgeons"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "k4845ebe88c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Phone, Fax Number, Email, &amp; Mailing Address</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Phone, Fax Number, Email, & Mailing Address"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Phone, Fax Number, Email, & Mailing Address"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "ke9700de9fc",
+       "children": [
+        {
+         "_key": "k614eda8707",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Social-Media-Profiles.png",
+          "alt": "referral marketing for healthcare practices"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "kd53a4ef8d7",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Social Media<br/>\nProfiles</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Social Media"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Social Media"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Contact Person Name",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/black-green-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7898660046",
+      "prop": "background-color",
+      "value": "rgb(167, 234, 215)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "kab289d6e9d",
+      "prop": "content",
+      "value": "\"03\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k26aa6dc565",
+      "prop": "top",
+      "value": "358.484px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc562574c86",
+      "prop": "right",
+      "value": "3042.31px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka009064562",
+      "prop": "bottom",
+      "value": "178.5px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b6dcb92d6",
+      "prop": "left",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee990f221d",
+      "prop": "width",
+      "value": "127.688px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kb3108d14f7",
+      "prop": "color",
+      "value": "rgb(183, 244, 227)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WE CREATE THE DREAM LIST",
+   "_type": "layoutSection",
+   "anchorId": "step3"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_key": "kff1e5251ab",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE DEVELOP THE MARKETING COLLATERALS</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb0fb71ab15",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WE DEVELOP THE MARKETING COLLATERALS"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k92ebf5e2c9",
+     "children": [
+      {
+       "_key": "kb6050f1d70",
+       "children": [
+        {
+         "_key": "kc8349f2f06",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<ul data-list=\"check\">\n<li>Retargeting on multiple platforms</li>\n<li>Building trust with expertise and familiarity</li>\n<li>Developing a strategy by incorporating emailing, telemarketing, Linkedin outreach and direct mail</li>\n<li>Being creative, personal and inviting</li>\n</ul>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke369bc6e68",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Retargeting on multiple platforms",
+         "width": 57.931,
+         "widthMobile": 100
+        },
+        {
+         "_key": "kc375311909",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k93958fa624",
+            "prop": "padding-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/marketing-collaterals.jpg",
+          "alt": "referral marketing for doctors"
+         },
+         "displayWidth": 428,
+         "width": 36.897,
+         "widthMobile": 100
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "center",
+        "directionMobile": "column",
+        "gap": 60,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k10bce8d370",
+          "prop": "color",
+          "value": "rgb(255, 255, 255)"
+         }
+        ]
+       },
+       "label": "Retargeting on multiple platforms",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/green-black-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "kce8fab950e",
+      "prop": "content",
+      "value": "\"04\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1417c7ee77",
+      "prop": "top",
+      "value": "307.594px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k21a841941d",
+      "prop": "right",
+      "value": "3041.11px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kf3dfa717e5",
+      "prop": "bottom",
+      "value": "127.594px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b6dcb92d6",
+      "prop": "left",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k032b39080b",
+      "prop": "width",
+      "value": "128.891px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3b3f35ccad",
+      "prop": "color",
+      "value": "rgb(62, 62, 62)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WE DEVELOP THE MARKETING COLLATERALS",
+   "_type": "layoutSection",
+   "anchorId": "step4"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE DESIGN THE MARKETING PLAN</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WE DESIGN THE MARKETING PLAN"
+    },
+    {
+     "_key": "k998de98455",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kdf8fc9bf0f",
+       "children": [
+        {
+         "_key": "k3fb7423c91",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/firm-schedule.png",
+          "alt": "referral marketing for healthcare practices"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "keeb0542efe",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Firm<br/>\nSchedule</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Firm"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Firm"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "ke369da61e6",
+       "children": [
+        {
+         "_key": "k261ac0b853",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/systematic-repeatable.png",
+          "alt": "referral marketing for surgeons"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "k88a775cfda",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Systematic and<br/>\nRepeatable</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Systematic and"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Systematic and"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4a4e128869",
+       "children": [
+        {
+         "_key": "k475ee00ae2",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/nurturing-tracking-leads.png",
+          "alt": "referral marketing for medical practices"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "k0151dbd765",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Nurturing and<br/>\nTracking Leads</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Nurturing and"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Nurturing and"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7e036ec812",
+       "children": [
+        {
+         "_key": "kdfdfcc5e83",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/multiple-channels.png",
+          "alt": "referral marketing for doctors"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "kafc305aa84",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Multiple<br/>\nChannels</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Multiple"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Multiple"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k701eca3cd7",
+       "children": [
+        {
+         "_key": "k5080187208",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/persistence.png",
+          "alt": "referral marketing"
+         },
+         "displayWidth": 159
+        },
+        {
+         "_key": "ke4f15e6261",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Persistence</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Persistence"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Persistence"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Firm",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/black-green-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7898660046",
+      "prop": "background-color",
+      "value": "rgb(167, 234, 215)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k4f658650b3",
+      "prop": "content",
+      "value": "\"05\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4e54405dd5",
+      "prop": "top",
+      "value": "301.188px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc11bab691c",
+      "prop": "right",
+      "value": "3042.91px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k95b633f376",
+      "prop": "bottom",
+      "value": "121.203px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b6dcb92d6",
+      "prop": "left",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k774329c8b8",
+      "prop": "width",
+      "value": "127.094px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kb3108d14f7",
+      "prop": "color",
+      "value": "rgb(183, 244, 227)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WE DESIGN THE MARKETING PLAN",
+   "_type": "layoutSection",
+   "anchorId": "step5"
+  },
+  {
+   "_key": "k1e95ec65c0",
+   "children": [
+    {
+     "_key": "k8e14300b1a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WE LAUNCH THE STRATEGY</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5af64de957",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WE LAUNCH THE STRATEGY"
+    },
+    {
+     "_key": "kbb45922083",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k93958fa624",
+        "prop": "padding-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/10/launch-strategy.png",
+      "alt": "referral marketing for practices"
+     },
+     "displayWidth": 960
+    },
+    {
+     "_key": "k5d76351117",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "Book Your Call With Us",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb001e4404c",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "BOOK YOUR CALL WITH US"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/green-black-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "kd90cb97f9d",
+      "prop": "content",
+      "value": "\"06\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5780a39808",
+      "prop": "top",
+      "value": "464.188px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k18b000641f",
+      "prop": "right",
+      "value": "3039.44px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kdbe8e66f93",
+      "prop": "bottom",
+      "value": "284.203px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b6dcb92d6",
+      "prop": "left",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1e0b267af5",
+      "prop": "width",
+      "value": "130.562px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3b3f35ccad",
+      "prop": "color",
+      "value": "rgb(62, 62, 62)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WE LAUNCH THE STRATEGY",
+   "_type": "layoutSection",
+   "anchorId": "step6"
+  },
+  {
+   "_key": "ka2a1f63d98",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k17e59a7e93",
+     "children": [
+      {
+       "_key": "kd6cb429946",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h2>WE WILL HELP YOU BY:</h2><ul data-list=\"check\">\n<li>Identifying your Dream 100 Referring Doctors</li>\n<li>Creating an impressive initial offer, such as an exclusive special report on a topic of high interest, a seminar or a VIP event they can attend.</li>\n<li>Creating and sharing impressive memorable messages, and small gifts with them via email, post, fax and telephone.</li>\n<li>Creating a strategy to convert potential referring doctors that came through the initial offer into loyal long-term partners.</li>\n<li>Setting up the multi-channel campaigns of a 12 month duration, including content creation, email automation, direct mail campaigns, cold calling (unlimited number of contacts)</li>\n<li>Sourcing and purchasing creative give-aways to be sent by direct mail as part of the campaign.</li>\n<li>Designing and conducting a telemarketing campaign to reach out to targeted GPs on a weekly basis (unlimited number of contacts).</li>\n</ul>"
+        ]
+       },
+       "label": "WE WILL HELP YOU BY:",
+       "width": 64.914,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k767fe40dbf",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k56cec4e413",
+          "prop": "box-shadow",
+          "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/we-will-help-you-by.jpg",
+        "alt": "referral marketing for medical practices"
+       },
+       "displayWidth": 347,
+       "width": 29.914,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 60,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k4015d3ace6",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><strong>Build Your Network of Referring Doctors and Never Look for Patients Again.</strong></h4>",
+       {
+        "_type": "buttonLink",
+        "label": "Sounds good, let\u2019s talk",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "Build Your Network of Referring Doctors and Never Look for P"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/black-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Build Your Network of Referring Doctors and Never Look for P",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k4678f5a997",
+   "children": [
+    {
+     "_key": "k9f944f1954",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_key": "kc3ab86060d",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k36b01910aa",
+       "children": [
+        {
+         "_key": "k620d81b084",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cThe number of requests for consultations is at least double"
+        },
+        {
+         "_key": "k0ab6be7cdb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Darryl Hodgkinson </strong><br/>\nM.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon<br/>\nOwner of Double Bay Day Surgery</p>"
+          ]
+         },
+         "label": "Dr Darryl Hodgkinson"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 32.759,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f160cb81b",
+          "prop": "left",
+          "value": "-1270px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5115eeda5c",
+          "prop": "width",
+          "value": "1900px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k311e4a3609",
+          "prop": "height",
+          "value": "383px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cThe number of requests for consultations is at least double"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kc286cbfbd3",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k936a081a69",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf2ed02f966",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k0d6ad1bfb8",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/testimonial.png",
+        "alt": "referral marketing"
+       },
+       "displayWidth": 620,
+       "width": 53.448,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cThe number of requests for consultations is at least double",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka00e99afce",
+      "prop": "padding-bottom",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "kc07690ca6c",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k412b88eea4",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k1cef0ea9cb",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "kc489052130",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -210,3 +210,27 @@ async function loadSite() {
 
 export type HomeData = Awaited<ReturnType<typeof loadHome>>;
 export type SiteData = Awaited<ReturnType<typeof loadSite>>;
+
+/* ------------------------------------------------------------------ */
+/* Shared content (sliders used on many pages)                         */
+/* ------------------------------------------------------------------ */
+const SHARED_QUERY = `*[_id == "sharedContent"][0]{
+  caseStudies[]{ title, href, image${IMG} },
+  quotes[]{ name, role, quote, photo${IMG}, signature${IMG} }
+}`;
+let sharedPromise: Promise<SharedData> | undefined;
+export const getShared = () => (sharedPromise ??= loadShared());
+async function loadShared() {
+  const d: any = (await sanityClient.fetch(SHARED_QUERY)) ?? {};
+  return {
+    caseStudies: (d.caseStudies ?? []) as { title: string; href: string; image?: Img }[],
+    quotes: ((d.quotes ?? []) as any[]).map((q) => ({ ...q, quote: richText(q.quote) })) as {
+      name: string;
+      role?: string;
+      quote: string;
+      photo?: Img;
+      signature?: Img;
+    }[],
+  };
+}
+export type SharedData = Awaited<ReturnType<typeof loadShared>>;

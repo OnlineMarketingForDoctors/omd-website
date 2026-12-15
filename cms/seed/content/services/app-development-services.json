@@ -1,0 +1,3537 @@
+{
+ "slug": "app-development-services",
+ "title": "Apps for Doctors | Medical App Development",
+ "pageTitle": "App Development Services",
+ "description": "Save time and money by using OMD custom web, iOS and Android mobile app development for doctors. Book a complimentary discovery call today.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2022/02/App-Development-Services-banner.jpg",
+   "alt": "Apps for Doctors | Medical App Development"
+  },
+  "heading": "**App Development** Services",
+  "text": "Save time and money by using OMD\u00a0custom web and\u00a0mobile\u00a0application solutions. We help\u00a0clients\u00a0from small practices to medium and large-sized healthcare providers transform their digital patient\u00a0experience.",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A COMPLIMENTARY STRATEGY CALL",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>HOW CAN<br/>\nAN APP HELP </strong><br/>\nYOU AND YOUR<br/>\nPATIENTS</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "HOW CAN",
+     "width": 46.552,
+     "widthMobile": 100
+    },
+    {
+     "_key": "k7217b4a6fd",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>A custom application can help your organization encourage better patient outcomes, improve communication, offer greater convenience for patients, and simplify your internal workflows.</p><p>We\u2019re committed to the success of your project, and it shows in everything we create. We specialize in designing and developing custom healthcare apps for clients ranging from small practices &amp; clinics to medium- and large-sized healthcare providers.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "A custom application can help your organization encourage be",
+     "width": 46.552,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/types-bg.png",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k6733d634c8",
+      "prop": "content",
+      "value": "\"01\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k39c38c40cb",
+      "prop": "top",
+      "value": "153px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfa04aa2dce",
+      "prop": "right",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k510df4b206",
+      "prop": "bottom",
+      "value": "177px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3d7b16b016",
+      "prop": "left",
+      "value": "3057.8px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1649934411",
+      "prop": "width",
+      "value": "112.203px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k62d7534e41",
+      "prop": "color",
+      "value": "rgb(238, 238, 238)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "HOW CAN",
+   "_type": "layoutSection",
+   "anchorId": "help"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kcb52bca206",
+     "children": [
+      {
+       "_key": "ka0d502f857",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h2><strong>BENEFITS</strong> FOR PATIENTS</h2>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ff2d043f9",
+          "prop": "padding-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "BENEFITS FOR PATIENTS"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k29c83ddbd8",
+       "children": [
+        {
+         "_key": "ke20e39ed58",
+         "children": [
+          {
+           "_key": "k1db3f1ee51",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/Keeping-a-well-being-diary.png",
+               "alt": "Keeping a well-being diary"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>Keeping a<br/>\nwell-being diary</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "Keeping a",
+           "width": 20.673,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k82114fb341",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/Updated-information.png",
+               "alt": "Updated information"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>Updated information on drugs and vaccines</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "Updated information on drugs and vaccines",
+           "width": 20.673,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k0972a054cc",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/News-digests-and-reviews.png",
+               "alt": "News digests and reviews"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>News digests<br/>\nand reviews</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "News digests",
+           "width": 20.673,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k7adfb132b6",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/Online-consultations-with-doctors.png",
+               "alt": "Online consultations with doctors"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>Online consultations with doctors</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "Online consultations with doctors",
+           "width": 20.673,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 60,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "label": "Keeping a",
+         "_type": "layoutBox"
+        },
+        {
+         "_key": "kaa78de2c12",
+         "children": [
+          {
+           "_type": "layoutBox",
+           "_key": "k535916f8f8",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 7.5,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k1f5a8c6344",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k078f672987",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_key": "k5193b516a3",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/Easier-appointment-process.png",
+               "alt": "Easier appointment process"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>Easier appointment process</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "Easier appointment process",
+           "width": 20.673,
+           "widthMobile": 100
+          },
+          {
+           "_key": "kdd2bc1106e",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/Various-service-functions.png",
+               "alt": "Various service functions"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>Various service functions, such as reminders to take a drug or a calorie counter</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "Various service functions, such as reminders to take a drug ",
+           "width": 20.673,
+           "widthMobile": 100
+          },
+          {
+           "_key": "kaaa1667cc7",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/opportunity-to-create-a-personal-account.png",
+               "alt": "opportunity to create a personal account"
+              },
+              "align": "none",
+              "width": 122
+             },
+             "<p>The opportunity to create a personal account with an electronic medical record</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "label": "The opportunity to create a personal account with an electro",
+           "width": 20.673,
+           "widthMobile": 100
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "kd09d106d99",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 7.5,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k691f157a0c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k11bb6c64d3",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 60,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "label": "Easier appointment process",
+         "_type": "layoutBox"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kcbd7d169cd",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k017901dbf7",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<ul data-list=\"check\">\n<li>Keeping a well-being diary</li>\n<li>Updated information on drugs and vaccines</li>\n<li>News digests and reviews</li>\n<li>Online consultations with doctors</li>\n<li>Easier appointment process</li>\n<li>Various service functions, such as reminders to take a drug or a calorie counter</li>\n<li>The opportunity to create a personal account with an electronic medical record</li>\n</ul>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc44399e88e",
+          "prop": "display",
+          "value": "none"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb563753b69",
+          "prop": "display",
+          "value": "block"
+         }
+        ]
+       },
+       "label": "Keeping a well-being diary"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ke8d40acc35",
+        "prop": "padding-top",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcf331f7e15",
+        "prop": "padding-right",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84bef31e2f",
+        "prop": "padding-bottom",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b331e2301",
+        "prop": "padding-left",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdb663c6cf9",
+        "prop": "box-shadow",
+        "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "BENEFITS FOR PATIENTS"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/benefits-bg-1.png",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5fb579d797",
+      "prop": "padding-top",
+      "value": "0px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k1409fc005f",
+      "prop": "content",
+      "value": "\"02\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k44a3d145de",
+      "prop": "top",
+      "value": "264.703px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfa04aa2dce",
+      "prop": "right",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "keb7e743924",
+      "prop": "bottom",
+      "value": "437.688px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k034864a53d",
+      "prop": "left",
+      "value": "3042.31px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee990f221d",
+      "prop": "width",
+      "value": "127.688px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k62d7534e41",
+      "prop": "color",
+      "value": "rgb(238, 238, 238)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "BENEFITS FOR PATIENTS",
+   "_type": "layoutSection",
+   "anchorId": "benefits-patients"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>BENEFITS</strong> FOR OWNERS</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k86c30ec135",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "BENEFITS FOR OWNERS"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k1d553b405c",
+     "children": [
+      {
+       "_key": "k35c00f9484",
+       "children": [
+        {
+         "_key": "k193c791758",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2022/02/increased-patient-loyalty.png",
+             "alt": "increased patient loyalty"
+            },
+            "align": "left",
+            "width": 122
+           },
+           "<p><strong>Increased patient loyalty by offering valuable experience</strong></p><p>People tend to choose those healthcare services that can grant them full and convenient access to all their medical data and the ability to get all the information they need online, make an appointment, or view test results without leaving their homes.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1546f591d9",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Increased patient loyalty by offering valuable experience",
+         "width": 29.914,
+         "widthMobile": 100
+        },
+        {
+         "_key": "kd63542cc50",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2022/02/increased-engagement.png",
+             "alt": "Increased engagement"
+            },
+            "align": "left",
+            "width": 122
+           },
+           "<p><strong>Increased engagement by building a closer relationship with your patients</strong></p><p>Create a mobile application for a medical center that provides regular notifications about news, promotions, special offers, and appointment reminders. That way you will turn one-time clients into regular ones who will use your services for years.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfbdda07c79",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Increased engagement by building a closer relationship with ",
+         "width": 29.914,
+         "widthMobile": 100
+        },
+        {
+         "_key": "k73a80f5f74",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2022/02/better-decision-making.png",
+             "alt": "Better decision making"
+            },
+            "align": "left",
+            "width": 122
+           },
+           "<p><strong>Better decision making by collecting patient data</strong></p><p>An app is the easiest way to gather patient information. Everything is done automatically.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kedf63a8911",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Better decision making by collecting patient data",
+         "width": 29.914,
+         "widthMobile": 100
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "flex-start",
+        "directionMobile": "column",
+        "gap": 60,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "label": "Increased patient loyalty by offering valuable experience",
+       "_type": "layoutBox"
+      },
+      {
+       "_key": "k5f4ea3ccef",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k0bb05d8a26",
+         "children": [],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 12.414,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kae1b4d405c",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke78761072c",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d641da78f",
+            "prop": "display",
+            "value": "none"
+           }
+          ]
+         }
+        },
+        {
+         "_key": "k95d8388c3d",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2022/02/attract-new-patients.png",
+             "alt": "Attract New Patients"
+            },
+            "align": "left",
+            "width": 122
+           },
+           "<p><strong>Attract New<br/>\nPatients</strong></p><p>A convenient and useful app that makes your patients\u2019 lives easier can become your competitive advantage.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9f4a0a1401",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Attract New",
+         "width": 29.828,
+         "widthMobile": 100
+        },
+        {
+         "_key": "k79fb348e76",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2022/02/save-staff-time.png",
+             "alt": "Save Staff Time"
+            },
+            "align": "left",
+            "width": 122
+           },
+           "<p><strong>Save Staff<br/>\nTime</strong></p><p>If you manage a clinic, you can use an app that will be integrated with its centralized database. Then each doctor can view the patient\u2019s electronic medical record and history, test results, and make a new entry. The time that was spent on paperwork will now be used much more efficiently and improve the quality of services.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8642b74faf",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Save Staff",
+         "width": 29.828,
+         "widthMobile": 100
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k5b9b4781e2",
+         "children": [],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 12.414,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kae1b4d405c",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8109dae0bb",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kde7166c550",
+            "prop": "display",
+            "value": "none"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "flex-start",
+        "directionMobile": "column",
+        "gap": 60,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "label": "Attract New",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k709ff807bb",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k2c484f3638",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<ul data-list=\"check\">\n<li><strong>Increased patient loyalty by offering valuable experience</strong><br/>People tend to choose those healthcare services that can grant them full and convenient access to all their medical data and the ability to get all the information they need online, make an appointment, or view test results without leaving their homes.</li>\n<li><strong>Increased engagement by building a closer relationship with your patients</strong><br/>Create a mobile application for a medical center that provides regular notifications about news, promotions, special offers, and appointment reminders. That way you will turn one-time clients into regular ones who will use your services for years.</li>\n<li><strong>Better decision making by collecting patient data</strong><br/>An app is the easiest way to gather patient information. Everything is done automatically.</li>\n<li><strong>Attract New Patients</strong><br/>A convenient and useful app that makes your patients\u2019 lives easier can become your competitive advantage.</li>\n<li><strong>Save Staff </strong><strong>Time</strong><br/>If you manage a clinic, you can use an app that will be integrated with its centralized database. Then each doctor can view the patient\u2019s electronic medical record and history, test results, and make a new entry. The time that was spent on paperwork will now be used much more efficiently and improve the quality of services.</li>\n</ul>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k48b1d4786b",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcf771dfdbe",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k8ad80ae418",
+        "prop": "display",
+        "value": "block"
+       }
+      ]
+     },
+     "label": "Increased patient loyalty by offering valuable experiencePeo"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/benefits-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k34f3831561",
+      "prop": "padding-top",
+      "value": "240px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k76e1446cda",
+      "prop": "margin-top",
+      "value": "-120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8892fb7e5",
+      "prop": "margin-top",
+      "value": "40px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "kab289d6e9d",
+      "prop": "content",
+      "value": "\"03\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kf47b2a9d34",
+      "prop": "top",
+      "value": "382.312px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfa04aa2dce",
+      "prop": "right",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8881ea41db",
+      "prop": "bottom",
+      "value": "712.078px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k034864a53d",
+      "prop": "left",
+      "value": "3042.31px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee990f221d",
+      "prop": "width",
+      "value": "127.688px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k44b4d629ac",
+      "prop": "opacity",
+      "value": "0.05"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "BENEFITS FOR OWNERS",
+   "_type": "layoutSection",
+   "anchorId": "benefits-owners"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>LET US HELP TURN YOUR VISION INTO REALITY<br/>\nWITH <strong>OUR APP DEVELOPMENT SERVICES</strong></h2>",
+       {
+        "_type": "buttonLink",
+        "label": "SOUNDS GOOD! BOOK ME A COMPLIMENTARY STRATEGY CALL",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdacdf06947",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "LET US HELP TURN YOUR VISION INTO REALITY"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/cta-bg-1.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke70e458807",
+      "prop": "background-position",
+      "value": "50% 50%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "LET US HELP TURN YOUR VISION INTO REALITY",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong></strong><strong>TYPES OF<br/>\nHEALTHCARE<br/>\nAPPS</strong> WE<br/>\nDEVELOP</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "TYPES OF",
+     "width": 46.552,
+     "widthMobile": 100
+    },
+    {
+     "_key": "kce88918243",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>Healthcare apps save patients\u2019 and doctors\u2019 time and improve care quality due to facilitated visit scheduling, patient examination and treatment. With a team of highly experienced developers, we offer medical app development services that will help build, grow and scale your organization.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Healthcare apps save patients\u2019 and doctors\u2019 time and improve",
+     "width": 46.552,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/types-bg.png",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k091a18594f",
+      "prop": "padding-top",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "kce8fab950e",
+      "prop": "content",
+      "value": "\"04\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k888c6ebbcb",
+      "prop": "top",
+      "value": "147.594px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfa04aa2dce",
+      "prop": "right",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka3170b68a4",
+      "prop": "bottom",
+      "value": "164.406px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k87b1946e3e",
+      "prop": "left",
+      "value": "3041.11px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k032b39080b",
+      "prop": "width",
+      "value": "128.891px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k62d7534e41",
+      "prop": "color",
+      "value": "rgb(238, 238, 238)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "TYPES OF",
+   "_type": "layoutSection",
+   "anchorId": "types"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k591ba08594",
+     "children": [
+      {
+       "_key": "k429b09ae0b",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ff2d043f9",
+          "prop": "padding-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k513be2a7e7",
+          "prop": "display",
+          "value": "block"
+         }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kace9b311c2",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "<img ",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/02/Apps-for-Medical-Professionals.png",
+        "alt": "Apps for Medical Professionals"
+       }
+      },
+      {
+       "_key": "kd76681381d",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4><strong>Apps for Medical Professionals</strong></h4><ul data-list=\"check\">\n<li>Appointment management applications.</li>\n<li>Remote patient diagnosing applications.</li>\n<li>Remote patient monitoring applications (e.g., for diabetes, COPD, cardiac diseases management).</li>\n<li>Medical networking and education applications (e.g., tele-education, VR-based simulation of patient examination).</li>\n</ul>"
+        ]
+       },
+       "label": "Apps for Medical Professionals"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 48.276,
+     "widthMobile": 100,
+     "label": "<img "
+    },
+    {
+     "_key": "k0116b9c460",
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k1710e6b96a",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/02/Apps-for-Medical-Professionals.png",
+      "alt": "Apps for Medical Professionals"
+     },
+     "displayWidth": 560,
+     "width": 48.276,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ka00e99afce",
+      "prop": "padding-bottom",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "<img ",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/02/Apps-for-Healthcare-Providers.png",
+      "alt": "Apps for Healthcare Providers"
+     },
+     "displayWidth": 540,
+     "width": 46.552,
+     "widthMobile": 100
+    },
+    {
+     "_key": "k605ddfc791",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><strong>Apps for Healthcare Providers</strong></h4><ul data-list=\"check\">\n<li>Clinical assistance apps with EMR/EHR access.</li>\n<li>Timetable scheduling applications.</li>\n<li>Billing applications.</li>\n<li>Inventory management apps.</li>\n<li>Drug inventory tracking applications.</li>\n<li>Digital workplaces for doctors and nurses.</li>\n</ul>"
+      ]
+     },
+     "label": "Apps for Healthcare Providers",
+     "width": 46.552,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/Apps-for-Healthcare-Providers-bg-1.png",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5fb579d797",
+      "prop": "padding-top",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "Apps for Healthcare Providers",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kd211b7e342",
+     "children": [
+      {
+       "_key": "kff1e5251ab",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k8a75f57028",
+          "prop": "display",
+          "value": "none"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k9405e7d36c",
+          "prop": "display",
+          "value": "block"
+         }
+        ]
+       },
+       "label": "<img ",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/02/Patient-Centered-Apps.png",
+        "alt": "Patient-Centered Apps"
+       }
+      },
+      {
+       "_key": "k92ebf5e2c9",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4><strong>Patient-Centered Apps</strong></h4><ul data-list=\"check\">\n<li>Appointment scheduling applications.</li>\n<li>Patient portals (featuring access to personal health records and lab tests results, prescription refill requesting, appointment scheduling).</li>\n<li>Telemedicine applications (e.g., primary care telemedicine, teleneurology, telerehabilitation).</li>\n<li>Fitness and wellness apps:\n<ul>\n<li>For vital signs monitoring, e.g., blood pressure, pulse, blood glucose.</li>\n<li>For healthy habits monitoring, e.g., water intake tracking, calories calculator, activity tracking.</li>\n<li>For menstrual cycle and pregnancy monitoring.</li>\n</ul>\n</li>\n<li>Mental health apps (e.g., meditation apps, stress management apps).</li>\n</ul>"
+        ]
+       },
+       "label": "Patient-Centered Apps"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 46.552,
+     "widthMobile": 100,
+     "label": "<img "
+    },
+    {
+     "_key": "kfa4d7dba71",
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k58d7ad7e76",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/02/Patient-Centered-Apps.png",
+      "alt": "Patient-Centered Apps"
+     },
+     "displayWidth": 540,
+     "width": 46.552,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/Patient-Centered-Apps-bg.png",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8322c78052",
+      "prop": "background-position",
+      "value": "100% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5fb579d797",
+      "prop": "padding-top",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "<img ",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kf3a1e3c49a",
+     "children": [
+      {
+       "_key": "k644e5e177c",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h2><strong>MEDICAL<br/>\nAPPLICATIONS</strong><br/>\nWITH RICH FEATURES<br/>\nAND FUNCTIONALITY</h2>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ff2d043f9",
+          "prop": "padding-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k10bce8d370",
+          "prop": "color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7fa91e7c9b",
+          "prop": "color",
+          "value": "inherit",
+          "target": "h1, h2, h3, h4, h5, h6"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "MEDICAL"
+      },
+      {
+       "_key": "kb04f213e33",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>We have extensive experience in custom, AHPRA-compliant healthcare app development. Our medical app developers build apps with features and functionality that address your organization\u2019s key needs.</p>",
+         {
+          "_type": "buttonLink",
+          "label": "BOOK A COMPLIMENTARY STRATEGY CALL",
+          "href": "/discovery-call-booking/",
+          "style": "green"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k10bce8d370",
+          "prop": "color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9d0eaa8354",
+          "prop": "color",
+          "value": "inherit",
+          "target": "h1, h2, h3, h4, h5, h6"
+         }
+        ]
+       },
+       "label": "We have extensive experience in custom, AHPRA-compliant heal"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 46.552,
+     "widthMobile": 100,
+     "label": "MEDICAL"
+    },
+    {
+     "_key": "k8b4785f8a2",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<ul data-list=\"check\">\n<li>Appointment scheduling</li>\n<li>Bill pay</li>\n<li>Physician search</li>\n<li>Location search</li>\n<li>Urgent care wait times</li>\n<li>Telehealth solutions</li>\n<li>Integration with wearable devices</li>\n<li>Secure messaging</li>\n<li>Patient notifications/reminders</li>\n<li>Navigation solutions</li>\n<li>Health summaries</li>\n<li>Lab results</li>\n<li>Symptom checker</li>\n<li>News and events</li>\n<li>Video library</li>\n</ul>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7c55ffd483",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "Appointment scheduling",
+     "width": 46.552,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/medical-applications-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kb5c240ed3c",
+      "prop": "padding-bottom",
+      "value": "210px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k4f658650b3",
+      "prop": "content",
+      "value": "\"05\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1d3ebf97b5",
+      "prop": "top",
+      "value": "313.5px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfa04aa2dce",
+      "prop": "right",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1d67d49971",
+      "prop": "bottom",
+      "value": "551.5px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k64b2e77375",
+      "prop": "left",
+      "value": "3042.91px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k774329c8b8",
+      "prop": "width",
+      "value": "127.094px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k44b4d629ac",
+      "prop": "opacity",
+      "value": "0.05"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "MEDICAL",
+   "_type": "layoutSection",
+   "anchorId": "applications"
+  },
+  {
+   "_key": "k1e95ec65c0",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kfc0f02aa8a",
+     "children": [
+      {
+       "_key": "k8e14300b1a",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h2>OUR <strong>PROCESS</strong></h2>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
+       "label": "OUR PROCESS"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kbb45922083",
+       "children": [
+        {
+         "_key": "k82d73274a7",
+         "children": [
+          {
+           "_key": "kff2d33e1e7",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/discovery.png",
+               "alt": "discovery"
+              },
+              "align": "left",
+              "width": 124
+             },
+             "<h4><strong>1<br/>\nDiscovery</strong></h4><p>Outlining a clear set of features and functionalities aligns our team with yours and places a set direction and scope on project implementation.</p>"
+            ]
+           },
+           "label": "1",
+           "width": 27.308,
+           "widthMobile": 100
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "kf8e2e1ac87",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 1.346,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k3442aca0d5",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_key": "k08a5b465bd",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/planning.png",
+               "alt": "planning"
+              },
+              "align": "left",
+              "width": 124
+             },
+             "<h4><strong>2<br/>\nPlanning</strong></h4><p>Establishing a roadmap and order in the design, development, testing and deployment allows clear milestones to be defined and checkpoints to be established between our team and yours.</p>"
+            ]
+           },
+           "label": "2",
+           "width": 27.308,
+           "widthMobile": 100
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "kb08d2a1445",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 1.346,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "ka36e4e68a4",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_key": "k4450bdc813",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/design.png",
+               "alt": "design"
+              },
+              "align": "left",
+              "width": 124
+             },
+             "<h4><strong>3<br/>\nDesign</strong></h4><p>Ensuring ease of access to and usability of features and functionalities increases the effectiveness of any custom health application.</p>"
+            ]
+           },
+           "label": "3",
+           "width": 27.308,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "label": "1",
+         "_type": "layoutBox"
+        },
+        {
+         "_key": "k8b509c6a89",
+         "children": [
+          {
+           "_key": "k4e39072782",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/development.png",
+               "alt": "development"
+              },
+              "align": "left",
+              "width": 124
+             },
+             "<h4><strong>4<br/>\nDevelopment</strong></h4><p>Our health app developers bring your custom health application concept to life.</p>"
+            ]
+           },
+           "label": "4",
+           "width": 27.308,
+           "widthMobile": 100
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k9965b02724",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 1.346,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k345d292b16",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_key": "k4e5e3ba12c",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/testing.png",
+               "alt": "testing"
+              },
+              "align": "left",
+              "width": 124
+             },
+             "<h4><strong>5<br/>\nTesting</strong></h4><p>First impressions are everything. Testing allows you to make a quality first impression with your application\u2019s end users.</p>"
+            ]
+           },
+           "label": "5",
+           "width": 27.308,
+           "widthMobile": 100
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k92e1f38ab6",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 1.346,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k24be7e169c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k1177e67b2d",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k9503c4198f",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 27.308,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k312da958d3",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kf7f74ba419",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "label": "4",
+         "_type": "layoutBox"
+        },
+        {
+         "_key": "k968a903829",
+         "children": [
+          {
+           "_key": "kaf8bfee09d",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2022/02/deployment.png",
+               "alt": "deployment"
+              },
+              "align": "left",
+              "width": 124
+             },
+             "<h4><strong>6<br/>\nDeployment</strong></h4><p>Now that your application has gone from concept to reality, it\u2019s time to start using it.</p>"
+            ]
+           },
+           "label": "6",
+           "width": 27.308,
+           "widthMobile": 100
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "ka300d89e21",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 1.346,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k04a16ac0c0",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k1ee3164203",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "kf21112fe40",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 27.308,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4c46d1f2ac",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kdc4212bfce",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k52a8d35dc3",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 1.346,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kd463ab0a16",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k54dd83c705",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k6df58a881c",
+           "children": [],
+           "layout": {
+            "direction": "column"
+           },
+           "width": 27.308,
+           "widthMobile": 100,
+           "style": {
+            "_type": "layoutStyle",
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kae1b4d405c",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka6f35b4836",
+              "prop": "display",
+              "value": "none"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k71bb683382",
+              "prop": "display",
+              "value": "none"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "label": "6",
+         "_type": "layoutBox"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k59f5c17e15",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k5d76351117",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<ol>\n<li><strong>Discovery</strong><br/>Outlining a clear set of features and functionalities aligns our team with yours and places a set direction and scope on project implementation.</li>\n<li><strong>Planning</strong><br/>Establishing a roadmap and order in the design, development, testing and deployment allows clear milestones to be defined and checkpoints to be established between our team and yours.</li>\n<li><strong>Design</strong><br/>Ensuring ease of access to and usability of features and functionalities increases the effectiveness of any custom health application.</li>\n<li><strong>Development</strong><br/>Our health app developers bring your custom health application concept to life.</li>\n<li><strong>Testing</strong><br/>First impressions are everything. Testing allows you to make a quality first impression with your application\u2019s end users.</li>\n<li><strong>Deployment</strong><br/>Now that your application has gone from concept to reality, it\u2019s time to start using it.</li>\n</ol>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka731b02b66",
+          "prop": "display",
+          "value": "none"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kc7606a5462",
+          "prop": "display",
+          "value": "block"
+         }
+        ]
+       },
+       "label": "DiscoveryOutlining a clear set of features and functionaliti"
+      },
+      {
+       "_key": "kef90f199bd",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kee92f9f7dc",
+          "prop": "display",
+          "value": "none"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k74bb438cfb",
+          "prop": "display",
+          "value": "block"
+         }
+        ]
+       },
+       "label": "<img ",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/02/mountain.png",
+        "alt": "mountain"
+       }
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "bgImage": {
+       "__wp": "wp-content/uploads/2022/02/mountain.png",
+       "alt": ""
+      },
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ke8d40acc35",
+        "prop": "padding-top",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcf331f7e15",
+        "prop": "padding-right",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b331e2301",
+        "prop": "padding-left",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84f0a434d9",
+        "prop": "background-size",
+        "value": "auto"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k306903a196",
+        "prop": "background-position",
+        "value": "100% 90%"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcaac7df210",
+        "prop": "background-repeat",
+        "value": "no-repeat"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdb663c6cf9",
+        "prop": "box-shadow",
+        "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "OUR PROCESS"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k76e1446cda",
+      "prop": "margin-top",
+      "value": "-120px"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4ff2d043f9",
+      "prop": "padding-bottom",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k20af1d633d",
+      "prop": "margin-top",
+      "value": "0px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "kd90cb97f9d",
+      "prop": "content",
+      "value": "\"06\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kad411b2a75",
+      "prop": "top",
+      "value": "390.406px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfa04aa2dce",
+      "prop": "right",
+      "value": "-10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k081117beb9",
+      "prop": "bottom",
+      "value": "730.969px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k509eced327",
+      "prop": "left",
+      "value": "3039.44px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1e0b267af5",
+      "prop": "width",
+      "value": "130.562px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9d69b7fab3",
+      "prop": "height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k62d7534e41",
+      "prop": "color",
+      "value": "rgb(238, 238, 238)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kaaa33f45e9",
+      "prop": "font-size",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke3af4786da",
+      "prop": "font-family",
+      "value": "Oswald"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1f46a3de15",
+      "prop": "font-weight",
+      "value": "700"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kd7b52dac73",
+      "prop": "line-height",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kda3e0bc291",
+      "prop": "transform",
+      "value": "matrix(1, 0, 0, 1, 0, -90)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "OUR PROCESS",
+   "_type": "layoutSection",
+   "anchorId": "process"
+  },
+  {
+   "_key": "ka2a1f63d98",
+   "children": [
+    {
+     "_key": "k17e59a7e93",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>HAVE A VISION BUT NEED HELP WITH<br/>\n<strong>BUILDING A PROTOTYPE?</strong></h2><p>We can help validate your app idea and build a Minimum Viable Product (MVP). <br/>To start off, we will deliver a prototype of your new app in 1-2 weeks. <br/>So, push the button and let us know about your needs, and OMD specialists will meet you halfway.</p>",
+       {
+        "_type": "buttonLink",
+        "label": "SOUNDING GOOD! BOOK ME A COMPLIMENTARY STRATEGY CALL",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9b7f494a5b",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "HAVE A VISION BUT NEED HELP WITH"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/02/cta-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k34f3831561",
+      "prop": "padding-top",
+      "value": "240px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k76e1446cda",
+      "prop": "margin-top",
+      "value": "-120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k20af1d633d",
+      "prop": "margin-top",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "HAVE A VISION BUT NEED HELP WITH",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k6e168808a3",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k1575e47520",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k8b0343262b",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "k8880aacdcf",
+     "label": "LISTEN TO OMD PODCAST",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCAST"
+     }
+    }
+   ]
+  }
+ ]
+}

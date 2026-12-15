@@ -1,0 +1,4079 @@
+{
+ "slug": "medical-sales-funnel",
+ "title": "Sales Funnel For Doctors, Dentists, Surgeons & Healthcare",
+ "pageTitle": "Sales Funnel",
+ "description": "Online Marketing For Doctors helps healthcare professionals acquire more patients through lead generation and nurturing sales funnels. Click to learn more.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/10/digital-marketing-strategy-banner.jpg",
+   "alt": "Sales Funnel For Doctors, Dentists, Surgeons & Healthcare"
+  },
+  "heading": "Sales **Funnel**",
+  "text": "Marketing Automation For Medical Professionals",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A COMPLIMENTARY STRATEGY SESSION",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><span class=\"script-xl\">Why</span><br/>\nWHY YOUR PRACTICE<br/>\nNEEDS A <strong>SALES FUNNEL</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Why"
+    },
+    {
+     "_key": "k2c442da3f0",
+     "children": [
+      {
+       "_key": "kf30a1b804b",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>Spending money on a website that doesn\u2019t help you sell is like setting fire to a pile of $50 notes. But you already knew that, right? The question is how do you make a website deliver results for your practice? </p><p>You could try and figure it all out yourself \u2013 as if you have the time to come up with a workable strategy \u2013 in between, patient care, emails, phone calls, customer support and everything else involved in running your practice. Good luck with that!</p><p>What you ideally need is a reliable online marketing expert \u2013 available on-demand \u2013 who could recommend specific solutions to attract and convert prospects and then put those recommendations into practice. That\u2019s where we come in.</p><p>Online Marketing for Doctors can create custom websites that do more than look great \u2026they\u2019re designed to sell. Because at Online Marketing For Doctors we don\u2019t just create stunning websites, we create custom website sales funnels.</p>"
+        ]
+       },
+       "label": "Spending money on a website that doesn\u2019t help you sell is li",
+       "width": 65.517,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kca460c85af",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/sales-funnel.png",
+        "alt": "sales funnel"
+       },
+       "displayWidth": 360,
+       "width": 31.034,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Spending money on a website that doesn\u2019t help you sell is li",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Why",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">How</span><br/>\nHOW DO WE CREATE A <strong>HIGH-CONVERTING<br/>\nSALES FUNNEL</strong> FOR YOUR PRACTICE </h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "How"
+    },
+    {
+     "_key": "ke20e39ed58",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "ka48665465e",
+       "children": [
+        {
+         "_key": "k1db3f1ee51",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Attract</span><br/>\n<strong>Attract Ideal<br/>\nPatients</strong></h4><p>We target and attract procedure-specific patients into your medical practice with sales funnels. As a prospect ascends through the funnel, we\u2019re filtering out bad fit prospects so you end up with your IDEAL patients at the end.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Attract"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Attract"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf84f74ed99",
+       "children": [
+        {
+         "_key": "k82114fb341",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Pre Sell</span><br/>\n<strong>Pre-Sell<br/>\nYour Services</strong></h4><p>We create eBooks, quizzes, and lead magnet funnels designed to educate and pre-sell leads on your services. So by the time you speak with them they view you as a trusted expert.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Pre Sell"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Pre Sell"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4c91dfbbf8",
+       "children": [
+        {
+         "_key": "k0972a054cc",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Filter</span><br/>\n<strong>Filter Out Bad-<br/>\nFit Prospects</strong></h4><p>No more wasting time speaking with price-shoppers and tire kickers. We implement systems designed to \u2018filter out\u2019 unqualified leads\u2026 and pass highly qualified leads off to you.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Filter"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Filter"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3bb6778994",
+       "children": [
+        {
+         "_key": "k7adfb132b6",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Nurture</span><br/>\n<strong>Nurture Leads<br/>\nInto Patients</strong></h4><p>Most people are not ready to commit to your practice and services the first day they learn about you. We implement nurturing sequences designed to \u201cwarm-up\u201d &amp; CONNECT with your leads while moving them through the buyer\u2019s journey.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Nurture"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Nurture"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Attract",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "How",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k11946164ea",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 48.276,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc148ee6dfc",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0e44a5ff9b",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "ka1ed94a395",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script desktop-only\">C</span> <strong>CUSTOMER STORY</strong></h4><p>The information pack that Dr Hodgkinson was offering, despite getting quite a few sign-ups, was not resulting in as many engagement and conversions as they wanted. So we proposed</p><p><strong>3 types of sales funnels;</strong></p><ul data-list=\"check\">\n<li>High Valued Video Funnel &amp; Story Telling; with an Engaging Email &amp; SMS Nurturing Sequence + Attractive Offer</li>\n<li>An Education Webinar About Nose Surgery &amp; Story Telling; with an Engaging Email &amp; SMS Nurturing Sequence + Attractive Offer</li>\n<li>An Interactive Facelift Quiz + Attractive Offer</li>\n</ul><p><em>\"The number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\"</em></p><p><strong>Dr Darryl Hodgkinson<br/>\n</strong></p>",
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/Daryl-Hodgkinson.png",
+         "alt": "Daryl Hodgkinson"
+        },
+        "align": "none",
+        "width": 329
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "C",
+     "width": 48.276,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/10/customer-story-dr-hodgkinson-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k471e7c74c9",
+      "prop": "min-height",
+      "value": "120vh"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2ea3b3ff90",
+      "prop": "background-attachment",
+      "value": "fixed"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6a1ca8da5b",
+      "prop": "min-height",
+      "value": "0"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k89ea6eba29",
+      "prop": "background-attachment",
+      "value": "scroll"
+     }
+    ]
+   },
+   "label": "C",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Why</span><br/>\nWHY <strong>SALES FUNNELS</strong> ARE CRUCIAL</h3><p>Without a website sales funnel,<br/>\nyour business has limited options for growth:</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k03e4082b11",
+        "prop": "font-size",
+        "value": "16px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Why"
+    },
+    {
+     "_key": "k65081cb028",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kae39fcf498",
+       "children": [
+        {
+         "_key": "k52a0d21c06",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Lead generation</strong> will be <strong>sporadic</strong> at best and <strong>unpredictable</strong>.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k25f2cc9cc5",
+            "prop": "background-position",
+            "value": "50% 0%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Lead generation will be sporadic at best and unpredictable."
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Lead generation will be sporadic at best and unpredictable."
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k683e4ccaeb",
+       "children": [
+        {
+         "_key": "k4745814a97",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Traffic</strong> will be <strong>lower quality</strong> and significantly lower volume overall.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k25f2cc9cc5",
+            "prop": "background-position",
+            "value": "50% 0%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Traffic will be lower quality and significantly lower volume"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Traffic will be lower quality and significantly lower volume"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9e79e742af",
+       "children": [
+        {
+         "_key": "k57129096c1",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>For leads that do come in, you\u2019ll have to <strong>invest more time</strong> into following up manually, and more time into <strong>educating them</strong> on your offer.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k25f2cc9cc5",
+            "prop": "background-position",
+            "value": "50% 0%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "For leads that do come in, you\u2019ll have to invest more time i"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "For leads that do come in, you\u2019ll have to invest more time i"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "ka24defab5b",
+       "children": [
+        {
+         "_key": "k37e9e7d96a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Fewer leads will convert in total because your site will <strong>not be optimised</strong> to focus on the client\u2019s needs.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k25f2cc9cc5",
+            "prop": "background-position",
+            "value": "50% 0%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Fewer leads will convert in total because your site will not"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 22.414,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Fewer leads will convert in total because your site will not"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Lead generation will be sporadic at best and unpredictable.",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Why",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Why</span><br/>\nWHY <strong>CHOOSE US</strong><br/>\nFOR GOOGLE ADS SERVICES</h3><p>Our approach to PPC is simple: No matter how much you spend, buy the most valuable traffic first.<br/>\nOur dedicated focus on earning more income per click produces real results for our PPC advertising clients:</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k03e4082b11",
+        "prop": "font-size",
+        "value": "16px"
+       }
+      ]
+     },
+     "label": "Why"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k33f6695db0",
+     "children": [
+      {
+       "_key": "kc45a1d3f83",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k37c350ecba",
+         "children": [
+          {
+           "_key": "k8171f9a666",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/done-for-you-work.png",
+            "alt": "done for you work"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k4a1d9547a8",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Done For You Work</h4><p>We do all the hard work for you. We use proven best practices in our sales copywriting and design.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Done For You Work"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Done For You Work"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k9636c4155e",
+         "children": [
+          {
+           "_key": "kbf029d55b8",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/more-traffic.png",
+            "alt": "more traffic"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kff176af433",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Result Driven</h4><p>We\u2019re focused on getting you results. We know that our business only grows if we help our clients grow their bottom line.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Result Driven"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Result Driven"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k31ae86304a",
+         "children": [
+          {
+           "_key": "k60dbb0330e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/unmatched-quality.png",
+            "alt": "un"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "ka498409f38",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Unmatched Quality</h4><p>We are systematic in how we double check our work before we share it with you. To be doubly sure we recheck everything before launch.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Unmatched Quality"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Unmatched Quality"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Done For You Work",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k49c3c5b7b1",
+     "children": [
+      {
+       "_key": "ke6131c26b2",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kca15940f1f",
+         "children": [
+          {
+           "_key": "k9ead4f019e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/seo.png",
+            "alt": "seo"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k5d606b6850",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Globally Based</h4><p>There is no need to worry about communication or time-zone issues when it comes to getting your project done.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Globally Based"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Globally Based"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k4487e58ea9",
+         "children": [
+          {
+           "_key": "kfaf5ce06eb",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/only-proven-practices.png",
+            "alt": "only proven practices"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k6718598c9f",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Only Proven Practices</h4><p>We know what works because we test it. Peace of mind comes from working with marketing professionals who practice what they preach in their own business.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Only Proven Practices"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Only Proven Practices"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k3d655e95bf",
+         "children": [
+          {
+           "_key": "k666eac592a",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/pays-for-itself.png",
+            "alt": "pays for itself"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k6ea8bc5f61",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>It Pays For Itself</h4><p>Our service consistently pays you dividends and ultimately costs you nothing because it generates patients and revenue for your business.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "It Pays For Itself"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "It Pays For Itself"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Globally Based",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k83790d9b0c",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k6d5fec1362",
+       "children": [
+        {
+         "_key": "kbdd2e0a0cf",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
+          "alt": "sales funnel"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k785f48a278",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Generate More<br/>\nQualified Leads</h4><p>Our sales funnel solutions are designed to get you higher quality leads. That means you can spend less time selling and more time closing.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Generate More"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Generate More"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k30b8dafd9d",
+       "children": [
+        {
+         "_key": "k9244e1f4cb",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
+          "alt": "Build up your reputation with referring doctors"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kf819c909f7",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Be Seen As An<br/>\nAuthority</h4><p>Our sales funnel solutions provide a polished, client-focused experience that position your medical practice as the market leader.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Be Seen As An"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Be Seen As An"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k995842137b",
+       "children": [
+        {
+         "_key": "k6b7c3ecc1e",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/save-time.png",
+          "alt": ""
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kf8e2e5f853",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Save Time<br/>\nFollowing-Up</h4><p>With automated follow-up emails (which are included in our two top packages) pre-sold leads come to you.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Save Time"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Save Time"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Generate More",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Why",
+   "_type": "layoutSection",
+   "anchorId": "services"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k591ba08594",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 48.276,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf96ad2e944",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k474f2d51cd",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k0116b9c460",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script desktop-only\">S</span> <strong>SOUNDS TERRIFIC!</strong></h4><p><strong>How much will it cost me to work with the best?</strong></p><p>We wish it was that simple! Our services start at about $3,000 for a basic sales funnel.</p><p>We do our best to work within your budget. Make no mistake -we want your business. But expecting a website that functions just like Amazon.com for $3,000 is not realistic. We work with Practices that understand the value of working with professionals who deliver quality work, and quality work takes time.</p><p>Admittedly working with experts can appear expensive, but not as expensive as working with Joe Blow, who quotes an upfront low price. (You know him\u2026 he\u2019s the one who takes your money and either doesn\u2019t finish the project or only delivers an inferior result, leaving you to hire someone else to get it done properly.)</p><p>You deserve to engage with people that have your best interests at heart, and who want to deliver a quality service in a reasonable time. You deserve to work with OMD.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "S",
+     "width": 48.276,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/10/sounds-terrific-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k471e7c74c9",
+      "prop": "min-height",
+      "value": "120vh"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2ea3b3ff90",
+      "prop": "background-attachment",
+      "value": "fixed"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6a1ca8da5b",
+      "prop": "min-height",
+      "value": "0"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k89ea6eba29",
+      "prop": "background-attachment",
+      "value": "scroll"
+     }
+    ]
+   },
+   "label": "S",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>OUR SUCCESSFUL <strong>CASE STUDIES</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4104d7813e",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "OUR SUCCESSFUL CASE STUDIES"
+    },
+    {
+     "_key": "k0656f06a58",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7ef62ca612",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "_type": "layoutShared",
+     "which": "caseStudies"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "OUR SUCCESSFUL CASE STUDIES",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_key": "kff1e5251ab",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k92ebf5e2c9",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k16e45eb457",
+       "children": [
+        {
+         "_key": "kc8349f2f06",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cThe number of requests for consultations is at least double"
+        },
+        {
+         "_key": "k1a01fee4fe",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Darryl Hodgkinson </strong><br/>\nM.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon<br/>\nOwner of Double Bay Day Surgery</p>"
+          ]
+         },
+         "label": "Dr Darryl Hodgkinson"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf8a6556b54",
+          "prop": "left",
+          "value": "-1510px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9efcbbb89a",
+          "prop": "width",
+          "value": "2200px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1e5fdd3a9c",
+          "prop": "height",
+          "value": "356px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cThe number of requests for consultations is at least double"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3550e773ea",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kafed5259a6",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k496703d102",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k8089ce6708",
+       "children": [
+        {
+         "_key": "k352aa40488",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/dr-hodgkinson-testimonial.jpg",
+          "alt": "dr hodgkinson testimonial"
+         },
+         "displayWidth": 560
+        },
+        {
+         "_key": "k464400b692",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Daryl-Hodgkinson.png",
+          "alt": "Daryl Hodgkinson"
+         },
+         "displayWidth": 512
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "kfd1b597a1d",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kea4c731ffb",
+       "children": [
+        {
+         "_key": "kc2ea539f27",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/naveen-somia-testimonial.jpg",
+          "alt": "naveen somia testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "kecf3ec2ba1",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cOver the last 12 months, we have increased the web traffic by over 100% and also increased the conversion by over 100%.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cOver the last 12 months, we have increased the web traffic "
+        },
+        {
+         "_key": "ka2f303f431",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Naveen Somia </strong><br/>\nMBBS, PhD, FRACS Plastic Surgeon</p>"
+          ]
+         },
+         "label": "Dr Naveen Somia"
+        },
+        {
+         "_key": "kc003586d6c",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Naveen-Somia.png",
+          "alt": "Naveen Somia"
+         },
+         "displayWidth": 332
+        },
+        {
+         "_key": "k271ff6992b",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/mark-attalla-testimonial.jpg",
+          "alt": "mark attalla testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k8a8b307a68",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe found that we are spending almost one-fourth of our previous budget and getting double the conversion which is a great deal to achieve in a short period of time.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe found that we are spending almost one-fourth of our prev"
+        },
+        {
+         "_key": "kd691c6240c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Mark Attalla</strong><br/>\nCosmetic Surgeon<br/>\nOwner of Chelsea Cosmetics</p>"
+          ]
+         },
+         "label": "Dr Mark Attalla"
+        },
+        {
+         "_key": "k8268121c40",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Mark-Attalla.png",
+          "alt": "Mark Attalla"
+         },
+         "displayWidth": 329
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cOver the last 12 months, we have increased the web traffic "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k72bf2fc1da",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k360f9c4fb7",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8546c1c824",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kc0c5ff9580",
+       "children": [
+        {
+         "_key": "kbcc9c7b6c6",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/michael-yunaev-testimonial.jpg",
+          "alt": "michael yunaev testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "kd4c754c26d",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe\u2019ve seen a significant increase in our website traffic by over 200%, we\u2019ve gone from having 12 enquiries to anywhere from 50 to 100 enquiries in a month, while consistently filling our list times at the hospital.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+        },
+        {
+         "_key": "kda3eebd58d",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Michael Yunaev</strong><br/>\nCosmetic Surgeon,<br/>\nSpecialist Breast (Oncoplastic)</p>"
+          ]
+         },
+         "label": "Dr Michael Yunaev"
+        },
+        {
+         "_key": "kf10e0b4c8b",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Michael-Yunaev.png",
+          "alt": "Michael Yunaev"
+         },
+         "displayWidth": 371
+        },
+        {
+         "_key": "k88577ff9e7",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/james-nadin-testimonial.jpg",
+          "alt": "james nadin testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "kb7d07b9ee7",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cEnquiries have gone crazy and the number of enquiries has increased three-fold ever since they started 6 months ago. The team and Huyen have been very responsive to support us along the way with our IT problems, they are very thorough and results-driven with their work. We would highly recommend them.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cEnquiries have gone crazy and the number of enquiries has i"
+        },
+        {
+         "_key": "k4f095b4b06",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>James Nadin</strong><br/>\nCEO of ICCM &amp; Crown Clinic</p>"
+          ]
+         },
+         "label": "James Nadin"
+        },
+        {
+         "_key": "kff8651791f",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/James-Nadin.png",
+          "alt": "James Nadin"
+         },
+         "displayWidth": 340
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cOver the last 12 months, we have increased the web traffic ",
+     "_type": "layoutBox"
+    },
+    {
+     "_key": "keee0a6cf73",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k1dd4bbdd6e",
+       "children": [
+        {
+         "_key": "k989ea41962",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/12/lumiere-beauty-clinic-testimonial-1.jpg",
+          "alt": "lumiere beauty clinic testimonial"
+         },
+         "displayWidth": 440
+        },
+        {
+         "_key": "k9f5c1f6030",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/11/christy-xuan-signature.png",
+          "alt": "christy xuan signature"
+         },
+         "displayWidth": 310
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k22e6189234",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k15c06020bd",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k181b5f4b5d",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k70600d14eb",
+       "children": [
+        {
+         "_key": "k7af2dfe017",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe've seen a significant increase in our website traffic and enquiries by over 300%, with an obvious uptake in new patient enquiries and conversions coming through the clinic. We've seen a complete turnaround in our online presence in several spaces that we are advertising in.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe've seen a significant increase in our website traffic an"
+        },
+        {
+         "_key": "ka4e2b99712",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Ms Christy Xuan</strong><br/>\nOwner of Lumiere Beauty Clinic</p>"
+          ]
+         },
+         "label": "Ms Christy Xuan"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k084949ab02",
+          "prop": "right",
+          "value": "-1990px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k893092bac9",
+          "prop": "left",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8803b7b72b",
+          "prop": "width",
+          "value": "2800px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f74a96965",
+          "prop": "height",
+          "value": "329px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cWe've seen a significant increase in our website traffic an"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cWe've seen a significant increase in our website traffic an",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>STILL HAVE SOME <strong>QUESTIONS?</strong></h3><p>Why don\u2019t you schedule a complementary sales funnel strategy with us today? So we can show you how it works and give you a clear roadmap on how to double your number of patients in the next 6 months?</p>",
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER",
+        "href": "/website-audit/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "STILL HAVE SOME QUESTIONS?"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k61fd74a907",
+      "prop": "background-color",
+      "value": "rgb(255, 243, 242)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "STILL HAVE SOME QUESTIONS?",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k5224d3b294",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k157e8a0f0f",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k4a6c7e57ef",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "k04cd33e885",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

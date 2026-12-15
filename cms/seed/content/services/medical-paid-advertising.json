@@ -1,0 +1,5434 @@
+{
+ "slug": "medical-paid-advertising",
+ "title": "Google Ads for Doctors & Medical Practices",
+ "pageTitle": "Google Advertising",
+ "description": "Unlock the power of Google Ads! Reach more patients, grow your practice, and succeed with our paid advertising strategies for doctors, surgeons and clinics.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/09/default-banner.jpg",
+   "alt": "Google Ads for Doctors & Medical Practices"
+  },
+  "heading": "**Google** Ads",
+  "text": "Run Profitable Campaigns that Give You Steady Bookings \u2013\nAll Year Long",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A GOOGLE ADS STRATEGY SESSION",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><span class=\"script-xl\">Google</span><br/>\nGOOGLE <strong>ADS</strong></h2><h4>Why They\u2019re Worth Getting Right</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Google"
+    },
+    {
+     "_key": "k2c442da3f0",
+     "children": [
+      {
+       "_key": "kf30a1b804b",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/google-ads.png",
+        "alt": "google ads"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kca460c85af",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<ul data-list=\"check\">\n<li>For every $1 a business spends on Google Ads, they receive $8 in profit. (Google Economic Report, 2020)</li>\n<li>Small businesses that use online ads and data analytics grow their revenue 4x higher than less digitally advanced businesses. (Google Economic Report, 2020)</li>\n<li>Google display campaigns reach 80% of internet users around the world (Google Benchmarks and Insights)</li>\n<li>The top 3 ad spots acquire 40% of the entire search page\u2019s clicks (Wordstream)</li>\n<li>98% of searchers select a business on page 1 of their results (Brightlocal)</li>\n</ul>"
+        ]
+       },
+       "label": "For every $1 a business spends on Google Ads, they receive $",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "For every $1 a business spends on Google Ads, they receive $",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Google",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">What</span><br/>\nWHAT DO <strong>GOOGLE</strong> ADS &amp;<br/>\n<strong>PPC</strong> ADVERTISING OFFER YOU?</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_key": "k29c83ddbd8",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2020/10/google-advertising.png",
+      "alt": "google advertising"
+     },
+     "displayWidth": 360
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k017901dbf7",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k44de1adcb6",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k888f49a00e",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdce5c4a07e",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5cefbbab78",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kd44d732726",
+         "children": [
+          {
+           "_key": "k61e3e758b1",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">1</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "1",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k868ce102f3",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Targeted reach</strong></p><p>Now you can advertise to people searching on Google. Even if you already are appearing in Google\u2019s search results, Google Ads can assist you to find new audiences using Google\u2019s advertising network.</p>"
+            ]
+           },
+           "label": "TARGETED REACH",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k5af73073ee",
+         "children": [
+          {
+           "_key": "k52888126b0",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">2</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "2",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k2aaae0ecdd",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Greater control</strong></p><p>You can continually edit your ads and adjust your budget to achieve the results you desire. You also have the flexibility to display a variety of ad formats and even target your ads to specific geographic locations and even languages.</p>"
+            ]
+           },
+           "label": "GREATER CONTROL",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "ka7c9f85be5",
+         "children": [
+          {
+           "_key": "kc4d1f6d1f4",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">3</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "3",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k81a83ae732",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Measurable value</strong></p><p>You\u2019re only charged when people click your ads with Pay Per Click. This means your advertising budget is going to stretch further as every cent of your budget is aimed at bringing new prospects to your business.</p>"
+            ]
+           },
+           "label": "MEASURABLE VALUE",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 58.621,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k8107caac2b",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke35d79e65a",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c69cca80d",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k86319940a0",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER",
+        "href": "/website-audit/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/main-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Why</span><br/>\nWHY USE<br/>\n<strong>GOOGLE</strong> ADS &amp; <strong>PPC</strong> ADVERTISING?</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Why"
+    },
+    {
+     "_key": "k35c00f9484",
+     "children": [
+      {
+       "_key": "k193c791758",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2020/10/google-ads-.png",
+        "alt": "google ads"
+       },
+       "displayWidth": 560,
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kd63542cc50",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<ul data-list=\"check\">\n<li>Results are immediate as search engines will show your ad instantly</li>\n<li>You immediately know if it\u2019s working. Fees are transparent</li>\n<li>You only pay when someone clicks on your ad and lands on your website</li>\n<li>Managing your daily budget is a simple process. Unlike other media channels, you can calculate your ROI with precision.</li>\n</ul>"
+        ]
+       },
+       "label": "Results are immediate as search engines will show your ad in",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Results are immediate as search engines will show your ad in",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Why",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k12c7c35db5",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 31.034,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1433a842b2",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0958b085ba",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k37161f4edc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script desktop-only\">W</span> <strong>WHAT YOU WILL GET FROM<br/>\nOUR GOOGLE ADS SERVICES</strong></h4><ul data-list=\"check\">\n<li>Keyword research</li>\n<li>Set up ad campaign groups &amp; structure</li>\n<li>Ad scheduling and targeting</li>\n<li>Landing pages &amp; split testing</li>\n<li>Bidding for ads</li>\n<li>Monitor analytics for bids, site &amp; conversion</li>\n<li>Ongoing development of bid tactics</li>\n<li>Add and subtract terms from the keyword list</li>\n<li>Refinement of landing pages &amp; ad copy</li>\n<li>A monthly written report on analytics</li>\n<li>Recommendations &amp; planning for coming months</li>\n<li>Introduce additional paid channels (as appropriate)</li>\n</ul>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "W",
+     "width": 65.517,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/10/google-ads-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k471e7c74c9",
+      "prop": "min-height",
+      "value": "120vh"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2ea3b3ff90",
+      "prop": "background-attachment",
+      "value": "fixed"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6a1ca8da5b",
+      "prop": "min-height",
+      "value": "0"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k89ea6eba29",
+      "prop": "background-attachment",
+      "value": "scroll"
+     }
+    ]
+   },
+   "label": "W",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Why</span><br/>\nWHY <strong>CHOOSE US</strong><br/>\nFOR GOOGLE ADS SERVICES</h3><p>Our approach to PPC is simple: No matter how much you spend, buy the most valuable traffic first.<br/>\nOur dedicated focus on earning more income per click produces real results for our PPC advertising clients:</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Why"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k33f6695db0",
+     "children": [
+      {
+       "_key": "kc45a1d3f83",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k37c350ecba",
+         "children": [
+          {
+           "_key": "k8171f9a666",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/certified-google-partner.png",
+            "alt": "certified google partner"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k4a1d9547a8",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Certified Google Partner</h4><p>We have been certified as one of the Google Partners in Australia</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Certified Google Partner"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Certified Google Partner"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k9636c4155e",
+         "children": [
+          {
+           "_key": "kbf029d55b8",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/more-traffic.png",
+            "alt": "more traffic"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kff176af433",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>More Traffic</h4><p>We build, tune and manage campaigns that consistently deliver more traffic at the same or lesser costs.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "More Traffic"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "More Traffic"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k31ae86304a",
+         "children": [
+          {
+           "_key": "k60dbb0330e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/better-traffic.png",
+            "alt": ""
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "ka498409f38",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Better Traffic</h4><p>We don\u2019t sacrifice quality for quantity. Our campaign setup and management tactics deliver more of the highly qualified traffic that our clients need.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Better Traffic"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Better Traffic"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Certified Google Partner",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k49c3c5b7b1",
+     "children": [
+      {
+       "_key": "ke6131c26b2",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kca15940f1f",
+         "children": [
+          {
+           "_key": "k9ead4f019e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/lower-costs.png",
+            "alt": "lower costs"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k5d606b6850",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Lower Costs</h4><p>We\u2019re specialists in identifying and reducing inefficient PPC spending. There\u2019s simply no reason to pay more per click or customer acquisition than you need to.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Lower Costs"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Lower Costs"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k4487e58ea9",
+         "children": [
+          {
+           "_key": "kfaf5ce06eb",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/higher-return.png",
+            "alt": "higher return"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k6718598c9f",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Higher Return</h4><p>Our campaigns achieve ROI that make our clients look like rock stars to their boards and bosses. We build campaigns that are not only effective and efficient but driven by our client\u2019s business goals.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Higher Return"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Higher Return"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k3d655e95bf",
+         "children": [
+          {
+           "_key": "k666eac592a",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/fast-project-payback.png",
+            "alt": "fast project payback"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k6ea8bc5f61",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Fast Project Payback</h4><p>Our clients find that our Google Ads Accelerator projects pay for themselves very quickly, often within the first month.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Fast Project Payback"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Fast Project Payback"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Lower Costs",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k5692220cdb",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER",
+        "href": "/website-audit/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/main-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5f3b6705ee",
+      "prop": "background-color",
+      "value": "rgb(245, 245, 245)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Why",
+   "_type": "layoutSection",
+   "anchorId": "services"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WHY <strong>GOOGLE ADS?</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WHY GOOGLE ADS?"
+    },
+    {
+     "_key": "kd76681381d",
+     "label": "Google Ads drives an average of 75% conversions.",
+     "_type": "layoutHtml",
+     "html": "<style>.graph{position:relative;}.graph-list{text-align: center;}.graph-list>div{max-width:260px;position:absolute;}.graph-list-1{left:0;top:350px;}.graph-list-2{left:290px;top:70px;}.graph-list-3{left:580px;top:280px;}.graph-list-4{left:870px;top:0;}.graph-list strong{color:#00DB98;font-size:1.2em;}@media screen and (max-width: 1200px){.graph-list>div{max-width:22%;font-size: 15px;}}@media screen and (max-width: 1200px){.graph-list-1{left:0;top:80%;}}@media screen and (max-width: 1200px){.graph-list-2{left:25%;top:15%;}}@media screen and (max-width: 1200px){.graph-list-3{left:50%;top:65%;}}@media screen and (max-width: 1200px){.graph-list-4{left:75%;top:0;}}</style><div class=\"graph\">\n<svg id=\"Layer_1\" style=\"enable-background:new 0 0 1160 450;\" version=\"1.1\" viewbox=\"0 0 1160 450\" x=\"0px\" xml:space=\"preserve\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" y=\"0px\">\n<style type=\"text/css\">\n\t.st0{fill:#00DB98;}\n\t.st1{fill:none;stroke:#00DB98;stroke-width:2;stroke-miterlimit:10;}\n</style>\n<circle class=\"st0\" cx=\"130\" cy=\"327.5\" r=\"7.5\"></circle>\n<circle class=\"st0\" cx=\"420\" cy=\"197.5\" r=\"7.5\"></circle>\n<circle class=\"st0\" cx=\"710\" cy=\"257.5\" r=\"7.5\"></circle>\n<circle class=\"st0\" cx=\"1000\" cy=\"127.5\" r=\"7.5\"></circle>\n<polyline class=\"st1\" points=\"132,327 419,198 711,258 1000,127 \"></polyline>\n</svg>\n<div class=\"graph-list\">\n<div class=\"graph-list-1 animated bounceIn duration2 eds-on-scroll\">Google Ads drives an average of <strong>75%</strong> conversions.<br/><em>(WebFx)</em></div>\n<div class=\"graph-list-2 animated bounceIn duration2 eds-on-scroll\"><strong>35%</strong> of users buy a particular product within 5 days of the first search.<br/><em>(EMarketer)</em></div>\n<div class=\"graph-list-3 animated bounceIn duration2 eds-on-scroll\"><strong>63%</strong> of users admit that they clicked on Google Search Ads on the results page.<br/><em>(Clutch)</em></div>\n<div class=\"graph-list-4 animated bounceIn duration2 eds-on-scroll\">About <strong>40%</strong> of all online transactions occur on mobile devices.<br/><em>(Think on Google)</em></div>\n</div>\n</div>"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kae1b4d405c",
+      "prop": "display",
+      "value": "none"
+     }
+    ]
+   },
+   "label": "WHY GOOGLE ADS?",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">How To Run</span><br/>\nWE KNOW HOW TO RUN<br/>\nMEDICAL AD CAMPAIGNS - <strong>PROFITABLY</strong></h3><p>We designed our agency to solve the core challenges medical practices face when they attempt to run a profitable Google Ads campaign.<br/>\nOur proprietary targeting methods means we reach your core audience while being 100% compliant with all Google Ads Policies.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "How To Run"
+    },
+    {
+     "_key": "k98b4524920",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k9882b9d282",
+       "children": [
+        {
+         "_key": "k2164c46194",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Turbocharge</span><br/>\n<strong>We Turbocharge<br/>\nYour Campaigns</strong></h4><p>Medical marketing is all about showing your ads to the right audience, at the right time, in the right location. Our advanced targeting systems are designed to work within the restrictions of medical marketing on Google.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Turbocharge"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Turbocharge"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5567fd9e3d",
+       "children": [
+        {
+         "_key": "k7b312439f4",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Deliver</span><br/>\n<strong>We Deliver<br/>\nQuality Leads</strong></h4><p>Quality leads are the lifeblood of your business. Keep them flowing. Generate as many qualified leads as you need to hit your business goals \u2013 profitably, ethically, on-demand.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Deliver"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Deliver"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kcdeb135aaf",
+       "children": [
+        {
+         "_key": "kc4faa866d5",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Speak</span><br/>\n<strong>We Speak to Your<br/>\nSpecific Audience\u200b\u200b</strong></h4><p>Build and broadcast a name you are proud of. Develop a full suite of branded assets. Run trust-building advertising. Actively manage your online reputation.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Speak"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Speak"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Turbocharge",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "How To Run",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kd211b7e342",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 43.103,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k814733cf2a",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kedfbbae254",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "kfa4d7dba71",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script desktop-only\">C</span> <strong>CUSTOMER STORY</strong></h4><p>Chelsea Cosmetics had the goal to increase the number and quality of leads coming through Google Ads and to minimize Cost Per Lead.</p><p>At OMD we used the SKAG Google Ads Strategy to ensure the ads copy is directly matching the users\u2019 search queries, and increase the ads click-through rate. Another successful strategy we implemented was with bidding, and our negotiation process with Google which helped us make sure that we don\u2019t overpay Google and together with the SKAG structure, we could control the CPC moving forward of the keyword very well, and know the exact real cost of a particular keyword.</p><p>As a result, we achieved a 146% increase in leads and Reduced Google Ads cost to 1/4 of the previous budget.</p><p><em>\"We found that we are spending almost one-fourth of our previous budget and getting double the conversion, which is a great deal to achieve in a short period of time.\u201d</em></p><p><strong>Dr Attalla. Chelsea Cosmetics.</strong></p>",
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/Mark-Attalla.png",
+         "alt": "Mark Attalla"
+        },
+        "align": "none",
+        "width": 329
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "C",
+     "width": 53.448,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/10/customer-story-dr-attalla-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k471e7c74c9",
+      "prop": "min-height",
+      "value": "120vh"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2ea3b3ff90",
+      "prop": "background-attachment",
+      "value": "fixed"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6a1ca8da5b",
+      "prop": "min-height",
+      "value": "0"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k89ea6eba29",
+      "prop": "background-attachment",
+      "value": "scroll"
+     }
+    ]
+   },
+   "label": "C",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Google</span><br/>\nGOOGLE ADS SERVICES<br/>\n<strong>WE OFFER</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Google"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kb04f213e33",
+     "children": [
+      {
+       "_key": "k998de98455",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kdf8fc9bf0f",
+         "children": [
+          {
+           "_key": "k3fb7423c91",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/google-search-ads.png",
+            "alt": "google search ads"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "keeb0542efe",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Google Search Ads</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Google Search Ads"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Google Search Ads"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "ke369da61e6",
+         "children": [
+          {
+           "_key": "k261ac0b853",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/google-remarketing-ads.png",
+            "alt": "google remarketing ads"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k88a775cfda",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Google Remarketing Ads</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Google Remarketing Ads"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Google Remarketing Ads"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k4a4e128869",
+         "children": [
+          {
+           "_key": "k475ee00ae2",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/google-dynamic-search-ads.png",
+            "alt": "google dynamic search ads"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k0151dbd765",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Google Dynamic Search Ads</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Google Dynamic Search Ads"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Google Dynamic Search Ads"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Google Search Ads",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k12f1f3de11",
+     "children": [
+      {
+       "_key": "kd7b5a0f013",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k6f8bb54208",
+         "children": [
+          {
+           "_key": "kf6058286ad",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/google-display-ads.png",
+            "alt": "google display ads"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k52751dfe52",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Google Display Ads</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Google Display Ads"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Google Display Ads"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kbe5575c73a",
+         "children": [
+          {
+           "_key": "k79ccaa67e7",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/youtube-ads.png",
+            "alt": "youtube ads"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k25479cb17a",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Youtube Ads</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Youtube Ads"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Youtube Ads"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k3f6261f586",
+         "children": [
+          {
+           "_key": "ke8e6869351",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/gmail-ads.png",
+            "alt": "gmail ads"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kaebccef791",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Gmail Ads</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Gmail Ads"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Gmail Ads"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Google Display Ads",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "ka341d6dc07",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k4c3fade209",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd0f20617d3",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k57991f0aa6",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kd8f816e825",
+       "children": [
+        {
+         "_key": "k66992ba428",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/google-shopping-ads.png",
+          "alt": "google shopping ads"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k1d98a5b682",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Google Shopping Ads</h4>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Google Shopping Ads"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Google Shopping Ads"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k725ba4c34a",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf7e456114d",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2bd4a760d5",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka8892fb7e5",
+        "prop": "margin-top",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k20af1d633d",
+        "prop": "margin-top",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Google Shopping Ads",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Google",
+   "_type": "layoutSection",
+   "anchorId": "services"
+  },
+  {
+   "_key": "k1e95ec65c0",
+   "children": [
+    {
+     "_key": "k8e14300b1a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">5 Step</span><br/>\nOUR 5-STEP GOOGLE<br/>\n<strong>ADS PROCESS</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "5 Step"
+    },
+    {
+     "_key": "k82d73274a7",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kcdc95b5bf4",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4dfa30d164",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k594d64eb8e",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf8e2e1ac87",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k9c146ae4ad",
+         "children": [
+          {
+           "_key": "kbeafe4ebab",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">1</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "1",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "ke4f3356f23",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Check Your Compliance</strong></p><p>We make sure your service, facility, and initial ad copy fall within Google\u2019s regulations on medical marketing. We know their rules by heart, but we will often contact Google support directly before launching your ads to make sure your account won\u2019t break any rules.</p>"
+            ]
+           },
+           "label": "CHECK YOUR COMPLIANCE",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "ke01ca65588",
+         "children": [
+          {
+           "_key": "kceb7ed83f9",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">2</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "2",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "kf6a3d5a179",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Establish Your Tracking Systems</strong>\u200b</p><p>We set up every system we need to track your ad outcomes, verify you are delivering profitable leads, and improve your cost-per-acquisition over time. We deploy a suite of systems that integrate with each other to track conversions, record each lead\u2019s visit on your site, and upgrade your site\u2019s overall performance.</p>"
+            ]
+           },
+           "label": "ESTABLISH YOUR TRACKING SYSTEMS\u200b",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k8c2b677c46",
+         "children": [
+          {
+           "_key": "k7cc92bcd8a",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">3</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "3",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "kb8046ed3c3",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Analyze Your Competitors\u200b</strong></p><p>We analyze your competitors to find gaps in your market that you can easily fill. We review two sets of competitors: your direct competitors (other practices in your area going after the same patients) and your indirect competitors (other companies who are just advertising the same treatments as you). We identify your lowest-competition services that you can advertise at the greatest profit right away.</p>"
+            ]
+           },
+           "label": "ANALYZE YOUR COMPETITORS\u200b",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k0d00132a82",
+         "children": [
+          {
+           "_key": "k36148053c5",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">4</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "4",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "kdb39c1e859",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Run Your First Profitable Ads\u200b</strong></p><p>We run multiple ad groups for the services you wish to prioritize. We deliver you an initial set of profitable leads, all while collecting critical real-world data on how to best find, attract, and convert your ideal customers. We will begin to expand your ad campaigns to new services and patients, but only after we know for certain how to pull them in at a profit.</p>"
+            ]
+           },
+           "label": "RUN YOUR FIRST PROFITABLE ADS\u200b",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k04da5c9fc6",
+         "children": [
+          {
+           "_key": "k18bb3fe28f",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><span class=\"serif\">5</span></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "5",
+           "width": 20.0,
+           "widthMobile": 100
+          },
+          {
+           "_key": "k8704d94b4d",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p><strong>Continuously Improve And Develop Your Campaigns\u200b</strong></p><p>We will continuously improve your profitable ad campaigns. We deploy a suite of proven processes that will weed out your bad leads and prioritize your highest-converting patients. We monitor and improve each ad\u2019s quality score and the profitability of each of your services. Most important, we provide strategic monthly reporting filled with easy-to-action advice on how to continue to grow your practice. We are constantly on the lookout for new ways of generating high quality, low cost leads for you.</p>"
+            ]
+           },
+           "label": "CONTINUOUSLY IMPROVE AND DEVELOP YOUR CAMPAIGNS\u200b",
+           "width": 73.333,
+           "widthMobile": 100
+          }
+         ],
+         "layout": {
+          "direction": "row",
+          "align": "flex-start",
+          "directionMobile": "column",
+          "gap": 40,
+          "gapMobile": 0,
+          "justify": "space-between"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 58.621,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k632192d231",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 17.241,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc87eee2726",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4a90d04752",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "5 Step",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "ka2a1f63d98",
+   "children": [
+    {
+     "_key": "k17e59a7e93",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>OUR SUCCESSFUL <strong>CASE STUDIES</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9b7f494a5b",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "OUR SUCCESSFUL CASE STUDIES"
+    },
+    {
+     "_key": "k4015d3ace6",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k65913f9d2e",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "_type": "layoutShared",
+     "which": "caseStudies"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "OUR SUCCESSFUL CASE STUDIES",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k4678f5a997",
+   "children": [
+    {
+     "_key": "k9f944f1954",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k9e62ffc8f0",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k36b01910aa",
+       "children": [
+        {
+         "_key": "k620d81b084",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cThe number of requests for consultations is at least double"
+        },
+        {
+         "_key": "k0ab6be7cdb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Darryl Hodgkinson </strong><br/>\nM.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon<br/>\nOwner of Double Bay Day Surgery</p>"
+          ]
+         },
+         "label": "Dr Darryl Hodgkinson"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf8a6556b54",
+          "prop": "left",
+          "value": "-1510px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9efcbbb89a",
+          "prop": "width",
+          "value": "2200px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1e5fdd3a9c",
+          "prop": "height",
+          "value": "356px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cThe number of requests for consultations is at least double"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kc286cbfbd3",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k936a081a69",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf2ed02f966",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9b20564c1f",
+       "children": [
+        {
+         "_key": "k0d6ad1bfb8",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/dr-hodgkinson-testimonial.jpg",
+          "alt": "dr hodgkinson testimonial"
+         },
+         "displayWidth": 560
+        },
+        {
+         "_key": "k79fd965fb1",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Daryl-Hodgkinson.png",
+          "alt": "Daryl Hodgkinson"
+         },
+         "displayWidth": 512
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k3a22807ad5",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k0174121ddb",
+       "children": [
+        {
+         "_key": "k69b1078e51",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/naveen-somia-testimonial.jpg",
+          "alt": "naveen somia testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k9214b96230",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cOver the last 12 months, we have increased the web traffic by over 100% and also increased the conversion by over 100%.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cOver the last 12 months, we have increased the web traffic "
+        },
+        {
+         "_key": "kff3e3ff28b",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Naveen Somia </strong><br/>\nMBBS, PhD, FRACS Plastic Surgeon</p>"
+          ]
+         },
+         "label": "Dr Naveen Somia"
+        },
+        {
+         "_key": "k1f6eb42e92",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Naveen-Somia.png",
+          "alt": "Naveen Somia"
+         },
+         "displayWidth": 332
+        },
+        {
+         "_key": "k2320217388",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/mark-attalla-testimonial.jpg",
+          "alt": "mark attalla testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k89aaafc5dc",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe found that we are spending almost one-fourth of our previous budget and getting double the conversion which is a great deal to achieve in a short period of time.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe found that we are spending almost one-fourth of our prev"
+        },
+        {
+         "_key": "k385fb2c54a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Mark Attalla</strong><br/>\nCosmetic Surgeon<br/>\nOwner of Chelsea Cosmetics</p>"
+          ]
+         },
+         "label": "Dr Mark Attalla"
+        },
+        {
+         "_key": "k2e7d9b0efb",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Mark-Attalla.png",
+          "alt": "Mark Attalla"
+         },
+         "displayWidth": 329
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cOver the last 12 months, we have increased the web traffic "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k6a1740faf0",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k05191e455e",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kabdb4d7e72",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k75d314f02c",
+       "children": [
+        {
+         "_key": "kb3c9083a39",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/michael-yunaev-testimonial.jpg",
+          "alt": "michael yunaev testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k14bf929e68",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe\u2019ve seen a significant increase in our website traffic by over 200%, we\u2019ve gone from having 12 enquiries to anywhere from 50 to 100 enquiries in a month, while consistently filling our list times at the hospital.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+        },
+        {
+         "_key": "ka5f0d1ebae",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Michael Yunaev</strong><br/>\nCosmetic Surgeon,<br/>\nSpecialist Breast (Oncoplastic)</p>"
+          ]
+         },
+         "label": "Dr Michael Yunaev"
+        },
+        {
+         "_key": "k43ebbb76cc",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Michael-Yunaev.png",
+          "alt": "Michael Yunaev"
+         },
+         "displayWidth": 371
+        },
+        {
+         "_key": "k06a6e10150",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/james-nadin-testimonial.jpg",
+          "alt": "james nadin testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k9c7cb71a8f",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cEnquiries have gone crazy and the number of enquiries has increased three-fold ever since they started 6 months ago. The team and Huyen have been very responsive to support us along the way with our IT problems, they are very thorough and results-driven with their work. We would highly recommend them.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cEnquiries have gone crazy and the number of enquiries has i"
+        },
+        {
+         "_key": "k716ce3760b",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>James Nadin</strong><br/>\nCEO of ICCM &amp; Crown Clinic</p>"
+          ]
+         },
+         "label": "James Nadin"
+        },
+        {
+         "_key": "kae29b04422",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/James-Nadin.png",
+          "alt": "James Nadin"
+         },
+         "displayWidth": 340
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cOver the last 12 months, we have increased the web traffic ",
+     "_type": "layoutBox"
+    },
+    {
+     "_key": "k04dde1d544",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k59f6fef653",
+       "children": [
+        {
+         "_key": "kc9f11a7d3b",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/12/lumiere-beauty-clinic-testimonial-1.jpg",
+          "alt": "lumiere beauty clinic testimonial"
+         },
+         "displayWidth": 440
+        },
+        {
+         "_key": "k237c82a128",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/11/christy-xuan-signature.png",
+          "alt": "christy xuan signature"
+         },
+         "displayWidth": 310
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf9da918829",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5281097d90",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k51c5059922",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4820b1a018",
+       "children": [
+        {
+         "_key": "kd504f149f9",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe've seen a significant increase in our website traffic and enquiries by over 300%, with an obvious uptake in new patient enquiries and conversions coming through the clinic. We've seen a complete turnaround in our online presence in several spaces that we are advertising in.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe've seen a significant increase in our website traffic an"
+        },
+        {
+         "_key": "k14e59d4df7",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Ms Christy Xuan</strong><br/>\nOwner of Lumiere Beauty Clinic</p>"
+          ]
+         },
+         "label": "Ms Christy Xuan"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k084949ab02",
+          "prop": "right",
+          "value": "-1990px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k893092bac9",
+          "prop": "left",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8803b7b72b",
+          "prop": "width",
+          "value": "2800px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f74a96965",
+          "prop": "height",
+          "value": "329px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cWe've seen a significant increase in our website traffic an"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cWe've seen a significant increase in our website traffic an",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "ke249a6ebf2",
+   "children": [
+    {
+     "_key": "k4299791759",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>STILL HAVE SOME <strong>QUESTIONS?</strong></h3><p>If you are running a digital marketing campaign and somehow it hasn't worked well, why don\u2019t you schedule a Private Performance Audit Check with us today? So we can show you how it works and give you a clear roadmap on how to double your number of patients in the next 12 months?</p>",
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER",
+        "href": "/website-audit/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "STILL HAVE SOME QUESTIONS?"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k61fd74a907",
+      "prop": "background-color",
+      "value": "rgb(255, 243, 242)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "STILL HAVE SOME QUESTIONS?",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k6d7ce919c8",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k29ae2fc297",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "kb6d83340d7",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "kc5bde80eac",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

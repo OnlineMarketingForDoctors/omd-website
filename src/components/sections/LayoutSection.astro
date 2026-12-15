@@ -1,0 +1,45 @@
+---
+/**
+ * Flexible layout section (Services pages): a tree of boxes and content
+ * blocks with scoped styles. See src/lib/layout.ts and cms/schemaTypes/sections/layout.ts.
+ */
+import LayoutNode from './layout/LayoutNode.astro';
+import { cls, treeCss } from '@/lib/layout';
+
+const node = Astro.props as Record<string, any>;
+const css = treeCss(node);
+---
+
+<section id={node.anchorId} class:list={['lsec', cls(node), { 'lsec--container': node.container }]}>
+  <style set:html={css}></style>
+  {
+    node.container ? (
+      <div class="lsec__container" style={node.containerWidth ? `--cw:${Number(node.containerWidth)}px` : undefined}>
+        {(node.children ?? []).map((c: any) => (
+          <LayoutNode node={c} />
+        ))}
+      </div>
+    ) : (
+      (node.children ?? []).map((c: any) => <LayoutNode node={c} />)
+    )
+  }
+</section>
+
+<style>
+  .lsec {
+    position: relative;
+    background-repeat: no-repeat;
+  }
+  .lsec__container {
+    width: 100%;
+    max-width: calc(var(--cw, 1160px) + var(--gutter) * 2);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+    display: inherit;
+    flex-direction: inherit;
+    flex-wrap: inherit;
+    gap: inherit;
+    align-items: inherit;
+    justify-content: inherit;
+  }
+</style>

@@ -11,6 +11,15 @@ const marks = {
     { title: 'Italic', value: 'em' },
     { title: 'Underline', value: 'underline' },
     { title: 'Handwritten script', value: 'script' },
+    { title: 'Handwritten script, extra large', value: 'scriptXL' },
+    { title: 'Serif numeral', value: 'serif' },
+    { title: 'Green', value: 'green' },
+    { title: 'Large (200%)', value: 'large' },
+    { title: 'Small', value: 'small' },
+    { title: 'Price in USD (currency switcher)', value: 'usd' },
+    { title: 'Price in GBP (currency switcher)', value: 'gbp' },
+    { title: 'Price in AUD (currency switcher)', value: 'aud' },
+    { title: 'Price in EUR (currency switcher)', value: 'eur' },
   ],
   annotations: [
     {
@@ -40,6 +49,7 @@ const block = defineArrayMember({
   lists: [
     { title: 'Bullet', value: 'bullet' },
     { title: 'Numbered', value: 'number' },
+    { title: 'Green ticks', value: 'check' },
   ],
   marks: marks as never,
 });
@@ -73,16 +83,54 @@ export const buttonLink = defineType({
     defineField({
       name: 'style',
       type: 'string',
-      options: { list: ['dark', 'green', 'outline'], layout: 'radio', direction: 'horizontal' },
+      options: { list: ['dark', 'green', 'outline', 'whiteBorder'], layout: 'radio', direction: 'horizontal' },
       initialValue: 'dark',
     }),
   ],
   preview: { select: { title: 'label', subtitle: 'href' } },
 });
 
+export const inlineImage = defineType({
+  name: 'inlineImage',
+  title: 'Image',
+  type: 'object',
+  fields: [
+    defineField({ name: 'image', type: 'imageWithAlt', validation: (r) => r.required() }),
+    defineField({
+      name: 'align',
+      type: 'string',
+      options: { list: ['none', 'left', 'right', 'center'], layout: 'radio', direction: 'horizontal' },
+      initialValue: 'none',
+      description: 'left/right: text wraps around the image.',
+    }),
+    defineField({ name: 'width', title: 'Display width (px)', type: 'number' }),
+    defineField({ name: 'href', title: 'Link (optional)', type: 'string' }),
+  ],
+  preview: { select: { media: 'image', title: 'image.alt' }, prepare: ({ media, title }) => ({ media, title: title || 'Image' }) },
+});
+
+export const videoEmbed = defineType({
+  name: 'videoEmbed',
+  title: 'Video',
+  type: 'object',
+  fields: [
+    defineField({ name: 'youtubeId', title: 'YouTube video ID', type: 'string' }),
+    defineField({ name: 'url', title: 'or video file URL', type: 'string' }),
+    defineField({ name: 'file', title: 'or video file', type: 'file', options: { accept: 'video/*' } }),
+    defineField({ name: 'poster', type: 'image' }),
+  ],
+  preview: { select: { y: 'youtubeId', u: 'url' }, prepare: ({ y, u }) => ({ title: y || u || 'Video' }) },
+});
+
 export const pageText = defineType({
   name: 'pageText',
   title: 'Page text',
   type: 'array',
-  of: [block, defineArrayMember({ type: 'mediaText' }), defineArrayMember({ type: 'buttonLink' })],
+  of: [
+    block,
+    defineArrayMember({ type: 'mediaText' }),
+    defineArrayMember({ type: 'buttonLink' }),
+    defineArrayMember({ type: 'inlineImage' }),
+    defineArrayMember({ type: 'videoEmbed' }),
+  ],
 });

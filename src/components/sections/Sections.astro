@@ -21,6 +21,7 @@ import IntroStatsSection from './IntroStatsSection.astro';
 import LogosStorySection from './LogosStorySection.astro';
 import AlternatingRowsSection from './AlternatingRowsSection.astro';
 import MissionVisionSection from './MissionVisionSection.astro';
+import LayoutSection from './LayoutSection.astro';
 
 interface Props {
   sections: ({ _type: string; _key: string } & Record<string, any>)[];
@@ -45,6 +46,7 @@ const components: Record<string, any> = {
   logosStorySection: LogosStorySection,
   alternatingRowsSection: AlternatingRowsSection,
   missionVisionSection: MissionVisionSection,
+  layoutSection: LayoutSection,
 };
 ---
 

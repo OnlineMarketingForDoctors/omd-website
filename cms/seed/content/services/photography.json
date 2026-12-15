@@ -1,0 +1,3246 @@
+{
+ "slug": "photography",
+ "title": "Photography | Online Marketing For Doctors",
+ "pageTitle": "Photography",
+ "description": "Elevate your medical brand with captivating photography services. Discover how our visuals can enhance your online presence today!",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2022/09/asaps-banner.jpg",
+   "alt": "Photography | Online Marketing For Doctors"
+  },
+  "heading": "Professional Photography For\n\nHealthcare And **Medical Practices**",
+  "text": "We Produce Visually Appealing and Attention Grabbing Photographs for Medical and Healthcare Clinics.",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A DISCOVERY CALL WITH US",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>IMPROVE YOUR PRACTICE'S MARKETING WITH A STUNNING DISPLAY OF IMPRESSIVE <strong>HIGH-QUALITY PHOTOS OF YOU AND YOUR PRACTICE</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "IMPROVE YOUR PRACTICE'S MARKETING WITH A STUNNING DISPLAY OF"
+    },
+    {
+     "_key": "k2c442da3f0",
+     "children": [
+      {
+       "_key": "kf30a1b804b",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>As they say, \u201ca picture is worth a thousand words\u201d and this is incredibly true with your marketing.</p><p>Images are one of the most valuable tools for getting better results from your website and marketing content.</p><p>Visitors are 80% more likely to engage with content if it\u2019s paired with an image and 64% more likely to remember what they read or heard.</p><p><strong>Today, patients like to see things for themselves before making a decision about a treatment or service.</strong></p>"
+        ]
+       },
+       "label": "As they say, \u201ca picture is worth a thousand words\u201d and this ",
+       "width": 35.0,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kca460c85af",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/photography-for-doctors.png",
+        "alt": "photography for doctors"
+       },
+       "displayWidth": 725,
+       "width": 65.0,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "As they say, \u201ca picture is worth a thousand words\u201d and this ",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/12/webinar-for-you-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka00e99afce",
+      "prop": "padding-bottom",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "IMPROVE YOUR PRACTICE'S MARKETING WITH A STUNNING DISPLAY OF",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>WHY DO YOU NEED <strong>MEDICAL PHOTOGRAPHY?</strong></h2><p>You likely have an \u201cAbout Me\u201d or \u201cAbout Our Practice\u201d or \u201cAbout Us\u201d page on your website. And you certainly have a thumbnail image that you use for your social media profiles. Occasionally, you might be asked to be interviewed on a blog, or an article may be written referencing you. In each of these circumstances, you may want a photograph of yourself displayed. </p><p>Using professional photography on your website and marketing gives you, your practice and your staff the unique opportunity to meet new patients in their personal environment, on their home computers or on smartphones. Here are some of the benefits of medical photography that can help bolster your marketing efforts:</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "WHY DO YOU NEED MEDICAL PHOTOGRAPHY?"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k29c83ddbd8",
+     "children": [
+      {
+       "_key": "ke20e39ed58",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "ka48665465e",
+         "children": [
+          {
+           "_key": "k1db3f1ee51",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Make-Your-Website-More-Appealing.png",
+            "alt": "Make Your Website More Appealing"
+           },
+           "displayWidth": 151
+          },
+          {
+           "_key": "k30728e9257",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Make Your Website<br/>\nMore Appealing</h4><p>Your website is the easiest way to control how you are represented online. Professional photography for the healthcare industry can help improve the quality of your website by making it more appealing for potential patients. Nobody is interested in navigating a website that is entirely text-based.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "Make Your Website"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Make Your Website"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kf84f74ed99",
+         "children": [
+          {
+           "_key": "k82114fb341",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Promote-Your-Services.png",
+            "alt": "Promote Your Services"
+           },
+           "displayWidth": 144
+          },
+          {
+           "_key": "k556cceb8f6",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Promote Your Services With Professional Photography</h4><p>Professional photography is the best way to promote the medical services that you offer. It\u2019s important to showcase the services you provide so patients will know what to expect before entering your offices. If your equipment and rooms are especially high quality, you might be able to attract more business.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "Promote Your Services With Professional Photography"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Promote Your Services With Professional Photography"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k4c91dfbbf8",
+         "children": [
+          {
+           "_key": "k0972a054cc",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Inject-Personality-Into-Your-Practice.png",
+            "alt": "Inject Personality Into Your Practice"
+           },
+           "displayWidth": 152
+          },
+          {
+           "_key": "ked80061705",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Inject Personality<br/>\nInto Your Practice</h4><p>Medical clinics are sometimes seen as cold, dreary places that are a major cause of stress and inconvenience. Being able to put a face to the treatment they will be receiving will make patients more willing to receive care. This gives you a unique leg up on your competition because patients will feel like they know you better, making them more likely to choose your services over any others.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "Inject Personality"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Inject Personality"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ff2d043f9",
+          "prop": "padding-bottom",
+          "value": "40px"
+         }
+        ]
+       },
+       "label": "Make Your Website",
+       "_type": "layoutBox"
+      },
+      {
+       "_key": "kaa78de2c12",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k535916f8f8",
+         "children": [],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 14.138,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kae1b4d405c",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1f5a8c6344",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k078f672987",
+            "prop": "display",
+            "value": "none"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "ke258757d22",
+         "children": [
+          {
+           "_key": "k5193b516a3",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Help-Patients-Be-More-Comfortable.png",
+            "alt": "Help Patients Be More Comfortable"
+           },
+           "displayWidth": 144
+          },
+          {
+           "_key": "ke708d10590",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Help Patients Be<br/>\nMore Comfortable</h4><p>Transparency is the first step to building trust. In the healthcare industry, trust is paramount to keeping your business sustainable. Having professional photography of your medical practice on your website will help ease tension in your patients.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "Help Patients Be"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 30.69,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Help Patients Be"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k2471f40fa2",
+         "children": [
+          {
+           "_key": "kdd2bc1106e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Increase-Your-Marketing-Potential.png",
+            "alt": "Increase Your Marketing Potential"
+           },
+           "displayWidth": 152
+          },
+          {
+           "_key": "kc19110acfe",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Increase Your<br/>\nMarketing Potential</h4><p>It\u2019s well known that photos are one of the best ways to increase your online reach. Businesses in the healthcare industry do not always take advantage of this opportunity. However, with the help of professional photography, you will have a whole host of diverse content ideas at your disposal.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
+           "label": "Increase Your"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 30.69,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Increase Your"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k54a8018903",
+         "children": [],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 14.138,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kae1b4d405c",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8c5f1ddf37",
+            "prop": "display",
+            "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc2b0c0669e",
+            "prop": "display",
+            "value": "none"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Help Patients Be",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "WHY DO YOU NEED MEDICAL PHOTOGRAPHY?",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>Let Us Help You Produce the Imagery that<br/>\n<strong>Will Make You Stand Out</strong></h2>",
+       {
+        "_type": "buttonLink",
+        "label": "Book Your Call With Us",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "keea45ad9e3",
+        "prop": "padding-top",
+        "value": "120px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k5fb579d797",
+        "prop": "padding-top",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Let Us Help You Produce the Imagery that"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k61fd74a907",
+      "prop": "background-color",
+      "value": "rgb(255, 243, 242)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k85b4d9839d",
+      "prop": "content",
+      "value": "\"\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k383eda85ed",
+      "prop": "top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k06877253ab",
+      "prop": "right",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5072d82746",
+      "prop": "bottom",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka4fc523484",
+      "prop": "left",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k97ec27ddd3",
+      "prop": "width",
+      "value": "3160px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kdadeae34a8",
+      "prop": "height",
+      "value": "502.781px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7371923e8c",
+      "prop": "background-image",
+      "value": "url(/__wp/wp-content/uploads/2022/10/green-after.png)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4869974d8f",
+      "prop": "background-size",
+      "value": "101% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k79a8c96b68",
+      "prop": "background-position",
+      "value": "50% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k937420ccdb",
+      "prop": "color",
+      "value": "rgb(46, 46, 46)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee25b89a97",
+      "prop": "font-size",
+      "value": "18px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3384129bfc",
+      "prop": "font-family",
+      "value": "Montserrat, sans-serif"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3e999a8f9f",
+      "prop": "font-weight",
+      "value": "300"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka594afea42",
+      "prop": "line-height",
+      "value": "27px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ka9bd831f69",
+      "prop": "width",
+      "value": "2360px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k1836e846ff",
+      "prop": "height",
+      "value": "90px"
+     }
+    ]
+   },
+   "label": "Let Us Help You Produce the Imagery that",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>HOW WE CAN HELP YOU WITH<br/>\nPROFESSIONAL PHOTOGRAPHY FOR<br/>\nYOUR MEDICAL BUSINESS</h2><h4>We specialise in professional medical marketing photography for cosmetic<br/>\nand plastic surgeons, cosmetic clinics and other private practices.</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "HOW WE CAN HELP YOU WITH"
+    },
+    {
+     "_key": "k65081cb028",
+     "children": [
+      {
+       "_key": "k52a0d21c06",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/medical-photography.png",
+        "alt": "medical photography"
+       },
+       "displayWidth": 728,
+       "width": 65.0,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k4745814a97",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>Our approach involves us working with you to understand your organisational vision and brand identity so that we can provide you with images that portray a strong consistent image to your patients and referral partners.</p><p>Working extensively across the healthcare industry we can offer medical practitioners a range of photography services including staff corporate headshots, images of your facilities and clinic, patient care, lab equipment and specialist technology and health practitioners and specialists in consultation.</p>"
+        ]
+       },
+       "label": "Our approach involves us working with you to understand your",
+       "width": 35.0,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Our approach involves us working with you to understand your",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/bg-green-2.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7898660046",
+      "prop": "background-color",
+      "value": "rgb(167, 234, 215)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "HOW WE CAN HELP YOU WITH",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><span class=\"serif\">1</span></p><h3>DAY OF THE SHOOT</h3><p>Our photography team will shoot professional, high-quality<br/>\nphotos, showcasing you and your team in your practice.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k39d8a2783e",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "1"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/photography-day-of-the-shoot-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k091a18594f",
+      "prop": "padding-top",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke70e458807",
+      "prop": "background-position",
+      "value": "50% 50%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kdae5d8c990",
+      "prop": "background-color",
+      "value": "rgb(34, 34, 34)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ],
+    "before": [
+     {
+      "_type": "cssRule",
+      "_key": "k85b4d9839d",
+      "prop": "content",
+      "value": "\"\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k383eda85ed",
+      "prop": "top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k06877253ab",
+      "prop": "right",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5072d82746",
+      "prop": "bottom",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka4fc523484",
+      "prop": "left",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k97ec27ddd3",
+      "prop": "width",
+      "value": "3160px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k18ea212d6d",
+      "prop": "height",
+      "value": "672.391px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb587eed8f",
+      "prop": "background-image",
+      "value": "url(/__wp/wp-content/uploads/2022/10/green-before.png)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4869974d8f",
+      "prop": "background-size",
+      "value": "101% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee25b89a97",
+      "prop": "font-size",
+      "value": "18px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3384129bfc",
+      "prop": "font-family",
+      "value": "Montserrat, sans-serif"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3e999a8f9f",
+      "prop": "font-weight",
+      "value": "300"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka594afea42",
+      "prop": "line-height",
+      "value": "27px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k85b4d9839d",
+      "prop": "content",
+      "value": "\"\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k383eda85ed",
+      "prop": "top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k06877253ab",
+      "prop": "right",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5072d82746",
+      "prop": "bottom",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka4fc523484",
+      "prop": "left",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k97ec27ddd3",
+      "prop": "width",
+      "value": "3160px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k18ea212d6d",
+      "prop": "height",
+      "value": "672.391px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7371923e8c",
+      "prop": "background-image",
+      "value": "url(/__wp/wp-content/uploads/2022/10/green-after.png)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4869974d8f",
+      "prop": "background-size",
+      "value": "101% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k79a8c96b68",
+      "prop": "background-position",
+      "value": "50% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee25b89a97",
+      "prop": "font-size",
+      "value": "18px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3384129bfc",
+      "prop": "font-family",
+      "value": "Montserrat, sans-serif"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3e999a8f9f",
+      "prop": "font-weight",
+      "value": "300"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka594afea42",
+      "prop": "line-height",
+      "value": "27px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "beforeMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ka9bd831f69",
+      "prop": "width",
+      "value": "2360px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0f0eac1d3b",
+      "prop": "height",
+      "value": "421.594px"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ka9bd831f69",
+      "prop": "width",
+      "value": "2360px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0f0eac1d3b",
+      "prop": "height",
+      "value": "421.594px"
+     }
+    ]
+   },
+   "label": "1",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "kb65c0d887b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><span class=\"serif\">2</span></p><h3>PHOTOGRAPHY<br/>\nEDITING</h3><p>We will select the best photos and perform final edits, to make your photos look polished and presentable. </p>"
+      ]
+     },
+     "label": "2",
+     "width": 47.414,
+     "widthMobile": 100
+    },
+    {
+     "_key": "k7a68828f28",
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k93958fa624",
+        "prop": "padding-bottom",
+        "value": "30px"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/10/photography-editing.png",
+      "alt": "photography editing"
+     },
+     "displayWidth": 550,
+     "width": 47.414,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 60,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/bg-green-2.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7898660046",
+      "prop": "background-color",
+      "value": "rgb(167, 234, 215)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "2",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><span class=\"serif\">3</span></p><h3>MARKETING</h3><p>Our marketing team will use the created photography to effectively<br/>\npromote your practice, drive awareness,  increase engagement<br/>\nand ultimately bring you more patients.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4104d7813e",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "3"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2022/10/photography-marketing-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k091a18594f",
+      "prop": "padding-top",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k0e6f8f2c31",
+      "prop": "background-color",
+      "value": "rgb(53, 53, 53)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kdae5d8c990",
+      "prop": "background-color",
+      "value": "rgb(34, 34, 34)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ],
+    "before": [
+     {
+      "_type": "cssRule",
+      "_key": "k85b4d9839d",
+      "prop": "content",
+      "value": "\"\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k383eda85ed",
+      "prop": "top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k06877253ab",
+      "prop": "right",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5072d82746",
+      "prop": "bottom",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka4fc523484",
+      "prop": "left",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k97ec27ddd3",
+      "prop": "width",
+      "value": "3160px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7f5476a84c",
+      "prop": "height",
+      "value": "699.391px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb587eed8f",
+      "prop": "background-image",
+      "value": "url(/__wp/wp-content/uploads/2022/10/green-before.png)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4869974d8f",
+      "prop": "background-size",
+      "value": "101% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee25b89a97",
+      "prop": "font-size",
+      "value": "18px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3384129bfc",
+      "prop": "font-family",
+      "value": "Montserrat, sans-serif"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3e999a8f9f",
+      "prop": "font-weight",
+      "value": "300"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka594afea42",
+      "prop": "line-height",
+      "value": "27px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "after": [
+     {
+      "_type": "cssRule",
+      "_key": "k85b4d9839d",
+      "prop": "content",
+      "value": "\"\""
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c323a3cf0",
+      "prop": "position",
+      "value": "absolute"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k383eda85ed",
+      "prop": "top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k06877253ab",
+      "prop": "right",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5072d82746",
+      "prop": "bottom",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka4fc523484",
+      "prop": "left",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k97ec27ddd3",
+      "prop": "width",
+      "value": "3160px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7f5476a84c",
+      "prop": "height",
+      "value": "699.391px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kac6363621f",
+      "prop": "background-image",
+      "value": "url(/__wp/wp-content/uploads/2022/10/grey-after.png)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4869974d8f",
+      "prop": "background-size",
+      "value": "101% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k79a8c96b68",
+      "prop": "background-position",
+      "value": "50% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kee25b89a97",
+      "prop": "font-size",
+      "value": "18px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3384129bfc",
+      "prop": "font-family",
+      "value": "Montserrat, sans-serif"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3e999a8f9f",
+      "prop": "font-weight",
+      "value": "300"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka594afea42",
+      "prop": "line-height",
+      "value": "27px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke4494eb9c3",
+      "prop": "opacity",
+      "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3c4835ed9c",
+      "prop": "z-index",
+      "value": "1"
+     }
+    ],
+    "beforeMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ka9bd831f69",
+      "prop": "width",
+      "value": "2360px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c6b7ea292",
+      "prop": "height",
+      "value": "448.594px"
+     }
+    ],
+    "afterMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ka9bd831f69",
+      "prop": "width",
+      "value": "2360px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4c6b7ea292",
+      "prop": "height",
+      "value": "448.594px"
+     }
+    ]
+   },
+   "label": "3",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_key": "kff1e5251ab",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>Book your call with us to discuss how we can produce<br/>\n<strong>unique photography</strong> that will help you generate more patients</h3>",
+       {
+        "_type": "buttonLink",
+        "label": "Sounds Interesthing, Let's Talk",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "Book your call with us to discuss how we can produce"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Book your call with us to discuss how we can produce",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some photos we\u2019ve created for our cosmetic and medical clients</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "VIEW OUR WORK"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kb04f213e33",
+     "children": [
+      {
+       "_key": "k998de98455",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kdf8fc9bf0f",
+         "children": [
+          {
+           "_key": "k3fb7423c91",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/amc-logo.png",
+            "alt": "amc logo"
+           },
+           "displayWidth": 100,
+           "popup": {
+            "title": "Australian Menopause Centre",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-amc-1.jpg",
+              "alt": "Photography for Australian Menopause Centre"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-amc-2.jpg",
+              "alt": "Photography for Australian Menopause Centre"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-amc-3.jpg",
+              "alt": "Photography for Australian Menopause Centre"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-amc-4.jpg",
+              "alt": "Photography for Australian Menopause Centre"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-amc-5.jpg",
+              "alt": "Photography for Australian Menopause Centre"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-amc-6.jpg",
+              "alt": "Photography for Australian Menopause Centre"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2022/10/photography-amc.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "ke369da61e6",
+         "children": [
+          {
+           "_key": "k261ac0b853",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/my-cosmetic-clinic-logo.png",
+            "alt": "my cosmetic clinic logo"
+           },
+           "displayWidth": 223,
+           "popup": {
+            "title": "My Cosmetic Clinic",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-1.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-2.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-3.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-4.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-5.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-6.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-mcc-7.jpg",
+              "alt": "Photography forMy Cosmetic Clinic"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2022/10/videography-my-cosmetic-clinic-1.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "flex-start",
+        "directionMobile": "column",
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "_type": "layoutBox"
+      },
+      {
+       "_key": "k663c1c0e3c",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "ka9b28660cb",
+         "children": [
+          {
+           "_key": "k905e6e2e90",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/lumiere-logo.png",
+            "alt": "lumiere logo"
+           },
+           "displayWidth": 887,
+           "popup": {
+            "title": "Lumiere Beauty Clinic",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-1.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-2.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-3.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-4.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-5.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-6.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-7.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-lum-8.jpg",
+              "alt": "Photography for Lumiere Beauty Clinic"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2022/10/videography-lum.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kaa9a38e7af",
+         "children": [
+          {
+           "_key": "ke19ec55576",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/dr-hodgkinson-logo-1.png",
+            "alt": "dr hodgkinson logo"
+           },
+           "displayWidth": 521,
+           "popup": {
+            "title": "Dr Hodgkinson",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-drh-1.jpg",
+              "alt": "Photography for Dr Hodgkinson"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-drh-2.jpg",
+              "alt": "Photography for Dr Hodgkinson"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-drh-3.jpg",
+              "alt": "Photography for Dr Hodgkinson"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-drh-4.jpg",
+              "alt": "Photography for Dr Hodgkinson"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-drh-5.jpg",
+              "alt": "Photography for Dr Hodgkinson"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-drh-6.jpg",
+              "alt": "Photography for Dr Hodgkinson"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2022/10/photography-drh.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "flex-start",
+        "directionMobile": "column",
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "_type": "layoutBox"
+      },
+      {
+       "_key": "k17849cf72a",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k3e5843b920",
+         "children": [
+          {
+           "_key": "k1220d7c7b9",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/connect-gene-care-logo.png",
+            "alt": "connect gene care logo"
+           },
+           "displayWidth": 335,
+           "popup": {
+            "title": "Connect Gene",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-cg-1.jpg",
+              "alt": "Photography for Connect Gene"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-cg-2.jpg",
+              "alt": "Photography for Connect Gene"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-cg-3.jpg",
+              "alt": "Photography for Connect Gene"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-cg-4.jpg",
+              "alt": "Photography for Connect Gene"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-cg-5.jpg",
+              "alt": "Photography for Connect Gene"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2022/10/photography-cg.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kf5434ee0cd",
+         "children": [
+          {
+           "_key": "k70b52cbb56",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/chiro-h3-logo.png",
+            "alt": "chiro h3 logo"
+           },
+           "displayWidth": 225,
+           "popup": {
+            "title": "Chiro H3",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-ch3-1.jpg",
+              "alt": "Photography for Chiro H3"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-ch3-2.jpg",
+              "alt": "Photography for Chiro H3"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-ch3-3.jpg",
+              "alt": "Photography for Chiro H3"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-ch3-4.jpg",
+              "alt": "Photography for Chiro H3"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-ch3-5.jpg",
+              "alt": "Photography for Chiro H3"
+             },
+             {
+              "__wp": "wp-content/uploads/2022/10/photography-ch3-6.jpg",
+              "alt": "Photography for Chiro H3"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2022/10/photography-ch3.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "flex-start",
+        "directionMobile": "column",
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "_type": "layoutBox"
+      },
+      {
+       "_key": "kbf9b36743e",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k98f723c579",
+         "children": [
+          {
+           "_key": "kdb2a917fa6",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2023/08/arthritiscare-logo.png",
+            "alt": "arthritiscare logo"
+           },
+           "displayWidth": 260,
+           "popup": {
+            "title": "arthritisCARE",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-1.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-2.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-3.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-4.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-5.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-6.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-7.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-8.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-9.jpg",
+              "alt": "Photography for arthritisCARE"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ac-10.jpg",
+              "alt": "Photography for arthritisCARE"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2023/11/photography-ac-1.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k1c517dcdd4",
+         "children": [
+          {
+           "_key": "k9a0986d95f",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2023/11/ashbrooke-logo.png",
+            "alt": "ashbrooke logo"
+           },
+           "displayWidth": 246,
+           "popup": {
+            "title": "Ashbrooke Cosmetic Surgery",
+            "images": [
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-1.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-2.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-3.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-4.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-5.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-6.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-7.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-8.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             },
+             {
+              "__wp": "wp-content/uploads/2023/11/photography-ash-9.jpg",
+              "alt": "Photography for Ashbrooke Cosmetic Surgery"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 50.0,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2023/11/photography-ash-1.jpg",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k6f3b0927ad",
+            "prop": "background-size",
+            "value": "cover"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke70e458807",
+            "prop": "background-position",
+            "value": "50% 50%"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8b72b3d8f",
+            "prop": "background-repeat",
+            "value": "repeat"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "flex-start",
+        "directionMobile": "column",
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "VIEW OUR WORK",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k1e95ec65c0",
+   "children": [
+    {
+     "_key": "k8e14300b1a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_key": "k82d73274a7",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kcdc95b5bf4",
+       "children": [
+        {
+         "_key": "kff2d33e1e7",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cThe number of requests for consultations is at least double"
+        },
+        {
+         "_key": "k82af4c4882",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Darryl Hodgkinson </strong><br/>\nM.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon<br/>\nOwner of Double Bay Day Surgery</p>"
+          ]
+         },
+         "label": "Dr Darryl Hodgkinson"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 32.759,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f160cb81b",
+          "prop": "left",
+          "value": "-1270px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5115eeda5c",
+          "prop": "width",
+          "value": "1900px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k311e4a3609",
+          "prop": "height",
+          "value": "383px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cThe number of requests for consultations is at least double"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf8e2e1ac87",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kad6715464c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3442aca0d5",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k08a5b465bd",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/testimonial.png",
+        "alt": "referral marketing"
+       },
+       "displayWidth": 620,
+       "width": 53.448,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cThe number of requests for consultations is at least double",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k5fb579d797",
+      "prop": "padding-top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka00e99afce",
+      "prop": "padding-bottom",
+      "value": "0px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k355cfb5cd6",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k437c8d8b1e",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k7feb486a52",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "k55034817c0",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

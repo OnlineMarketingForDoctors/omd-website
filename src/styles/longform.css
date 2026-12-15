@@ -167,3 +167,272 @@
   text-align: center;
 }
 
+
+/* ---------------------------------------------------------------- */
+/* Flexible layout text (Services pages)                            */
+/* ---------------------------------------------------------------- */
+.longform .serif-num {
+  font-family: var(--font-serif);
+  font-size: 100px;
+  line-height: 1;
+  border-bottom: 1px solid currentColor;
+}
+.longform .text-green {
+  color: var(--color-green);
+}
+.longform .text-large {
+  font-size: 200%;
+}
+.longform .text-small {
+  font-size: 15px;
+}
+.longform :is(h1, h2, h3, h4, h5, h6) .script {
+  font-size: 200%;
+  font-weight: 400;
+  line-height: 1;
+}
+.longform .check-list li {
+  padding-left: 34px;
+}
+.longform .check-list li::before {
+  content: '';
+  left: 0;
+  top: 0.15em;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  transform: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300DB98' stroke-width='1.5'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M7.5 12.5l3 3 6-6.5'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+}
+.longform .inline-img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 20px;
+}
+.longform .inline-img--left {
+  float: left;
+  margin: 0 30px 20px 0;
+}
+.longform .inline-img--right {
+  float: right;
+  margin: 0 0 20px 30px;
+}
+.longform .inline-img--center {
+  display: block;
+  margin: 0 auto 20px;
+}
+.longform::after {
+  content: '';
+  display: table;
+  clear: both;
+}
+.longform .inline-video {
+  width: 100%;
+  margin: 0 0 30px;
+}
+.longform .longform-button {
+  text-align: inherit;
+}
+.ltext.longform > :last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 991px) {
+  .longform .inline-img--left,
+  .longform .inline-img--right {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+  }
+  .longform .desktop-only {
+    display: none !important;
+  }
+}
+
+/* Live theme: <em> inside a heading is a large faint script word behind it. */
+.ltext.longform :is(h1, h2, h3, h4, h5, h6) {
+  position: relative;
+  z-index: 2;
+}
+.ltext.longform :is(h1, h2, h3, h4, h5, h6) em {
+  opacity: 0.1;
+  font-family: var(--font-script);
+  font-style: normal;
+  font-weight: 400;
+  text-transform: none;
+  font-size: 400%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+@media (max-width: 991px) {
+  .ltext.longform :is(h1, h2, h3, h4, h5, h6) em {
+    font-size: 200%;
+  }
+}
+.longform :is(h1, h2, h3, h4, h5, h6) .script--xl {
+  font-size: 400%;
+  line-height: 1;
+}
+@media (max-width: 991px) {
+  .longform :is(h1, h2, h3, h4, h5, h6) .script--xl {
+    font-size: 200%;
+  }
+}
+
+/* Currency switcher (AI Assistant pricing): prices carry one span per currency. */
+html:not([data-cur]) .cur:not(.cur--usd),
+html[data-cur='usd'] .cur:not(.cur--usd),
+html[data-cur='gbp'] .cur:not(.cur--gbp),
+html[data-cur='aud'] .cur:not(.cur--aud),
+html[data-cur='eur'] .cur:not(.cur--eur) {
+  display: none;
+}
+.price-selector {
+  font-family: var(--font-button, 'Oswald', sans-serif);
+  border: 1px solid #111;
+  display: inline-block;
+  margin: 0 auto;
+}
+.price-selector a {
+  padding: 10px 20px;
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+}
+.price-selector a:hover {
+  color: var(--color-green);
+}
+.price-selector a.active,
+.price-selector a.active:hover {
+  color: #fff;
+  background: #111;
+}
+
+/* Website quote calculator (web-design-quote page) */
+.qcalc__item {
+  margin: 30px 0 15px;
+}
+.qcalc__switch,
+.qcalc__qty {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.qcalc__label {
+  flex: 1;
+}
+.qcalc__qty input {
+  width: 110px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  font: inherit;
+  font-weight: 400;
+}
+.qcalc__switch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.qcalc__toggle {
+  flex: none;
+  width: 54px;
+  height: 28px;
+  border-radius: 14px;
+  background: #ccc;
+  position: relative;
+  transition: background 0.2s;
+}
+.qcalc__toggle::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s;
+}
+.qcalc__switch input:checked + .qcalc__toggle {
+  background: var(--color-green);
+}
+.qcalc__switch input:checked + .qcalc__toggle::after {
+  transform: translateX(26px);
+}
+.qcalc__switch input:focus-visible + .qcalc__toggle {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+}
+.qcalc__details summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  margin: 10px 10px 10px 0;
+}
+.qcalc__details summary::-webkit-details-marker {
+  display: none;
+}
+.qcalc__details table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 15px;
+}
+.qcalc__details :is(td, th) {
+  border: 1px solid #ddd;
+  padding: 10px;
+  vertical-align: top;
+  text-align: left;
+}
+.qcalc__total {
+  margin-top: 40px;
+  padding: 20px 25px;
+  background: #111;
+  color: #fff;
+  font-family: var(--font-button);
+  font-size: 22px;
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.qcalc__total strong {
+  color: var(--color-green);
+  margin-left: auto;
+}
+.qcalc__next {
+  margin-top: 20px;
+  text-align: right;
+}
+.qcalc__contact {
+  margin-top: 30px;
+}
+.qcalc__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.qcalc__contact :is(input, textarea) {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  font: inherit;
+}
+.qcalc__contact textarea {
+  margin-bottom: 15px;
+}
+@media (max-width: 767px) {
+  .qcalc__fields {
+    grid-template-columns: 1fr;
+  }
+}

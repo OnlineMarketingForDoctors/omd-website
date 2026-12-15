@@ -1,0 +1,3296 @@
+{
+ "slug": "patient-generation-blueprint",
+ "title": "Patient Generation Blueprint | Online Marketing For Doctors",
+ "pageTitle": "Patient Generation Blueprint",
+ "description": "Get the Patient Generation Blueprint, a proven 7-step medical marketing system to attract more patients, increase referrals, and grow your clinic consistently.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/11/ty-voucher-banner.jpg",
+   "alt": "Patient Generation Blueprint | Online Marketing For Doctors"
+  },
+  "heading": "See How You Can Get **10 High Valued** Patients **in 2 Weeks**",
+  "text": "How Crown Clinic went from 9 to 28 patients a week in 30 days without waiting for months to see the results.\nPlease note we only take on\n2 new clients every month\n.",
+  "button": {
+   "_type": "link",
+   "label": "Book a Free Strategy Call",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>HOW CAN WE GENERATE NEW BOOKINGS FOR<br/>\nYOUR CLINIC IN THE <strong>FIRST 14 DAYS?</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "HOW CAN WE GENERATE NEW BOOKINGS FOR"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kd004a9a654",
+     "children": [
+      {
+       "_key": "kf30a1b804b",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><span class=\"serif\">1</span></p><p>We\u2019ll activate your existing patient database to generate immediate bookings for you within the first two weeks.</p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "1",
+       "width": 17.241,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kca460c85af",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><span class=\"serif\">2</span></p><p>We'll also set up a quick referral campaign so your awesome patients can send even more people your way on a regular basis.</p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "2",
+       "width": 17.241,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k6dcb9e4b25",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><span class=\"serif\">3</span></p><p>We'll take a good look at your website and give it a makeover to make sure it's super attractive and converts visitors into bookings like a champ.</p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "3",
+       "width": 17.241,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k400c4cf92a",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><span class=\"serif\">4</span></p><p>We'll check out your online reputation too. We'll get you more glowing 5-star reviews for your promoted services.</p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "4",
+       "width": 17.241,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kcd5624748a",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><span class=\"serif\">5</span></p><p>But that's not all! We'll work our magic with Google ads, social media ads, and local SEO campaigns generating more relevant and high-quality patients.</p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "5",
+       "width": 17.241,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k92f524d13f",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>All you need to do is sit back, relax, and watch new bookings rolling in.</p><p>If this sounds appealing to you, please book a discovery call to see if our patient generation system is the right fit for your clinic.</p>",
+       {
+        "_type": "buttonLink",
+        "label": "Yes, that sounds good to me, let\u2019s talk!",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k8b179b9f98",
+        "prop": "padding-bottom",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "All you need to do is sit back, relax, and watch new booking"
+    },
+    {
+     "_key": "k346a857843",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>SEE THE <strong>BEFORE &amp; AFTER</strong> RESULTS</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "SEE THE BEFORE & AFTER RESULTS"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kad874d6426",
+     "children": [
+      {
+       "_key": "kffeea0b3ba",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "_type": "layoutVideo",
+       "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/12/Crown-Clinic-Leads-Results.mp4",
+       "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/12/Crown-Clinic-Leads-Results.mp4",
+       "poster": {
+        "__wp": "wp-content/uploads/2021/08/lead-gen-video-poster.jpg",
+        "alt": ""
+       },
+       "autoplay": true,
+       "width": 46.552,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kf1ad634e5c",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
+           "alt": "Increased Number of Enquiries For Crown Clinic"
+          },
+          "align": "center",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
+           "alt": "6 month result for Crown Clinic from march to aug 2020"
+          },
+          "align": "center",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
+           "alt": "Traffic & Conversion Performance Over The Last 6 Months"
+          },
+          "align": "center",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
+           "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
+          },
+          "align": "center",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "width": 46.552,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 80,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k29025788df",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>ARE YOU TIRED</strong> OF<br/>\nGOING THROUGH THESE?</h2><ul data-list=\"check\">\n<li>Gaps in your schedule</li>\n<li>Inconsistent flow of new patient bookings</li>\n<li>Wasted time on non-serious enquiries</li>\n<li>Relying on referrals</li>\n<li>Prospects ghosting on you</li>\n<li>Seeing our colleagues getting busier than ever!</li>\n</ul>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "ARE YOU TIRED OF"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "HOW CAN WE GENERATE NEW BOOKINGS FOR",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "ka0d502f857",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>ARE YOU READY TO <strong>STOP WORRYING</strong> ABOUT THE<br/>\n<strong>UPS AND DOWNS</strong> OF <strong>NEW PATIENT BOOKINGS?</strong></h3><p>Check Out The 7 Step Patient Generation System to <u>Get More Patients Than You Can Handle</u></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "ARE YOU READY TO STOP WORRYING ABOUT THE"
+    },
+    {
+     "_key": "k29c83ddbd8",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kcbd7d169cd",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     },
+     "label": "Step 1",
+     "_type": "layoutTabs",
+     "tabs": [
+      {
+       "_key": "k6845f82b9d",
+       "title": "Step 1",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks... When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-1-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k12d1ee6e24",
+       "title": "Step 2",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-2-poster.jpg",
+           "alt": ""
+          }
+         },
+         {
+          "__html": "<p>For example more affordable pricing (if your price is one of the best in the market, then show it), work specifically with mothers with kids, using a combo of multiple procedures or treatments to achieve the results, flexible payment options etc.</p><p>If you are not sure, we can help you reach out to your past patients and figure out why they come to you and talk to people who haven\u2019t chosen you as to why they chose you.</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k4b545279b2",
+       "title": "Step 3",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit.</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-3-poster.jpg",
+           "alt": ""
+          }
+         },
+         {
+          "__html": "<p> And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "ke60e867b97",
+       "title": "Step 4",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work.</p><p>The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-4-poster.jpg",
+           "alt": ""
+          }
+         },
+         {
+          "__html": "<p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "kae730ea0b1",
+       "title": "Step 5",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 5:</strong>\u00a0Identifying the Dream 100 list for your clinic</h4><p>The \u201cDream 100\u201d is the idea of identifying the top 100 tribes that thousands of your target audience are already active members of or hanging out and finding a way to infiltrate these tribes for displaying your targeted message to these tribe members.</p><p>This will take our ideal buyers from \u201cI\u2019ve never heard of this clinic?\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time online?\u201d.</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-5-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k8ea5846d73",
+       "title": "Step 6",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 6:</strong>\u00a0Generate raving patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates. </p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-6-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k5a51caeae9",
+       "title": "Step 7",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate.</p>",
+          "align": null
+         },
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-7-poster.jpg",
+           "alt": ""
+          }
+         },
+         {
+          "__html": "<p>This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>",
+          "align": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "_key": "k017901dbf7",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc44399e88e",
+        "prop": "display",
+        "value": "none"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb563753b69",
+        "prop": "display",
+        "value": "block"
+       }
+      ]
+     },
+     "label": "Step 1",
+     "_type": "layoutAccordion",
+     "items": [
+      {
+       "_key": "k8740430fd4",
+       "title": "Step 1",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks... When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "kcb7602874f",
+       "title": "Step 2",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p><p>For example more affordable pricing (if your price is one of the best in the market, then show it), work specifically with mothers with kids, using a combo of multiple procedures or treatments to achieve the results, flexible payment options etc.</p><p>If you are not sure, we can help you reach out to your past patients and figure out why they come to you and talk to people who haven\u2019t chosen you as to why they chose you.</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "kc7c577a4e1",
+       "title": "Step 3",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit. And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>",
+          "align": null
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/07/free-ebook.png",
+           "alt": "free ebook"
+          },
+          "align": "center",
+          "width": 530,
+          "__align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k858a4da904",
+       "title": "Step 4",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work. The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p><p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k2258c99435",
+       "title": "Step 5",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 5:</strong>\u00a0Identifying the Dream 100 list for your clinic</h4><p>The \u201cDream 100\u201d is the idea of identifying the top 100 tribes that thousands of your target audience are already active members of or hanging out and finding a way to infiltrate these tribes for displaying your targeted message to these tribe members.</p><p>This will take our ideal buyers from \u201cI\u2019ve never heard of this clinic?\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time online?\u201d.</p>",
+          "align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k053bba2150",
+       "title": "Step 6",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 6:</strong>\u00a0Generate raving patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates.</p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
+          "align": null
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/07/Generate-raving-patient-reviews.png",
+           "alt": "Generate raving patient reviews"
+          },
+          "align": "center",
+          "width": 624,
+          "__align": null
+         }
+        ]
+       }
+      },
+      {
+       "_key": "kdf5c32db53",
+       "title": "Step 7",
+       "body": {
+        "__parts": [
+         {
+          "__html": "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate. This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>",
+          "align": null
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k091a18594f",
+      "prop": "padding-top",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ]
+   },
+   "label": "ARE YOU READY TO STOP WORRYING ABOUT THE",
+   "_type": "layoutSection",
+   "anchorId": "steps"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>THE 3 THINGS <strong>YOU NEED</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "THE 3 THINGS YOU NEED"
+    },
+    {
+     "_key": "k35c00f9484",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kf50bcc1a2a",
+       "children": [
+        {
+         "_key": "k193c791758",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Affordable</span><br/><strong>Affordable &amp; Highly <br/>Targeted Traffic</strong></h4><p>(Via Google Ads, SEO, Facebook &amp; Instagram Ads) which we will present how to achieve it in the custom patient generation plan in the next step.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Affordable"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Affordable"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k183cba51eb",
+       "children": [
+        {
+         "_key": "kd63542cc50",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">System</span><br/><strong>A System <br/>To Turn</strong></h4><p>that traffic into<br/>\nitchy-to-buy leads</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "System"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "System"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kb8e7be95eb",
+       "children": [
+        {
+         "_key": "k73a80f5f74",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><span class=\"script\">Sales</span><br/><strong>Sales Process<br/>\n&amp; A Script</strong></h4><p>of exactly what to say to these leads to convert them into high-paying clients/patients</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "bgImage": {
+           "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+           "alt": ""
+          },
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6963f8aa9",
+            "prop": "padding-top",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k70f368060b",
+            "prop": "padding-right",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b02726add",
+            "prop": "padding-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k957bd26096",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k84f0a434d9",
+            "prop": "background-size",
+            "value": "auto"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77aaf005ea",
+            "prop": "background-position",
+            "value": "50% 60px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaac7df210",
+            "prop": "background-repeat",
+            "value": "no-repeat"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke838037f0c",
+            "prop": "padding-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Sales"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Sales"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Affordable",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/white-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "THE 3 THINGS YOU NEED",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><strong>CONGRATULATIONS! </strong></h3><p>By using this 7 step patient generation system, you have a more predictable stream of patients. You also are able to increase your additional revenue from referral patients generated by these existing patients. With a scalable patient generation system for this procedure, you can use the current marketing budget for the next procedure you want to promote.</p><p>If you want us to work out the projection on the revenue and marketing budget and return on investment, we\u2019d like to invite you to take the next step.</p>",
+       {
+        "_type": "buttonLink",
+        "label": "I\u2019d like it, please take me to the next step",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       },
+       "<p>Please note we only take on <a><strong>2 new clients every month</strong></a>.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdacdf06947",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "CONGRATULATIONS!"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/10/video-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke70e458807",
+      "prop": "background-position",
+      "value": "50% 50%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ]
+   },
+   "label": "CONGRATULATIONS!",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ke8d40acc35",
+        "prop": "padding-top",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84bef31e2f",
+        "prop": "padding-bottom",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4095e0d776",
+        "prop": "box-shadow",
+        "value": "rgb(204, 204, 204) 0px 20px 30px 0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "From The Desk of Huyen Truong",
+     "_type": "layoutBox",
+     "layout": {
+      "direction": "column"
+     },
+     "children": [
+      {
+       "_key": "ka3aa792928",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><em>From The Desk of Huyen Truong</em><br/>\n<em>Pyrmont, Sydney</em><br/>\n<em>December 15th 2026</em></p><p><strong>Subject: \ud83d\udc8c The message from Van Gogh\u2019s story for you</strong></p><p><em>Dear Clinic Owner and Practice Manager,\u00a0</em></p><p><em>I have this story to tell you\u2026you probably know Vincent Van Gogh who became one of the most famous and influential figures in Western art history for the last over 2000 years.\u00a0\u00a0</em></p>",
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2023/08/Van-Gogh-Portrait-of-Dr-Gachet.jpg",
+           "alt": "Van Gogh Portrait of Dr Gachet"
+          },
+          "align": "right",
+          "width": 460
+         },
+         "<p><em>In a decade, he created about 2,100 artworks, including around 860 oil paintings, most of which date from the last two years of his life.\u00a0\u00a0</em></p><p><em>And yet over his short lifetime, he always struggled with poverty and managed to sell only one painting -The Red Vineyard. It went for 400 francs (then $20) at a Brussels exhibition in March 1890, four months before his suicide.\u00a0\u00a0</em></p><p><em>And then one of his most famous paintings The Portrait of Doctor Gachet was later sold for $82.5 million in 1990, long after his death.\u00a0\u00a0</em></p><p><em>His sad story says something to us\u2026it doesn\u2019t matter how much skills, experience or how great your services or products are, if you don\u2019t know how to market them, you are more likely to fail.\u00a0\u00a0</em></p><p><em>I hope his story sums up my message today, you need to constantly work on your marketing and sales and increase the sales pipeline, that\u2019s the bloodstream of your practice.\u00a0\u00a0</em></p><p><em>If you need help with marketing and new patient generation for your clinics, please book a discovery call with us.</em></p><p><em>To Your Success,</em></p><p>Huyen Truong, MBA<br/>Search Marketing Director</p>",
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/06/Huyen-Truong-signature.png",
+           "alt": "Huyen Truong"
+          },
+          "align": "none",
+          "width": 310
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k7116f99e88",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         {
+          "_type": "buttonLink",
+          "label": "Sounds Good, Let\u2019s Talk",
+          "href": "/discovery-call-booking/",
+          "style": "whiteBorder"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k0cec286d2e",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/main-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke70e458807",
+      "prop": "background-position",
+      "value": "50% 50%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ]
+   },
+   "label": "From The Desk of Huyen Truong",
+   "_type": "layoutSection",
+   "anchorId": "story"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">See</span><br/>\nTHE RESULTS WE\u2019VE GOT FOR <strong>OUR CLIENTS</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "See"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kd76681381d",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k10851e9813",
+       "children": [
+        {
+         "_key": "kcd629b6603",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em>\u201cSince working with Online Marketing for Doctors my website has gone from less than 200 users to almost 500 now per day. More than doubled in 6 months. My keyword rankings increased significantly, and as new content was produced, we rank for 1000\u2019s more keywords with our visibility increasing 35%. <strong>The website conversion number has gone up by 113% compared to the same time last year.</strong></em></p>"
+          ]
+         },
+         "more": {
+          "__parts": [
+           "<p><em>The team has worked through my website to improve conversion factors and increase useability. They are responsive and pay particular attention to detail and the needs for my clinic. I have regular meetings with my account manager who cares about how my business performs and always ensure that our performance is tracked and on point. We work together to ensure that I get the booking that I need and implementing future plans for the business to continue growth. They truly are a partner in building my business, not just another digital marketing company. I would highly recommend OMD to any medical practitioner who wants to increase their patient numbers and take their business to the next level.\u201d</em></p>"
+          ]
+         },
+         "moreLabel": "Read More",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cSince working with Online Marketing for Doctors my website "
+        },
+        {
+         "_key": "kde1888b8bb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Ryan McConnell</strong><br/>\nEndovascular Specialist and Interventional Neuroradiologist/Owner of Vein Doctors Sydney</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Dr Ryan McConnell"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf8a6556b54",
+          "prop": "left",
+          "value": "-1510px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9efcbbb89a",
+          "prop": "width",
+          "value": "2200px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kce03befe6b",
+          "prop": "height",
+          "value": "590px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke9b2141869",
+          "prop": "line-height",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cSince working with Online Marketing for Doctors my website "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kec854ed73d",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7b46ea1ef0",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k870a677157",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9539b12cac",
+       "children": [
+        {
+         "_key": "k6fe7979c75",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2023/09/Dr-Ryan-McConnell-testimonial.jpg",
+          "alt": "Dr Ryan McConnell testimonial"
+         },
+         "displayWidth": 560
+        },
+        {
+         "_key": "k7f6d8c1fd9",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2023/10/Dr-Ryan-McConnell.png",
+          "alt": "Dr Ryan McConnell"
+         },
+         "displayWidth": 420
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k29fd9a2b9f",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kcefe3bfd32",
+       "children": [
+        {
+         "_key": "kd664a67cac",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/naveen-somia-testimonial.jpg",
+          "alt": "naveen somia testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k6132ee83fe",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cOver the last 12 months, we have increased the web traffic by over 100% and also increased the conversion by over 100%.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cOver the last 12 months, we have increased the web traffic "
+        },
+        {
+         "_key": "kb420562e52",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Naveen Somia </strong><br/>\nMBBS, PhD, FRACS Plastic Surgeon</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Dr Naveen Somia"
+        },
+        {
+         "_key": "k9e09569149",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Naveen-Somia.png",
+          "alt": "Naveen Somia"
+         },
+         "displayWidth": 332
+        },
+        {
+         "_key": "kaf79f1e5c4",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/mark-attalla-testimonial.jpg",
+          "alt": "mark attalla testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k910edf9d6c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em>\u201cWe found that we are <strong>spending almost one-fourth of our previous budget and getting double the conversion</strong> which is a great deal to achieve in a short period of time.\u201d</em></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe found that we are spending almost one-fourth of our prev"
+        },
+        {
+         "_key": "k3fd94e6b07",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Mark Attalla</strong><br/>\nCosmetic Surgeon<br/>\nOwner of Chelsea Cosmetics</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Dr Mark Attalla"
+        },
+        {
+         "_key": "k7c221f12f8",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Mark-Attalla.png",
+          "alt": "Mark Attalla"
+         },
+         "displayWidth": 329
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cOver the last 12 months, we have increased the web traffic "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k0e865a769c",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k270efc8553",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00fad933d",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k64dd994945",
+       "children": [
+        {
+         "_key": "k93d84ef872",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/01/Huyen-Truong-Meeting-With-Dr-Aftab-From-Breast-and-Body-Clinic-in-UK.jpg",
+          "alt": "Huyen Truong Meeting With Dr Aftab From Breast and Body Clinic in UK"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k648ce875bb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em>\u201cSince working with Online Marketing for Doctors my website has gone from 300 impressions a day to 4,270 a day. I wasn\u2019t on the first page for any of my main keywords and now I\u2019m on the first page for all of them. <strong>The website conversion number has gone up by 618% compared to the same time last year.</strong></em></p>"
+          ]
+         },
+         "more": {
+          "__parts": [
+           "<p>My website has been redesigned, I have lead magnets such as interesting eBooks, client testimonials, fantastic blogs, detailed new content AND they set up a CRM which enables me to track and monitor how my website performs.</p><p>The presence of team members in the UK and Europe has greatly facilitated communication, alleviating my concerns.</p><p>I have weekly meetings with my account manager who cares about how my business performs and really listens to any suggestions or ideas I have. We work closely together on a weekly basis to improve my visibility and rankings and also on my future plans for the business. They truly are a partner in building my business, not just another digital marketing company.</p><p>I would highly recommend OMD to any medical practitioner who wants to increase their patient numbers and take their business to the next level.\u201d</p>"
+          ]
+         },
+         "moreLabel": "Read More",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cSince working with Online Marketing for Doctors my website "
+        },
+        {
+         "_key": "k47a989e89c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Mr Aftab Siddiqui</strong><br/>\nPlastic Surgeon/Owner of Breast and Body Clinic</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Mr Aftab Siddiqui"
+        },
+        {
+         "_key": "k8c7715155d",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/01/mr-aftab-siddiqui-signature.png",
+          "alt": "mr aftab siddiqui"
+         },
+         "displayWidth": 260
+        },
+        {
+         "_key": "k6f6b252761",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/james-nadin-testimonial.jpg",
+          "alt": "james nadin testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k38283fb6d3",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em><strong>\u201cEnquiries have gone crazy and the number of enquiries has increased three-fold ever since they started 6 months ago.</strong> The team and Huyen have been very responsive to support us along the way with our IT problems, they are very thorough and results-driven with their work. We would highly recommend them.\u201d</em></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cEnquiries have gone crazy and the number of enquiries has i"
+        },
+        {
+         "_key": "kd178d2d06a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>James Nadin</strong><br/>\nCEO of ICCM &amp; Crown Clinic</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "James Nadin"
+        },
+        {
+         "_key": "kf170d83393",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/James-Nadin.png",
+          "alt": "James Nadin"
+         },
+         "displayWidth": 340
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cSince working with Online Marketing for Doctors my website "
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cOver the last 12 months, we have increased the web traffic ",
+     "_type": "layoutBox"
+    },
+    {
+     "_key": "k2f56523c52",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k02ad67a036",
+       "children": [
+        {
+         "_key": "kae7896bf17",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/12/lumiere-beauty-clinic-testimonial-1.jpg",
+          "alt": "lumiere beauty clinic testimonial"
+         },
+         "displayWidth": 440
+        },
+        {
+         "_key": "k1869d29ef6",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/11/christy-xuan-signature.png",
+          "alt": "christy xuan signature"
+         },
+         "displayWidth": 310
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7f5ee0d4ca",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd974f5f1ba",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kef30af38c5",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4481cfadd9",
+       "children": [
+        {
+         "_key": "k397625b0e4",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em><strong>\u201cWe've seen a significant increase in our website traffic and enquiries by over 300%, with an obvious uptake in new patient enquiries and conversions coming through the clinic.</strong> We've seen a complete turnaround in our online presence in several spaces that we are advertising in.\u201d</em></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe've seen a significant increase in our website traffic an"
+        },
+        {
+         "_key": "kf04d638c57",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Ms Christy Xuan</strong><br/>\nOwner of Lumiere Beauty Clinic</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Ms Christy Xuan"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k084949ab02",
+          "prop": "right",
+          "value": "-1990px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k893092bac9",
+          "prop": "left",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8803b7b72b",
+          "prop": "width",
+          "value": "2800px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8d97367691",
+          "prop": "height",
+          "value": "380px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke9b2141869",
+          "prop": "line-height",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cWe've seen a significant increase in our website traffic an"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cWe've seen a significant increase in our website traffic an",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "See",
+   "_type": "layoutSection",
+   "anchorId": "reviews"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>WHAT\u2019S YOUR <strong>POTENTIAL LOSS</strong> WHEN CHOOSING THE WRONG MARKETING PARTNER?</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "WHAT\u2019S YOUR POTENTIAL LOSS WHEN CHOOSING THE WRONG MARKETING"
+    },
+    {
+     "_key": "k0656f06a58",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><em>Hi Clinic Owner and Practice Manager,</em></p><p><em>Last week, I went to visit one of our clients who has been with us for over 10 years in Sydney. I remembered the first time we met, it was in a small rented apartment in Parramatta where he shared with another person. The apartment was simply furnished with some basic items and lit with slightly dim lighting. We sat on small wooden chairs lacking cushions discussing his marketing proposal.\u00a0</em></p><p><em>Back then, he was starting his business and had faced some setbacks with SEO agencies, one even got his website penalised by Google. The website got minimal traffic and completely vanished on search results. \u00a0</em></p><p><em>He was desperate to find someone who can help him out of this situation. He then later found us on Google and the rest, as they say, is history.</em></p><p><em>Walking into his current spacious four-bedroom house with a grand gate and a flourishing garden, I was happy to see him in a different place, his two kids were running around and playing in the blooming garden while his wife was away overseeing their other three houses in Sydney.</em></p><p><em>I realised he has made some good decisions in his life, and I couldn\u2019t be happier for him.<br/>\nOne of those decisions was choosing Online Marketing For Doctors as his marketing partner, a commitment he has upheld for more than a decade.</em></p><p><em>Now, I would hate to see you make the wrong decision, choosing a partner in business is like choosing a life partner \u2013 a poor choice can bring financial and mental stress\u2026.I wonder what it would cost you not choosing OMD?</em></p><p><em>Let me ask you\u2026</em></p><ul>\n<li><em>How much is a confusing message on your website or ads costing you everyday?</em></li>\n<li><em>How many potential patients/clients are bouncing from your website?</em></li>\n<li><em>How many people are ignoring your brand?</em></li>\n<li><em>How many potential clients or patients are you losing to the competition?</em></li>\n<li><em>What is the cost of choosing a wrong partner in helping you with your marketing?\u00a0</em></li>\n</ul><p><em>Think about potential losses like wasted time, missed opportunities, lost business, frustration of working with a team who just don't \u201cget it\u201d, not reaching your potential, and losing to the competition\u2026to name but a few.</em></p><p><em>For us, it's the same loss if we don't choose the right clients. I\u2019ll leave the decision up to you but keep in mind that we are here to help you become another success story that my team and I happily share for years to come.</em></p><p><em>Are you ready for our next call?</em></p><p><em>To Your Success,</em></p><p>Huyen Truong, MBA<br/>Search Marketing Director</p>",
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2021/06/Huyen-Truong-signature.png",
+         "alt": "Huyen Truong"
+        },
+        "align": "none",
+        "width": 310
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ke8d40acc35",
+        "prop": "padding-top",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84bef31e2f",
+        "prop": "padding-bottom",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k35741ed1c5",
+        "prop": "margin-bottom",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4095e0d776",
+        "prop": "box-shadow",
+        "value": "rgb(204, 204, 204) 0px 20px 30px 0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "Hi Clinic Owner and Practice Manager,"
+    },
+    {
+     "_key": "k0ca5149f47",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "Sounds good, let\u2019s make this happen!",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       },
+       "<p>Please note we only take on<br/>\n<a><strong>2 new clients every month</strong></a>.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "SOUNDS GOOD, LET\u2019S MAKE THIS HAPPEN!"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k091a18594f",
+      "prop": "padding-top",
+      "value": "180px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ]
+   },
+   "label": "WHAT\u2019S YOUR POTENTIAL LOSS WHEN CHOOSING THE WRONG MARKETING",
+   "_type": "layoutSection",
+   "anchorId": "loss"
+  }
+ ]
+}

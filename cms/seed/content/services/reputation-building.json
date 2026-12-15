@@ -1,0 +1,3266 @@
+{
+ "slug": "reputation-building",
+ "title": "Reputation Management, Negative Review Removal For Doctors, Surgeons",
+ "pageTitle": "Reputation Management",
+ "description": "We monitor, address, and mitigate social media mentions, patient reviews, and search engine results in order to enhance your practice\u2019s online positive image.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/10/reputation-management-banner.jpg",
+   "alt": "Reputation Management, Negative Review Removal For Doctors, Surgeons"
+  },
+  "heading": "Reputation **Management**",
+  "text": "Maintaining your practice\u2019s credibility is crucial. Let us help.",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A COMPLIMENTARY STRATEGY SESSION",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><span class=\"script-xl\">How</span><br/>\nHOW <strong>REPUTATION MANAGEMENT</strong><br/>\nCAN HELP</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "How"
+    },
+    {
+     "_key": "k2c442da3f0",
+     "children": [
+      {
+       "_key": "kf30a1b804b",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>Before a prospective patient calls you on the phone or walks through your clinic\u2019s doors, he or she has likely already looked up your practice online. What did they find? Did the find important details about the types of conditions you treat, about the good work you\u2019re doing in the community, and glowing reviews about your services and staff?</p><p>Or, did she find unflattering comments about your practice, or you personally, that could turn potential patients away from your practice?</p><p>At OMD, we know how to ensure that you\u2019re putting your best foot forward with review sites in addition to utilizing social media and SEO to your reputation advantage.</p><p>We monitor, address, and mitigate social media mentions, reviews, and search engine results in order to enhance your practice\u2019s online positive image.</p>"
+        ]
+       },
+       "label": "Before a prospective patient calls you on the phone or walks",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kca460c85af",
+       "_type": "layoutVideo",
+       "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2020/12/reputation-management.mp4",
+       "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2020/12/reputation-management.mp4",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Before a prospective patient calls you on the phone or walks",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "How",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kcb52bca206",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 48.276,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf89a946be8",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc0c5c7884b",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k5e2a41d328",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script desktop-only\">C</span> <strong>CUSTOMER STORY</strong></h4><p><strong>DR HODGKINSON</strong></p><p><strong>Challenge:</strong></p><p>One of the big mistakes healthcare providers are making today, is the \u201cspray and pray\u201d method for delivering their marketing message. They tend to go after a very broad and undefined market, and this approach leaves you with a diluted message to consumers. It is a generalist\u2019s approach that does not build authority. That was one of the issues with Dr Hodgkinson's marketing approach too.</p><p><strong>Our Solution:</strong></p><p>After a thorough interview with Dr Hodgkinson, we understood his desire to do more facial surgeries, as that is what he is passionate about. He wasn\u2019t as interested in liposuction or breast surgeries anymore at this stage of his career. So we developed a positioning strategy that reflected that. </p><p>We helped Dr Hodgkinson clearly define his niche and key messages to put out to prospects through his online content, building up his authority in his desired niche and strengthening his core positioning in his prospects\u2019 perception.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     },
+     "label": "C",
+     "width": 48.276,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/01/customer-story-dr-hodgkinson-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k471e7c74c9",
+      "prop": "min-height",
+      "value": "120vh"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2ea3b3ff90",
+      "prop": "background-attachment",
+      "value": "fixed"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6a1ca8da5b",
+      "prop": "min-height",
+      "value": "0"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k89ea6eba29",
+      "prop": "background-attachment",
+      "value": "scroll"
+     }
+    ]
+   },
+   "label": "C",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Services</span><br/>\n<strong>OUR REPUTATION</strong><br/>\nMANAGEMENT SERVICES INCLUDE:</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "Services"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k1d553b405c",
+     "children": [
+      {
+       "_key": "k35c00f9484",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kf50bcc1a2a",
+         "children": [
+          {
+           "_key": "k193c791758",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/strategic-content-marketing.png",
+            "alt": "reputation management for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k0be8ceeab5",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Strategic content marketing to position you as experts in your sector</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Strategic content marketing to position you as experts in yo"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Strategic content marketing to position you as experts in yo"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k183cba51eb",
+         "children": [
+          {
+           "_key": "kd63542cc50",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/building-authority.png",
+            "alt": "reputation management for doctors"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k179f6a4c76",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Building authority through press and media mentions</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Building authority through press and media mentions"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Building authority through press and media mentions"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kb8e7be95eb",
+         "children": [
+          {
+           "_key": "k73a80f5f74",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/monitoring-responding.png",
+            "alt": "bad review removal for surgeons"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k1a1ea7af59",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Monitoring and responding to comments and reviews</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Monitoring and responding to comments and reviews"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Monitoring and responding to comments and reviews"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Strategic content marketing to position you as experts in yo",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k2c484f3638",
+     "children": [
+      {
+       "_key": "kf443b2dc22",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kbc1a25e584",
+         "children": [
+          {
+           "_key": "k5abb5abc9c",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/increase-reviews.png",
+            "alt": "bad review removal for surgeons"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k619be1e0ea",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Increase the number of 5-star reviews</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Increase the number of 5-star reviews"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Increase the number of 5-star reviews"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kb186cbfb01",
+         "children": [
+          {
+           "_key": "k39dd69d495",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/removing-negative-reviews.png",
+            "alt": "negative review removal for doctors surgeons"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "kc10f6aec47",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>Removing negative reviews</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Removing negative reviews"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Removing negative reviews"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k3912fd0aaa",
+         "children": [
+          {
+           "_key": "k533132e22e",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/seo-strategies.png",
+            "alt": "negative review removal for doctors surgeons"
+           },
+           "displayWidth": 160
+          },
+          {
+           "_key": "k322bb80570",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4>SEO strategies to improve rankings</h4>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdba7b269e6",
+              "prop": "padding-right",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5e1025e8f3",
+              "prop": "padding-left",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "SEO strategies to improve rankings"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "SEO strategies to improve rankings"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Increase the number of 5-star reviews",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "kfdea18f943",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k296d5e511f",
+       "children": [
+        {
+         "_key": "k0e7ce566b7",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/updating-directories.png",
+          "alt": "Updating and correcting online directories"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k1a000011bb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Updating and correcting online directories</h4>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Updating and correcting online directories"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Updating and correcting online directories"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf195768914",
+       "children": [
+        {
+         "_key": "kad2184b420",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/social-media-services.png",
+          "alt": "Provide social media services and plans that represent your brand positively"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kd46d593109",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Provide social media services and plans that represent your brand positively</h4>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Provide social media services and plans that represent your "
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Provide social media services and plans that represent your "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "ka0bd8ec25c",
+       "children": [
+        {
+         "_key": "ke022465385",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
+          "alt": "Build up your reputation with referring doctors"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kff7ed3f3ab",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Build up your reputation with referring doctors</h4>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Build up your reputation with referring doctors"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Build up your reputation with referring doctors"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Updating and correcting online directories",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Services",
+   "_type": "layoutSection",
+   "anchorId": "services"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><span class=\"script-xl\">Reputation</span><br/>\n<strong>REPUTATION MANAGEMENT</strong><br/>\nTHAT FITS YOUR SPECIALIZATION</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Reputation"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kb5c274a81b",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kae39fcf498",
+       "children": [
+        {
+         "_key": "k52a0d21c06",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/online-marketing-for-cosmetic-plastic-surgeons.jpg",
+          "alt": "online marketing for cosmetic plastic surgeons"
+         },
+         "displayWidth": 320
+        },
+        {
+         "_key": "k94251530ef",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>Reputation Management<br/>\nfor Medical &amp;<br/>\nPlastic Surgeons</strong></h4><p>As most patients who require plastic surgery look for online reviews as a quick reference, your online reviews must depict the same great patient experience that you actually provide.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Reputation Management"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9304b641d9",
+          "prop": "padding-top",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k607ae8639b",
+          "prop": "padding-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41e129060b",
+          "prop": "box-shadow",
+          "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "label": "Reputation Management"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k683e4ccaeb",
+       "children": [
+        {
+         "_key": "k4745814a97",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/online-marketing-for-dermatologists.jpg",
+          "alt": "online marketing for dermatologists"
+         },
+         "displayWidth": 320
+        },
+        {
+         "_key": "k797ba94556",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>Reputation<br/>\nManagement for<br/>\nDermatologists</strong></h4><p>Checking reviews online has become a general practice these days before patients make a decision. Dermatologists' online reputation management has a vital role to play if you are looking to expand your patient base.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Reputation"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9304b641d9",
+          "prop": "padding-top",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k607ae8639b",
+          "prop": "padding-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41e129060b",
+          "prop": "box-shadow",
+          "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "label": "Reputation"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9e79e742af",
+       "children": [
+        {
+         "_key": "k57129096c1",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/online-marketing-for-vein-surgeons.jpg",
+          "alt": "online marketing for vein surgeons"
+         },
+         "displayWidth": 320
+        },
+        {
+         "_key": "k22ab340f6e",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>Reputation<br/>\nManagement for<br/>\nVascular Surgeons</strong></h4><p>An effective online reputation management solution for vascular surgeons shouldn\u2019t just monitor online reviews, but it should also help you gain more positive reviews consistently.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Reputation"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9304b641d9",
+          "prop": "padding-top",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k607ae8639b",
+          "prop": "padding-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41e129060b",
+          "prop": "box-shadow",
+          "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "label": "Reputation"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k87e5993c6b",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k9c0536c065",
+       "children": [
+        {
+         "_key": "k6ae06f365c",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/online-marketing-for-Chiropractors.jpg",
+          "alt": "online marketing for Chiropractors"
+         },
+         "displayWidth": 320
+        },
+        {
+         "_key": "ke9ef052a21",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>Reputation<br/>\nManagement for<br/>\nChiropractors</strong></h4><p>The majority of chiropractors do not have a chiropractic reputation management strategy in place. That can be a very expensive mistake. Most people are ok with seeing a bad review as long as you have a good number of positive reviews, but if that's the only thing they see you're in trouble.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Reputation"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9304b641d9",
+          "prop": "padding-top",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k607ae8639b",
+          "prop": "padding-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41e129060b",
+          "prop": "box-shadow",
+          "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "label": "Reputation"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k6290849383",
+       "children": [
+        {
+         "_key": "k915e8ed4c4",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/online-marketing-for-men-women-health.jpg",
+          "alt": "online marketing for men women health"
+         },
+         "displayWidth": 320
+        },
+        {
+         "_key": "k7fa8251932",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>Reputation Management<br/>\nfor Men &amp; Women<br/>\nHealth Doctors</strong></h4><p>Men/Women Health Doctors need to manage their online reputations just like any other business. It's incredibly important for potential new patients to see that you have a great 5-star doctor reputation. The majority of new patients are selecting the clinic that is ranking near the top, that has the highest number of 5-star reviews. We want you to be that practice.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Reputation Management"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9304b641d9",
+          "prop": "padding-top",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k607ae8639b",
+          "prop": "padding-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41e129060b",
+          "prop": "box-shadow",
+          "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "label": "Reputation Management"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k5060e6c245",
+       "children": [
+        {
+         "_key": "k478408b166",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/online-marketing-for-dentists.jpg",
+          "alt": "online marketing for dentists"
+         },
+         "displayWidth": 320
+        },
+        {
+         "_key": "k07b8b86ea7",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>Reputation<br/>\nManagement for<br/>\nDentists</strong></h4><p>What patients say about your dental practice online is a critical component of generating new patients. Long gone are the days when \u201creal-world\u201d recommendations were the only way to grow your practice. Your reputation, both online and off, is one of your most prized assets. But it can also be your biggest downfall if not managed properly.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "label": "Reputation"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9304b641d9",
+          "prop": "padding-top",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k607ae8639b",
+          "prop": "padding-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41e129060b",
+          "prop": "box-shadow",
+          "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+         }
+        ]
+       },
+       "label": "Reputation"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Reputation",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Reputation",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>OUR SUCCESSFUL <strong>CASE STUDIES</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k39d8a2783e",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "OUR SUCCESSFUL CASE STUDIES"
+    },
+    {
+     "_key": "k33f6695db0",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k476309201e",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "_type": "layoutShared",
+     "which": "caseStudies"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k63490dffd9",
+      "prop": "padding-bottom",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     }
+    ]
+   },
+   "label": "OUR SUCCESSFUL CASE STUDIES",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+      ]
+     },
+     "label": "What"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kd76681381d",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k10851e9813",
+       "children": [
+        {
+         "_key": "kcd629b6603",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cThe number of requests for consultations is at least double"
+        },
+        {
+         "_key": "kde1888b8bb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Darryl Hodgkinson </strong><br/>\nM.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon<br/>\nOwner of Double Bay Day Surgery</p>"
+          ]
+         },
+         "label": "Dr Darryl Hodgkinson"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5015bab9ec",
+          "prop": "right",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf8a6556b54",
+          "prop": "left",
+          "value": "-1510px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9efcbbb89a",
+          "prop": "width",
+          "value": "2200px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1e5fdd3a9c",
+          "prop": "height",
+          "value": "356px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cThe number of requests for consultations is at least double"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kec854ed73d",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7b46ea1ef0",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k870a677157",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9539b12cac",
+       "children": [
+        {
+         "_key": "k6fe7979c75",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/dr-hodgkinson-testimonial.jpg",
+          "alt": "dr hodgkinson testimonial"
+         },
+         "displayWidth": 560
+        },
+        {
+         "_key": "k7f6d8c1fd9",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Daryl-Hodgkinson.png",
+          "alt": "Daryl Hodgkinson"
+         },
+         "displayWidth": 512
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k29fd9a2b9f",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kcefe3bfd32",
+       "children": [
+        {
+         "_key": "kd664a67cac",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/naveen-somia-testimonial.jpg",
+          "alt": "naveen somia testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k6132ee83fe",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cOver the last 12 months, we have increased the web traffic by over 100% and also increased the conversion by over 100%.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cOver the last 12 months, we have increased the web traffic "
+        },
+        {
+         "_key": "kb420562e52",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Naveen Somia </strong><br/>\nMBBS, PhD, FRACS Plastic Surgeon</p>"
+          ]
+         },
+         "label": "Dr Naveen Somia"
+        },
+        {
+         "_key": "k9e09569149",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Naveen-Somia.png",
+          "alt": "Naveen Somia"
+         },
+         "displayWidth": 332
+        },
+        {
+         "_key": "kaf79f1e5c4",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/mark-attalla-testimonial.jpg",
+          "alt": "mark attalla testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k910edf9d6c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe found that we are spending almost one- fourth of our previous budget and getting double the conversion which is a great deal to achieve in a short period of time.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe found that we are spending almost one- fourth of our pre"
+        },
+        {
+         "_key": "k3fd94e6b07",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Mark Attalla</strong><br/>\nCosmetic Surgeon<br/>\nOwner of Chelsea Cosmetics</p>"
+          ]
+         },
+         "label": "Dr Mark Attalla"
+        },
+        {
+         "_key": "k7c221f12f8",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Mark-Attalla.png",
+          "alt": "Mark Attalla"
+         },
+         "displayWidth": 329
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cOver the last 12 months, we have increased the web traffic "
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k0e865a769c",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k270efc8553",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00fad933d",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k64dd994945",
+       "children": [
+        {
+         "_key": "k93d84ef872",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/michael-yunaev-testimonial.jpg",
+          "alt": "michael yunaev testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k648ce875bb",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe\u2019ve seen a significant increase in our website traffic by over 200%, we\u2019ve gone from having 12 enquiries to anywhere from 50 to 100 enquiries in a month, while consistently filling our list times at the hospital.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+        },
+        {
+         "_key": "k47a989e89c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Dr Michael Yunaev</strong><br/>\nCosmetic Surgeon,<br/>\nSpecialist Breast (Oncoplastic)</p>"
+          ]
+         },
+         "label": "Dr Michael Yunaev"
+        },
+        {
+         "_key": "k8c7715155d",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/Michael-Yunaev.png",
+          "alt": "Michael Yunaev"
+         },
+         "displayWidth": 371
+        },
+        {
+         "_key": "k6f6b252761",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41e129060b",
+            "prop": "box-shadow",
+            "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/james-nadin-testimonial.jpg",
+          "alt": "james nadin testimonial"
+         },
+         "displayWidth": 500
+        },
+        {
+         "_key": "k38283fb6d3",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cEnquiries have gone crazy and the number of enquiries has increased three-fold ever since they started 6 months ago. The team and Huyen have been very responsive to support us along the way with our IT problems, they are very thorough and results-driven with their work. We would highly recommend them.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cEnquiries have gone crazy and the number of enquiries has i"
+        },
+        {
+         "_key": "kd178d2d06a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>James Nadin</strong><br/>\nCEO of ICCM &amp; Crown Clinic</p>"
+          ]
+         },
+         "label": "James Nadin"
+        },
+        {
+         "_key": "kf170d83393",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/James-Nadin.png",
+          "alt": "James Nadin"
+         },
+         "displayWidth": 340
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 43.103,
+       "widthMobile": 100,
+       "label": "\u201cWe\u2019ve seen a significant increase in our website traffic by"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "flex-start",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cOver the last 12 months, we have increased the web traffic ",
+     "_type": "layoutBox"
+    },
+    {
+     "_key": "k2f56523c52",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k02ad67a036",
+       "children": [
+        {
+         "_key": "kae7896bf17",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/12/lumiere-beauty-clinic-testimonial-1.jpg",
+          "alt": "lumiere beauty clinic testimonial"
+         },
+         "displayWidth": 440
+        },
+        {
+         "_key": "k1869d29ef6",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/11/christy-xuan-signature.png",
+          "alt": "christy xuan signature"
+         },
+         "displayWidth": 310
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7f5ee0d4ca",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 6.897,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd974f5f1ba",
+          "prop": "display",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kef30af38c5",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4481cfadd9",
+       "children": [
+        {
+         "_key": "k397625b0e4",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong><em>\u201cWe've seen a significant increase in our website traffic and enquiries by over 300%, with an obvious uptake in new patient enquiries and conversions coming through the clinic. We've seen a complete turnaround in our online presence in several spaces that we are advertising in.\u201d</em></strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "\u201cWe've seen a significant increase in our website traffic an"
+        },
+        {
+         "_key": "kf04d638c57",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Ms Christy Xuan</strong><br/>\nOwner of Lumiere Beauty Clinic</p>"
+          ]
+         },
+         "label": "Ms Christy Xuan"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "after": [
+         {
+          "_type": "cssRule",
+          "_key": "k85b4d9839d",
+          "prop": "content",
+          "value": "\"\""
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c323a3cf0",
+          "prop": "position",
+          "value": "absolute"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76a1a2a5b9",
+          "prop": "top",
+          "value": "-45px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k084949ab02",
+          "prop": "right",
+          "value": "-1990px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9daeb2fdb1",
+          "prop": "bottom",
+          "value": "-15px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k893092bac9",
+          "prop": "left",
+          "value": "-250px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8803b7b72b",
+          "prop": "width",
+          "value": "2800px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3f74a96965",
+          "prop": "height",
+          "value": "329px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c2da418ce",
+          "prop": "background-position",
+          "value": "0% 0%"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b72b3d8f",
+          "prop": "background-repeat",
+          "value": "repeat"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k937420ccdb",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3384129bfc",
+          "prop": "font-family",
+          "value": "Montserrat, sans-serif"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e999a8f9f",
+          "prop": "font-weight",
+          "value": "300"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka594afea42",
+          "prop": "line-height",
+          "value": "27px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke4494eb9c3",
+          "prop": "opacity",
+          "value": "1"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b4919b6fa",
+          "prop": "border-top",
+          "value": "1px solid rgb(187, 220, 208)"
+         }
+        ],
+        "afterMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kae1b4d405c",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "label": "\u201cWe've seen a significant increase in our website traffic an"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "\u201cWe've seen a significant increase in our website traffic an",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/testimonials-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcb61c2f1e1",
+      "prop": "padding-bottom",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "What",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>STILL HAVE SOME <strong>QUESTIONS?</strong></h3><p>If you are running a digital marketing campaign and somehow it hasn't worked well, why don\u2019t you schedule a Private Performance Audit Check with us today? So we can show you how it works and give you a clear roadmap on how to double your number of patients in the next 12 months?</p>",
+       {
+        "_type": "buttonLink",
+        "label": "SIGN ME UP FOR THIS PERFORMANCE AUDIT OFFER",
+        "href": "/website-audit/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "STILL HAVE SOME QUESTIONS?"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k61fd74a907",
+      "prop": "background-color",
+      "value": "rgb(255, 243, 242)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "STILL HAVE SOME QUESTIONS?",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k59c5aabea2",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k79090f7189",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "ke46901a7aa",
+     "label": "SUCCESS STORIES",
+     "href": "/testimonials/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/success-stories-1.jpg",
+      "alt": "SUCCESS STORIES"
+     }
+    },
+    {
+     "_key": "k39489dfcd0",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

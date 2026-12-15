@@ -1,0 +1,51 @@
+---
+/** Client quotes slider (photo, quote, name, signature). Content: Shared content. */
+import { Image } from 'astro:assets';
+import Carousel from '@/components/ui/Carousel.astro';
+import { getShared } from '@/lib/sanity';
+import { imgProps } from '@/lib/image';
+
+const { quotes } = await getShared();
+---
+
+<Carousel label="What our clients say" perView={{ desktop: 1, tablet: 1, mobile: 1 }} gap={0} pageScroll={false} theme="green" class="cq-slider">
+  {
+    quotes.map((q) => (
+      <li class="carousel__slide cq-slide">
+        {q.photo && <Image {...imgProps(q.photo, 360)} class="cq-photo" />}
+        <div class="cq-quote" set:html={q.quote} />
+        <p class="cq-name">
+          <strong>{q.name}</strong>
+          {q.role && (
+            <>
+              <br />
+              <span>{q.role}</span>
+            </>
+          )}
+        </p>
+        {q.signature && <Image {...imgProps(q.signature, 270)} class="cq-sig" />}
+      </li>
+    ))
+  }
+</Carousel>
+
+<style>
+  .cq-slide {
+    padding: 0 30px;
+    text-align: center;
+  }
+  .cq-slide :global(img) {
+    display: block;
+    margin: 0 auto 30px;
+    height: auto;
+  }
+  .cq-quote :global(p) {
+    margin: 0 0 30px;
+  }
+  .cq-name {
+    margin: 0 0 30px;
+  }
+  .cq-name span {
+    font-size: 15px;
+  }
+</style>

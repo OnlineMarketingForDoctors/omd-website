@@ -1,0 +1,1480 @@
+{
+ "slug": "crm-for-medical-practices",
+ "title": "Medical CRM for Doctors, Surgeons & Healthcare",
+ "pageTitle": "CRM For Medical Practices",
+ "description": "Are you looking to implement a CRM for your medical practice? For complete CRM implementation, management and support, book a free demo with OMD today.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2023/05/ghl-bannerjpg.jpg",
+   "alt": "Medical CRM for Doctors, Surgeons & Healthcare"
+  },
+  "heading": "**Generate More Patients and Scale Your Practice With GoHighLevel CRM and Marketing Automation**",
+  "text": null,
+  "button": {
+   "_type": "link",
+   "label": "BOOK A DEMO TODAY!",
+   "href": ""
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><span class=\"script-xl\">GHL</span><br/>\n<strong>Your Trusted Partner</strong> In Implementing GoHighLevel CRM For Patient Management And Marketing Automation</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "GHL"
+    },
+    {
+     "_key": "k2c442da3f0",
+     "children": [
+      {
+       "_key": "kf30a1b804b",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4><strong>Convert More Prospects<br/>\ninto Patient Bookings</strong></h4><p>Increase the conversion rate of inquiries to appointments and appointments to visits with tailored communication throughout the entire patient journey. To illustrate, send appointment reminders, provide directions to the hospital with links to maps, and share doctor reviews to minimise the number of missed appointments prior to the patient's visit. By doing so, you can boost new patient acquisition and retention rates.</p>"
+        ]
+       },
+       "label": "Convert More Prospects",
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kca460c85af",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-trusted-partner.png",
+        "alt": "gohighlevel crm trusted partner"
+       },
+       "displayWidth": 660,
+       "width": 58.621,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Convert More Prospects",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "GHL",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_key": "k5a889abe43",
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-retain-patients.png",
+      "alt": "gohighlevel crm retain patients"
+     },
+     "displayWidth": 540,
+     "width": 46.552,
+     "widthMobile": 100
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k4054677a05",
+     "children": [
+      {
+       "_key": "k3a2469ca5c",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4><strong>Retain Patients by Automating Follow-ups and Appointment Reminders</strong></h4><p>Boost patient engagement for recurring events by setting up workflow automations. By utilizing date-based triggers, you can easily remind patients of important appointments, such as their yearly health checkup. Additionally, automating simple tasks like sending birthday wishes can also help to improve patient retention.</p>"
+        ]
+       },
+       "label": "Retain Patients by Automating Follow-ups and Appointment Rem"
+      },
+      {
+       "_key": "kdae929566d",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k0d030f9f12",
+          "prop": "display",
+          "value": "none"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kef6d5305a9",
+          "prop": "display",
+          "value": "block"
+         }
+        ]
+       },
+       "label": "<img ",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-retain-patients.png",
+        "alt": "gohighlevel crm retain patients"
+       }
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 46.552,
+     "widthMobile": 100,
+     "label": "Retain Patients by Automating Follow-ups and Appointment Rem"
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ]
+   },
+   "label": "Retain Patients by Automating Follow-ups and Appointment Rem",
+   "_type": "layoutSection",
+   "anchorId": "results"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "ka167b308f4",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><strong>Manage Reputation and Generate<br/>\nMore Patient Reviews</strong></h4><p>GHL allows you to automate the process of requesting reviews from patients. It also provides a centralised dashboard where you can monitor and manage all patient reviews from various platforms like Google, Facebook, Yelp, etc.</p>"
+      ]
+     },
+     "label": "Manage Reputation and Generate",
+     "width": 37.931,
+     "widthMobile": 100
+    },
+    {
+     "_key": "k9f1f00d634",
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-manage-reputation.png",
+      "alt": "gohighlevel crm manage reputation"
+     },
+     "displayWidth": 680,
+     "width": 58.621,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/white-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Manage Reputation and Generate",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k1993f81a3a",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       }
+      ]
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-re-engagement-campaigns.png",
+      "alt": "gohighlevel crm re-engagement campaigns"
+     },
+     "displayWidth": 540,
+     "width": 46.552,
+     "widthMobile": 100
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k912cc6375d",
+     "children": [
+      {
+       "_key": "k7f80e0e77f",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4><strong>Minimise No-Shows by Running<br/>\nRe-engagement Campaigns</strong></h4><p>In some cases, patients may disregard minor conditions if the symptoms improve before their scheduled appointment. Additionally, patients may fill out only part of their appointment form and then not complete it. To reduce these occurrences, GHL marketing automation can be used to run patient re-engagement campaigns via email, SMS, or social media chats.</p>"
+        ]
+       },
+       "label": "Minimise No-Shows by Running"
+      },
+      {
+       "_key": "k8e3c24ee0a",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd7acb3de9a",
+          "prop": "display",
+          "value": "none"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k63b54f9376",
+          "prop": "display",
+          "value": "block"
+         }
+        ]
+       },
+       "label": "<img ",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-retain-patients.png",
+        "alt": "gohighlevel crm retain patients"
+       }
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 46.552,
+     "widthMobile": 100,
+     "label": "Minimise No-Shows by Running"
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 80,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ]
+   },
+   "label": "Minimise No-Shows by Running",
+   "_type": "layoutSection",
+   "anchorId": "results"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "k031e194d71",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><strong>Get Complete Reporting on Revenue Generated, Marketing ROI and Customer Communication</strong></h4><p>GHL provides detailed analytics and insights into sales, marketing, and customer service activities. GHL dashboard provides a centralised location for you to view key performance indicators (KPIs) and metrics in real-time. Its fully customised reports enable you to make informed decisions and improve performance across all aspects of your practice.</p>"
+      ]
+     },
+     "label": "Get Complete Reporting on Revenue Generated, Marketing ROI a",
+     "width": 37.931,
+     "widthMobile": 100
+    },
+    {
+     "_key": "k6effcc9387",
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-reporting.png",
+      "alt": "gohighlevel crm reporting"
+     },
+     "displayWidth": 662,
+     "width": 58.621,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "center",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/white-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Get Complete Reporting on Revenue Generated, Marketing ROI a",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>Save $1,500 + GST On Setup Fee,</strong><br/>\nManagement And Ongoing Support</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6c7b3fb68a",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "Save $1,500 + GST On Setup Fee,",
+     "width": 63.793,
+     "widthMobile": 100
+    },
+    {
+     "_key": "k0116b9c460",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "BOOK A DEMO TODAY!",
+        "href": "#",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9b46466865",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ]
+     },
+     "label": "BOOK A DEMO TODAY!",
+     "width": 32.759,
+     "widthMobile": 100
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "flex-start",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2023/05/ghl-cta-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5370b1f104",
+      "prop": "background-size",
+      "value": "100% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke70e458807",
+      "prop": "background-position",
+      "value": "50% 50%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k9da7e7bfb6",
+      "prop": "background-color",
+      "value": "rgb(46, 46, 46)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ]
+   },
+   "label": "Save $1,500 + GST On Setup Fee,",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>Engage Your Referring Doctors</strong><br/>\nTo Generate More Referrals</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "Engage Your Referring Doctors"
+    },
+    {
+     "_key": "k98b4524920",
+     "children": [
+      {
+       "_key": "k2164c46194",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>Deliver targeted messages to physicians and gain insights into their interests and preferences. Create personalised campaigns that resonate with physicians and encourage them to engage with your practice and refer patients to you.</p><ul data-list=\"check\">\n<li><strong>Physician Engagement Campaigns</strong></li>\n<li><strong>Referral Acknowledgement Messages</strong></li>\n<li><strong>Physician Satisfaction Surveys</strong></li>\n<li><strong>Complete physician on-boarding, engagement and satisfaction reports</strong></li>\n</ul>"
+        ]
+       },
+       "label": "Deliver targeted messages to physicians and gain insights in",
+       "width": 37.931,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k7b312439f4",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-generate-more-referral.png",
+        "alt": "gohighlevel crm generate more referral"
+       },
+       "displayWidth": 660,
+       "width": 58.621,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "Deliver targeted messages to physicians and gain insights in",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Engage Your Referring Doctors",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kff1e5251ab",
+     "children": [
+      {
+       "_key": "k4c707cf8d4",
+       "children": [
+        {
+         "_key": "k1863a68439",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h2>Running A Healthcare Practice Means Using A <strong>Lot Of Different Tools Together</strong></h2><p>GHL integrates all your communications, social media, analytics and marketing channels into one single platform at a fraction of the price.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5a8ea72263",
+            "prop": "color",
+            "value": "inherit",
+            "target": "h1, h2, h3, h4, h5, h6"
+           }
+          ]
+         },
+         "label": "Running A Healthcare Practice Means Using A Lot Of Different",
+         "width": 47.414,
+         "widthMobile": 100
+        },
+        {
+         "_key": "k4326f321d6",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k10bce8d370",
+            "prop": "color",
+            "value": "rgb(255, 255, 255)"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-integration.png",
+          "alt": "gohighlevel crm integration"
+         },
+         "displayWidth": 550,
+         "width": 47.414,
+         "widthMobile": 100
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "center",
+        "directionMobile": "column",
+        "gap": 60,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k10bce8d370",
+          "prop": "color",
+          "value": "rgb(255, 255, 255)"
+         }
+        ]
+       },
+       "label": "Running A Healthcare Practice Means Using A Lot Of Different",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2023/05/ghl-integration-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6297ed56f0",
+      "prop": "background-color",
+      "value": "rgb(10, 9, 9)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ]
+   },
+   "_type": "layoutSection",
+   "anchorId": "results"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>Pay the regular GHL subscription</strong><br/>\nPrice And Get Complete CRM Implementation,<br/>\nManagement And Support Included</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "label": "Pay the regular GHL subscription"
+    },
+    {
+     "_key": "k998de98455",
+     "children": [
+      {
+       "_key": "k3fb7423c91",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/get-complete-crm-implementation-gohighlevel.png",
+        "alt": "get complete crm implementation gohighlevel"
+       },
+       "displayWidth": 602,
+       "width": 51.897,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "ke369da61e6",
+       "children": [
+        {
+         "_key": "k261ac0b853",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>$97 Per Month</strong></p><ul data-list=\"check\">\n<li>All the tools to capture leads across your website, google, and social channels</li>\n<li>Nurture &amp; close leads via email, sms, google chat, facebook messenger, instagram dms, and more!</li>\n<li>Full online booking, pipelines, social media calendar, website builder, and more!</li>\n</ul><p><strong>Save $1,500 + GST on Setup Fee, Management and Ongoing Support </strong><em>(Applicable for OMD clients only)</em></p>",
+           {
+            "_type": "buttonLink",
+            "label": "SOUNDS GOOD, PLEASE SHOW ME MORE",
+            "href": "#",
+            "style": "whiteBorder"
+           }
+          ]
+         },
+         "label": "$97 Per Month"
+        },
+        {
+         "_key": "k88a775cfda",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k5718630f83",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k378d908e36",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2023/05/get-complete-crm-implementation-gohighlevel.png",
+          "alt": "get complete crm implementation gohighlevel"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 41.207,
+       "widthMobile": 100,
+       "label": "$97 Per Month"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 80,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "label": "$97 Per Month",
+     "_type": "layoutBox"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "Pay the regular GHL subscription",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k1e95ec65c0",
+   "children": [
+    {
+     "_key": "k8e14300b1a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>See How It Works For Your<br/>\n<strong>Healthcare Practice</strong></h2>",
+       {
+        "_type": "buttonLink",
+        "label": "BOOK A DEMO TODAY!",
+        "href": "#",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "See How It Works For Your"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k61fd74a907",
+      "prop": "background-color",
+      "value": "rgb(255, 243, 242)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k1eb0df1ef3",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     }
+    ]
+   },
+   "label": "See How It Works For Your",
+   "_type": "layoutSection"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k355cfb5cd6",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k437c8d8b1e",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k7feb486a52",
+     "label": "INCREDIBLE RESOURCES",
+     "href": "/shop/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/view-our-shop.jpg",
+      "alt": "INCREDIBLE RESOURCES"
+     }
+    },
+    {
+     "_key": "k55034817c0",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

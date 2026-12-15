@@ -15,6 +15,7 @@ interface Props {
   /** Paragraph HTML below the heading. */
   text?: string;
   badge?: Img;
+  button?: { label: string; href: string };
   /** Enlarge the highlighted (<strong>) words to 130% (founder pages). */
   bigHighlight?: boolean;
   breadcrumb: string;
@@ -25,7 +26,7 @@ interface Props {
   /** Vertical position of the text block, % from top (live default 50). */
   contentTop?: number;
 }
-const { image, scriptWord, heading, text, badge, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
+const { image, scriptWord, heading, text, badge, button, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
 const bg = await bgImage(image, 1920);
 ---
 
@@ -41,6 +42,15 @@ const bg = await bgImage(image, 1920);
       {heading && <h1 set:html={heading} />}
       {text && <div class="banner__text" set:html={text} />}
       {badge && <Image {...imgProps(badge)} class="banner__badge" />}
+      {
+        button && (
+          <p class="banner__button">
+            <a class="btn btn--white-border" href={button.href}>
+              {button.label}
+            </a>
+          </p>
+        )
+      }
     </div>
   </div>
   <nav class="breadcrumb" aria-label="Breadcrumb">

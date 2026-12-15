@@ -37,7 +37,7 @@ export const page = defineType({
       name: 'sections',
       type: 'array',
       group: 'content',
-      of: sectionTypes.map((t) => defineArrayMember({ type: t.name })),
+      of: [...sectionTypes.map((t) => defineArrayMember({ type: t.name })), defineArrayMember({ type: 'layoutSection' })],
     }),
 
     defineField({
@@ -52,6 +52,7 @@ export const page = defineType({
         defineField({ name: 'bigHighlight', title: 'Enlarge the highlighted words', type: 'boolean', initialValue: false }),
         defineField({ name: 'text', type: 'text', rows: 3, description: 'Small text under the heading. New lines are kept.' }),
         defineField({ name: 'badge', type: 'imageWithAlt', description: 'Optional image under the heading (e.g. Google rating).' }),
+        defineField({ name: 'button', type: 'link', description: 'Optional button under the text.' }),
         defineField({ name: 'align', type: 'string', options: { list: ['center', 'left'], layout: 'radio', direction: 'horizontal' }, initialValue: 'center' }),
         defineField({
           name: 'fit',

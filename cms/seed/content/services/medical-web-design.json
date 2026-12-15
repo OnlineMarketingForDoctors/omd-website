@@ -1,0 +1,4230 @@
+{
+ "slug": "medical-web-design",
+ "title": "Medical Website Design & Development | UK, AUS, USA",
+ "pageTitle": "Web Design For Doctors & Surgeons",
+ "description": "Attract more patients & build your practice with global medical web design experts. We exclusively specialise in healthcare website development!",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2024/03/web-design-banner-1.jpg",
+   "alt": "Medical Website Design & Development | UK, AUS, USA"
+  },
+  "heading": "The First Choice Agency for Medical Websites \u2013 Globally",
+  "text": "We ONLY do medical and healthcare website design. Drive more patient bookings with a website developed by the most experienced teams. Get regulatory compliance knowledge and specialist experience.",
+  "button": {
+   "_type": "link",
+   "label": "Get a discovery call NOW",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_key": "kcc15cffe04",
+   "children": [
+    {
+     "_key": "kb64e551edf",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>Your website is your digital front door. It's where your target patient or client comes to learn more about how you can solve their problems before making their final decision, and existing patients come when looking for more procedures.</p><p>The best medical websites and medical web design can be worth hundreds or even millions of dollars.\u00a0</p><p>A great medical website isn't just about looking pretty to impress your prospects. Sure, a website can have eye-catching images and engaging videos, but what really matters is the content, your message and the words you use.\u00a0</p><ul>\n<li>Are you using the right tone?\u00a0</li>\n<li>Is the message of your website header clear, and attention-grabbing?\u00a0</li>\n<li>Do you communicate in plain, easy-to-understand words?\u00a0</li>\n<li>Is your call to action obvious so potential patients can easily book an appointment or take the next step?\u00a0</li>\n<li>Are you communicating an irresistible offer that potential patients just can't resist?</li>\n</ul><p>At the end of the day, medical websites should be more than just \u2018a beautiful medical website\u2019. They should be<b><i> carefully designed and built to bring in new patients and generate more online bookings or phone calls</i></b>.\u00a0</p><h4>A strategically designed healthcare website may not be the reason you went into business but it's what going to keep your practice in business.</h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "Your website is your digital front door. It's where your tar"
+    },
+    {
+     "_key": "kd004a9a654",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "Book a Discovery Call",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc0e1843759",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "more": {
+      "__parts": [
+       "<p>We specialise in creating this type of medical practice website design! Our websites are built on a wireframe layout that works.\u00a0</p><p>We have the secret formula. We know exactly what information goes where and in what order to attract new patients.\u00a0</p><p>We don't just fill space with words, images, or buttons. Every word is carefully thought through and cleverly positioned to attract the right patients. Images and buttons are chosen with one goal in mind: booking patients. Everything we do has a purpose.</p><p>We specialise in building custom medical web designs for professionals, which is why our doctor websites have remained successful over the years, adapting to various user experience changes and Google algorithm updates.</p><p>On top of that, we make sure your medical practice\u2019s website is fast, works well on mobile devices and ranks well with search engines.</p><p>Your website should work for you, and we're here to make sure it does.\u00a0 Book your discovery call with us today and let's get started.</p>"
+      ]
+     },
+     "moreLabel": "Read More",
+     "label": "BOOK A DISCOVERY CALL READ MORE"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/12/webinar-for-you-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka8b72b3d8f",
+      "prop": "background-repeat",
+      "value": "repeat"
+     }
+    ]
+   },
+   "label": "Your website is your digital front door. It's where your tar",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "k7c92cf1eee",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kcb52bca206",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 12.069,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf89a946be8",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc0c5c7884b",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kf9cf4edae2",
+     "children": [
+      {
+       "_key": "k5e2a41d328",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p><em>\"Over the last 12 months, <strong>we have increased the web traffic by over 100%</strong> and also increased the conversion by over 100%.\"</em></p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ff2d043f9",
+          "prop": "padding-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k10bce8d370",
+          "prop": "color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc4c3df873e",
+          "prop": "font-size",
+          "value": "24px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k672234fb5c",
+          "prop": "color",
+          "value": "inherit",
+          "target": "h1, h2, h3, h4, h5, h6"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "\"Over the last 12 months, we have increased the web traffic "
+      },
+      {
+       "_key": "k7f0a993f77",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/dr-naveen-somia.png",
+           "alt": "Dr. Naveen Somia"
+          },
+          "align": "none",
+          "width": 80
+         },
+         "<p>Dr. Naveen Somia / MBBS, PhD, FRACS Plastic Surgeon</p>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k10bce8d370",
+          "prop": "color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7fcd000170",
+          "prop": "color",
+          "value": "inherit",
+          "target": "h1, h2, h3, h4, h5, h6"
+         }
+        ]
+       },
+       "label": "Dr. Naveen Somia / MBBS, PhD, FRACS Plastic Surgeon"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 68.966,
+     "widthMobile": 100,
+     "label": "\"Over the last 12 months, we have increased the web traffic "
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "ke9668168a9",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 12.069,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kae1b4d405c",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k099a5ee1e8",
+        "prop": "display",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbb0323500d",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "align": "flex-start",
+    "directionMobile": "column",
+    "gap": 40,
+    "gapMobile": 0,
+    "justify": "space-between"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/08/quote-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k10bce8d370",
+      "prop": "color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7c2da418ce",
+      "prop": "background-position",
+      "value": "0% 0%"
+     }
+    ]
+   },
+   "label": "\"Over the last 12 months, we have increased the web traffic ",
+   "_type": "layoutSection"
+  },
+  {
+   "_key": "kd279186428",
+   "children": [
+    {
+     "_key": "kb7833fc2fc",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>DO YOU WANT A <strong>MEDICAL WEBSITE</strong> THAT:</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "DO YOU WANT A MEDICAL WEBSITE THAT:"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k1d553b405c",
+     "children": [
+      {
+       "_key": "k35c00f9484",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kf50bcc1a2a",
+         "children": [
+          {
+           "_key": "k193c791758",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><span class=\"script\">Positions</span><br/>\n<span class=\"large\"><strong>1</strong></span></h4><p>Positions you as <strong>the<br/>\nexpert</strong> in your field.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "bgImage": {
+             "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+             "alt": ""
+            },
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka6963f8aa9",
+              "prop": "padding-top",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k70f368060b",
+              "prop": "padding-right",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6b02726add",
+              "prop": "padding-bottom",
+              "value": "20px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k957bd26096",
+              "prop": "padding-left",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k84f0a434d9",
+              "prop": "background-size",
+              "value": "auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k77aaf005ea",
+              "prop": "background-position",
+              "value": "50% 60px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kcaac7df210",
+              "prop": "background-repeat",
+              "value": "no-repeat"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "ke838037f0c",
+              "prop": "padding-top",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7d74089aef",
+              "prop": "padding-bottom",
+              "value": "10px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Positions"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Positions"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k183cba51eb",
+         "children": [
+          {
+           "_key": "kd63542cc50",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><span class=\"script\">Sets up</span><br/>\n<span class=\"large\"><strong>2</strong></span></h4><p>Sets you up as the <strong>first choice</strong> for your <strong>referring doctors</strong>.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "bgImage": {
+             "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+             "alt": ""
+            },
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka6963f8aa9",
+              "prop": "padding-top",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k70f368060b",
+              "prop": "padding-right",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6b02726add",
+              "prop": "padding-bottom",
+              "value": "20px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k957bd26096",
+              "prop": "padding-left",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k84f0a434d9",
+              "prop": "background-size",
+              "value": "auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k77aaf005ea",
+              "prop": "background-position",
+              "value": "50% 60px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kcaac7df210",
+              "prop": "background-repeat",
+              "value": "no-repeat"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "ke838037f0c",
+              "prop": "padding-top",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7d74089aef",
+              "prop": "padding-bottom",
+              "value": "10px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Sets up"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Sets up"
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kb8e7be95eb",
+         "children": [
+          {
+           "_key": "k73a80f5f74",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><span class=\"script\">Engages</span><br/>\n<span class=\"large\"><strong>3</strong></span></h4><p>Most importantly, engages with your prospects and <strong>converts them into patients.</strong></p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "bgImage": {
+             "__wp": "wp-content/uploads/2020/10/strategy-bg.png",
+             "alt": ""
+            },
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka6963f8aa9",
+              "prop": "padding-top",
+              "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k70f368060b",
+              "prop": "padding-right",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6b02726add",
+              "prop": "padding-bottom",
+              "value": "20px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k957bd26096",
+              "prop": "padding-left",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k84f0a434d9",
+              "prop": "background-size",
+              "value": "auto"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k77aaf005ea",
+              "prop": "background-position",
+              "value": "50% 60px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kcaac7df210",
+              "prop": "background-repeat",
+              "value": "no-repeat"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k852035b257",
+              "prop": "text-align",
+              "value": "center"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "ke838037f0c",
+              "prop": "padding-top",
+              "value": "40px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2a4ff70061",
+              "prop": "padding-right",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7d74089aef",
+              "prop": "padding-bottom",
+              "value": "10px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k065f00b992",
+              "prop": "padding-left",
+              "value": "30px"
+             }
+            ]
+           },
+           "label": "Engages"
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "width": 31.034,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2fa9767fa9",
+            "prop": "background-color",
+            "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb663c6cf9",
+            "prop": "box-shadow",
+            "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ]
+         },
+         "label": "Engages"
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "align": "stretch",
+        "directionMobile": "column",
+        "gap": 40,
+        "gapMobile": 0,
+        "justify": "space-between"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kb17006e968",
+          "prop": "margin-bottom",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Positions",
+       "_type": "layoutBox"
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k709ff807bb",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k2c484f3638",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p><strong>1.</strong> Positions you as <strong>the expert</strong> in your field.</p><p><strong>2.</strong> Sets you up as the <strong>favourite choice</strong> for your <strong>referring doctors</strong>.</p><p><strong>3.</strong> Most importantly, engages with your prospects and <strong>converts them into patients.</strong></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k48b1d4786b",
+        "prop": "display",
+        "value": "none"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k8ad80ae418",
+        "prop": "display",
+        "value": "block"
+       }
+      ]
+     },
+     "label": "1. Positions you as the expert in your field."
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/main-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "DO YOU WANT A MEDICAL WEBSITE THAT:",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k9d3e622df9",
+   "children": [
+    {
+     "_key": "k4b5ccb431a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><span class=\"script-xl\">Introducing...</span><br/>\nOUR SIGNATURE <strong>7-STEP PATIENT GENERATING WEBSITE FORMULA</strong> FOR MEDICAL PRACTICES</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9ee1591a39",
+        "prop": "font-size",
+        "value": "22px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Introducing..."
+    },
+    {
+     "_key": "kb5c274a81b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>After helping dozens of practices, we know what a game-changer a website can be for a medical practice like yours. Our years of experience have given us the insights and knowledge on how to build a unique website creation system that we call our <strong>The 7-Step Patient Generating Website Formula.</strong></p><p>It is our proprietary process for designing and building a powerful website for medical practices with the ultimate goal of establishing an online reputation of excellence, and generating you more patients. </p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "After helping dozens of practices, we know what a game-chang"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "Introducing...",
+   "_type": "layoutSection",
+   "anchorId": "formula"
+  },
+  {
+   "_key": "k44379f2b1a",
+   "children": [
+    {
+     "_key": "kf51fe9357b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>HOW DOES THIS <strong>WEBSITE FORMULA</strong> HELP YOU?</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "HOW DOES THIS WEBSITE FORMULA HELP YOU?"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k33f6695db0",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k37c350ecba",
+       "children": [
+        {
+         "_key": "k8171f9a666",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/work-with-specialist.png",
+          "alt": "Medical Web Design"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k4a1d9547a8",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>You work with a<br/>\nspecialist, not a generalist</h4><p>Unlike other agencies that build websites for multiple industries, we <strong>specialise in designing and building websites for medical practices</strong> that position you as the expert in your industry, setting you apart from other clinics and generating you more patient bookings.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "You work with a"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "You work with a"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9636c4155e",
+       "children": [
+        {
+         "_key": "kbf029d55b8",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/save-lot-of-time.png",
+          "alt": "web design for medical"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kff176af433",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Saving you a<br/>\nLOT of time</h4><p>We have developed a design process that requires your minimum involvement; <strong>only 3 hours for the whole project!</strong> Imagine how much time you would save by working with a specialist like us versus a generalist that would take you upwards of 20 hours going back and forth requiring an endless trail of comments and feedback from you. If your hourly surgical rate is $1,000, just imagine the <strong>$17,000 you could save</strong> by working with us.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Saving you a"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Saving you a"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k49c3c5b7b1",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kca15940f1f",
+       "children": [
+        {
+         "_key": "k9ead4f019e",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/more-patient-bookings.png",
+          "alt": "Web Design For Surgeons"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k5d606b6850",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>A website that generates MORE<br/>\nPATIENT bookings for you</h4><p>You will have a website that generates more visibility on Google search results, more quality traffic and patient enquiries<br/>\n<strong>(at least 20% more!)</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "A website that generates MORE"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "A website that generates MORE"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4487e58ea9",
+       "children": [
+        {
+         "_key": "kfaf5ce06eb",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/no-wait.png",
+          "alt": "Medical Web Design Agency"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k6718598c9f",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>You don't have to wait for months <br/>to get your website launched</h4><p>Using our 7-Step Patient Generating Website Formula, we will get your website up and running in <strong>20 business days</strong> without long delays and seemingly endless trails of back and forth comments.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "You don't have to wait for months"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "You don't have to wait for months"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k5692220cdb",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>On top of that, we guarantee that you will get <strong>10 new consults</strong><br/>\nwithin the first <strong>45 days</strong> after the website is launched.</p>",
+       {
+        "_type": "buttonLink",
+        "label": "Sounds good, let me know how much does it cost?",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       },
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2021/08/money-back-guarantee.png",
+         "alt": "money-back guarantee"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<p><strong>It also comes with a 90 day money-back guarantee!</strong></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k67d8c2599f",
+        "prop": "font-size",
+        "value": "32px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       }
+      ]
+     },
+     "label": "On top of that, we guarantee that you will get 10 new consul"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "HOW DOES THIS WEBSITE FORMULA HELP YOU?",
+   "_type": "layoutSection",
+   "anchorId": "skip"
+  },
+  {
+   "_key": "ked84d589f2",
+   "children": [
+    {
+     "_key": "k429b09ae0b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>SEE THE <strong>BEFORE &amp; AFTER</strong> RESULTS</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "SEE THE BEFORE & AFTER RESULTS"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kd76681381d",
+     "children": [
+      {
+       "_key": "kcd629b6603",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ff2d043f9",
+          "prop": "padding-bottom",
+          "value": "40px"
+         }
+        ]
+       },
+       "_type": "layoutVideo",
+       "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/lead-gen-video.mp4",
+       "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/lead-gen-video.mp4",
+       "poster": {
+        "__wp": "wp-content/uploads/2021/08/lead-gen-video-poster.jpg",
+        "alt": ""
+       },
+       "autoplay": true,
+       "width": 46.552,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k34a7aac1dc",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.jpg",
+           "alt": "Increased Number of Enquiries For Crown Clinic"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.jpg",
+           "alt": "6 month result for Crown Clinic from march to aug 2020"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.jpg",
+           "alt": "Traffic Conversion Performance Over The Last 6 Months"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.jpg",
+           "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic "
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane-2-1.jpg",
+           "alt": "rheumatologist brisbane"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/09/rheumatologist-brisbane-2-1.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane.jpg",
+           "alt": "rheumatologist brisbane"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/09/rheumatologist-brisbane.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/organic-traffic-increase-over-6-months-for-arthritisCARE-marketing-for-rheumatologist.jpg",
+           "alt": "organic traffic increase over 6 months for arthritisCARE marketing for rheumatologist "
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/09/organic-traffic-increase-over-6-months-for-arthritisCARE-marketing-for-rheumatologist.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/increased-conversion-rate-for-arthritisCare-rheumatologist.jpg",
+           "alt": "increased conversion rate for arthritisCare rheumatologist"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/09/increased-conversion-rate-for-arthritisCare-rheumatologist.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/arthritis-doctor-brisbane-ranks-1st-on-June-15th-2021.jpg",
+           "alt": "arthritis doctor brisbane - ranks 1st on June 15th 2021"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/09/arthritis-doctor-brisbane-ranks-1st-on-June-15th-2021.jpg"
+         },
+         {
+          "_type": "inlineImage",
+          "image": {
+           "__wp": "wp-content/uploads/2021/09/12-month-traffic-grown-for-ArthritisCARE-rheumatologists.jpg",
+           "alt": "12 month traffic grown for ArthritisCARE rheumatologists"
+          },
+          "align": "none",
+          "width": 1024,
+          "href": "/wp-content/uploads/2021/09/12-month-traffic-grown-for-ArthritisCARE-rheumatologists.jpg"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "width": 46.552,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 80,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "SEE THE BEFORE & AFTER RESULTS",
+   "_type": "layoutSection",
+   "anchorId": "results"
+  },
+  {
+   "_key": "kc4a68dc959",
+   "children": [
+    {
+     "_key": "k7d52482f6c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><span class=\"script\">W</span><strong>e Don\u2019t Offer a Cookie-Cutter Website Solution,<br/>\nand Here\u2019s Why:</strong></h4><p>Simply put, every medical practice is different. You might just be starting out or you are an established practice that needs a new website to serve different purposes, or your branding is different and you want something that reflects your brand, imagery and target market.</p><p>And because of this, we offer custom website design for medical practices to help you achieve your goal; whether it is to attract more patients or to be set apart from other surgeons and position you as THE choice, not just a choice for your patients and referring doctors.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka6963f8aa9",
+        "prop": "padding-top",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdba7b269e6",
+        "prop": "padding-right",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e1025e8f3",
+        "prop": "padding-left",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2bd8166955",
+        "prop": "background-color",
+        "value": "rgba(255, 255, 255, 0.8)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ]
+     },
+     "label": "WE DON\u2019T OFFER A COOKIE-CUTTER WEBSITE SOLUTION,"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/08/cutter-cookie-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k4916f5af12",
+      "prop": "padding-top",
+      "value": "460px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "kc5bfe51574",
+      "prop": "padding-top",
+      "value": "15px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kb116d39eff",
+      "prop": "padding-bottom",
+      "value": "15px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kdae5d8c990",
+      "prop": "background-color",
+      "value": "rgb(34, 34, 34)"
+     }
+    ]
+   },
+   "label": "WE DON\u2019T OFFER A COOKIE-CUTTER WEBSITE SOLUTION,",
+   "_type": "layoutSection",
+   "anchorId": "reasons"
+  },
+  {
+   "_key": "k3d8abfbb51",
+   "children": [
+    {
+     "_key": "kff1e5251ab",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>ALL IN <strong>ONE PACKAGE</strong> FOR YOU</h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "ALL IN ONE PACKAGE FOR YOU"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k92ebf5e2c9",
+     "children": [
+      {
+       "_key": "kc8349f2f06",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/08/one-package.png",
+        "alt": "best medical web design"
+       },
+       "displayWidth": 619,
+       "width": 53.448,
+       "widthMobile": 100
+      },
+      {
+       "_key": "kc375311909",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>The Online Marketing For Doctors team will take care of the following items to make sure the website is done on time with our one-stop-shop website design and promotion solution. Here is what we can do for you:</p><ul data-list=\"check\">\n<li>Medical <strong>SEO optimised content</strong> written by our well-trained medical copywriters</li>\n<li>Professional photography, videos and branded social media presence</li>\n<li>Our signature High-Performance SEO campaign to <strong>get you to the top spots of Google</strong> maps and organic search results</li>\n<li>A high-converting Google ads campaign that can generate new patient bookings <strong>in as little as 2 weeks</strong></li>\n<li>Patient generating marketing funnels such as ebooks, webinars, and video funnels that <strong>position you as the expert</strong> in your field, generating you <strong>more enquiries</strong>.</li>\n</ul>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "The Online Marketing For Doctors team will take care of the ",
+       "width": 43.103,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k65b0fd1d4c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "Ok, sounds good, let\u2019s talk",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9ee1591a39",
+        "prop": "font-size",
+        "value": "22px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "OK, SOUNDS GOOD, LET\u2019S TALK"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/started-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k93958fa624",
+      "prop": "padding-bottom",
+      "value": "30px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "ALL IN ONE PACKAGE FOR YOU",
+   "_type": "layoutSection",
+   "anchorId": "package"
+  },
+  {
+   "_key": "k90a071d6a7",
+   "children": [
+    {
+     "_key": "k644e5e177c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h3>ADDITIONAL SECOND-TO-NONE <strong>BENEFITS</strong></h3>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "ADDITIONAL SECOND-TO-NONE BENEFITS"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kb04f213e33",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kdf8fc9bf0f",
+       "children": [
+        {
+         "_key": "k3fb7423c91",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/dedicated-teams.png",
+          "alt": "web design for medical practices"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "keeb0542efe",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Dedicated<br/>\nTeams</h4><p>Depending on the marketing strategy chosen for your practice, you\u2019ll have anywhere from <strong>3-7 specialists working for your practice.</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Dedicated"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Dedicated"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "ke369da61e6",
+       "children": [
+        {
+         "_key": "k261ac0b853",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/You-Own-Everything-foever.png",
+          "alt": "web development for medical practices"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k88a775cfda",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>You Own Everything,<br/>\nForever</h4><p><strong>No hostage holding here.</strong> <br/>Websites, content, software\u2026 everything we create to help you grow your practice is yours forever, even if we part ways.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "You Own Everything,"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "You Own Everything,"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4a4e128869",
+       "children": [
+        {
+         "_key": "k475ee00ae2",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Everything-in-house.png",
+          "alt": "best web design template for medical practices"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k0151dbd765",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Everything<br/>\nIn-House</h4><p>The work we do to help you market your practice is hand-crafted in our own offices using our own proprietary web design process. <strong>We don\u2019t outsource our work,</strong> keeping everything in house to deliver our high-quality service offerings.</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Everything"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Everything"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k12f1f3de11",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k6f8bb54208",
+       "children": [
+        {
+         "_key": "kf6058286ad",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/save-lot-of-time.png",
+          "alt": "web design for medical practices"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k52751dfe52",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Flexible Working <br/>Hours</h4><p>We understand that you can be quite busy during regular business hours. Our team can accommodate meetings and calls outside of normal business hours if that is better for you. <strong>We will work towards a schedule that fits you!</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Flexible Working"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Flexible Working"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kbe5575c73a",
+       "children": [
+        {
+         "_key": "k79ccaa67e7",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/10-Years-Experience-in-medical-marketing.png",
+          "alt": "web design for medical practices"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k25479cb17a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>10 Years Experience in <br/>Medical Marketing</h4><p>We\u2019ve called the fierce competitive landscape of elective medicine home for the last ten years. We know your industry. We know your patients. <strong>Collective experience in medical marketing = 85+ years.</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "10 Years Experience in"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "10 Years Experience in"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3f6261f586",
+       "children": [
+        {
+         "_key": "ke8e6869351",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Easy-Onboarding-Effortless-Transition.png",
+          "alt": "web development for medical practices"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kaebccef791",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Easy Onboarding <br/>Effortless Transition</h4><p>To ensure an effortless transition, we developed a 1-week onboarding program for all new clients, complete with call agendas, discovery exercises and expected timelines. <strong>We get you up and running fast.</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdba7b269e6",
+            "prop": "padding-right",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e1025e8f3",
+            "prop": "padding-left",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ]
+         },
+         "label": "Easy Onboarding"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 31.034,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb663c6cf9",
+          "prop": "box-shadow",
+          "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ]
+       },
+       "label": "Easy Onboarding"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "stretch",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "kacefcd3fe0",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "buttonLink",
+        "label": "Ok, I\u2019m ready, let\u2019s talk",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9ee1591a39",
+        "prop": "font-size",
+        "value": "22px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "OK, I\u2019M READY, LET\u2019S TALK"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "ADDITIONAL SECOND-TO-NONE BENEFITS",
+   "_type": "layoutSection",
+   "anchorId": "benefits"
+  },
+  {
+   "_key": "k1e95ec65c0",
+   "children": [
+    {
+     "_key": "k8e14300b1a",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>SEE <strong>Recent Work</strong> EXAMPLES</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9ee1591a39",
+        "prop": "font-size",
+        "value": "22px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     },
+     "label": "SEE Recent Work EXAMPLES"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kbb45922083",
+     "children": [
+      {
+       "_key": "kff2d33e1e7",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4>Breast &amp; Body Clinic</h4><ul data-list=\"check\">\n<li><strong>Website Features:</strong><br/>\nResponsive Design, Custom Graphics, SEO-Optimised Medical Patient Education Content, Conversion Optimisation, Social Media Integration</li>\n<li><strong>Best Compatibility:</strong><br/>\nDesktop, Tablet, Mobile</li>\n</ul>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "Breast & Body Clinic",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k9c146ae4ad",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/bc-clinic-web-design-1.png",
+        "alt": "healthcare web design companies"
+       },
+       "displayWidth": 467,
+       "href": "/work/bb-clinic/",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k5d76351117",
+     "children": [
+      {
+       "_key": "k5d67bff8fd",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k52212c860e",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/connect-gene-web-design.png",
+        "alt": "medical websites"
+       },
+       "displayWidth": 467,
+       "href": "/work/connect-gene/",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k06f3be219c",
+       "children": [
+        {
+         "_key": "k1f591d457a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>ConnectGene</h4><ul data-list=\"check\">\n<li><strong>Website Features:</strong><br/>\nResponsive Design, Custom Graphics, SEO-Optimised Medical Patient Education Content, Conversion Optimisation, Social Media Integration</li>\n<li><strong>Best Compatibility:</strong><br/>\nDesktop, Tablet, Mobile</li>\n</ul>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "ConnectGene"
+        },
+        {
+         "_key": "k1a4383878d",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6d091d39b7",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kdc6c0e2a01",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/platinum-chiropractic-erina-web-design.png",
+          "alt": "web development for medical practices"
+         },
+         "href": "/work/connect-gene/"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "ConnectGene"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "kef90f199bd",
+     "children": [
+      {
+       "_key": "ke6cce7b579",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4>Crown Clinic</h4><ul data-list=\"check\">\n<li><strong>Website Features:</strong><br/>\nResponsive Design, Custom Graphics, SEO-Optimised Patient Education Content, Conversion Optimisation, Social Media Integration</li>\n<li><strong>Best Compatibility:</strong><br/>\nDesktop, Tablet, Mobile</li>\n</ul>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "Crown Clinic",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k4f933d64d8",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/crown-clinic-web-design.png",
+        "alt": "web design for medical practices"
+       },
+       "displayWidth": 467,
+       "href": "/work/crown-clinic/",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k028e908be7",
+     "children": [
+      {
+       "_key": "kf5a937618e",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ae8694e30",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/sinclair-dermatology-web-design.png",
+        "alt": "web development for medical practices"
+       },
+       "displayWidth": 467,
+       "href": "/work/sinclair-dermatology/",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kf2c52d0117",
+       "children": [
+        {
+         "_key": "k190a09346a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Sinclair Dermatology</h4><ul data-list=\"check\">\n<li><strong>Website Features:</strong><br/>\nResponsive Design, Custom Graphics, SEO-Optimised Medical Patient Education Content, Conversion Optimisation, Social Media Integration</li>\n<li><strong>Best Compatibility:</strong><br/>\nDesktop, Tablet, Mobile</li>\n</ul>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Sinclair Dermatology"
+        },
+        {
+         "_key": "kd18d32ec4b",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6626e98937",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k76234a45d9",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/sinclair-dermatology-web-design.png",
+          "alt": "web development for medical practices"
+         },
+         "href": "/work/sinclair-dermatology/"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "Sinclair Dermatology"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k978472de3a",
+     "children": [
+      {
+       "_key": "k1b28353094",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h4>Platinum Chiropractic Erina</h4><ul data-list=\"check\">\n<li><strong>Website Features:</strong><br/>\nResponsive Design, Custom Graphics, SEO-Optimised Medical Patient Education Content, Conversion Optimisation, Social Media Integration</li>\n<li><strong>Best Compatibility:</strong><br/>\nDesktop, Tablet, Mobile</li>\n</ul>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "label": "Platinum Chiropractic Erina",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_key": "k401110333d",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/platinum-chiropractic-erina-web-design.png",
+        "alt": "web design for medical practices"
+       },
+       "displayWidth": 467,
+       "href": "/work/platinum-chiropractic-erina/",
+       "width": 48.276,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k71e01f758e",
+     "children": [
+      {
+       "_key": "k331475c24e",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k4407b0ea10",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2021/09/sky-beauty-clinic-web-design-1.png",
+        "alt": "web development for medical practices"
+       },
+       "displayWidth": 467,
+       "href": "/work/sky-beauty-clinic/",
+       "width": 48.276,
+       "widthMobile": 100
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7854217ca5",
+       "children": [
+        {
+         "_key": "k49bf69d9c0",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4>Sky Beauty Clinic</h4><ul data-list=\"check\">\n<li><strong>Website Features:</strong><br/>\nResponsive Design, Custom Graphics, SEO-Optimised Medical Patient Education Content, Conversion Optimisation, Social Media Integration</li>\n<li><strong>Best Compatibility:</strong><br/>\nDesktop, Tablet, Mobile</li>\n</ul>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "label": "Sky Beauty Clinic"
+        },
+        {
+         "_key": "kd873e1a49d",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kcc5d9ddcb9",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1cfc154358",
+            "prop": "display",
+            "value": "none"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k1551b360e1",
+            "prop": "display",
+            "value": "block"
+           }
+          ]
+         },
+         "label": "<img ",
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/sky-beauty-clinic-web-design-1.png",
+          "alt": "web development for medical practices"
+         }
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 48.276,
+       "widthMobile": 100,
+       "label": "Sky Beauty Clinic"
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "align": "center",
+      "directionMobile": "column",
+      "gap": 40,
+      "gapMobile": 0,
+      "justify": "space-between"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/05/stats-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "keea45ad9e3",
+      "prop": "padding-top",
+      "value": "120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     }
+    ]
+   },
+   "label": "SEE Recent Work EXAMPLES",
+   "_type": "layoutSection",
+   "anchorId": "work"
+  },
+  {
+   "_key": "ka2a1f63d98",
+   "children": [
+    {
+     "_key": "k17e59a7e93",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2 data-align=\"center\">Medical Website Design <strong>Specialists</strong></h2><p data-align=\"center\">When patients have a skin condition, they go to a dermatologist. When patients have a heart problem, they go to a cardiologist. When medical and health professionals need a website, they come to US.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8a4724692c",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
+     "more": {
+      "__parts": [
+       "<h3>Supporting regulatory compliance and conversions</h3><p><a href=\"/\">Online Marketing for Doctors</a> specialises in crafting attractive and highly effective, converting medical websites tailored specifically for healthcare providers and allied health professionals across <a href=\"/au/\">Australia</a>, the <a href=\"/uk/\">UK</a>, and the <a href=\"/usa/\">USA</a>. In this digital age, a high-converting, professional and complaint website for doctors is critical If you're looking to build your practice and attract new potential patients.</p><h3>More time for your patients</h3><p>We\u2019re here to take care of all your medical website design needs so you can spend more time taking care of your patients. Whether you have a cosmetic clinic, aesthetic medicine practice, surgical centre, dental office, hair clinic, or specialised healthcare facility, you're in the right place.</p><h3>More patients for your practice</h3><p>Our expert team specialises in designing custom medical website designs that not only reflect the professionalism and quality of care you offer but also drive dramatically more bookings and more new potential patients for your practice.</p><h2>Why Choose Us for Your Medical Website Design Needs?</h2><h3>1. Specialised Medical Website Expertise</h3><p>With years of experience working with practices just like yours, we have the expertise and project management skills to craft medical websites optimised for mobile devices that increase practice visibility and bring in more patients.</p><h3>2. Bespoke Solutions</h3><p>We work closely with you to understand your goals, brand identity, and target market, ensuring that we deliver a custom medical website design tailored to your specific needs and objectives.</p><h3>3. User-Friendly Medical Web Design</h3><p>We prioritise the user experience in all our designs, creating responsive medical websites that are intuitive, easy to navigate, and visually appealing as well as optimised for mobile devices.</p><h3>4. SEO Optimisation for Healthcare Industry</h3><p>Our medical websites are built with <a href=\"/medical-seo-services/\">search engine optimisation (SEO)</a> in mind, ensuring that your medical website is primed for success from the moment it goes live.</p><h3>5. Conversion-Focused</h3><p>We specialise in building websites with one goal in mind: to convert visitors into patients. We implement the best medical web design practices to help you stand out in the competitive healthcare and medical industries.</p><h2>How We Design Your Custom Medical Website</h2><p>Here\u2019s what to expect when you work with our experienced, specialist medical website design agency.</p><h3>Consultation</h3><p>We start by meeting with you to discuss your goals, preferences, and vision for your website. We take the time to understand your brand identity, target audience, and competitive landscape, ensuring that our design aligns with your overall marketing strategy.</p><h3>Web Design Concept</h3><p>Our talented team of designers will then create a custom design concept for your medical website, incorporating your branding elements, colour scheme, and visual style. We welcome your feedback and revisions to ensure that the final design exceeds your expectations.</p><h3>Web Development</h3><p>Once the medical website design is approved, our developers will bring it to life using the latest web technologies and coding standards, including responsive design principles. We pay close attention to detail, ensuring that your healthcare website is not only visually stunning but also fast, secure, and fully responsive across all devices to ensure optimal website traffic.</p><h3>Testing and Website Optimisation</h3><p>Before launching your medical website design, we conduct rigorous testing to identify and fix any bugs or issues, especially with features for online bookings. We also optimise your site for speed, performance, <a href=\"/medical-seo-services/\">search engine optimisation</a> for visibility, compatibility, and compliance to ensure a seamless user experience.</p><h3>Launch and Support</h3><p>Once your website is live, we provide ongoing support and maintenance to keep it running smoothly. Whether medical practices need updates, enhancements, or technical assistance, we're here to help every step of the way.</p><p>On top of that, we guarantee that you will get <strong>10 new consults </strong>within the first <strong>45 days</strong> after the website is launched.</p><h2>How We\u2019ve Helped Medical Practices Like Yours</h2>",
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2024/06/medical-web-design-development.png",
+         "alt": "medical web design development"
+        },
+        "align": "center",
+        "width": 602
+       },
+       "<p>Want to see more of our great results? Check out <a href=\"/case-studies/\">our case studies here</a>!</p><h2>We Take Care of Healthcare Website Hosting and Maintenance</h2><p>We offer top-tier, secure website maintenance and hosting services for doctors, surgeons, and allied health professionals to ensure that your medical website operates like a finely tuned machine.</p><p>Our comprehensive care provides health and medical practices with support and peace of mind, eliminating any concerns about website performance. Even if we haven't developed your website, our medical web design team is ready to host your current website for you as part of our marketing partnership.</p><h2>Meet Patient Needs with Medical Website Hosting &amp; Maintenance</h2><h3>Best-Practice Web Hosting</h3><p>We provide hosting services that are at the forefront of the industry and use the best medical web design practices, ensuring optimal performance and reliability for your medical website.</p><h3>Secure Website Backups</h3><p>Your medical website's data is backed up daily, guaranteeing that your information is always safe and secure.</p><h3>Staging &amp; Development Environments</h3><p>Test new features, updates, or designs in a safe environment without affecting your live website.</p><h3>Unlimited SSL Certificates</h3><p>Keep your visitors' data safe and secure with unlimited SSL certificates included in our hosting plans.</p><h3>Premium WordPress Plugins</h3><p>Access to a range of premium WordPress plugins to enhance the functionality and performance of your medical website.</p><h3>CDN for Fast Image Loading</h3><p>Utilise a Content Delivery Network (CDN) to ensure fast loading times for images and other media on your medical website.</p><h3>Website Updates</h3><p>Stay up-to-date with the latest software updates and security patches to keep your website running smoothly and in line with regulations for medical industries.</p><h3>Priority Email Support</h3><p>Our dedicated support team is available to assist you promptly and efficiently with any hosting-related issues or inquiries.</p><p>With our hosting and maintenance services, you can focus on running your medical practice while we take care of the technical aspects of your website. Let us handle the hosting so you can concentrate on providing exceptional care to your new and existing patients.</p><h2>Put All Your Medical Website Needs in Specialist Hands</h2><h3>Medical SEO Optimisation</h3><p>Medical <a href=\"/medical-seo-services/\"><strong>SEO optimisation</strong></a><strong> through compliant website content creation</strong> from our well-trained medical copywriters</p><h3>Graphic Design and Video Marketing</h3><p><a href=\"/videography/\">Professional photography</a>, graphic design, and <a href=\"/videography/\">video marketing</a> for an eye-catching website. Logo design, and powerful practice brand.</p><h3>Make Your Medical Practice Stand Out</h3><p>Our signature <a href=\"/medical-seo-services/\">high-performance SEO campaign</a> to <strong>get your website to the top spots of Google</strong> maps and organic search results.</p><h3>Get More New Patients</h3><p>A high-converting <a href=\"/medical-paid-advertising/\">Google ads campaign</a> that can generate new patient bookings on your website <strong>in as little as 2 weeks.</strong></p><h3>Get More Enquiries</h3><p>Patient generating marketing funnels such as ebooks, webinars, and video funnels that <strong>position you as the expert</strong> in your field, generating you <strong>more enquiries and traffic to your website</strong>.</p><h3>Easy Medical Marketing</h3><p>Depending on the marketing strategy chosen for your practice, you\u2019ll have anywhere from <strong>3-7 specialists working for your practice.</strong>\u00a0\u00a0\u00a0\u00a0 <strong>We don\u2019t outsource our work,</strong> keeping everything in house to deliver our high-quality, compliant service offerings.</p><h2>Get Started Today with Our Medical Website Design Agency</h2><p>Ready to take your healthcare practice to the next level with stunning custom medical website design? <a href=\"/contact-us/\">Contact us today</a> for a free consultation, and let's discuss how we can help you achieve your goals and stand out from the competition. Whether you're in Australia, the UK, or the USA, Online Marketing for Doctors is here to help you succeed online with the most innovative and latest medical web designs and services.</p><p>Ready to boost your online presence and attract more patients to your medical practice or clinic? <a href=\"/strategy-call-booking/\">Contact us today</a> to get started with your custom website!</p><h2>FAQs</h2><h3>How long does it take to design and launch a new website?</h3><p>Our timeline for website design and development to launching a new website depends on the complexity of your project and your specific requirements, usually ranging from two to four months. Our medical website development team works efficiently to deliver high-quality results in terms of medical website design, search engine optimisation, and useability within a reasonable timeframe.</p><h3>Can you update my existing website or do I need a new one?</h3><p>Our medical website development team can work with your existing website to make updates and improvements to your web presence, or we can create a new website from scratch, depending on your needs and preferences.</p><h3>Do you offer website maintenance services?</h3><p>Yes, our healthcare website design agency provides ongoing support and maintenance services to ensure that your website remains secure, up-to-date, and optimised for performance, helping to attract new patients.</p><h3>In addition to website development, what other digital marketing services do you offer?</h3><p>In addition to medical website design services, we offer a wide range of digital marketing services tailored for medical and health professionals, including <a href=\"/medical-seo-services/\">search engine optimisation</a> (SEO), paid advertising (PPC and <a href=\"/medical-paid-advertising/\">Google Ads</a>), <a href=\"/facebook-instagram-advertising/\">social media marketing</a>, <a href=\"/medical-content-marketing/\">content creation</a>, online marketing campaign services, <a href=\"/reputation-building/\">reputation management,</a> and <a href=\"/crm-for-medical-practices/\">CRM for medical practices</a>.</p><h3>How do you ensure compliance with industry regulations like AHPRA?</h3><p>We stay up-to-date with industry regulations and guidelines, including those set by organisations like <a href=\"https://www.ahpra.gov.au/Resources/Advertising-hub/Advertising-guidelines-and-other-guidance/Advertising-guidelines.aspx\">AHPRA</a>. Our team understands how essential this is for healthcare professionals and we have the experience to ensure that your website complies with relevant regulations and implements robust security measures to protect patient data.</p><h3>Can you provide examples of websites you've designed for health or medical professionals?</h3><p>Yes, we'd be happy to share examples of our past work in medical website design and discuss how we can tailor our services to meet your specific needs and objectives for your health or medical practice. You can also <a href=\"/case-studies/\">check out our case studies here</a>.</p>"
+      ]
+     },
+     "moreLabel": "Read More",
+     "label": "Medical Website Design Specialists"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2020/09/grey-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kfdb9d767f9",
+      "prop": "padding-top",
+      "value": "150px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kca17ef8a06",
+      "prop": "background-size",
+      "value": "100% auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     }
+    ]
+   },
+   "label": "Medical Website Design Specialists",
+   "_type": "layoutSection",
+   "anchorId": "skip"
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k6e168808a3",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k1575e47520",
+     "label": "HOW WE ROLL",
+     "href": "/how-we-roll/",
+     "image": {
+      "__wp": "wp-content/uploads/2021/08/how-we-roll-1.jpg",
+      "alt": "HOW WE ROLL"
+     }
+    },
+    {
+     "_key": "k8b0343262b",
+     "label": "INCREDIBLE RESOURCES",
+     "href": "/shop/",
+     "image": {
+      "__wp": "wp-content/uploads/2021/08/incredible-resources-1.jpg",
+      "alt": "INCREDIBLE RESOURCES"
+     }
+    },
+    {
+     "_key": "k8880aacdcf",
+     "label": "LISTEN TO OMD PODCASTS",
+     "href": "/podcast/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/shop-banner-1.jpg",
+      "alt": "LISTEN TO OMD PODCASTS"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+---
+/** One node of a flexible layout: a box (recursive) or a content block. */
+import { Image } from 'astro:assets';
+import YouTubeEmbed from '@/components/ui/YouTubeEmbed.astro';
+import Carousel from '@/components/ui/Carousel.astro';
+import CaseStudiesSlider from './CaseStudiesSlider.astro';
+import ClientsSlider from './ClientsSlider.astro';
+import { cls } from '@/lib/layout';
+import { cdnUrl } from '@/lib/pages';
+
+interface Props {
+  node: Record<string, any>;
+}
+const { node } = Astro.props;
+const c = cls(node);
+const t = node._type;
+const isSvg = (src?: string) => !!src && /\.svg(\?|$)/.test(src);
+/** Custom HTML from the CMS: drop scripts, inline handlers and javascript: URLs. */
+const safeHtml = (h?: string) =>
+  (h ?? '')
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+    .replace(/javascript:/gi, '');
+---
+
+{
+  t === 'layoutBox' && node.slider && (
+    <div class:list={['lbox', 'lbox--slider', c]}>
+      <Carousel label={node.label ?? 'Slides'} perView={{ desktop: 1, tablet: 1, mobile: 1 }} gap={0} pageScroll={false}>
+        {(node.children ?? []).map((ch: any) => (
+          <div class="carousel__slide">
+            <Astro.self node={ch} />
+          </div>
+        ))}
+      </Carousel>
+    </div>
+  )
+}
+{
+  t === 'layoutBox' && !node.slider && (
+    <div class:list={['lbox', c, { 'lbox--container': node.container }]}>
+      {node.container ? (
+        <div class="lbox__container" style={node.containerWidth ? `--cw:${Number(node.containerWidth)}px` : undefined}>
+          {(node.children ?? []).map((ch: any) => (
+            <Astro.self node={ch} />
+          ))}
+        </div>
+      ) : (
+        (node.children ?? []).map((ch: any) => <Astro.self node={ch} />)
+      )}
+    </div>
+  )
+}
+{
+  t === 'layoutText' &&
+    (node.more ? (
+      <div class:list={['ltext', 'longform', c]}>
+        <Fragment set:html={node.body ?? ''} />
+        <div class="ltext__more" id={`more-${node._key}`} hidden set:html={node.more} />
+        <p class="longform-button ltext__toggle">
+          <button type="button" class="btn btn--dark" aria-expanded="false" aria-controls={`more-${node._key}`} data-lmore>
+            {node.moreLabel || 'Read more'}
+          </button>
+        </p>
+      </div>
+    ) : (
+      <div class:list={['ltext', 'longform', c]} set:html={node.body ?? ''} />
+    ))
+}
+{t === 'layoutHtml' && <div class:list={['lhtml', c]} set:html={safeHtml(node.html)} />}
+{
+  t === 'layoutImage' && node.image && (
+    <div class:list={['limg', c]}>
+      {(() => {
+        const img = node.image;
+        const w = Math.min(node.displayWidth ?? img.width, img.width);
+        const h = Math.round((img.height * w) / img.width);
+        const el = isSvg(img.src) ? (
+          <img src={img.src} alt={img.alt} width={w} height={h} loading="lazy" decoding="async" />
+        ) : (
+          <Image src={img.src} alt={img.alt} width={w} height={h} inferSize={false} densities={[1, 2]} />
+        );
+        if (node.popup && (node.popup.images?.length || node.popup.videos?.length))
+          return (
+            <button type="button" class="limg__open" aria-haspopup="dialog" data-lpopup={`pop-${node._key}`} aria-label={`Open ${node.popup.title ?? 'gallery'}`}>
+              {el}
+            </button>
+          );
+        return node.href ? <a href={node.href}>{el}</a> : el;
+      })()}
+      {node.popup && (
+        <dialog class="lpop" id={`pop-${node._key}`} aria-label={node.popup.title ?? 'Gallery'}>
+          <button type="button" class="lpop__close" aria-label="Close" data-lclose>
+            ×
+          </button>
+          {node.popup.title && <h3 class="lpop__title">{node.popup.title}</h3>}
+          {node.popup.images?.length > 0 && (
+            <div class="lpop__slides" data-lslides>
+              {node.popup.images.map((im: any, i: number) => (
+                <img src={cdnUrl(im, 1400)} alt={im.alt} loading="lazy" class:list={['lpop__slide', { 'is-active': i === 0 }]} />
+              ))}
+              {node.popup.images.length > 1 && (
+                <>
+                  <button type="button" class="lpop__nav lpop__nav--prev" aria-label="Previous" data-lprev>
+                    ‹
+                  </button>
+                  <button type="button" class="lpop__nav lpop__nav--next" aria-label="Next" data-lnext>
+                    ›
+                  </button>
+                </>
+              )}
+            </div>
+          )}
+          {(node.popup.videos ?? []).map((v: any) =>
+            v.youtubeId ? <YouTubeEmbed id={v.youtubeId} /> : <video src={v.file ?? v.url} controls preload="none" playsinline controlslist="nodownload" />,
+          )}
+        </dialog>
+      )}
+    </div>
+  )
+}
+{
+  t === 'layoutVideo' && (
+    <div class:list={['lvideo', c]}>
+      {node.youtubeId ? (
+        <YouTubeEmbed id={node.youtubeId} title={node.title} thumb={node.poster ? cdnUrl(node.poster, 1200) : undefined} />
+      ) : (
+        node.autoplay ? (
+          <video src={node.file ?? node.url} autoplay muted loop playsinline poster={node.poster ? cdnUrl(node.poster, 1200) : undefined} />
+        ) : (
+          <video src={node.file ?? node.url} controls preload="none" playsinline poster={node.poster ? cdnUrl(node.poster, 1200) : undefined} />
+        )
+      )}
+    </div>
+  )
+}
+{
+  t === 'layoutAccordion' && (
+    <div class:list={['lacc', c]}>
+      {(node.items ?? []).map((it: any) => (
+        <details class="lacc__item">
+          <summary>{it.title}</summary>
+          <div class="lacc__body longform" set:html={it.body ?? ''} />
+        </details>
+      ))}
+    </div>
+  )
+}
+{
+  t === 'layoutTabs' && (
+    <div class:list={['ltabs', c]} data-ltabs>
+      <div class="ltabs__list" role="tablist">
+        {(node.tabs ?? []).map((tab: any, i: number) => (
+          <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-ltab={i}>
+            {tab.title}
+          </button>
+        ))}
+      </div>
+      {(node.tabs ?? []).map((tab: any, i: number) => (
+        <div class="ltabs__panel longform" role="tabpanel" hidden={i !== 0} data-lpanel={i} set:html={tab.body ?? ''} />
+      ))}
+    </div>
+  )
+}
+{
+  t === 'layoutShared' && (
+    <div class:list={['lshared', c]}>
+      {node.which === 'caseStudies' && <CaseStudiesSlider />}
+      {node.which === 'clientsSlider' && <ClientsSlider />}
+    </div>
+  )
+}
+
+<style>
+  .lbox,
+  .ltext,
+  .limg,
+  .lvideo,
+  .lacc,
+  .ltabs,
+  .lshared {
+    position: relative;
+    min-width: 0;
+    background-repeat: no-repeat;
+  }
+  .lbox__container {
+    width: 100%;
+    max-width: calc(var(--cw, 1160px) + var(--gutter) * 2);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+    display: inherit;
+    flex-direction: inherit;
+    flex-wrap: inherit;
+    gap: inherit;
+    align-items: inherit;
+    justify-content: inherit;
+  }
+  .limg :global(img) {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+  }
+  .lvideo :global(video) {
+    width: 100%;
+    background: #000;
+  }
+  .limg__open {
+    all: unset;
+    cursor: pointer;
+    display: inline-block;
+  }
+  .lpop {
+    width: min(1000px, 94vw);
+    max-width: none;
+    border: 0;
+    padding: 40px 30px 30px;
+    background: #fff;
+  }
+  .lpop::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+  }
+  .lpop__close {
+    all: unset;
+    position: absolute;
+    top: 8px;
+    right: 14px;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .lpop__title {
+    text-align: center;
+    margin: 0 0 20px;
+  }
+  .lpop__slides {
+    position: relative;
+  }
+  .lpop__slide {
+    display: none;
+    width: 100%;
+    height: auto;
+  }
+  .lpop__slide.is-active {
+    display: block;
+  }
+  .lpop__nav {
+    all: unset;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 48px;
+    color: #fff;
+    text-shadow: 0 0 6px #000;
+    cursor: pointer;
+    padding: 0 12px;
+  }
+  .lpop__nav--prev {
+    left: 0;
+  }
+  .lpop__nav--next {
+    right: 0;
+  }
+  .lpop :global(video) {
+    width: 100%;
+    margin: 0 0 20px;
+    background: #000;
+  }
+  .lacc__item {
+    border-bottom: 1px solid #ddd;
+  }
+  .lacc__item summary {
+    cursor: pointer;
+    padding: 15px 0;
+    font-weight: 700;
+  }
+  .lacc__body {
+    padding: 0 0 20px;
+  }
+  .ltabs__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 30px;
+  }
+  .ltabs__list button {
+    all: unset;
+    cursor: pointer;
+    padding: 10px 20px;
+    border: 1px solid #2e2e2e;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .ltabs__list button[aria-selected='true'] {
+    background: #2e2e2e;
+    color: #fff;
+  }
+</style>
+
+<script>
+  // Website quote calculator (custom HTML block with data-quote-calc): live total + enquiry by email.
+  document.querySelectorAll<HTMLFormElement>('form[data-quote-calc]').forEach((form) => {
+    const out = form.querySelector<HTMLElement>('[data-qcalc-total]');
+    const fmt = (n: number) => n.toLocaleString('en-AU');
+    const items = () =>
+      [...form.querySelectorAll<HTMLInputElement>('input[data-price]')].map((i) => {
+        const qty = i.type === 'checkbox' ? (i.checked ? 1 : 0) : Math.max(0, Math.floor(Number(i.value) || 0));
+        const label = i.closest('label')?.querySelector('.qcalc__label')?.textContent?.trim() ?? '';
+        return { label, qty, price: Number(i.dataset.price) || 0, check: i.type === 'checkbox' };
+      });
+    const update = () => {
+      if (out) out.textContent = fmt(items().reduce((t, x) => t + x.qty * x.price, 0));
+    };
+    form.addEventListener('input', update);
+    update();
+    form.querySelector('[data-qcalc-next]')?.addEventListener('click', () => {
+      const c = form.querySelector<HTMLElement>('[data-qcalc-contact]');
+      if (c) {
+        c.hidden = false;
+        c.querySelector('input')?.focus();
+      }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = new FormData(form);
+      const chosen = items().filter((x) => x.qty > 0);
+      const total = chosen.reduce((t, x) => t + x.qty * x.price, 0);
+      const lines = [
+        `Name: ${f.get('name') ?? ''}`,
+        `Practice/Company: ${f.get('company') ?? ''}`,
+        `Email: ${f.get('email') ?? ''}`,
+        `Phone: ${f.get('phone') ?? ''}`,
+        '',
+        'Selected:',
+        ...chosen.map((x) => `- ${x.label}${x.check ? '' : ` × ${x.qty}`}`),
+        '',
+        `Total fees (excl. GST): ${fmt(total)} ${form.dataset.currency ?? ''}`,
+        '',
+        String(f.get('message') ?? ''),
+      ];
+      location.href = `mailto:${form.dataset.email ?? ''}?subject=${encodeURIComponent('Website quote request')}&body=${encodeURIComponent(lines.join('\n'))}`;
+    });
+  });
+  // Currency switcher: <div data-currency-switcher><a data-cur="usd">…</a>…</div> in a custom HTML block.
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('[data-currency-switcher] [data-cur]');
+    if (!a) return;
+    e.preventDefault();
+    const cur = a.dataset.cur!;
+    document.documentElement.dataset.cur = cur;
+    document.querySelectorAll('[data-currency-switcher] [data-cur]').forEach((x) => x.classList.toggle('active', (x as HTMLElement).dataset.cur === cur));
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-lmore]').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const box = document.getElementById(btn.getAttribute('aria-controls') ?? '');
+      if (!box) return;
+      box.hidden = !box.hidden;
+      btn.setAttribute('aria-expanded', String(!box.hidden));
+    }),
+  );
+  document.querySelectorAll<HTMLButtonElement>('[data-lpopup]').forEach((btn) =>
+    btn.addEventListener('click', () => (document.getElementById(btn.dataset.lpopup!) as HTMLDialogElement | null)?.showModal()),
+  );
+  document.querySelectorAll<HTMLDialogElement>('dialog.lpop').forEach((dlg) => {
+    dlg.querySelector('[data-lclose]')?.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => e.target === dlg && dlg.close());
+    dlg.addEventListener('close', () => dlg.querySelectorAll('video').forEach((v) => v.pause()));
+    const slides = [...dlg.querySelectorAll<HTMLElement>('.lpop__slide')];
+    let i = 0;
+    const show = (n: number) => {
+      slides[i]?.classList.remove('is-active');
+      i = (n + slides.length) % slides.length;
+      slides[i]?.classList.add('is-active');
+    };
+    dlg.querySelector('[data-lprev]')?.addEventListener('click', () => show(i - 1));
+    dlg.querySelector('[data-lnext]')?.addEventListener('click', () => show(i + 1));
+  });
+  document.querySelectorAll<HTMLElement>('[data-ltabs]').forEach((root) => {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-ltab]')];
+    tabs.forEach((tab) =>
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+        root.querySelectorAll<HTMLElement>('[data-lpanel]').forEach((p) => (p.hidden = p.dataset.lpanel !== tab.dataset.ltab));
+      }),
+    );
+  });
+</script>
