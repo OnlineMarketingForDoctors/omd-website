@@ -49,6 +49,18 @@ const { eyebrow, heading, body, readMoreLabel, readMore, cta } = Astro.props;
   .why__body {
     margin-bottom: 20px;
   }
+  /* Live theme: links keep the text colour with a pink underline bar */
+  .why__body :global(a),
+  .why__more-body :global(a) {
+    color: inherit;
+    font-weight: inherit;
+    box-shadow: inset 0 -4px 0 0 #ffd0cc;
+  }
+  .why__body :global(a:hover),
+  .why__more-body :global(a:hover) {
+    text-decoration: none;
+    background-color: #ffd0cc;
+  }
   .why__more {
     margin-bottom: 20px;
   }

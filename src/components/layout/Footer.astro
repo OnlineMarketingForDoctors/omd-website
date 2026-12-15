@@ -231,6 +231,7 @@ const socialLabel: Record<string, string> = {
   }
   .office__title {
     position: relative;
+    text-transform: uppercase;
     font-size: 18px;
     font-weight: 500;
     color: #fff;
@@ -326,15 +327,31 @@ const socialLabel: Record<string, string> = {
     .footer-bottom {
       padding: 60px 0 20px;
     }
+    /* Live phones: everything in one column; social icons after the last office */
     .footer-top__grid {
-      grid-template-columns: 1fr 1fr;
-      gap: 30px 20px;
+      grid-template-columns: 1fr;
+      gap: 30px;
     }
-    .footer-top__grid > :last-child {
-      grid-column: 1 / -1;
+    .footer-top__grid .footer-col:has(> h2[aria-hidden='true']) {
+      margin-top: -30px;
+    }
+    .footer-top__grid .footer-col > h2[aria-hidden='true'] {
+      display: none;
     }
     .footer-bottom__grid {
       grid-template-columns: 1fr;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .footer-bottom__grid .footer-list {
+      margin-bottom: 40px;
+    }
+    .footer-bottom__grid > div {
+      display: contents;
+    }
+    .footer-bottom__grid :global(.social-wrap) {
+      order: 10;
     }
     .colophon {
       padding: 30px 20px;

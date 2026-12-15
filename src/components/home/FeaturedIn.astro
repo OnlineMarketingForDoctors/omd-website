@@ -4,14 +4,14 @@ import Carousel from '@/components/ui/Carousel.astro';
 import type { HomeData } from '@/lib/sanity';
 import { imgProps, imgPropsByHeight, bgImage } from '@/lib/image';
 
-type Props = HomeData['featuredIn'] & { /** Show prev/next arrows (inner pages). */ arrows?: boolean };
-const { heading, href, logos, arrows = false } = Astro.props;
+type Props = HomeData['featuredIn'] & { /** Prev/next arrows: always (inner pages) or on tablets/phones only (homepage, as live). */ arrows?: boolean | 'mobile' };
+const { heading, href, logos, arrows = 'mobile' } = Astro.props;
 ---
 
 <section class="featured">
   <div class="container featured__grid">
     <h2 class="featured__title" data-reveal="up">{heading}</h2>
-    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={arrows} theme="green" class="featured__carousel">
+    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={!!arrows} theme="green" class:list={['featured__carousel', { 'featured__carousel--arrows-mobile': arrows === 'mobile' }]}>
       {
         logos.map((logo) => (
           <li class="featured__logo">
@@ -58,6 +58,11 @@ const { heading, href, logos, arrows = false } = Astro.props;
     max-width: 100%;
     object-fit: contain;
     filter: grayscale(100%);
+  }
+  @media (min-width: 1025px) {
+    .featured :global(.featured__carousel--arrows-mobile .carousel__arrow) {
+      display: none;
+    }
   }
   @media (max-width: 1024px) {
     .featured {

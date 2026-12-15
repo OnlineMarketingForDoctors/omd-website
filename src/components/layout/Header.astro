@@ -32,7 +32,7 @@ const logo = theme === 'light' ? logoWhite : logoDark;
     </nav>
 
     <div class="site-header__actions">
-      <div class="search desktop-only" data-search>
+      <div class="search" data-search>
         <button class="icon-btn" type="button" aria-label="Search" aria-expanded="false" aria-controls="site-search" data-search-toggle>
           <Icon name="search" size={18} />
         </button>
@@ -427,6 +427,14 @@ const logo = theme === 'light' ? logoWhite : logoDark;
     }
     .is-scrolled .site-header__logo img {
       height: 40px;
+    }
+  }
+  @media (max-width: 767px) {
+    /* Live phones: the logo is drawn 100px wide */
+    .site-header__logo img,
+    .is-scrolled .site-header__logo img {
+      width: 100px;
+      height: auto;
     }
     .site-header--light.is-scrolled,
     .site-header--dark.is-scrolled {
