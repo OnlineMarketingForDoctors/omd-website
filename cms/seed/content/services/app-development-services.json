@@ -860,6 +860,12 @@
       "_key": "ka8b72b3d8f",
       "prop": "background-repeat",
       "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k52e269ab5d",
+      "prop": "z-index",
+      "value": "1"
      }
     ],
     "cssMobile": [
@@ -1089,6 +1095,27 @@
             "prop": "color",
             "value": "inherit",
             "target": "h1, h2, h3, h4, h5, h6"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k18f29600f7",
+            "prop": "padding-top",
+            "value": "30px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbfcbc733d2",
+            "prop": "transform",
+            "value": "translateX(-80px)",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb06cc693a7",
+            "prop": "min-width",
+            "value": "370px",
+            "target": "p:first-of-type"
            }
           ]
          },
@@ -1128,6 +1155,27 @@
             "prop": "color",
             "value": "inherit",
             "target": "h1, h2, h3, h4, h5, h6"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k925245db25",
+            "prop": "padding-top",
+            "value": "30px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcda1d5d0f1",
+            "prop": "transform",
+            "value": "translateX(-80px)",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke8e019c639",
+            "prop": "min-width",
+            "value": "420px",
+            "target": "p:first-of-type"
            }
           ]
          },
@@ -1167,6 +1215,27 @@
             "prop": "color",
             "value": "inherit",
             "target": "h1, h2, h3, h4, h5, h6"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "keb60c2dfa4",
+            "prop": "padding-top",
+            "value": "30px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8155f4feb6",
+            "prop": "transform",
+            "value": "translateX(-80px)",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k76dc99e132",
+            "prop": "min-width",
+            "value": "370px",
+            "target": "p:first-of-type"
            }
           ]
          },
@@ -1254,6 +1323,34 @@
             "prop": "color",
             "value": "inherit",
             "target": "h1, h2, h3, h4, h5, h6"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k50c6ad8bf4",
+            "prop": "padding-top",
+            "value": "30px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb060b4f50d",
+            "prop": "transform",
+            "value": "translateX(-80px)",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8b511d9b8a",
+            "prop": "min-width",
+            "value": "370px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kaad3bbdd93",
+            "prop": "margin",
+            "value": "0 0 50px",
+            "target": "p:first-of-type"
            }
           ]
          },
@@ -1293,6 +1390,34 @@
             "prop": "color",
             "value": "inherit",
             "target": "h1, h2, h3, h4, h5, h6"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k268fbfdd72",
+            "prop": "padding-top",
+            "value": "30px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3797238973",
+            "prop": "transform",
+            "value": "translateX(-80px)",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb8a349b749",
+            "prop": "min-width",
+            "value": "370px",
+            "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3b0b39d6af",
+            "prop": "margin",
+            "value": "0 0 50px",
+            "target": "p:first-of-type"
            }
           ]
          },
@@ -2568,6 +2693,12 @@
       "_key": "kcaac7df210",
       "prop": "background-repeat",
       "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka4aed4251b",
+      "prop": "z-index",
+      "value": "1"
      }
     ],
     "cssMobile": [
@@ -3352,6 +3483,12 @@
       "_key": "k76e1446cda",
       "prop": "margin-top",
       "value": "-120px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc0b6f064bd",
+      "prop": "z-index",
+      "value": "1"
      }
     ],
     "cssMobile": [
