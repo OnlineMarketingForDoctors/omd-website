@@ -11,7 +11,7 @@ const { heading, href, logos, arrows = 'mobile' } = Astro.props;
 <section class="featured">
   <div class="container featured__grid">
     <h2 class="featured__title" data-reveal="up">{heading}</h2>
-    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={!!arrows} theme="green" class:list={['featured__carousel', { 'featured__carousel--arrows-mobile': arrows === 'mobile' }]}>
+    <Carousel label={heading} perView={{ desktop: 4, tablet: 2, mobile: 1 }} gap={30} autoplay={5000} arrows={!!arrows} theme="green" class:list={['featured__carousel', { 'featured__carousel--arrows-mobile': arrows === 'mobile', 'featured__carousel--arrows': arrows === true }]}>
       {
         logos.map((logo) => (
           <li class="featured__logo">
@@ -45,6 +45,10 @@ const { heading, href, logos, arrows = 'mobile' } = Astro.props;
   }
   .featured :global(.featured__carousel) {
     padding-inline: 0;
+  }
+  /* Arrows always shown (inner pages): keep them clear of the logos. */
+  .featured :global(.featured__carousel--arrows) {
+    padding-inline: 40px;
   }
   .featured__logo a {
     display: grid;
@@ -84,6 +88,9 @@ const { heading, href, logos, arrows = 'mobile' } = Astro.props;
     }
     .featured :global(.featured__carousel) {
       padding-inline: 30px;
+    }
+    .featured :global(.featured__carousel--arrows) {
+      padding-inline: 40px;
     }
   }
 </style>
