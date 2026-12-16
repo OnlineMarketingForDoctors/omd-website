@@ -229,14 +229,15 @@
          "children": [
           {
            "_key": "k1db3f1ee51",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2022/10/Make-Your-Website-More-Appealing.png",
-            "alt": "Make Your Website More Appealing"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kebdf3e37eb",
@@ -244,6 +245,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Make-Your-Website-More-Appealing.png",
+            "alt": "Make Your Website More Appealing"
            },
            "displayWidth": 151
           },
@@ -381,14 +387,15 @@
          "children": [
           {
            "_key": "k82114fb341",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2022/10/Promote-Your-Services.png",
-            "alt": "Promote Your Services"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k9bae8ed533",
@@ -396,6 +403,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Promote-Your-Services.png",
+            "alt": "Promote Your Services"
            },
            "displayWidth": 144
           },
@@ -533,14 +545,15 @@
          "children": [
           {
            "_key": "k0972a054cc",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2022/10/Inject-Personality-Into-Your-Practice.png",
-            "alt": "Inject Personality Into Your Practice"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kedcf011211",
@@ -548,6 +561,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Inject-Personality-Into-Your-Practice.png",
+            "alt": "Inject Personality Into Your Practice"
            },
            "displayWidth": 152
           },
@@ -744,14 +762,15 @@
          "children": [
           {
            "_key": "k5193b516a3",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2022/10/Help-Patients-Be-More-Comfortable.png",
-            "alt": "Help Patients Be More Comfortable"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kebdfe30af3",
@@ -759,6 +778,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Help-Patients-Be-More-Comfortable.png",
+            "alt": "Help Patients Be More Comfortable"
            },
            "displayWidth": 144
           },
@@ -896,14 +920,15 @@
          "children": [
           {
            "_key": "kdd2bc1106e",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2022/10/Increase-Your-Marketing-Potential.png",
-            "alt": "Increase Your Marketing Potential"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k3d49f29867",
@@ -911,6 +936,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2022/10/Increase-Your-Marketing-Potential.png",
+            "alt": "Increase Your Marketing Potential"
            },
            "displayWidth": 152
           },

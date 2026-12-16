@@ -647,9 +647,23 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kd96ee60961",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 130, 0)"
+           },
+           {
+            "_type": "cssRule",
             "_key": "ke6a0f35391",
             "prop": "text-align",
             "value": "right"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k42f74a680f",
+            "prop": "transform",
+            "value": "none"
            }
           ]
          },
@@ -941,9 +955,23 @@
            },
            {
             "_type": "cssRule",
+            "_key": "kd96ee60961",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 130, 0)"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k8025d8e982",
             "prop": "text-align",
             "value": "right"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k42f74a680f",
+            "prop": "transform",
+            "value": "none"
            }
           ]
          },

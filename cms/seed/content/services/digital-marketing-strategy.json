@@ -1839,14 +1839,15 @@
          "children": [
           {
            "_key": "k8171f9a666",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/web-design-development.png",
-            "alt": "web design development"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kb0dc5b8629",
@@ -1854,6 +1855,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/web-design-development.png",
+            "alt": "web design development"
            },
            "displayWidth": 160
           },
@@ -1941,14 +1947,15 @@
          "children": [
           {
            "_key": "kbf029d55b8",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/google-advertising.png",
-            "alt": "google advertising"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k60add2ade2",
@@ -1956,6 +1963,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/google-advertising.png",
+            "alt": "google advertising"
            },
            "displayWidth": 160
           },
@@ -2051,14 +2063,15 @@
          "children": [
           {
            "_key": "k60dbb0330e",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/facebook-instagram-advertising.png",
-            "alt": "facebook instagram advertising"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k33e346060c",
@@ -2066,6 +2079,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/facebook-instagram-advertising.png",
+            "alt": "facebook instagram advertising"
            },
            "displayWidth": 160
           },
@@ -2215,14 +2233,15 @@
          "children": [
           {
            "_key": "k9ead4f019e",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/seo.png",
-            "alt": "seo"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k29ab14deab",
@@ -2230,6 +2249,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/seo.png",
+            "alt": "seo"
            },
            "displayWidth": 160
           },
@@ -2317,14 +2341,15 @@
          "children": [
           {
            "_key": "kfaf5ce06eb",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
-            "alt": "sales funnel"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k95ea1a91cc",
@@ -2332,6 +2357,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
+            "alt": "sales funnel"
            },
            "displayWidth": 160
           },
@@ -2427,14 +2457,15 @@
          "children": [
           {
            "_key": "k666eac592a",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/content-marketing.png",
-            "alt": "content marketing"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k0fa03a1490",
@@ -2442,6 +2473,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/content-marketing.png",
+            "alt": "content marketing"
            },
            "displayWidth": 160
           },
@@ -2587,14 +2623,15 @@
        "children": [
         {
          "_key": "kbdd2e0a0cf",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/09/reputation-building.png",
-          "alt": "reputation building"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kcaeba90e22",
@@ -2602,6 +2639,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/reputation-building.png",
+          "alt": "reputation building"
          },
          "displayWidth": 160
         },
@@ -2689,14 +2731,15 @@
        "children": [
         {
          "_key": "k9244e1f4cb",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/09/email-marketing.png",
-          "alt": "email marketing"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k38bfb703b8",
@@ -2704,6 +2747,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/email-marketing.png",
+          "alt": "email marketing"
          },
          "displayWidth": 160
         },

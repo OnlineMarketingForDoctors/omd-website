@@ -394,14 +394,15 @@
          "children": [
           {
            "_key": "k193c791758",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/strategic-content-marketing.png",
-            "alt": "reputation management for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kdd86e65321",
@@ -409,6 +410,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/strategic-content-marketing.png",
+            "alt": "reputation management for doctors"
            },
            "displayWidth": 160
           },
@@ -496,14 +502,15 @@
          "children": [
           {
            "_key": "kd63542cc50",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/building-authority.png",
-            "alt": "reputation management for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kd4448f8dac",
@@ -511,6 +518,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/building-authority.png",
+            "alt": "reputation management for doctors"
            },
            "displayWidth": 160
           },
@@ -606,14 +618,15 @@
          "children": [
           {
            "_key": "k73a80f5f74",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/monitoring-responding.png",
-            "alt": "bad review removal for surgeons"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "ka113856826",
@@ -621,6 +634,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/monitoring-responding.png",
+            "alt": "bad review removal for surgeons"
            },
            "displayWidth": 160
           },
@@ -770,14 +788,15 @@
          "children": [
           {
            "_key": "k5abb5abc9c",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/increase-reviews.png",
-            "alt": "bad review removal for surgeons"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k76904353c0",
@@ -785,6 +804,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/increase-reviews.png",
+            "alt": "bad review removal for surgeons"
            },
            "displayWidth": 160
           },
@@ -872,14 +896,15 @@
          "children": [
           {
            "_key": "k39dd69d495",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/removing-negative-reviews.png",
-            "alt": "negative review removal for doctors surgeons"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k82834ea911",
@@ -887,6 +912,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/removing-negative-reviews.png",
+            "alt": "negative review removal for doctors surgeons"
            },
            "displayWidth": 160
           },
@@ -982,14 +1012,15 @@
          "children": [
           {
            "_key": "k533132e22e",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/seo-strategies.png",
-            "alt": "negative review removal for doctors surgeons"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k932165382a",
@@ -997,6 +1028,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/seo-strategies.png",
+            "alt": "negative review removal for doctors surgeons"
            },
            "displayWidth": 160
           },
@@ -1142,14 +1178,15 @@
        "children": [
         {
          "_key": "k0e7ce566b7",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/updating-directories.png",
-          "alt": "Updating and correcting online directories"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k5fcdccf2ba",
@@ -1157,6 +1194,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/updating-directories.png",
+          "alt": "Updating and correcting online directories"
          },
          "displayWidth": 160
         },
@@ -1244,14 +1286,15 @@
        "children": [
         {
          "_key": "kad2184b420",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/social-media-services.png",
-          "alt": "Provide social media services and plans that represent your brand positively"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k0a6f7a1c61",
@@ -1259,6 +1302,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/social-media-services.png",
+          "alt": "Provide social media services and plans that represent your brand positively"
          },
          "displayWidth": 160
         },
@@ -1354,14 +1402,15 @@
        "children": [
         {
          "_key": "ke022465385",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
-          "alt": "Build up your reputation with referring doctors"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kd61bcbad7d",
@@ -1369,6 +1418,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
+          "alt": "Build up your reputation with referring doctors"
          },
          "displayWidth": 160
         },

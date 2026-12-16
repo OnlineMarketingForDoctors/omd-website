@@ -61,14 +61,15 @@
          "children": [
           {
            "_key": "kf30a1b804b",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/digital-marketing-strategy.png",
-            "alt": "online marketing for doctors services"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kb4baa00279",
@@ -76,6 +77,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/digital-marketing-strategy.png",
+            "alt": "online marketing for doctors services"
            },
            "displayWidth": 160
           },
@@ -225,14 +231,15 @@
          "children": [
           {
            "_key": "kca460c85af",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/web-design-development.png",
-            "alt": "web design and development for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k54b36d0333",
@@ -240,6 +247,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/web-design-development.png",
+            "alt": "web design and development for doctors"
            },
            "displayWidth": 160
           },
@@ -397,14 +409,15 @@
          "children": [
           {
            "_key": "k6dcb9e4b25",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/google-advertising.png",
-            "alt": "google advertising for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k5ae6593c6a",
@@ -412,6 +425,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/google-advertising.png",
+            "alt": "google advertising for doctors"
            },
            "displayWidth": 160
           },
@@ -623,14 +641,15 @@
          "children": [
           {
            "_key": "k1be73d3f82",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/facebook-instagram-advertising.png",
-            "alt": "facebook and instagram advertising for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "ka6defcbd89",
@@ -638,6 +657,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/facebook-instagram-advertising.png",
+            "alt": "facebook and instagram advertising for doctors"
            },
            "displayWidth": 160
           },
@@ -787,14 +811,15 @@
          "children": [
           {
            "_key": "k5d52480ace",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/seo.png",
-            "alt": "seo for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k9dd715e836",
@@ -802,6 +827,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/seo.png",
+            "alt": "seo for doctors"
            },
            "displayWidth": 160
           },
@@ -959,14 +989,15 @@
          "children": [
           {
            "_key": "kf9c71bb8cf",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
-            "alt": "sales funnels for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k949f3c34c4",
@@ -974,6 +1005,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
+            "alt": "sales funnels for doctors"
            },
            "displayWidth": 160
           },
@@ -1185,14 +1221,15 @@
          "children": [
           {
            "_key": "k8e6f8abe8d",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/content-marketing.png",
-            "alt": "content marketing for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k7914555b42",
@@ -1200,6 +1237,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/content-marketing.png",
+            "alt": "content marketing for doctors"
            },
            "displayWidth": 160
           },
@@ -1349,14 +1391,15 @@
          "children": [
           {
            "_key": "k2e8bb2c549",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/reputation-building.png",
-            "alt": "reputation building for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kf2d2bf9227",
@@ -1364,6 +1407,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/reputation-building.png",
+            "alt": "reputation building for doctors"
            },
            "displayWidth": 160
           },
@@ -1521,14 +1569,15 @@
          "children": [
           {
            "_key": "k5b12d503cb",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/email-marketing.png",
-            "alt": "email marketing for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "ke686f164fa",
@@ -1536,6 +1585,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/email-marketing.png",
+            "alt": "email marketing for doctors"
            },
            "displayWidth": 160
           },
@@ -1776,14 +1830,15 @@
        "children": [
         {
          "_key": "kf1ad634e5c",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/online-presence-analysis.png",
-          "alt": "Online Presence Analysis for doctors"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kc6b5c74a57",
@@ -1791,6 +1846,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/online-presence-analysis.png",
+          "alt": "Online Presence Analysis for doctors"
          },
          "displayWidth": 160
         },

@@ -1763,14 +1763,15 @@
          "children": [
           {
            "_key": "k8171f9a666",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/done-for-you-work.png",
-            "alt": "done for you work"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kb0dc5b8629",
@@ -1778,6 +1779,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/done-for-you-work.png",
+            "alt": "done for you work"
            },
            "displayWidth": 160
           },
@@ -1865,14 +1871,15 @@
          "children": [
           {
            "_key": "kbf029d55b8",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/more-traffic.png",
-            "alt": "more traffic"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k60add2ade2",
@@ -1880,6 +1887,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/more-traffic.png",
+            "alt": "more traffic"
            },
            "displayWidth": 160
           },
@@ -1975,14 +1987,15 @@
          "children": [
           {
            "_key": "k60dbb0330e",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/unmatched-quality.png",
-            "alt": "un"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k33e346060c",
@@ -1990,6 +2003,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/unmatched-quality.png",
+            "alt": "un"
            },
            "displayWidth": 160
           },
@@ -2139,14 +2157,15 @@
          "children": [
           {
            "_key": "k9ead4f019e",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/09/seo.png",
-            "alt": "seo"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k29ab14deab",
@@ -2154,6 +2173,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/09/seo.png",
+            "alt": "seo"
            },
            "displayWidth": 160
           },
@@ -2241,14 +2265,15 @@
          "children": [
           {
            "_key": "kfaf5ce06eb",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/only-proven-practices.png",
-            "alt": "only proven practices"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k95ea1a91cc",
@@ -2256,6 +2281,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/only-proven-practices.png",
+            "alt": "only proven practices"
            },
            "displayWidth": 160
           },
@@ -2351,14 +2381,15 @@
          "children": [
           {
            "_key": "k666eac592a",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/pays-for-itself.png",
-            "alt": "pays for itself"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k0fa03a1490",
@@ -2366,6 +2397,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/pays-for-itself.png",
+            "alt": "pays for itself"
            },
            "displayWidth": 160
           },
@@ -2511,14 +2547,15 @@
        "children": [
         {
          "_key": "kbdd2e0a0cf",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
-          "alt": "sales funnel"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kcaeba90e22",
@@ -2526,6 +2563,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
+          "alt": "sales funnel"
          },
          "displayWidth": 160
         },
@@ -2613,14 +2655,15 @@
        "children": [
         {
          "_key": "k9244e1f4cb",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
-          "alt": "Build up your reputation with referring doctors"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k38bfb703b8",
@@ -2628,6 +2671,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
+          "alt": "Build up your reputation with referring doctors"
          },
          "displayWidth": 160
         },
@@ -2723,14 +2771,15 @@
        "children": [
         {
          "_key": "k6b7c3ecc1e",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/save-time.png",
-          "alt": ""
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "keb4434b93d",
@@ -2738,6 +2787,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/save-time.png",
+          "alt": ""
          },
          "displayWidth": 160
         },

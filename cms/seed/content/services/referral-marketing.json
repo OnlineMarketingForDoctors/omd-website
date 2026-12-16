@@ -270,9 +270,23 @@
          },
          {
           "_type": "cssRule",
+          "_key": "kd96ee60961",
+          "prop": "transform",
+          "value": "matrix(1, 0, 0, 1, 130, 0)"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k1537aa046c",
           "prop": "text-align",
           "value": "right"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k42f74a680f",
+          "prop": "transform",
+          "value": "none"
          }
         ]
        },
@@ -1653,14 +1667,15 @@
        "children": [
         {
          "_key": "k2164c46194",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/Contact-Person-Name-and-title.png",
-          "alt": "referral marketing"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k630725d944",
@@ -1668,6 +1683,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Contact-Person-Name-and-title.png",
+          "alt": "referral marketing"
          },
          "displayWidth": 159
         },
@@ -1805,14 +1825,15 @@
        "children": [
         {
          "_key": "k7b312439f4",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/Practice-name.png",
-          "alt": "referral marketing for doctors surgeons"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k0c0e87d7a2",
@@ -1820,6 +1841,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Practice-name.png",
+          "alt": "referral marketing for doctors surgeons"
          },
          "displayWidth": 159
         },
@@ -1957,14 +1983,15 @@
        "children": [
         {
          "_key": "kc4faa866d5",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/Phone-Fax-Number-Email-and-Mailing-Address.png",
-          "alt": "referral marketing for surgeons"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kc435a7737c",
@@ -1972,6 +1999,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Phone-Fax-Number-Email-and-Mailing-Address.png",
+          "alt": "referral marketing for surgeons"
          },
          "displayWidth": 159
         },
@@ -2109,14 +2141,15 @@
        "children": [
         {
          "_key": "k614eda8707",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/Social-Media-Profiles.png",
-          "alt": "referral marketing for healthcare practices"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k0bf99a8a6d",
@@ -2124,6 +2157,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/Social-Media-Profiles.png",
+          "alt": "referral marketing for healthcare practices"
          },
          "displayWidth": 159
         },
@@ -2874,14 +2912,15 @@
        "children": [
         {
          "_key": "k3fb7423c91",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/firm-schedule.png",
-          "alt": "referral marketing for healthcare practices"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k119a211a0f",
@@ -2889,6 +2928,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/firm-schedule.png",
+          "alt": "referral marketing for healthcare practices"
          },
          "displayWidth": 159
         },
@@ -3026,14 +3070,15 @@
        "children": [
         {
          "_key": "k261ac0b853",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/systematic-repeatable.png",
-          "alt": "referral marketing for surgeons"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kbb8b50e064",
@@ -3041,6 +3086,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/systematic-repeatable.png",
+          "alt": "referral marketing for surgeons"
          },
          "displayWidth": 159
         },
@@ -3178,14 +3228,15 @@
        "children": [
         {
          "_key": "k475ee00ae2",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/nurturing-tracking-leads.png",
-          "alt": "referral marketing for medical practices"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k05cd1e119d",
@@ -3193,6 +3244,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/nurturing-tracking-leads.png",
+          "alt": "referral marketing for medical practices"
          },
          "displayWidth": 159
         },
@@ -3330,14 +3386,15 @@
        "children": [
         {
          "_key": "kdfdfcc5e83",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/multiple-channels.png",
-          "alt": "referral marketing for doctors"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "ke1048c0a18",
@@ -3345,6 +3402,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/multiple-channels.png",
+          "alt": "referral marketing for doctors"
          },
          "displayWidth": 159
         },
@@ -3482,14 +3544,15 @@
        "children": [
         {
          "_key": "k5080187208",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2022/10/persistence.png",
-          "alt": "referral marketing"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "kecae781e6d",
@@ -3497,6 +3560,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2022/10/persistence.png",
+          "alt": "referral marketing"
          },
          "displayWidth": 159
         },

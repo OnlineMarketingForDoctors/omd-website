@@ -66,14 +66,15 @@
          "children": [
           {
            "_key": "kf30a1b804b",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/ad-copy-creative.png",
-            "alt": "Facebook advertising for doctors"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "kb4baa00279",
@@ -81,6 +82,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/ad-copy-creative.png",
+            "alt": "Facebook advertising for doctors"
            },
            "displayWidth": 160
           },
@@ -168,14 +174,15 @@
          "children": [
           {
            "_key": "kca460c85af",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/audience-targeting.png",
-            "alt": "Instagram ads for surgeons"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k54b36d0333",
@@ -183,6 +190,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/audience-targeting.png",
+            "alt": "Instagram ads for surgeons"
            },
            "displayWidth": 160
           },
@@ -278,14 +290,15 @@
          "children": [
           {
            "_key": "k6dcb9e4b25",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2020/10/bid-management.png",
-            "alt": "Instagram ads for surgeons"
-           },
            "style": {
             "_type": "layoutStyle",
             "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3b3acf150a",
+              "prop": "transform",
+              "value": "matrix(1, 0, 0, 1, 0, -40)"
+             },
              {
               "_type": "cssRule",
               "_key": "k5ae6593c6a",
@@ -293,6 +306,11 @@
               "value": "center"
              }
             ]
+           },
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2020/10/bid-management.png",
+            "alt": "Instagram ads for surgeons"
            },
            "displayWidth": 160
           },
@@ -438,14 +456,15 @@
        "children": [
         {
          "_key": "k1be73d3f82",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/remarketing.png",
-          "alt": "remarketing"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "ka6defcbd89",
@@ -453,6 +472,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/remarketing.png",
+          "alt": "remarketing"
          },
          "displayWidth": 160
         },
@@ -540,14 +564,15 @@
        "children": [
         {
          "_key": "k5d52480ace",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/lead-ads.png",
-          "alt": "lead ads"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k9dd715e836",
@@ -555,6 +580,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/lead-ads.png",
+          "alt": "lead ads"
          },
          "displayWidth": 160
         },
@@ -650,14 +680,15 @@
        "children": [
         {
          "_key": "kf9c71bb8cf",
-         "_type": "layoutImage",
-         "image": {
-          "__wp": "wp-content/uploads/2020/10/seamless-integration.png",
-          "alt": "seamless integration"
-         },
          "style": {
           "_type": "layoutStyle",
           "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3b3acf150a",
+            "prop": "transform",
+            "value": "matrix(1, 0, 0, 1, 0, -40)"
+           },
            {
             "_type": "cssRule",
             "_key": "k949f3c34c4",
@@ -665,6 +696,11 @@
             "value": "center"
            }
           ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2020/10/seamless-integration.png",
+          "alt": "seamless integration"
          },
          "displayWidth": 160
         },
