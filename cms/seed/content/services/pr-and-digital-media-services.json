@@ -340,7 +340,7 @@
    ],
    "layout": {
     "direction": "row",
-    "directionMobile": "column"
+    "directionMobile": "column-reverse"
    },
    "container": true,
    "containerWidth": 1140,
@@ -3276,7 +3276,8 @@
      ],
      "layout": {
       "direction": "row",
-      "directionMobile": "row"
+      "directionMobile": "row",
+      "wrapMobile": true
      },
      "style": {
       "_type": "layoutStyle",
@@ -4319,7 +4320,8 @@
      ],
      "layout": {
       "direction": "row",
-      "directionMobile": "row"
+      "directionMobile": "row",
+      "wrapMobile": true
      },
      "style": {
       "_type": "layoutStyle",
@@ -5410,7 +5412,8 @@
      ],
      "layout": {
       "direction": "row",
-      "directionMobile": "row"
+      "directionMobile": "row",
+      "wrapMobile": true
      },
      "style": {
       "_type": "layoutStyle",
@@ -8169,7 +8172,7 @@
    ],
    "layout": {
     "direction": "row",
-    "directionMobile": "column"
+    "directionMobile": "column-reverse"
    },
    "container": true,
    "containerWidth": 1140,
@@ -11570,7 +11573,6 @@
       "direction": "column"
      },
      "width": 45.0,
-     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
       "cssMobile": [
@@ -12972,7 +12974,6 @@
       "direction": "column"
      },
      "width": 25.0,
-     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
       "css": [
@@ -13693,7 +13694,6 @@
       "direction": "column"
      },
      "width": 24.653,
-     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
       "cssMobile": [
@@ -15862,7 +15862,7 @@
    ],
    "layout": {
     "direction": "row",
-    "directionMobile": "column"
+    "directionMobile": "column-reverse"
    },
    "container": true,
    "containerWidth": 1140,

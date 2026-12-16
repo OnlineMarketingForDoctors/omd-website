@@ -65,6 +65,17 @@
         "__wp": "wp-content/uploads/2020/10/google-ads.png",
         "alt": "google ads"
        },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb4baa00279",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
        "displayWidth": 560,
        "width": 48.276,
        "widthMobile": 100
@@ -269,7 +280,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">1</span></p>"
+             "<p><span class=\"serif-md\">1</span></p>"
             ]
            },
            "style": {
@@ -365,7 +376,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">2</span></p>"
+             "<p><span class=\"serif-md\">2</span></p>"
             ]
            },
            "style": {
@@ -461,7 +472,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">3</span></p>"
+             "<p><span class=\"serif-md\">3</span></p>"
             ]
            },
            "style": {
@@ -749,6 +760,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/google-ads-.png",
         "alt": "google ads"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kdd86e65321",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -1081,6 +1103,17 @@
             "__wp": "wp-content/uploads/2020/10/certified-google-partner.png",
             "alt": "certified google partner"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb0dc5b8629",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -1141,6 +1174,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -1165,6 +1204,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/more-traffic.png",
             "alt": "more traffic"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k60add2ade2",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -1226,6 +1276,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -1235,6 +1291,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1250,6 +1314,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/better-traffic.png",
             "alt": ""
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k33e346060c",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -1311,6 +1386,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -1320,6 +1401,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1390,6 +1479,17 @@
             "__wp": "wp-content/uploads/2020/10/lower-costs.png",
             "alt": "lower costs"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k29ab14deab",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -1450,6 +1550,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -1474,6 +1580,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/higher-return.png",
             "alt": "higher return"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k95ea1a91cc",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -1535,6 +1652,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -1544,6 +1667,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1559,6 +1690,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/fast-project-payback.png",
             "alt": "fast project payback"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k0fa03a1490",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -1620,6 +1762,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -1629,6 +1777,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -2063,6 +2219,14 @@
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
         ]
        },
        "label": "Turbocharge"
@@ -2185,6 +2349,14 @@
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
         ]
        },
        "label": "Deliver"
@@ -2306,6 +2478,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
          }
         ]
        },
@@ -2660,6 +2840,17 @@
             "__wp": "wp-content/uploads/2020/10/google-search-ads.png",
             "alt": "google search ads"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k119a211a0f",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -2720,6 +2911,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -2744,6 +2941,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/google-remarketing-ads.png",
             "alt": "google remarketing ads"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kbb8b50e064",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -2805,6 +3013,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -2814,6 +3028,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -2829,6 +3051,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/google-dynamic-search-ads.png",
             "alt": "google dynamic search ads"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k05cd1e119d",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -2890,6 +3123,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -2899,6 +3138,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -2969,6 +3216,17 @@
             "__wp": "wp-content/uploads/2020/10/google-display-ads.png",
             "alt": "google display ads"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka290653e15",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -3029,6 +3287,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -3053,6 +3317,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/youtube-ads.png",
             "alt": "youtube ads"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kcf0352d6ae",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -3114,6 +3389,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -3123,6 +3404,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -3138,6 +3427,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/gmail-ads.png",
             "alt": "gmail ads"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb1ce7b13ab",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -3199,6 +3499,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -3208,6 +3514,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -3315,6 +3629,17 @@
           "__wp": "wp-content/uploads/2020/10/google-shopping-ads.png",
           "alt": "google shopping ads"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kc8e7fe7e60",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 160
         },
         {
@@ -3373,6 +3698,12 @@
        "style": {
         "_type": "layoutStyle",
         "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
          {
           "_type": "cssRule",
           "_key": "k2fa9767fa9",
@@ -3608,7 +3939,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">1</span></p>"
+             "<p><span class=\"serif-md\">1</span></p>"
             ]
            },
            "style": {
@@ -3704,7 +4035,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">2</span></p>"
+             "<p><span class=\"serif-md\">2</span></p>"
             ]
            },
            "style": {
@@ -3800,7 +4131,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">3</span></p>"
+             "<p><span class=\"serif-md\">3</span></p>"
             ]
            },
            "style": {
@@ -3896,7 +4227,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">4</span></p>"
+             "<p><span class=\"serif-md\">4</span></p>"
             ]
            },
            "style": {
@@ -3992,7 +4323,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">5</span></p>"
+             "<p><span class=\"serif-md\">5</span></p>"
             ]
            },
            "style": {
@@ -4330,7 +4661,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -4544,6 +4884,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9e3aa3d8c9",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -4564,6 +4910,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2234d1f115",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -4625,6 +4977,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kab4cd732c2",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -4702,6 +5060,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3a9cf120b0",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -4824,6 +5188,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd5c219e6c1",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -4901,6 +5271,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8e43022519",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -4999,6 +5375,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k812b486f0a",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },

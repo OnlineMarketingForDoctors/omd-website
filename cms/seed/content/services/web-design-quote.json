@@ -74,6 +74,7 @@
    "layout": {
     "direction": "column"
    },
+   "container": true,
    "style": {
     "_type": "layoutStyle",
     "css": [

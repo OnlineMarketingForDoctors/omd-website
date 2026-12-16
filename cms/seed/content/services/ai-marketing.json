@@ -688,6 +688,12 @@
            },
            {
             "_type": "cssRule",
+            "_key": "k1f0046a4d8",
+            "prop": "padding-left",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k5d2abb11c8",
             "prop": "font-weight",
             "value": "600",
@@ -5599,7 +5605,7 @@
      ],
      "layout": {
       "direction": "row",
-      "directionMobile": "column"
+      "directionMobile": "column-reverse"
      }
     },
     {
@@ -6259,7 +6265,6 @@
       "direction": "column"
      },
      "width": 45.0,
-     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
       "cssMobile": [
@@ -6946,6 +6951,14 @@
           "prop": "text-align",
           "value": "center"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k0cf07275e2",
+          "prop": "display",
+          "value": "block"
+         }
         ]
        },
        "label": "<img decoding=\"async\" width=\"1000\" height=\"825\" src=\"https:",
@@ -7465,7 +7478,7 @@
    ],
    "layout": {
     "direction": "row",
-    "directionMobile": "column"
+    "directionMobile": "column-reverse"
    },
    "container": true,
    "containerWidth": 1140,

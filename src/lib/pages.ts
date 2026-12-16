@@ -66,6 +66,7 @@ const pageComponents: PortableTextComponents = {
     script: ({ children }) => `<span class="script">${children}</span>`,
     scriptXL: ({ children }) => `<span class="script script--xl">${children}</span>`,
     serif: ({ children }) => `<span class="serif-num">${children}</span>`,
+    serifMd: ({ children }) => `<span class="serif-num serif-num--md">${children}</span>`,
     green: ({ children }) => `<span class="text-green">${children}</span>`,
     large: ({ children }) => `<span class="text-large">${children}</span>`,
     small: ({ children }) => `<span class="text-small">${children}</span>`,
@@ -83,6 +84,8 @@ const pageComponents: PortableTextComponents = {
   block: {
     blockquote: ({ children }) => `<p class="pull-quote">${children}</p>`,
     center: ({ children }) => `<p class="text-center">${children}</p>`,
+    h3line: ({ children }) => `<h3 class="strip-bottom">${children}</h3>`,
+    h4line: ({ children }) => `<h4 class="strip-bottom">${children}</h4>`,
   },
   types: {
     mediaText: ({ value }) => {
@@ -107,12 +110,16 @@ const pageComponents: PortableTextComponents = {
       const poster = value.poster?.asset?._ref ? imageFromRef(value.poster.asset._ref) : undefined;
       return src ? `<video class="inline-video" src="${esc(src)}" controls preload="none" playsinline${poster ? ` poster="${cdnUrl(poster, 1200)}"` : ''}></video>` : '';
     },
-    buttonLink: ({ value }) =>
-      `<p class="longform-button"><a class="btn btn--${value.style ?? 'dark'}" href="${esc(value.href ?? '#')}">${esc(value.label ?? '')}</a></p>`,
+    buttonLink: ({ value }) => {
+      const style = value.style === 'greenBorder' ? 'green-border' : (value.style ?? 'dark');
+      return `<p class="longform-button${value.sameLine ? ' longform-button--same-line' : ''}"><a class="btn btn--${style}" href="${esc(value.href ?? '#')}">${esc(value.label ?? '')}</a></p>`;
+    },
   },
 };
 
-export const pageText = (blocks: PortableTextBlock[] | undefined | null) => (blocks?.length ? toHTML(blocks, { components: pageComponents }) : '');
+/* A space after each line break, so words don't run together where the live theme hides <br> on phones. */
+export const pageText = (blocks: PortableTextBlock[] | undefined | null) =>
+  blocks?.length ? toHTML(blocks, { components: pageComponents }).replace(/<br\s*\/?>(?!\s)/g, '<br/> ') : '';
 
 /* ------------------------------------------------------------------ */
 /* Generic resolution                                                  */

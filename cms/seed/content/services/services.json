@@ -66,6 +66,17 @@
             "__wp": "wp-content/uploads/2020/09/digital-marketing-strategy.png",
             "alt": "online marketing for doctors services"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb4baa00279",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -126,6 +137,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -135,6 +152,68 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0de7c97574",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ked39673598",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdec1d066ed",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka0195fac80",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k65fddc382a",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke6cfb29f46",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6efd7b3b61",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k391518f22b",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb23e4b7799",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
            }
           ]
          },
@@ -150,6 +229,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/09/web-design-development.png",
             "alt": "web design and development for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k54b36d0333",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -211,6 +301,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -220,6 +316,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd014e203da",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke108e60ad7",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1b8b3e00ae",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcae5247320",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb448898958",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka1d9e61ab8",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k50302cef09",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k89c476c6f6",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd9ff972d68",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -235,6 +401,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/09/google-advertising.png",
             "alt": "google advertising for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k5ae6593c6a",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -296,6 +473,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -305,6 +488,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8d692faf80",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kee37522f49",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2f19bf2bec",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kecc7aa6481",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5a0cfe0be3",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka93c40947a",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd8d3890bc7",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7f74f79905",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k405aac16a8",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -375,6 +628,17 @@
             "__wp": "wp-content/uploads/2020/09/facebook-instagram-advertising.png",
             "alt": "facebook and instagram advertising for doctors"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka6defcbd89",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -435,6 +699,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -444,6 +714,68 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3e76739428",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcb2307bb65",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc54767a606",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k88b0acdcbb",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcbefde698c",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k03f2aec7e0",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8a1e21f840",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb3eb0b9b55",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdd60345c2a",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
            }
           ]
          },
@@ -459,6 +791,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/09/seo.png",
             "alt": "seo for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k9dd715e836",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -520,6 +863,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -529,6 +878,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4089064f91",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k146c3c920f",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k66635fd19d",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kccb8eeba52",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k61d86728fd",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k37297adbfc",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k75a95c5b02",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2037dea08c",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k28a4ea30a9",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -544,6 +963,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/09/sales-funnel.png",
             "alt": "sales funnels for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k949f3c34c4",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -605,6 +1035,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -614,6 +1050,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k983ba815e9",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3e3e1df3f2",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k37b5704d19",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke041a94ac7",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k97f6ffbec1",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4e4c3671df",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1f8723e3fb",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4a3fa08395",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke952e4b80e",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -684,6 +1190,17 @@
             "__wp": "wp-content/uploads/2020/09/content-marketing.png",
             "alt": "content marketing for doctors"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k7914555b42",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -744,6 +1261,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -753,6 +1276,68 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8738272207",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1ee145cf35",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3758e6f085",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka95aeb163c",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k426c09bef7",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4a1abcbcf3",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke556ce8e88",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcb0ba1eb79",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k76080f548c",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
            }
           ]
          },
@@ -768,6 +1353,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/09/reputation-building.png",
             "alt": "reputation building for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kf2d2bf9227",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -829,6 +1425,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -838,6 +1440,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kebb2fa6148",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf46d2bfda9",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb046750eea",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb6287e5d8d",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kff77f5b941",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kec240d6f2d",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb910868470",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb45637b391",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6057a00c1d",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -853,6 +1525,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/09/email-marketing.png",
             "alt": "email marketing for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ke686f164fa",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -914,6 +1597,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -923,6 +1612,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k68b13cb0ee",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k13f61b72c5",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1e55368cd6",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb51aa76cb",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka9b309f382",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf42966efea",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k423ce3f411",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k98b4f8c812",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka75a242457",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1022,6 +1781,17 @@
           "__wp": "wp-content/uploads/2021/08/online-presence-analysis.png",
           "alt": "Online Presence Analysis for doctors"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kc6b5c74a57",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 160
         },
         {
@@ -1082,6 +1852,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1091,6 +1867,68 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k383581fad0",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k98dcf27f56",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd7eac64181",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8c4c9e4005",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5cf299cf47",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28fa5261b9",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1076042366",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6182466088",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0c693cef9a",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
          }
         ]
        },
@@ -1273,7 +2111,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>PLASTIC<br/>\nSURGEONS</h3><p>We help medical and plastic surgeons generate new patients online through our proven 7 step marketing framework for less than the cost of an entry-level marketing employee.</p><p><a href=\"/plastic-surgeon-marketing/\">LEARN MORE</a></p>"
+         "<h3 data-line=\"1\">PLASTIC<br/>\nSURGEONS</h3><p>We help medical and plastic surgeons generate new patients online through our proven 7 step marketing framework for less than the cost of an entry-level marketing employee.</p><p><a href=\"/plastic-surgeon-marketing/\">LEARN MORE</a></p>"
         ]
        },
        "label": "PLASTIC",
@@ -1286,6 +2124,17 @@
        "image": {
         "__wp": "wp-content/uploads/2021/08/cosmetic-plastic-surgeons.png",
         "alt": "online marketing for plastic surgeons"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9bae8ed533",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -1327,6 +2176,14 @@
           "prop": "display",
           "value": "none"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka2b3835511",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -1347,7 +2204,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h3>ORTHOPAEDIC SURGEONS</h3><p>Reach a bigger audience in a way that is cost-effective and measurable. We help you find more customers for less with modern marketing methods. Get to know your audience personally and add loyal patients to your growing list.</p><p><a href=\"/orthopaedic-surgeons/\">LEARN MORE</a></p>"
+           "<h3 data-line=\"1\">ORTHOPAEDIC SURGEONS</h3><p>Reach a bigger audience in a way that is cost-effective and measurable. We help you find more customers for less with modern marketing methods. Get to know your audience personally and add loyal patients to your growing list.</p><p><a href=\"/orthopaedic-surgeons/\">LEARN MORE</a></p>"
           ]
          },
          "label": "ORTHOPAEDIC SURGEONS"
@@ -1362,6 +2219,12 @@
             "_key": "k67cf700a42",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7bd3445067",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -1418,7 +2281,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>RHEUMATOLOGISTS</h3><p>The aging population combined with an increase in rheumatologic diseases means many people are searching for Rheumatologists. We make sure they find you by positioning your business in the places they are looking.</p><p><a href=\"/dermatologists/\">LEARN MORE</a></p>"
+         "<h3 data-line=\"1\">RHEUMATOLOGISTS</h3><p>The aging population combined with an increase in rheumatologic diseases means many people are searching for Rheumatologists. We make sure they find you by positioning your business in the places they are looking.</p><p><a href=\"/dermatologists/\">LEARN MORE</a></p>"
         ]
        },
        "label": "RHEUMATOLOGISTS",
@@ -1431,6 +2294,17 @@
        "image": {
         "__wp": "wp-content/uploads/2021/09/online-marketing-for-rheumatologists.png",
         "alt": "online marketing for rheumatologists"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9a8e578ba2",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -1472,6 +2346,14 @@
           "prop": "display",
           "value": "none"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kbc77692d63",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -1492,7 +2374,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h3>DERMATOLOGISTS</h3><p>Dermatology is a competitive field, and it is vital that you show potential clients why you should be considered over another clinic. Our expert team will help communicate the benefits of your service while also ensuring you are easily found online by those who are already looking for your services.</p><p><a href=\"/dermatologists/\">LEARN MORE</a></p>"
+           "<h3 data-line=\"1\">DERMATOLOGISTS</h3><p>Dermatology is a competitive field, and it is vital that you show potential clients why you should be considered over another clinic. Our expert team will help communicate the benefits of your service while also ensuring you are easily found online by those who are already looking for your services.</p><p><a href=\"/dermatologists/\">LEARN MORE</a></p>"
           ]
          },
          "label": "DERMATOLOGISTS"
@@ -1507,6 +2389,12 @@
             "_key": "k53773e05a8",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k10c5cbbff9",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -1563,7 +2451,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>VASCULAR SURGEONS</h3><p>Over the past decade, the internet has completely transformed the process of how people seek out medical information and make treatment decisions. For vascular practices, this trend represents a massive opportunity to reach a much wider audience and drive more conversions, all while reducing costs. </p><p><a href=\"/vein-surgeons/\">LEARN MORE</a></p>"
+         "<h3 data-line=\"1\">VASCULAR SURGEONS</h3><p>Over the past decade, the internet has completely transformed the process of how people seek out medical information and make treatment decisions. For vascular practices, this trend represents a massive opportunity to reach a much wider audience and drive more conversions, all while reducing costs. </p><p><a href=\"/vein-surgeons/\">LEARN MORE</a></p>"
         ]
        },
        "label": "VASCULAR SURGEONS",
@@ -1576,6 +2464,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/vein-surgeons.png",
         "alt": "online marketing for vein surgeons"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k1a1b7af4da",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -1617,6 +2516,14 @@
           "prop": "display",
           "value": "none"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka8a5c2ebae",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -1637,7 +2544,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h3>WEIGHT LOSS SURGEONS</h3><p>There is no shortage of people looking for ways to create the figure they most desire. With our help, we can put your clinic in front of them, exhibiting the benefits of your service to not only satisfy their needs but also to grow your customer base.</p>"
+           "<h3 data-line=\"1\">WEIGHT LOSS SURGEONS</h3><p>There is no shortage of people looking for ways to create the figure they most desire. With our help, we can put your clinic in front of them, exhibiting the benefits of your service to not only satisfy their needs but also to grow your customer base.</p>"
           ]
          },
          "label": "WEIGHT LOSS SURGEONS"
@@ -1652,6 +2559,12 @@
             "_key": "k0d2232326c",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k42e1296397",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -1708,7 +2621,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>OPHTHALMOLOGISTS</h3><p>A strong digital marketing campaign is one of the most important tools you need to grow your eye care practice. People can access the internet almost anywhere from a wide range of devices. If your eye care practice doesn\u2019t have a full-scale digital marketing strategy that establishes credibility, builds relations and converts patients, your competitors will get all of your business. At OMD, we are dedicated to helping your eye care practice grow by providing a wide range of digital marketing services tailored towards your business goals, your patients\u2019 needs, and your location.</p><p><a href=\"/ophthalmology-marketing/\">LEARN MORE</a></p>"
+         "<h3 data-line=\"1\">OPHTHALMOLOGISTS</h3><p>A strong digital marketing campaign is one of the most important tools you need to grow your eye care practice. People can access the internet almost anywhere from a wide range of devices. If your eye care practice doesn\u2019t have a full-scale digital marketing strategy that establishes credibility, builds relations and converts patients, your competitors will get all of your business. At OMD, we are dedicated to helping your eye care practice grow by providing a wide range of digital marketing services tailored towards your business goals, your patients\u2019 needs, and your location.</p><p><a href=\"/ophthalmology-marketing/\">LEARN MORE</a></p>"
         ]
        },
        "label": "OPHTHALMOLOGISTS",
@@ -1721,6 +2634,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/eye-surgeons.png",
         "alt": "online marketing for eye surgeons"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k7d00580159",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -1762,6 +2686,14 @@
           "prop": "display",
           "value": "none"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k6b81f96bf8",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -1782,7 +2714,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h3>CHIROPRACTORS</h3><p>As more chiropractors open practices, it\u2019s more important than ever to ensure your practice stands out and connects with potential patients. Today, the majority of people search for chiropractors online before booking an appointment, so a strong online presence is an excellent way to stand out and grow your practice. OMD can help you create that presence.</p><p><a href=\"/chiropractors/\">LEARN MORE</a></p>"
+           "<h3 data-line=\"1\">CHIROPRACTORS</h3><p>As more chiropractors open practices, it\u2019s more important than ever to ensure your practice stands out and connects with potential patients. Today, the majority of people search for chiropractors online before booking an appointment, so a strong online presence is an excellent way to stand out and grow your practice. OMD can help you create that presence.</p><p><a href=\"/chiropractors/\">LEARN MORE</a></p>"
           ]
          },
          "label": "CHIROPRACTORS"
@@ -1797,6 +2729,12 @@
             "_key": "kb4ecb3a058",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5968536317",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -1853,7 +2791,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>MEN &amp; WOMEN HEALTH<br/>\nDOCTORS</h3><p>If you are a Men/Women Health Doctor, the Internet should be one of your best friends and marketing allies. The vast majority of adults search for health and wellness information online. Many of these people may be on the road looking for medical help in their neighbourhoods right now.  Make sure they find you first.</p><p><a href=\"/men-women-health-doctors/\">LEARN MORE</a></p>"
+         "<h3 data-line=\"1\">MEN &amp; WOMEN HEALTH<br/>\nDOCTORS</h3><p>If you are a Men/Women Health Doctor, the Internet should be one of your best friends and marketing allies. The vast majority of adults search for health and wellness information online. Many of these people may be on the road looking for medical help in their neighbourhoods right now.  Make sure they find you first.</p><p><a href=\"/men-women-health-doctors/\">LEARN MORE</a></p>"
         ]
        },
        "label": "MEN & WOMEN HEALTH",
@@ -1866,6 +2804,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/mens-womens-health-doctors.png",
         "alt": "online marketing for men and women health doctors"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k3e9be59778",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -1907,6 +2856,14 @@
           "prop": "display",
           "value": "none"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kbfb5b4f291",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -1927,7 +2884,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h3>DENTISTS</h3><p>As a dental care provider, you need a constant flow of new patients to stay in the black and enjoy a positive ROI. This means attracting new customers from all demographics. And in areas where dental practices are competing fiercely for these patients, Internet marketing becomes even more vital.</p><p><a href=\"/dental-marketing/\">LEARN MORE</a></p>"
+           "<h3 data-line=\"1\">DENTISTS</h3><p>As a dental care provider, you need a constant flow of new patients to stay in the black and enjoy a positive ROI. This means attracting new customers from all demographics. And in areas where dental practices are competing fiercely for these patients, Internet marketing becomes even more vital.</p><p><a href=\"/dental-marketing/\">LEARN MORE</a></p>"
           ]
          },
          "label": "DENTISTS"
@@ -1942,6 +2899,12 @@
             "_key": "k719885151e",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4e438ad6ed",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -1998,7 +2961,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>VET PRACTICES</h3><p>We have designed our marketing services to generate awareness, drive traffic, and help you connect with the pet owners in your community. We strive to deliver the best possible results, and we work closely with our clients to keep them in the loop so they\u2019re always aware of the status of their campaign.</p><p><a href=\"/veterinary-seo/\">LEARN MORE</a></p>"
+         "<h3 data-line=\"1\">VET PRACTICES</h3><p>We have designed our marketing services to generate awareness, drive traffic, and help you connect with the pet owners in your community. We strive to deliver the best possible results, and we work closely with our clients to keep them in the loop so they\u2019re always aware of the status of their campaign.</p><p><a href=\"/veterinary-seo/\">LEARN MORE</a></p>"
         ]
        },
        "label": "VET PRACTICES",
@@ -2011,6 +2974,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/vet-practices.png",
         "alt": "online marketing for vet practices"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k6f2e29b084",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,
@@ -2052,6 +3026,14 @@
           "prop": "display",
           "value": "none"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k8ca21581f6",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -2072,7 +3054,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h3>GP PRACTICES</h3><p>At this very moment, people are looking online for an excellent General Practitioner (GP) in your area. Let\u2019s make sure that they find your website first. Online Marketing for Doctors is the one place for medical centres to outsource all their online marketing and grow their practice\u2014systematically, profitably, and without effort by you or your staff.</p><p><a href=\"/gp-practice-marketing/\">LEARN MORE</a></p>"
+           "<h3 data-line=\"1\">GP PRACTICES</h3><p>At this very moment, people are looking online for an excellent General Practitioner (GP) in your area. Let\u2019s make sure that they find your website first. Online Marketing for Doctors is the one place for medical centres to outsource all their online marketing and grow their practice\u2014systematically, profitably, and without effort by you or your staff.</p><p><a href=\"/gp-practice-marketing/\">LEARN MORE</a></p>"
           ]
          },
          "label": "GP PRACTICES"
@@ -2087,6 +3069,12 @@
             "_key": "kd0380d2a65",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k73ee17d68b",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -2142,7 +3130,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h3>OTHER DOCTORS,<br/>\nSURGEONS &amp; ALLIED HEALTH CARE<br/>\nPROFESSIONALS</h3><p>The healthcare consumer has become empowered through the information available on the internet, and this access to information has influenced the way they make health-related decisions. This opens up a great channel for communicating with your potential and existing patients. We know how to make optimal use of this digital marketing to the advantage of your practice.</p>"
+         "<h3 data-line=\"1\">OTHER DOCTORS,<br/>\nSURGEONS &amp; ALLIED HEALTH CARE<br/>\nPROFESSIONALS</h3><p>The healthcare consumer has become empowered through the information available on the internet, and this access to information has influenced the way they make health-related decisions. This opens up a great channel for communicating with your potential and existing patients. We know how to make optimal use of this digital marketing to the advantage of your practice.</p>"
         ]
        },
        "label": "OTHER DOCTORS,",
@@ -2155,6 +3143,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/other-doctors.png",
         "alt": "online marketing for doctors"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k979479560f",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,

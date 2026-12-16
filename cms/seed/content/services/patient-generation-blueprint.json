@@ -328,51 +328,6 @@
       },
       {
        "_key": "kf1ad634e5c",
-       "_type": "layoutText",
-       "body": {
-        "__parts": [
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
-           "alt": "Increased Number of Enquiries For Crown Clinic"
-          },
-          "align": "center",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
-           "alt": "6 month result for Crown Clinic from march to aug 2020"
-          },
-          "align": "center",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
-           "alt": "Traffic & Conversion Performance Over The Last 6 Months"
-          },
-          "align": "center",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
-           "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
-          },
-          "align": "center",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png"
-         }
-        ]
-       },
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -384,6 +339,78 @@
          }
         ]
        },
+       "_type": "layoutBox",
+       "label": "Results slider",
+       "slider": true,
+       "layout": {
+        "direction": "row"
+       },
+       "children": [
+        {
+         "_type": "layoutImage",
+         "_key": "kaf30f06884",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
+          "alt": "Increased Number of Enquiries For Crown Clinic"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "kf1440fe922",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
+          "alt": "Increased Number of Enquiries For Crown Clinic"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "kd084efdcf6",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
+          "alt": "6 month result for Crown Clinic from march to aug 2020"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k3f585108f9",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
+          "alt": "6 month result for Crown Clinic from march to aug 2020"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k2c12d86a96",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
+          "alt": "Traffic & Conversion Performance Over The Last 6 Months"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k5bb6684fe4",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
+          "alt": "Traffic & Conversion Performance Over The Last 6 Months"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k29e26cc8f2",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
+          "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "ka56dfe0001",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
+          "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
+         }
+        }
+       ],
        "width": 46.552,
        "widthMobile": 100
       }
@@ -565,6 +592,12 @@
        }
       ],
       "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
+       },
        {
         "_type": "cssRule",
         "_key": "ka00e99afce",
@@ -1151,6 +1184,14 @@
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
         ]
        },
        "label": "Affordable"
@@ -1279,6 +1320,14 @@
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         }
         ]
        },
        "label": "System"
@@ -1406,6 +1455,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
          }
         ]
        },
@@ -1872,7 +1929,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">See</span><br/>\nTHE RESULTS WE\u2019VE GOT FOR <strong>OUR CLIENTS</strong></h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">See</span><br/>\nTHE RESULTS WE\u2019VE GOT FOR <strong>OUR CLIENTS</strong></h3>"
       ]
      },
      "style": {
@@ -2126,6 +2192,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8bc841eecd",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2152,6 +2224,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3e611d5a73",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -2219,6 +2297,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf0ed541d7b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2325,6 +2409,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9610fcdb6f",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2588,6 +2678,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k94bed344fd",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2715,6 +2811,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21dc9bc78b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3071,6 +3173,14 @@
         "_key": "kc4c3df873e",
         "prop": "font-size",
         "value": "24px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
        }
       ]
      },

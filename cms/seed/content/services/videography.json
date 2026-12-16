@@ -81,6 +81,14 @@
           "prop": "padding-bottom",
           "value": "30px"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k54b36d0333",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -227,6 +235,12 @@
             "_key": "k56cec4e413",
             "prop": "box-shadow",
             "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kebdf3e37eb",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -438,6 +452,17 @@
             "__wp": "wp-content/uploads/2022/10/Doctor-Introduction-Videos.png",
             "alt": "videography for healthcare practices"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdd86e65321",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 151
           },
           {
@@ -493,6 +518,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21d3826e53",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k40f5a7a201",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd36f30dca0",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k999d7c644b",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k340f308bfd",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd297cebcf3",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k44dea5d125",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke812929425",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7899096bfd",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
            }
           ]
          },
@@ -508,6 +603,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Video-Interviews-With-Staff.png",
             "alt": "videography for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kd4448f8dac",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 144
           },
@@ -564,6 +670,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2df6f43c94",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k45ae7897dd",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd892e8b161",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2ed03055d0",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k73ea8e5957",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc7c7e8a79b",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1be92dd3e0",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k12dc3a9461",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbf9356cc3f",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -579,6 +755,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Educational-Videos.png",
             "alt": "videography for surgeons"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka113856826",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 155
           },
@@ -635,6 +822,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5030a7406f",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1cede99b50",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kedba266556",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k71c54dafa5",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf111abf9cd",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4f8ac490fc",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3410c7bd38",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e036f04db",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka248457ab4",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -676,6 +933,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Patient-Testimonial-Videos.png",
             "alt": "videography"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb9a770df1d",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 151
           },
@@ -732,6 +1000,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1fc1216d7f",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k04a4845012",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1481512826",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke53ea07ee4",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k558f54e31e",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k99216fe3ac",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd4b6b166b2",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ked36d976a3",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfdee280108",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
            }
           ]
          },
@@ -747,6 +1085,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Practice-Tour-Videos.png",
             "alt": "videography for medical practices"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k8f00aa95e8",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 144
           },
@@ -803,6 +1152,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc9304d93cf",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k094f6b16ec",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc25e145032",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb869a7e4d3",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke575f56915",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbdabe10f0a",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5359d826c4",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdcf360b61b",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke41cb94d4c",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -818,6 +1237,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/FAQ-Videos.png",
             "alt": "videography for healthcare practices"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ke1c158cfe0",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 155
           },
@@ -874,6 +1304,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2ac7059f47",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf433a66c7f",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5e7dce1149",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7173924cb7",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k901dbd422f",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka8067e79ca",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf1c9159583",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb9174903f6",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3fb0be8916",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1314,6 +1814,14 @@
           "_key": "k93958fa624",
           "prop": "padding-bottom",
           "value": "30px"
+         }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k60add2ade2",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -1832,6 +2340,14 @@
         "_key": "k93958fa624",
         "prop": "padding-bottom",
         "value": "30px"
+       }
+      ],
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k46d1807c28",
+        "prop": "text-align",
+        "value": "center"
        }
       ]
      },
@@ -3691,7 +4207,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -3900,6 +4425,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8a309370c4",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },

@@ -440,6 +440,22 @@
        "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb84534380e",
+          "prop": "margin-top",
+          "value": "120px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k20af1d633d",
+          "prop": "margin-top",
+          "value": "0px"
+         }
+        ],
         "after": [
          {
           "_type": "cssRule",
@@ -602,6 +618,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k03e6ec333c",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -622,6 +644,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke6a0f35391",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -706,6 +734,22 @@
        "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kb84534380e",
+          "prop": "margin-top",
+          "value": "120px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k20af1d633d",
+          "prop": "margin-top",
+          "value": "0px"
+         }
+        ],
         "after": [
          {
           "_type": "cssRule",
@@ -868,6 +912,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdfc9db73b3",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -888,6 +938,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8025d8e982",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },

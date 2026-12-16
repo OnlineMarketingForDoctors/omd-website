@@ -64,6 +64,17 @@
         "__wp": "wp-content/uploads/2020/10/online-presence-analysis-3.png",
         "alt": "online presence analysis"
        },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k54b36d0333",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
        "displayWidth": 560,
        "width": 48.276,
        "widthMobile": 100
@@ -285,6 +296,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd4448f8dac",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -405,6 +422,17 @@
        "image": {
         "__wp": "wp-content/uploads/2020/10/online-presence-analysis.png",
         "alt": "online presence analysis"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k24ceb28fca",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
        },
        "displayWidth": 560,
        "width": 48.276,

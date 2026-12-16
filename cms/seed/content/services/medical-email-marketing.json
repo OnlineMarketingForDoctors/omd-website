@@ -72,6 +72,17 @@
         "__wp": "wp-content/uploads/2020/11/email-marketing-for-doctors.png",
         "alt": "email marketing for doctors"
        },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k54b36d0333",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
        "displayWidth": 360,
        "width": 31.034,
        "widthMobile": 100
@@ -209,7 +220,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"responsive email design\" class=\"alignleft size-full wp-image-14058\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/responsive-email-design.png\" width=\"90\"/><strong>RESPONSIVE<br/>\nEMAIL DESIGN</strong></h4><p>We will code your email in HTML and CSS that utilizes media queries to help achieve optimal formatting across all devices of all sizes.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/11/responsive-email-design.png",
+               "alt": "responsive email design"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>RESPONSIVE<br/>\nEMAIL DESIGN</strong></h4><p>We will code your email in HTML and CSS that utilizes media queries to help achieve optimal formatting across all devices of all sizes.</p>"
             ]
            },
            "style": {
@@ -303,7 +323,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"Email \nCopywriting\" class=\"alignleft size-full wp-image-14061\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/competitor-review.png\" width=\"90\"/><strong>EMAIL<br/>\nCOPYWRITING</strong></h4><p>Our email copywriting service will enable you to generate bigger profits from the marketing channel with the highest ROI.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/competitor-review.png",
+               "alt": "Email \nCopywriting"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>EMAIL<br/>\nCOPYWRITING</strong></h4><p>Our email copywriting service will enable you to generate bigger profits from the marketing channel with the highest ROI.</p>"
             ]
            },
            "style": {
@@ -384,6 +413,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           }
           ]
          },
          "label": "EMAIL"
@@ -397,7 +434,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"\" class=\"alignleft size-full wp-image-15150\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/campaign-production-deployment.png\" width=\"90\"/><strong>CAMPAIGN PRODUCTION &amp; DEPLOYMENT</strong></h4><p>We focus on helping you maximize the performance of your medical practice with behaviorally targeted, triggered communications.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/11/campaign-production-deployment.png",
+               "alt": ""
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>CAMPAIGN PRODUCTION &amp; DEPLOYMENT</strong></h4><p>We focus on helping you maximize the performance of your medical practice with behaviorally targeted, triggered communications.</p>"
             ]
            },
            "style": {
@@ -478,6 +524,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           }
           ]
          },
          "label": "CAMPAIGN PRODUCTION & DEPLOYMENT"
@@ -525,7 +579,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"AUTOMATED EMAIL MARKETING\" class=\"alignleft size-full wp-image-15149\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/automated-email-marketing.png\" width=\"90\"/><strong>AUTOMATED EMAIL MARKETING</strong></h4><p>Our marketing automation experts will help you grow your sales and convert more leads, all while saving you time, money and heartache.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/11/automated-email-marketing.png",
+               "alt": "AUTOMATED EMAIL MARKETING"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>AUTOMATED EMAIL MARKETING</strong></h4><p>Our marketing automation experts will help you grow your sales and convert more leads, all while saving you time, money and heartache.</p>"
             ]
            },
            "style": {
@@ -619,7 +682,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"\" class=\"alignleft size-full wp-image-15147\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/fully-managed-email-marketing.png\" width=\"90\"/><strong>FULLY MANAGED EMAIL MARKETING</strong></h4><p>Our fully managed service includes the creation of two email campaigns per month, all professionally designed and written for you.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/11/fully-managed-email-marketing.png",
+               "alt": ""
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>FULLY MANAGED EMAIL MARKETING</strong></h4><p>Our fully managed service includes the creation of two email campaigns per month, all professionally designed and written for you.</p>"
             ]
            },
            "style": {
@@ -700,6 +772,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           }
           ]
          },
          "label": "FULLY MANAGED EMAIL MARKETING"
@@ -713,7 +793,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"Email List  Cleaning\" class=\"alignleft size-full wp-image-15146\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/email-list-cleaning.png\" width=\"90\"/><strong>EMAIL LIST<br/>\nCLEANING</strong></h4><p>We\u2019ll weed out your old and tired email addresses and make sure your list is squeaky clean and ready to score deliverability points.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/11/email-list-cleaning.png",
+               "alt": "Email List  Cleaning"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>EMAIL LIST<br/>\nCLEANING</strong></h4><p>We\u2019ll weed out your old and tired email addresses and make sure your list is squeaky clean and ready to score deliverability points.</p>"
             ]
            },
            "style": {
@@ -793,6 +882,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
            }
           ]
          },
@@ -989,7 +1086,7 @@
             "css": [
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "kd4448f8dac",
               "prop": "text-align",
               "value": "center"
              }
@@ -1081,7 +1178,7 @@
             "css": [
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "k49c5f1cee5",
               "prop": "text-align",
               "value": "center"
              }
@@ -1300,7 +1397,7 @@
             "css": [
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "ke50a2a3aff",
               "prop": "text-align",
               "value": "center"
              }
@@ -1392,7 +1489,7 @@
             "css": [
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "kdbe27fa404",
               "prop": "text-align",
               "value": "center"
              }
@@ -1484,7 +1581,7 @@
             "css": [
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "kde8be306b5",
               "prop": "text-align",
               "value": "center"
              }
@@ -1722,6 +1819,17 @@
           "__wp": "wp-content/uploads/2020/11/create-email-newsletter.png",
           "alt": ""
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k24ceb28fca",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 360,
          "width": 31.034,
          "widthMobile": 100
@@ -1758,6 +1866,17 @@
          "image": {
           "__wp": "wp-content/uploads/2020/11/ensure-delivery.png",
           "alt": "ensure delivery"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k2677bd8cf3",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 360,
          "width": 31.034,
@@ -1820,6 +1939,17 @@
           "__wp": "wp-content/uploads/2020/11/a-b-split-test.png",
           "alt": "a b split test"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd930e8b3a5",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 360,
          "width": 31.034,
          "widthMobile": 100
@@ -1856,6 +1986,17 @@
          "image": {
           "__wp": "wp-content/uploads/2020/11/track-campaigns-monitor-reports.png",
           "alt": "track campaigns monitor reports"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k93021abd3e",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 360,
          "width": 31.034,
@@ -2090,7 +2231,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -2304,6 +2454,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8bc841eecd",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2324,6 +2480,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3e611d5a73",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -2385,6 +2547,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf0ed541d7b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2462,6 +2630,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9610fcdb6f",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2584,6 +2758,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4144cb57e8",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2661,6 +2841,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k94bed344fd",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2759,6 +2945,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21dc9bc78b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },

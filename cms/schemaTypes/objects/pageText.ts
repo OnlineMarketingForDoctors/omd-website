@@ -13,6 +13,7 @@ const marks = {
     { title: 'Handwritten script', value: 'script' },
     { title: 'Handwritten script, extra large', value: 'scriptXL' },
     { title: 'Serif numeral', value: 'serif' },
+    { title: 'Serif numeral, medium', value: 'serifMd' },
     { title: 'Green', value: 'green' },
     { title: 'Large (200%)', value: 'large' },
     { title: 'Small', value: 'small' },
@@ -43,6 +44,8 @@ const block = defineArrayMember({
     { title: 'Heading 4', value: 'h4' },
     { title: 'Heading 5', value: 'h5' },
     { title: 'Heading 6', value: 'h6' },
+    { title: 'Heading 3 with short line under', value: 'h3line' },
+    { title: 'Heading 4 with short line under', value: 'h4line' },
     { title: 'Pull quote (large serif, centred)', value: 'blockquote' },
     { title: 'Centred, larger text', value: 'center' },
   ],
@@ -83,9 +86,10 @@ export const buttonLink = defineType({
     defineField({
       name: 'style',
       type: 'string',
-      options: { list: ['dark', 'green', 'outline', 'whiteBorder'], layout: 'radio', direction: 'horizontal' },
+      options: { list: ['dark', 'green', 'outline', 'whiteBorder', 'greenBorder'], layout: 'radio', direction: 'horizontal' },
       initialValue: 'dark',
     }),
+    defineField({ name: 'sameLine', title: 'Next to the previous button', type: 'boolean', initialValue: false }),
   ],
   preview: { select: { title: 'label', subtitle: 'href' } },
 });

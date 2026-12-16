@@ -81,6 +81,14 @@
           "prop": "padding-bottom",
           "value": "30px"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k54b36d0333",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -226,6 +234,17 @@
             "__wp": "wp-content/uploads/2022/10/Make-Your-Website-More-Appealing.png",
             "alt": "Make Your Website More Appealing"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kebdf3e37eb",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 151
           },
           {
@@ -281,6 +300,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4c5d95eb77",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k36b03e7b99",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kec9c2063cf",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka006ff0bec",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc0c34d4961",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf53e571534",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfeb01e6c54",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k97fcb0c709",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9c002ea8f4",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
            }
           ]
          },
@@ -296,6 +385,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Promote-Your-Services.png",
             "alt": "Promote Your Services"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k9bae8ed533",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 144
           },
@@ -352,6 +452,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb97699bea5",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc3551c533f",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke99dd9c2a0",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke590218ac6",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5010246b13",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k135b84ec01",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4b50322479",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd24f00f8ca",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0d244ceec9",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -367,6 +537,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Inject-Personality-Into-Your-Practice.png",
             "alt": "Inject Personality Into Your Practice"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kedcf011211",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 152
           },
@@ -423,6 +604,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9c907902e7",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k429e76a32b",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3d3e943ea4",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k25622f7c8d",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5f7a27f6e7",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k78a2c9e23c",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9c3569256e",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k26263629f0",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf9c0911fc6",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -498,6 +749,17 @@
             "__wp": "wp-content/uploads/2022/10/Help-Patients-Be-More-Comfortable.png",
             "alt": "Help Patients Be More Comfortable"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kebdfe30af3",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 144
           },
           {
@@ -553,6 +815,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k398aafcffc",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k917978b9dd",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcbc956219b",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0d51b0b353",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k60d730ed0d",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka48105314a",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1792ebc0f6",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0beafa9fbc",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1fa7f23382",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
            }
           ]
          },
@@ -568,6 +900,17 @@
            "image": {
             "__wp": "wp-content/uploads/2022/10/Increase-Your-Marketing-Potential.png",
             "alt": "Increase Your Marketing Potential"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3d49f29867",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 152
           },
@@ -624,6 +967,76 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke0d40ebd46",
+            "prop": "position",
+            "value": "relative"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k742ca1ff18",
+            "prop": "position",
+            "value": "static",
+            "target": ".ltext, p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfab0417167",
+            "prop": "position",
+            "value": "absolute",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k33fd47e680",
+            "prop": "inset",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdf329a2eb2",
+            "prop": "width",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd4b767ebd2",
+            "prop": "height",
+            "value": "100%",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k427058dc7c",
+            "prop": "opacity",
+            "value": "0",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc118c0e5a2",
+            "prop": "display",
+            "value": "block",
+            "target": "a"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k34efd6eacb",
+            "prop": "z-index",
+            "value": "9",
+            "target": "a"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1029,6 +1442,14 @@
           "_key": "k93958fa624",
           "prop": "padding-bottom",
           "value": "30px"
+         }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k30382120e1",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -1558,6 +1979,14 @@
         "_key": "k93958fa624",
         "prop": "padding-bottom",
         "value": "30px"
+       }
+      ],
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k637e970a82",
+        "prop": "text-align",
+        "value": "center"
        }
       ]
      },
@@ -3961,7 +4390,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -4170,6 +4608,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcc866de371",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },

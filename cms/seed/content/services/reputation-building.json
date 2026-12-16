@@ -399,6 +399,17 @@
             "__wp": "wp-content/uploads/2020/10/strategic-content-marketing.png",
             "alt": "reputation management for doctors"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kdd86e65321",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -459,6 +470,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -483,6 +500,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/building-authority.png",
             "alt": "reputation management for doctors"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kd4448f8dac",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -544,6 +572,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -553,6 +587,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -568,6 +610,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/monitoring-responding.png",
             "alt": "bad review removal for surgeons"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka113856826",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -629,6 +682,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -638,6 +697,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -708,6 +775,17 @@
             "__wp": "wp-content/uploads/2020/10/increase-reviews.png",
             "alt": "bad review removal for surgeons"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k76904353c0",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -768,6 +846,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -792,6 +876,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/removing-negative-reviews.png",
             "alt": "negative review removal for doctors surgeons"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k82834ea911",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -853,6 +948,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -862,6 +963,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -877,6 +986,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/seo-strategies.png",
             "alt": "negative review removal for doctors surgeons"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k932165382a",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -938,6 +1058,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -947,6 +1073,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -1013,6 +1147,17 @@
           "__wp": "wp-content/uploads/2020/10/updating-directories.png",
           "alt": "Updating and correcting online directories"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k5fcdccf2ba",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 160
         },
         {
@@ -1073,6 +1218,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1097,6 +1248,17 @@
          "image": {
           "__wp": "wp-content/uploads/2020/10/social-media-services.png",
           "alt": "Provide social media services and plans that represent your brand positively"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k0a6f7a1c61",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 160
         },
@@ -1158,6 +1320,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1167,6 +1335,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1182,6 +1358,17 @@
          "image": {
           "__wp": "wp-content/uploads/2020/10/build-up-reputation.png",
           "alt": "Build up your reputation with referring doctors"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd61bcbad7d",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 160
         },
@@ -1243,6 +1430,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1252,6 +1445,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1412,6 +1613,12 @@
             "_key": "kcc5d9ddcb9",
             "prop": "margin-bottom",
             "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30382120e1",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1482,6 +1689,14 @@
           "prop": "box-shadow",
           "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
         ]
        },
        "label": "Reputation Management"
@@ -1500,6 +1715,12 @@
             "_key": "kcc5d9ddcb9",
             "prop": "margin-bottom",
             "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k24ceb28fca",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1570,6 +1791,14 @@
           "prop": "box-shadow",
           "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
         ]
        },
        "label": "Reputation"
@@ -1588,6 +1817,12 @@
             "_key": "kcc5d9ddcb9",
             "prop": "margin-bottom",
             "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kae17ff6815",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1700,6 +1935,12 @@
             "_key": "kcc5d9ddcb9",
             "prop": "margin-bottom",
             "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k83256dea8d",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1770,6 +2011,14 @@
           "prop": "box-shadow",
           "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
         ]
        },
        "label": "Reputation"
@@ -1788,6 +2037,12 @@
             "_key": "kcc5d9ddcb9",
             "prop": "margin-bottom",
             "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5c6ab532bb",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1858,6 +2113,14 @@
           "prop": "box-shadow",
           "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
          }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         }
         ]
        },
        "label": "Reputation Management"
@@ -1876,6 +2139,12 @@
             "_key": "kcc5d9ddcb9",
             "prop": "margin-bottom",
             "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k03e6ec333c",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2162,7 +2431,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -2376,6 +2654,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8bc841eecd",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2396,6 +2680,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3e611d5a73",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -2457,6 +2747,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf0ed541d7b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2534,6 +2830,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9610fcdb6f",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2656,6 +2958,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4144cb57e8",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2733,6 +3041,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k94bed344fd",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2831,6 +3145,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21dc9bc78b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },

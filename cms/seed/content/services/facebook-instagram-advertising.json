@@ -71,6 +71,17 @@
             "__wp": "wp-content/uploads/2020/10/ad-copy-creative.png",
             "alt": "Facebook advertising for doctors"
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb4baa00279",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
+           },
            "displayWidth": 160
           },
           {
@@ -131,6 +142,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -155,6 +172,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/audience-targeting.png",
             "alt": "Instagram ads for surgeons"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k54b36d0333",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -216,6 +244,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -225,6 +259,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -240,6 +282,17 @@
            "image": {
             "__wp": "wp-content/uploads/2020/10/bid-management.png",
             "alt": "Instagram ads for surgeons"
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k5ae6593c6a",
+              "prop": "text-align",
+              "value": "center"
+             }
+            ]
            },
            "displayWidth": 160
           },
@@ -301,6 +354,12 @@
           "css": [
            {
             "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
             "_key": "k2fa9767fa9",
             "prop": "background-color",
             "value": "rgb(255, 255, 255)"
@@ -310,6 +369,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k622f022e41",
+            "prop": "margin-top",
+            "value": "80px"
            }
           ]
          },
@@ -376,6 +443,17 @@
           "__wp": "wp-content/uploads/2020/10/remarketing.png",
           "alt": "remarketing"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6defcbd89",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 160
         },
         {
@@ -436,6 +514,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -460,6 +544,17 @@
          "image": {
           "__wp": "wp-content/uploads/2020/10/lead-ads.png",
           "alt": "lead ads"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k9dd715e836",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 160
         },
@@ -521,6 +616,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -530,6 +631,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -545,6 +654,17 @@
          "image": {
           "__wp": "wp-content/uploads/2020/10/seamless-integration.png",
           "alt": "seamless integration"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k949f3c34c4",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 160
         },
@@ -606,6 +726,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -615,6 +741,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1058,7 +1192,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">1</span></p>"
+             "<p><span class=\"serif-md\">1</span></p>"
             ]
            },
            "style": {
@@ -1154,7 +1288,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">2</span></p>"
+             "<p><span class=\"serif-md\">2</span></p>"
             ]
            },
            "style": {
@@ -1250,7 +1384,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<p><span class=\"serif\">3</span></p>"
+             "<p><span class=\"serif-md\">3</span></p>"
             ]
            },
            "style": {
@@ -1825,7 +1959,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"asset analysis\" class=\"alignleft size-full wp-image-14058\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/asset-analysis.png\" width=\"90\"/><strong>ASSET<br/>\nANALYSIS</strong></h4><p>We analyze your current online and offline assets, including any Facebook &amp; Instagram Ad campaigns you are currently running, or that you have run in the past. We review your campaign\u2019s results, your campaign\u2019s settings, and the ads themselves, to take a baseline of your performance.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/asset-analysis.png",
+               "alt": "asset analysis"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>ASSET<br/>\nANALYSIS</strong></h4><p>We analyze your current online and offline assets, including any Facebook &amp; Instagram Ad campaigns you are currently running, or that you have run in the past. We review your campaign\u2019s results, your campaign\u2019s settings, and the ads themselves, to take a baseline of your performance.</p>"
             ]
            },
            "style": {
@@ -1919,7 +2062,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"competitor review\" class=\"alignleft size-full wp-image-14061\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/competitor-review.png\" width=\"90\"/><strong>COMPETITOR<br/>\nREVIEW</strong></h4><p>We compile a list of your competitors, and we review their current advertising campaigns. We look at both your direct competitors\u2014other facilities like yours that offer the same services and treatments\u2014and your indirect competitors\u2014other facilities that simply solve a similar problem.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/competitor-review.png",
+               "alt": "competitor review"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>COMPETITOR<br/>\nREVIEW</strong></h4><p>We compile a list of your competitors, and we review their current advertising campaigns. We look at both your direct competitors\u2014other facilities like yours that offer the same services and treatments\u2014and your indirect competitors\u2014other facilities that simply solve a similar problem.</p>"
             ]
            },
            "style": {
@@ -2000,6 +2152,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           }
           ]
          },
          "label": "COMPETITOR"
@@ -2013,7 +2173,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"success definition\" class=\"alignleft size-full wp-image-14057\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/success-definition.png\" width=\"90\"/><strong>SUCCESS<br/>\nDEFINITION</strong></h4><p>We collaborate to define the specific services you wish to advertise, the patient groups you wish to target, and the Key Performance Indicators you wish to improve. We then set a marketing budget that will deliver the results you desire within those parameters.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/success-definition.png",
+               "alt": "success definition"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>SUCCESS<br/>\nDEFINITION</strong></h4><p>We collaborate to define the specific services you wish to advertise, the patient groups you wish to target, and the Key Performance Indicators you wish to improve. We then set a marketing budget that will deliver the results you desire within those parameters.</p>"
             ]
            },
            "style": {
@@ -2094,6 +2263,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           }
           ]
          },
          "label": "SUCCESS"
@@ -2141,7 +2318,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"campaign test\" class=\"alignleft size-full wp-image-14060\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/campaign-test.png\" width=\"90\"/><strong>CAMPAIGN<br/>\nTEST</strong></h4><p>We launch a minor campaign, using a limited number of ads and a small budget. We test multiple strategies in the market to determine what approach will work best, and which of your desired services, audiences, and outcomes will be easiest to achieve quickly.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/campaign-test.png",
+               "alt": "campaign test"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>CAMPAIGN<br/>\nTEST</strong></h4><p>We launch a minor campaign, using a limited number of ads and a small budget. We test multiple strategies in the market to determine what approach will work best, and which of your desired services, audiences, and outcomes will be easiest to achieve quickly.</p>"
             ]
            },
            "style": {
@@ -2235,7 +2421,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"campaign expansion\" class=\"alignleft size-full wp-image-14059\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/campaign-expansion.png\" width=\"90\"/><strong>CAMPAIGN<br/>\nEXPANSION</strong></h4><p>We will take our data from your campaign test, and begin to increase your ad budget for those services, audiences, and  outcomes that delivered the best initial results. We will gradually expand your campaign based on the data we gather and your feedback.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/campaign-expansion.png",
+               "alt": "campaign expansion"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>CAMPAIGN<br/>\nEXPANSION</strong></h4><p>We will take our data from your campaign test, and begin to increase your ad budget for those services, audiences, and  outcomes that delivered the best initial results. We will gradually expand your campaign based on the data we gather and your feedback.</p>"
             ]
            },
            "style": {
@@ -2316,6 +2511,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
+           }
           ]
          },
          "label": "CAMPAIGN"
@@ -2329,7 +2532,16 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><img alt=\"continuous improvement\" class=\"alignleft size-full wp-image-14062\" decoding=\"async\" height=\"90\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/10/continuous-improvement.png\" width=\"90\"/><strong>CONTINUOUS<br/>\nIMPROVEMENT</strong></h4><p>We will continuously test your campaigns to gather real-world performance data, and use this data to refine your campaigns and improve their performance. We will refresh your design, retarget your ads, and overall take data-driven actions to deliver better results each month.</p>"
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2020/10/continuous-improvement.png",
+               "alt": "continuous improvement"
+              },
+              "align": "left",
+              "width": 60
+             },
+             "<h4 data-line=\"1\"><strong>CONTINUOUS<br/>\nIMPROVEMENT</strong></h4><p>We will continuously test your campaigns to gather real-world performance data, and use this data to refine your campaigns and improve their performance. We will refresh your design, retarget your ads, and overall take data-driven actions to deliver better results each month.</p>"
             ]
            },
            "style": {
@@ -2409,6 +2621,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka8892fb7e5",
+            "prop": "margin-top",
+            "value": "40px"
            }
           ]
          },
@@ -2632,7 +2852,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -2846,6 +3075,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc435a7737c",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2866,6 +3101,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k40c2fb9700",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -2927,6 +3168,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0206705de6",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3004,6 +3251,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd2bea1d8b0",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3126,6 +3379,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke2ccc095bc",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3203,6 +3462,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7ffa3cb12b",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3301,6 +3566,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5d04f3ae71",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },

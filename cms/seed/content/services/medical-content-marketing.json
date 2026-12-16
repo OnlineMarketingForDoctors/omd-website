@@ -72,6 +72,17 @@
         "__wp": "wp-content/uploads/2020/12/content-marketing.png",
         "alt": "content marketing"
        },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k54b36d0333",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
        "displayWidth": 360,
        "width": 31.034,
        "widthMobile": 100
@@ -171,6 +182,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3b8d3927f5",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -240,6 +257,17 @@
         "__wp": "wp-content/uploads/2020/12/medical-content-marketing.png",
         "alt": "medical content marketing"
        },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k56c81fd446",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
        "displayWidth": 360,
        "width": 31.034,
        "widthMobile": 100
@@ -280,6 +308,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kabfd14bc27",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -445,7 +479,7 @@
              },
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "kdd86e65321",
               "prop": "text-align",
               "value": "center"
              }
@@ -515,7 +549,7 @@
              },
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "kd4448f8dac",
               "prop": "text-align",
               "value": "center"
              }
@@ -585,7 +619,7 @@
              },
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "ka113856826",
               "prop": "text-align",
               "value": "center"
              }
@@ -655,7 +689,7 @@
              },
              {
               "_type": "cssRule",
-              "_key": "k852035b257",
+              "_key": "k49c5f1cee5",
               "prop": "text-align",
               "value": "center"
              }
@@ -1019,7 +1053,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -1233,6 +1276,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k33e346060c",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1253,6 +1302,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka10fee6878",
+            "prop": "text-align",
+            "value": "right"
            }
           ]
          },
@@ -1314,6 +1369,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k29ab14deab",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1391,6 +1452,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2b43d5df51",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1513,6 +1580,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0fa03a1490",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1590,6 +1663,12 @@
             "_key": "k41e129060b",
             "prop": "box-shadow",
             "value": "rgb(204, 204, 204) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k33d9afc87c",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1688,6 +1767,12 @@
             "_key": "kd0548101ac",
             "prop": "margin-bottom",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcaeba90e22",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },

@@ -44,7 +44,7 @@ function targeted(c: string, rules: CssRule[] | undefined): string {
     groups.get(t)!.push(`${r.prop}:${r.value}`);
   }
   return [...groups]
-    .map(([t, d]) => `${t.split(',').map((x) => `${c}${c} ${x.trim()}`).join(',')}{${d.join(';')}}`)
+    .map(([t, d]) => `${t.split(',').map((x) => `${c}${c}${c} ${x.trim()}`).join(',')}{${d.join(';')}}`)
     .join('');
 }
 
@@ -69,6 +69,7 @@ export function nodeCss(node: any): string {
     if (l.align) base.push(`align-items:${l.align}`);
     if (l.justify) base.push(`justify-content:${l.justify}`);
     if (l.directionMobile) mob.push(`flex-direction:${l.directionMobile}`);
+    if (l.wrapMobile) mob.push('flex-wrap:wrap');
     if (l.gapMobile != null) mob.push(`gap:${l.gapMobile}px`);
   }
   if (node.width != null) base.push(`width:${node.width}%`, 'flex:0 0 auto');

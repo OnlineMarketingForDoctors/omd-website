@@ -63,6 +63,17 @@
         "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-trusted-partner.png",
         "alt": "gohighlevel crm trusted partner"
        },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k54b36d0333",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
        "displayWidth": 660,
        "width": 58.621,
        "widthMobile": 100
@@ -157,6 +168,17 @@
       "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-retain-patients.png",
       "alt": "gohighlevel crm retain patients"
      },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k3b8d3927f5",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
      "displayWidth": 540,
      "width": 46.552,
      "widthMobile": 100
@@ -185,6 +207,12 @@
           "_key": "k0d030f9f12",
           "prop": "display",
           "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k659d4492b6",
+          "prop": "text-align",
+          "value": "center"
          }
         ],
         "cssMobile": [
@@ -324,6 +352,17 @@
       "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-manage-reputation.png",
       "alt": "gohighlevel crm manage reputation"
      },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k61cbcac187",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     },
      "displayWidth": 680,
      "width": 58.621,
      "widthMobile": 100
@@ -414,6 +453,12 @@
         "_key": "kd0548101ac",
         "prop": "margin-bottom",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k62fc65b290",
+        "prop": "text-align",
+        "value": "center"
        }
       ]
      },
@@ -450,6 +495,12 @@
           "_key": "kd7acb3de9a",
           "prop": "display",
           "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke5da1eea4e",
+          "prop": "text-align",
+          "value": "center"
          }
         ],
         "cssMobile": [
@@ -588,6 +639,17 @@
      "image": {
       "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-reporting.png",
       "alt": "gohighlevel crm reporting"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k8dfd2b7fad",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
      },
      "displayWidth": 662,
      "width": 58.621,
@@ -740,6 +802,14 @@
         "value": "inherit",
         "target": "h1, h2, h3, h4, h5, h6"
        }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
+       }
       ]
      },
      "label": "BOOK A DEMO TODAY!",
@@ -885,6 +955,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0c0e87d7a2",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -1033,6 +1109,12 @@
             "_key": "k10bce8d370",
             "prop": "color",
             "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0da94a55d6",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1212,6 +1294,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k119a211a0f",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -1254,6 +1342,12 @@
             "_key": "k5718630f83",
             "prop": "display",
             "value": "none"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k781a13c452",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -1391,6 +1485,14 @@
         "_key": "kc4c3df873e",
         "prop": "font-size",
         "value": "24px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
        }
       ]
      },

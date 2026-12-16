@@ -63,6 +63,22 @@
      "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb84534380e",
+        "prop": "margin-top",
+        "value": "120px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k20af1d633d",
+        "prop": "margin-top",
+        "value": "0px"
+       }
+      ],
       "after": [
        {
         "_type": "cssRule",
@@ -225,6 +241,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd221555bf8",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -245,6 +267,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1537aa046c",
+          "prop": "text-align",
+          "value": "right"
          }
         ]
        },
@@ -389,6 +417,12 @@
             "_key": "k56cec4e413",
             "prop": "box-shadow",
             "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kebdf3e37eb",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -572,6 +606,14 @@
           "prop": "padding-bottom",
           "value": "30px"
          }
+        ],
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd4448f8dac",
+          "prop": "text-align",
+          "value": "center"
+         }
         ]
        },
        "_type": "layoutImage",
@@ -717,6 +759,12 @@
             "_key": "k56cec4e413",
             "prop": "box-shadow",
             "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30382120e1",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -926,6 +974,12 @@
             "_key": "k30fe3ecdc1",
             "prop": "margin-bottom",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k29ab14deab",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -979,6 +1033,12 @@
             "_key": "k30fe3ecdc1",
             "prop": "margin-bottom",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k95ea1a91cc",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1032,6 +1092,12 @@
             "_key": "k30fe3ecdc1",
             "prop": "margin-bottom",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0fa03a1490",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1592,6 +1658,17 @@
           "__wp": "wp-content/uploads/2022/10/Contact-Person-Name-and-title.png",
           "alt": "referral marketing"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k630725d944",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 159
         },
         {
@@ -1647,6 +1724,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k430820ad9c",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k73a4feadce",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5816c96ab1",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k37e1725743",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0cfb82d8d9",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k52f1d141d0",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke37c28f1ee",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd509fa46da",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3b48a12df0",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
          }
         ]
        },
@@ -1662,6 +1809,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/Practice-name.png",
           "alt": "referral marketing for doctors surgeons"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k0c0e87d7a2",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -1718,6 +1876,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k392e67f5bf",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kba2ed38d9b",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7ce032478c",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcec2bfda56",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k00aa9f41f3",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k16cb2f9d3a",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k73755fe73d",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb2fca9a710",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k411daa37e7",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1733,6 +1961,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/Phone-Fax-Number-Email-and-Mailing-Address.png",
           "alt": "referral marketing for surgeons"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kc435a7737c",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -1789,6 +2028,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k24dbd5b6e1",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k79399d6086",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kef77936c0c",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb158475992",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "keb69e98875",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8981c3e7eb",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9751c3640e",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k584bb2e745",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k03c7b15908",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1804,6 +2113,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/Social-Media-Profiles.png",
           "alt": "referral marketing for healthcare practices"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k0bf99a8a6d",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -1860,6 +2180,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc891a7f97a",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2d60013321",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k682ded54f4",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "keb05b70a7a",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb0f1bbaed4",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6070574b0e",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k22bdf2d3cf",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf289fca43b",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28685460ab",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2180,6 +2570,12 @@
             "_key": "k10bce8d370",
             "prop": "color",
             "value": "rgb(255, 255, 255)"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke4f50e9644",
+            "prop": "text-align",
+            "value": "center"
            }
           ],
           "cssMobile": [
@@ -2483,6 +2879,17 @@
           "__wp": "wp-content/uploads/2022/10/firm-schedule.png",
           "alt": "referral marketing for healthcare practices"
          },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k119a211a0f",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
          "displayWidth": 159
         },
         {
@@ -2538,6 +2945,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb67a517f58",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k21db879c73",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k045d57a24c",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9bc38494aa",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kfd1df26458",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5b24f86aaa",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc941acfaa6",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc7f7d39e83",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7ae9fc0c5b",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
          }
         ]
        },
@@ -2553,6 +3030,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/systematic-repeatable.png",
           "alt": "referral marketing for surgeons"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kbb8b50e064",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -2609,6 +3097,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdcdc453a62",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc8f2df6474",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k42a0846e81",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka4dee62a16",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k55e252f3bf",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28a8bff34e",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke34d89ec5a",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k46b9bd4a37",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k20c07817ad",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2624,6 +3182,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/nurturing-tracking-leads.png",
           "alt": "referral marketing for medical practices"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k05cd1e119d",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -2680,6 +3249,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kfacf739b1d",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kfa9fa8f926",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4c961f895c",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6d9bf9a6b5",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k61af041483",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2572333a10",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb6b7f82393",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9f2d7ef1bf",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9bc817814d",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2695,6 +3334,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/multiple-channels.png",
           "alt": "referral marketing for doctors"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ke1048c0a18",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -2751,6 +3401,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k622b0bb2cf",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcb89dc8598",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb6616cc9f6",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k09d7206e53",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcf704cfcc1",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka82127f59e",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k34cd49f372",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k45c2a6667d",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k13edda677d",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2766,6 +3486,17 @@
          "image": {
           "__wp": "wp-content/uploads/2022/10/persistence.png",
           "alt": "referral marketing"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kecae781e6d",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
          },
          "displayWidth": 159
         },
@@ -2822,6 +3553,76 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7e5de73bd6",
+          "prop": "position",
+          "value": "relative"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k511e288c74",
+          "prop": "position",
+          "value": "static",
+          "target": ".ltext, p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd7689953c1",
+          "prop": "position",
+          "value": "absolute",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k405281d456",
+          "prop": "inset",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc946d57f24",
+          "prop": "width",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k89fb53e439",
+          "prop": "height",
+          "value": "100%",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k52b0c6502a",
+          "prop": "opacity",
+          "value": "0",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5e4979de5e",
+          "prop": "display",
+          "value": "block",
+          "target": "a"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb5693dbf9f",
+          "prop": "z-index",
+          "value": "9",
+          "target": "a"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -3395,6 +4196,12 @@
           "_key": "k56cec4e413",
           "prop": "box-shadow",
           "value": "rgb(221, 221, 221) 0px 30px 30px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb6316ea0f1",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },
@@ -3530,7 +4337,16 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h3><img alt=\"quote\" class=\"alignnone size-full wp-image-13372\" decoding=\"async\" height=\"30\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/09/comments-bg.jpg\" width=\"40\"/> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2020/09/comments-bg.jpg",
+         "alt": "quote"
+        },
+        "align": "none",
+        "width": 40
+       },
+       "<h3> <span class=\"script-xl\">What</span><br/>\nOUR <strong><u>CLIENTS</u></strong> SAY</h3>"
       ]
      },
      "label": "What"
@@ -3739,6 +4555,12 @@
           "_key": "kd0548101ac",
           "prop": "margin-bottom",
           "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9e3aa3d8c9",
+          "prop": "text-align",
+          "value": "center"
          }
         ]
        },

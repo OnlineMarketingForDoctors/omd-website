@@ -57,8 +57,11 @@ const safeHtml = (h?: string) =>
       <div class:list={['ltext', 'longform', c]}>
         <Fragment set:html={node.body ?? ''} />
         <div class="ltext__more" id={`more-${node._key}`} hidden set:html={node.more} />
-        <p class="longform-button ltext__toggle">
-          <button type="button" class="btn btn--dark" aria-expanded="false" aria-controls={`more-${node._key}`} data-lmore>
+        <p class:list={['longform-button', 'ltext__toggle', { 'ltext__toggle--inline': node.moreInline }]}>
+          <button
+            type="button"
+            class={`btn btn--${({ greenBorder: 'green-border', whiteBorder: 'white-border' } as Record<string, string>)[node.moreStyle] ?? node.moreStyle ?? 'dark'}`}
+            aria-expanded="false" aria-controls={`more-${node._key}`} data-lmore>
             {node.moreLabel || 'Read more'}
           </button>
         </p>

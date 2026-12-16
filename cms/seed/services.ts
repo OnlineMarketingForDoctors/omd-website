@@ -66,10 +66,10 @@ const blockType = Schema.compile({
       of: [
         {
           type: 'block',
-          styles: ['normal', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'center'].map((value) => ({ title: value, value })),
+          styles: ['normal', 'h2', 'h3', 'h4', 'h5', 'h6', 'h3line', 'h4line', 'blockquote', 'center'].map((value) => ({ title: value, value })),
           lists: ['bullet', 'number', 'check'].map((value) => ({ title: value, value })),
           marks: {
-            decorators: ['strong', 'em', 'underline', 'script', 'scriptXL', 'serif', 'green', 'large', 'small', 'usd', 'gbp', 'aud', 'eur'].map((value) => ({ title: value, value })),
+            decorators: ['strong', 'em', 'underline', 'script', 'scriptXL', 'serif', 'serifMd', 'green', 'large', 'small', 'usd', 'gbp', 'aud', 'eur'].map((value) => ({ title: value, value })),
             annotations: [{ name: 'link', type: 'object', fields: [{ name: 'href', type: 'string' }, { name: 'newTab', type: 'boolean' }] }],
           },
         },
@@ -78,7 +78,7 @@ const blockType = Schema.compile({
   ],
 }).get('pageText');
 
-const SPAN_DECOR: Record<string, string> = { usd: 'usd', gbp: 'gbp', aud: 'aud', eur: 'eur', 'script-xl': 'scriptXL', script: 'script', 'desktop-only': 'script', serif: 'serif', green: 'green', large: 'large', small: 'small' };
+const SPAN_DECOR: Record<string, string> = { usd: 'usd', gbp: 'gbp', aud: 'aud', eur: 'eur', 'script-xl': 'scriptXL', script: 'script', 'desktop-only': 'script', serif: 'serif', 'serif-md': 'serifMd', green: 'green', large: 'large', small: 'small' };
 const rules = [
   {
     deserialize(el: Node, next: (nodes: NodeList) => unknown) {
@@ -92,6 +92,10 @@ const rules = [
           for (const name of c.reverse()) out = [{ _type: '__decorator', name, children: arr(out) }];
           return (out as unknown[])[0];
         }
+      }
+      if ((tag === 'h3' || tag === 'h4') && e.getAttribute('data-line')) {
+        const kids = next(e.childNodes);
+        return { _type: 'block', style: `${tag}line`, markDefs: [], children: Array.isArray(kids) ? kids : [kids] };
       }
       if (tag === 'li' && (e.parentElement as HTMLElement | null)?.getAttribute?.('data-list') === 'check') {
         const kids = next(e.childNodes);

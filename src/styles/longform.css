@@ -4,8 +4,11 @@
  * Applied with the .longform class.
  */
 .longform {
-  font-size: 18px;
   line-height: 1.5;
+}
+/* Layout-builder text (.ltext) inherits its size from the box around it, as on the live site. */
+.longform:not(.ltext) {
+  font-size: 18px;
 }
 .longform h1,
 .longform h2,
@@ -172,10 +175,14 @@
 /* Flexible layout text (Services pages)                            */
 /* ---------------------------------------------------------------- */
 .longform .serif-num {
+  display: inline-block;
   font-family: var(--font-serif);
   font-size: 100px;
   line-height: 1;
   border-bottom: 1px solid currentColor;
+}
+.longform .serif-num--md {
+  font-size: 60px;
 }
 .longform .text-green {
   color: var(--color-green);
@@ -235,8 +242,25 @@
 .longform .longform-button {
   text-align: inherit;
 }
-.ltext.longform > :last-child {
+/* Layout-builder text keeps the live theme's margins on its last element too
+   (that margin is the spacing between blocks on the old site). */
+.ltext.longform > :is(p, ul, ol):last-child {
+  margin-bottom: 30px;
+}
+.ltext.longform > :is(h1, h2, h3):last-child {
+  margin-bottom: 40px;
+}
+.ltext.longform > :is(h4, h5, h6):last-child {
+  margin-bottom: 30px;
+}
+.ltext.longform > :is(div, figure, table, .longform-button):last-child {
   margin-bottom: 0;
+}
+@media (max-width: 991px) {
+  .ltext.longform :is(h1, h2, h3, h4, h5, h6),
+  .ltext.longform > :is(h1, h2, h3, h4, h5, h6):last-child {
+    margin-bottom: 20px;
+  }
 }
 @media (max-width: 991px) {
   .longform .inline-img--left,
@@ -434,5 +458,74 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 @media (max-width: 767px) {
   .qcalc__fields {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Live theme: buttons are smaller on phones. */
+@media (max-width: 991px) {
+  .lsec .btn {
+    margin-bottom: 5px;
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+}
+
+/* Heading with a short green line under it (live theme .strip-bottom). */
+.longform .strip-bottom {
+  padding-bottom: 30px;
+}
+.longform .strip-bottom::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 1px;
+  margin-top: 30px;
+  margin-bottom: -30px;
+  background: var(--color-green);
+}
+.longform h4.strip-bottom {
+  font-size: 16px;
+  line-height: 1.2;
+}
+/* Tick lists inside centred text: the list is centred as a block, its lines stay left-aligned. */
+.ltext .check-list {
+  display: inline-block;
+  text-align: left;
+  vertical-align: top;
+}
+@media (max-width: 991px) {
+  .longform .inline-img--left:has(+ .strip-bottom) {
+    margin: 0 0 30px;
+  }
+}
+
+/* Buttons that share a line on the live site. */
+.longform .longform-button:has(+ .longform-button--same-line),
+.longform .longform-button--same-line {
+  display: inline-block;
+  vertical-align: top;
+}
+.longform .longform-button:has(+ .longform-button--same-line) {
+  margin-right: 10px;
+}
+.ltext > .longform-button:has(~ .ltext__toggle--inline),
+.ltext > .ltext__toggle--inline {
+  display: inline-block;
+  vertical-align: top;
+}
+.ltext > .longform-button:has(~ .ltext__toggle--inline) {
+  margin-right: 10px;
+}
+@media (max-width: 991px) {
+  .ltext > .longform-button:has(~ .ltext__toggle--inline),
+  .longform .longform-button:has(+ .longform-button--same-line) {
+    margin-bottom: 0;
+  }
+}
+
+/* Live theme: line breaks inside page sections are ignored on phones. */
+@media (max-width: 991px) {
+  .lsec br {
+    display: none;
   }
 }

@@ -83,6 +83,8 @@
       ]
      },
      "moreLabel": "Read More",
+     "moreStyle": "greenBorder",
+     "moreInline": true,
      "label": "BOOK A DISCOVERY CALL READ MORE"
     }
    ],
@@ -619,6 +621,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
           ]
          },
          "label": "Positions"
@@ -747,6 +757,14 @@
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           }
           ]
          },
          "label": "Sets up"
@@ -874,6 +892,14 @@
             "_key": "kdb663c6cf9",
             "prop": "box-shadow",
             "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
            }
           ]
          },
@@ -1236,6 +1262,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb0dc5b8629",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1310,6 +1342,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1338,6 +1376,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k60add2ade2",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1412,6 +1456,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1421,6 +1471,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1465,6 +1523,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k29ab14deab",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1539,6 +1603,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1567,6 +1637,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k95ea1a91cc",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -1641,6 +1717,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -1650,6 +1732,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -1877,111 +1967,6 @@
       },
       {
        "_key": "k34a7aac1dc",
-       "_type": "layoutText",
-       "body": {
-        "__parts": [
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.jpg",
-           "alt": "Increased Number of Enquiries For Crown Clinic"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.jpg",
-           "alt": "6 month result for Crown Clinic from march to aug 2020"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.jpg",
-           "alt": "Traffic Conversion Performance Over The Last 6 Months"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.jpg",
-           "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic "
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane-2-1.jpg",
-           "alt": "rheumatologist brisbane"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/09/rheumatologist-brisbane-2-1.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane.jpg",
-           "alt": "rheumatologist brisbane"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/09/rheumatologist-brisbane.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/09/organic-traffic-increase-over-6-months-for-arthritisCARE-marketing-for-rheumatologist.jpg",
-           "alt": "organic traffic increase over 6 months for arthritisCARE marketing for rheumatologist "
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/09/organic-traffic-increase-over-6-months-for-arthritisCARE-marketing-for-rheumatologist.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/09/increased-conversion-rate-for-arthritisCare-rheumatologist.jpg",
-           "alt": "increased conversion rate for arthritisCare rheumatologist"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/09/increased-conversion-rate-for-arthritisCare-rheumatologist.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/09/arthritis-doctor-brisbane-ranks-1st-on-June-15th-2021.jpg",
-           "alt": "arthritis doctor brisbane - ranks 1st on June 15th 2021"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/09/arthritis-doctor-brisbane-ranks-1st-on-June-15th-2021.jpg"
-         },
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2021/09/12-month-traffic-grown-for-ArthritisCARE-rheumatologists.jpg",
-           "alt": "12 month traffic grown for ArthritisCARE rheumatologists"
-          },
-          "align": "none",
-          "width": 1024,
-          "href": "/wp-content/uploads/2021/09/12-month-traffic-grown-for-ArthritisCARE-rheumatologists.jpg"
-         }
-        ]
-       },
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -1993,6 +1978,174 @@
          }
         ]
        },
+       "_type": "layoutBox",
+       "label": "Results slider",
+       "slider": true,
+       "layout": {
+        "direction": "row"
+       },
+       "children": [
+        {
+         "_type": "layoutImage",
+         "_key": "k34b94f9b18",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.jpg",
+          "alt": "Increased Number of Enquiries For Crown Clinic"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k27b039eddc",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.jpg",
+          "alt": "Increased Number of Enquiries For Crown Clinic"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k7c047d3b40",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.jpg",
+          "alt": "6 month result for Crown Clinic from march to aug 2020"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "ka821a470a4",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.jpg",
+          "alt": "6 month result for Crown Clinic from march to aug 2020"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k078ebdd0f8",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.jpg",
+          "alt": "Traffic Conversion Performance Over The Last 6 Months"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k9ee219aa99",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.jpg",
+          "alt": "Traffic Conversion Performance Over The Last 6 Months"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k0a1dc110b1",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.jpg",
+          "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic "
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "kaff339b9b7",
+         "image": {
+          "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.jpg",
+          "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic "
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "ke89f1232f8",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane-2-1.jpg",
+          "alt": "rheumatologist brisbane"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "kc1bc054eca",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane-2-1.jpg",
+          "alt": "rheumatologist brisbane"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "kb9bacd68c6",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane.jpg",
+          "alt": "rheumatologist brisbane"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k52efe4eab1",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/rheumatologist-brisbane.jpg",
+          "alt": "rheumatologist brisbane"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k770839794c",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/organic-traffic-increase-over-6-months-for-arthritisCARE-marketing-for-rheumatologist.jpg",
+          "alt": "organic traffic increase over 6 months for arthritisCARE marketing for rheumatologist "
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k5adee7d260",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/organic-traffic-increase-over-6-months-for-arthritisCARE-marketing-for-rheumatologist.jpg",
+          "alt": "organic traffic increase over 6 months for arthritisCARE marketing for rheumatologist "
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k52be2a43e5",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/increased-conversion-rate-for-arthritisCare-rheumatologist.jpg",
+          "alt": "increased conversion rate for arthritisCare rheumatologist"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k1f29c21401",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/increased-conversion-rate-for-arthritisCare-rheumatologist.jpg",
+          "alt": "increased conversion rate for arthritisCare rheumatologist"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k6691368566",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/arthritis-doctor-brisbane-ranks-1st-on-June-15th-2021.jpg",
+          "alt": "arthritis doctor brisbane - ranks 1st on June 15th 2021"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "ked8132d39c",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/arthritis-doctor-brisbane-ranks-1st-on-June-15th-2021.jpg",
+          "alt": "arthritis doctor brisbane - ranks 1st on June 15th 2021"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "k9bddca03aa",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/12-month-traffic-grown-for-ArthritisCARE-rheumatologists.jpg",
+          "alt": "12 month traffic grown for ArthritisCARE rheumatologists"
+         }
+        },
+        {
+         "_type": "layoutImage",
+         "_key": "ke023b3102f",
+         "image": {
+          "__wp": "wp-content/uploads/2021/09/12-month-traffic-grown-for-ArthritisCARE-rheumatologists.jpg",
+          "alt": "12 month traffic grown for ArthritisCARE rheumatologists"
+         }
+        }
+       ],
        "width": 46.552,
        "widthMobile": 100
       }
@@ -2557,6 +2710,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k119a211a0f",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2631,6 +2790,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -2659,6 +2824,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbb8b50e064",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2733,6 +2904,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -2742,6 +2919,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2761,6 +2946,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k05cd1e119d",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2835,6 +3026,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -2844,6 +3041,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2896,6 +3101,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka290653e15",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -2970,6 +3181,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -2979,6 +3196,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -2998,6 +3223,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcf0352d6ae",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3072,6 +3303,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -3081,6 +3318,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -3100,6 +3345,12 @@
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb1ce7b13ab",
+            "prop": "text-align",
+            "value": "center"
            }
           ]
          },
@@ -3174,6 +3425,12 @@
         "css": [
          {
           "_type": "cssRule",
+          "_key": "ka8892fb7e5",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "k2fa9767fa9",
           "prop": "background-color",
           "value": "rgb(255, 255, 255)"
@@ -3183,6 +3440,14 @@
           "_key": "kdb663c6cf9",
           "prop": "box-shadow",
           "value": "rgb(238, 238, 238) 0px 0px 30px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k622f022e41",
+          "prop": "margin-top",
+          "value": "80px"
          }
         ]
        },
@@ -4121,6 +4386,7 @@
       ]
      },
      "moreLabel": "Read More",
+     "moreStyle": "whiteBorder",
      "label": "Medical Website Design Specialists"
     }
    ],

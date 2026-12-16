@@ -37,6 +37,14 @@
         "prop": "font-size",
         "value": "20px"
        }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
+       }
       ]
      },
      "label": "HOW CAN",
@@ -59,6 +67,14 @@
         "_key": "kb48581f685",
         "prop": "font-size",
         "value": "20px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
        }
       ]
      },
@@ -291,6 +307,12 @@
         "cssMobile": [
          {
           "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "ka00e99afce",
           "prop": "padding-bottom",
           "value": "0px"
@@ -332,6 +354,14 @@
               "prop": "font-size",
               "value": "20px"
              }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
+             }
             ]
            },
            "label": "Keeping a",
@@ -363,6 +393,14 @@
               "_key": "kb48581f685",
               "prop": "font-size",
               "value": "20px"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
              }
             ]
            },
@@ -396,6 +434,14 @@
               "prop": "font-size",
               "value": "20px"
              }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
+             }
             ]
            },
            "label": "News digests",
@@ -427,6 +473,14 @@
               "_key": "kb48581f685",
               "prop": "font-size",
               "value": "20px"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
              }
             ]
            },
@@ -508,6 +562,14 @@
               "prop": "font-size",
               "value": "20px"
              }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
+             }
             ]
            },
            "label": "Easier appointment process",
@@ -540,6 +602,14 @@
               "prop": "font-size",
               "value": "20px"
              }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
+             }
             ]
            },
            "label": "Various service functions, such as reminders to take a drug ",
@@ -571,6 +641,14 @@
               "_key": "kb48581f685",
               "prop": "font-size",
               "value": "20px"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kee25b89a97",
+              "prop": "font-size",
+              "value": "18px"
              }
             ]
            },
@@ -959,6 +1037,14 @@
         "prop": "color",
         "value": "inherit",
         "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
        }
       ]
      },
@@ -1554,6 +1640,14 @@
         "value": "inherit",
         "target": "h1, h2, h3, h4, h5, h6"
        }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
+       }
       ]
      },
      "label": "LET US HELP TURN YOUR VISION INTO REALITY"
@@ -1655,6 +1749,12 @@
       "cssMobile": [
        {
         "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
+       },
+       {
+        "_type": "cssRule",
         "_key": "ka00e99afce",
         "prop": "padding-bottom",
         "value": "0px"
@@ -1681,6 +1781,14 @@
         "_key": "kc4c3df873e",
         "prop": "font-size",
         "value": "24px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
        }
       ]
      },
@@ -2308,6 +2416,12 @@
         "cssMobile": [
          {
           "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
+         },
+         {
+          "_type": "cssRule",
           "_key": "ka00e99afce",
           "prop": "padding-bottom",
           "value": "0px"
@@ -2351,6 +2465,14 @@
           "prop": "color",
           "value": "inherit",
           "target": "h1, h2, h3, h4, h5, h6"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kee25b89a97",
+          "prop": "font-size",
+          "value": "18px"
          }
         ]
        },
@@ -3413,6 +3535,14 @@
         "prop": "color",
         "value": "inherit",
         "target": "h1, h2, h3, h4, h5, h6"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kee25b89a97",
+        "prop": "font-size",
+        "value": "18px"
        }
       ]
      },
