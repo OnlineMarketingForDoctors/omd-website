@@ -532,3 +532,10 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
     display: none;
   }
 }
+/* Live theme: in h1–h3 the handwritten word sits on its own line on phones. */
+@media (max-width: 991px) {
+  .lsec :is(h1, h2, h3) :is(.script, .script--xl) {
+    display: block;
+    line-height: 1.2;
+  }
+}
