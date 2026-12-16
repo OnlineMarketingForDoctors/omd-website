@@ -312,6 +312,21 @@
           "_key": "kb48581f685",
           "prop": "font-size",
           "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k110fe7efac",
+          "prop": "box-shadow",
+          "value": "0 30px 30px #ccc",
+          "target": "video"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k4a060eed58",
+          "prop": "margin-bottom",
+          "value": "60px"
          }
         ]
        },
@@ -637,10 +652,7 @@
        "title": "Step 1",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks... When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
-          "align": null
-         },
+         "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks... When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
@@ -658,10 +670,7 @@
        "title": "Step 2",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
@@ -671,10 +680,7 @@
            "alt": ""
           }
          },
-         {
-          "__html": "<p>For example more affordable pricing (if your price is one of the best in the market, then show it), work specifically with mothers with kids, using a combo of multiple procedures or treatments to achieve the results, flexible payment options etc.</p><p>If you are not sure, we can help you reach out to your past patients and figure out why they come to you and talk to people who haven\u2019t chosen you as to why they chose you.</p>",
-          "align": null
-         }
+         "<p>For example more affordable pricing (if your price is one of the best in the market, then show it), work specifically with mothers with kids, using a combo of multiple procedures or treatments to achieve the results, flexible payment options etc.</p><p>If you are not sure, we can help you reach out to your past patients and figure out why they come to you and talk to people who haven\u2019t chosen you as to why they chose you.</p>"
         ]
        }
       },
@@ -683,10 +689,7 @@
        "title": "Step 3",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit.</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
@@ -696,10 +699,7 @@
            "alt": ""
           }
          },
-         {
-          "__html": "<p> And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>",
-          "align": null
-         }
+         "<p> And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>"
         ]
        }
       },
@@ -708,10 +708,7 @@
        "title": "Step 4",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work.</p><p>The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work.</p><p>The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
@@ -721,10 +718,7 @@
            "alt": ""
           }
          },
-         {
-          "__html": "<p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>",
-          "align": null
-         }
+         "<p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>"
         ]
        }
       },
@@ -733,10 +727,7 @@
        "title": "Step 5",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 5:</strong>\u00a0Identifying the Dream 100 list for your clinic</h4><p>The \u201cDream 100\u201d is the idea of identifying the top 100 tribes that thousands of your target audience are already active members of or hanging out and finding a way to infiltrate these tribes for displaying your targeted message to these tribe members.</p><p>This will take our ideal buyers from \u201cI\u2019ve never heard of this clinic?\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time online?\u201d.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 5:</strong>\u00a0Identifying the Dream 100 list for your clinic</h4><p>The \u201cDream 100\u201d is the idea of identifying the top 100 tribes that thousands of your target audience are already active members of or hanging out and finding a way to infiltrate these tribes for displaying your targeted message to these tribe members.</p><p>This will take our ideal buyers from \u201cI\u2019ve never heard of this clinic?\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time online?\u201d.</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
@@ -754,10 +745,7 @@
        "title": "Step 6",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 6:</strong>\u00a0Generate raving patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates. </p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 6:</strong>\u00a0Generate raving patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates. </p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
@@ -775,10 +763,7 @@
        "title": "Step 7",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate.</p>",
          {
           "_type": "videoEmbed",
           "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
@@ -788,10 +773,7 @@
            "alt": ""
           }
          },
-         {
-          "__html": "<p>This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>",
-          "align": null
-         }
+         "<p>This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>"
         ]
        }
       }
@@ -832,10 +814,7 @@
        "title": "Step 1",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks... When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
-          "align": null
-         }
+         "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks... When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>"
         ]
        }
       },
@@ -844,10 +823,7 @@
        "title": "Step 2",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p><p>For example more affordable pricing (if your price is one of the best in the market, then show it), work specifically with mothers with kids, using a combo of multiple procedures or treatments to achieve the results, flexible payment options etc.</p><p>If you are not sure, we can help you reach out to your past patients and figure out why they come to you and talk to people who haven\u2019t chosen you as to why they chose you.</p>",
-          "align": null
-         }
+         "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p><p>For example more affordable pricing (if your price is one of the best in the market, then show it), work specifically with mothers with kids, using a combo of multiple procedures or treatments to achieve the results, flexible payment options etc.</p><p>If you are not sure, we can help you reach out to your past patients and figure out why they come to you and talk to people who haven\u2019t chosen you as to why they chose you.</p>"
         ]
        }
       },
@@ -856,10 +832,7 @@
        "title": "Step 3",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit. And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit. And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>",
          {
           "_type": "inlineImage",
           "image": {
@@ -867,8 +840,7 @@
            "alt": "free ebook"
           },
           "align": "center",
-          "width": 530,
-          "__align": null
+          "width": 530
          }
         ]
        }
@@ -878,10 +850,7 @@
        "title": "Step 4",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work. The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p><p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>",
-          "align": null
-         }
+         "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work. The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p><p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>"
         ]
        }
       },
@@ -890,10 +859,7 @@
        "title": "Step 5",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 5:</strong>\u00a0Identifying the Dream 100 list for your clinic</h4><p>The \u201cDream 100\u201d is the idea of identifying the top 100 tribes that thousands of your target audience are already active members of or hanging out and finding a way to infiltrate these tribes for displaying your targeted message to these tribe members.</p><p>This will take our ideal buyers from \u201cI\u2019ve never heard of this clinic?\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time online?\u201d.</p>",
-          "align": null
-         }
+         "<h4><strong>Step 5:</strong>\u00a0Identifying the Dream 100 list for your clinic</h4><p>The \u201cDream 100\u201d is the idea of identifying the top 100 tribes that thousands of your target audience are already active members of or hanging out and finding a way to infiltrate these tribes for displaying your targeted message to these tribe members.</p><p>This will take our ideal buyers from \u201cI\u2019ve never heard of this clinic?\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time online?\u201d.</p>"
         ]
        }
       },
@@ -902,10 +868,7 @@
        "title": "Step 6",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 6:</strong>\u00a0Generate raving patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates.</p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
-          "align": null
-         },
+         "<h4><strong>Step 6:</strong>\u00a0Generate raving patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates.</p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
          {
           "_type": "inlineImage",
           "image": {
@@ -913,8 +876,7 @@
            "alt": "Generate raving patient reviews"
           },
           "align": "center",
-          "width": 624,
-          "__align": null
+          "width": 624
          }
         ]
        }
@@ -924,10 +886,7 @@
        "title": "Step 7",
        "body": {
         "__parts": [
-         {
-          "__html": "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate. This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>",
-          "align": null
-         }
+         "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate. This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>"
         ]
        }
       }

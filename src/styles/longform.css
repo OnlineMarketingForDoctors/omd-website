@@ -253,7 +253,10 @@
 .ltext.longform > :is(h4, h5, h6):last-child {
   margin-bottom: 30px;
 }
-.ltext.longform > :is(div, figure, table, .longform-button):last-child {
+.ltext.longform > :is(p, ul, ol).longform-button:last-child {
+  margin-bottom: 30px;
+}
+.ltext.longform > :is(div, figure, table):last-child {
   margin-bottom: 0;
 }
 @media (max-width: 991px) {

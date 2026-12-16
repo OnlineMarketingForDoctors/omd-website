@@ -131,7 +131,9 @@ async function resolve(v: unknown): Promise<unknown> {
     const out: unknown[] = [];
     for (const p of o.__parts as unknown[]) {
       if (typeof p === 'string') out.push(...toBlocks(p));
-      else out.push(await resolve({ _key: key(), ...(p as object) }));
+      else if (p && typeof (p as { __html?: unknown }).__html === 'string') out.push(...toBlocks((p as { __html: string }).__html));
+      else if (p && (p as { _type?: unknown })._type) out.push(await resolve({ _key: key(), ...(p as object) }));
+      else throw new Error(`Unknown rich-text part: ${JSON.stringify(p).slice(0, 120)}`);
     }
     return out;
   }

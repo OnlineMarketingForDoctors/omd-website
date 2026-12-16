@@ -1943,6 +1943,13 @@
           "_key": "kb48581f685",
           "prop": "font-size",
           "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd156a4de11",
+          "prop": "box-shadow",
+          "value": "0 30px 30px #ccc",
+          "target": "video"
          }
         ],
         "cssMobile": [
@@ -1951,6 +1958,12 @@
           "_key": "k4ff2d043f9",
           "prop": "padding-bottom",
           "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7db150f3d6",
+          "prop": "margin-bottom",
+          "value": "60px"
          }
         ]
        },
