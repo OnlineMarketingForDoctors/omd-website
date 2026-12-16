@@ -539,3 +539,10 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
     line-height: 1.2;
   }
 }
+
+/* Breathing room between a video and the text below it on phones. */
+@media (max-width: 991px) {
+  .lvideo {
+    margin-bottom: 20px;
+  }
+}
