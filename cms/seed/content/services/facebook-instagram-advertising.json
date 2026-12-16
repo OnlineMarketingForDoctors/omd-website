@@ -1134,6 +1134,12 @@
         "_key": "kcc5d9ddcb9",
         "prop": "margin-bottom",
         "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1bb3596280",
+        "prop": "text-align",
+        "value": "center"
        }
       ]
      },
