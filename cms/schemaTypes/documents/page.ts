@@ -56,6 +56,12 @@ export const page = defineType({
         defineField({ name: 'button', type: 'link', description: 'Optional button under the text.' }),
         defineField({ name: 'button2', title: 'Second button', type: 'link' }),
         defineField({
+          name: 'bgVideo',
+          title: 'Background video (URL)',
+          type: 'url',
+          description: 'Optional: a muted looping video played behind the text on desktop (the image shows on phones).',
+        }),
+        defineField({
           name: 'video',
           title: 'Video beside the text',
           type: 'object',

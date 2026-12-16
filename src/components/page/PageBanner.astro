@@ -19,6 +19,8 @@ interface Props {
   button2?: { label: string; href: string };
   /** Small line above the heading (new lines kept). */
   kicker?: string;
+  /** Muted looping background video (desktop only, as on the live site). */
+  bgVideo?: string;
   /** Optional video beside the text (two-column banner). */
   video?: { file?: string; url?: string; poster?: Img; mobileFile?: string; mobileUrl?: string; mobilePoster?: Img; caption?: string };
   /** Enlarge the highlighted (<strong>) words to 130% (founder pages). */
@@ -31,7 +33,7 @@ interface Props {
   /** Vertical position of the text block, % from top (live default 50). */
   contentTop?: number;
 }
-const { image, scriptWord, heading, text, badge, button, button2, kicker, video, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
+const { image, scriptWord, heading, text, badge, button, button2, kicker, bgVideo, video, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
 const bg = await bgImage(image, 1920);
 const vSrc = video?.file || video?.url;
 const vMob = video?.mobileFile || video?.mobileUrl;
@@ -40,8 +42,8 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
 ---
 
 <div
-  class:list={['banner', `banner--${align}`, `banner--${fit}`, { 'banner--big-highlight': bigHighlight }]}
-  style={`background-image:url(${bg});--content-top:${contentTop}%`}
+  class:list={['banner', `banner--${align}`, `banner--${fit}`, { 'banner--big-highlight': bigHighlight, 'banner--video': bgVideo }]}
+  style={`background-image:url(${bg});--content-top:${bgVideo && contentTop === 50 ? 60 : contentTop}%`}
   role="img"
   aria-label={image.alt || undefined}
 >
@@ -76,6 +78,14 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
       }
     </div>
   </div>
+  {
+    bgVideo && (
+      <>
+        <video class="banner__bgvideo" src={bgVideo} autoplay muted loop playsinline preload="metadata" aria-hidden="true" />
+        <div class="banner__overlay" />
+      </>
+    )
+  }
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <div class="container">
       <a href="/">Home</a> » <span aria-current="page">{breadcrumb}</span>
@@ -153,6 +163,20 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
     font-size: 120px;
     line-height: 1;
     margin: 0 0 30px;
+  }
+  .banner__bgvideo {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .banner__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    background: rgba(0, 0, 0, 0.6);
   }
   .banner__kicker {
     margin: 0 0 20px;
@@ -239,6 +263,10 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
     }
     .banner__split {
       flex-direction: column;
+    }
+    .banner__bgvideo,
+    .banner__overlay {
+      display: none;
     }
     .banner__button .btn + .btn {
       margin: 10px 0 0;
