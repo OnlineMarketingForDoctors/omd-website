@@ -883,6 +883,12 @@
      },
      {
       "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
       "_key": "k5fb579d797",
       "prop": "padding-top",
       "value": "0px"
@@ -1116,6 +1122,22 @@
             "prop": "min-width",
             "value": "370px",
             "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8a01683aae",
+            "prop": "margin",
+            "value": "0px 50px 30px 0px",
+            "target": ".inline-img--left"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k03b114b942",
+            "prop": "margin",
+            "value": "0px auto 20px",
+            "target": ".inline-img--left"
            }
           ]
          },
@@ -1176,6 +1198,22 @@
             "prop": "min-width",
             "value": "420px",
             "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7506e39f95",
+            "prop": "margin",
+            "value": "0px 50px 30px 0px",
+            "target": ".inline-img--left"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k580d82f4c1",
+            "prop": "margin",
+            "value": "0px auto 20px",
+            "target": ".inline-img--left"
            }
           ]
          },
@@ -1236,6 +1274,22 @@
             "prop": "min-width",
             "value": "370px",
             "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdf20a2fef2",
+            "prop": "margin",
+            "value": "0px 50px 30px 0px",
+            "target": ".inline-img--left"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ka2b374472f",
+            "prop": "margin",
+            "value": "0px auto 20px",
+            "target": ".inline-img--left"
            }
           ]
          },
@@ -1351,6 +1405,22 @@
             "prop": "margin",
             "value": "0 0 50px",
             "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6553e74f02",
+            "prop": "margin",
+            "value": "0px 50px 30px 0px",
+            "target": ".inline-img--left"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k78f53eb4b2",
+            "prop": "margin",
+            "value": "0px auto 20px",
+            "target": ".inline-img--left"
            }
           ]
          },
@@ -1418,6 +1488,22 @@
             "prop": "margin",
             "value": "0 0 50px",
             "target": "p:first-of-type"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k31f4ab24ca",
+            "prop": "margin",
+            "value": "0px 50px 30px 0px",
+            "target": ".inline-img--left"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k3f4745779d",
+            "prop": "margin",
+            "value": "0px auto 20px",
+            "target": ".inline-img--left"
            }
           ]
          },
@@ -2320,6 +2406,12 @@
      },
      {
       "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
       "_key": "k5fb579d797",
       "prop": "padding-top",
       "value": "0px"
@@ -2482,6 +2574,12 @@
       "_key": "ka8b72b3d8f",
       "prop": "background-repeat",
       "value": "repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
      },
      {
       "_type": "cssRule",
@@ -2884,6 +2982,55 @@
              "<h4><strong>1<br/>\nDiscovery</strong></h4><p>Outlining a clear set of features and functionalities aligns our team with yours and places a set direction and scope on project implementation.</p>"
             ]
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kd27cf9f1c6",
+              "prop": "padding-top",
+              "value": "30px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4c6719233a",
+              "prop": "transform",
+              "value": "translateX(-80px)",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4d49920c05",
+              "prop": "margin",
+              "value": "0 0 50px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ke4fb7f5742",
+              "prop": "min-width",
+              "value": "370px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k95c27e26e9",
+              "prop": "margin",
+              "value": "0px 50px 30px 0px",
+              "target": ".inline-img--left"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kbb71557b13",
+              "prop": "margin",
+              "value": "0px auto 20px",
+              "target": ".inline-img--left"
+             }
+            ]
+           },
            "label": "1",
            "width": 27.308,
            "widthMobile": 100
@@ -2924,6 +3071,48 @@
               "width": 124
              },
              "<h4><strong>2<br/>\nPlanning</strong></h4><p>Establishing a roadmap and order in the design, development, testing and deployment allows clear milestones to be defined and checkpoints to be established between our team and yours.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb07af06ce5",
+              "prop": "padding-top",
+              "value": "30px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k981fea38c5",
+              "prop": "transform",
+              "value": "translateX(-80px)",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k967de5222b",
+              "prop": "margin",
+              "value": "0 0 50px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ke82bb4ea92",
+              "prop": "margin",
+              "value": "0px 50px 30px 0px",
+              "target": ".inline-img--left"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "ka4ef83dcfe",
+              "prop": "margin",
+              "value": "0px auto 20px",
+              "target": ".inline-img--left"
+             }
             ]
            },
            "label": "2",
@@ -2968,6 +3157,48 @@
              "<h4><strong>3<br/>\nDesign</strong></h4><p>Ensuring ease of access to and usability of features and functionalities increases the effectiveness of any custom health application.</p>"
             ]
            },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k1e67346d5a",
+              "prop": "padding-top",
+              "value": "30px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kf67e6ac158",
+              "prop": "transform",
+              "value": "translateX(-80px)",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k38f56ab2bd",
+              "prop": "margin",
+              "value": "0 0 50px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k7a9038cede",
+              "prop": "margin",
+              "value": "0px 50px 30px 0px",
+              "target": ".inline-img--left"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k66c546d624",
+              "prop": "margin",
+              "value": "0px auto 20px",
+              "target": ".inline-img--left"
+             }
+            ]
+           },
            "label": "3",
            "width": 27.308,
            "widthMobile": 100
@@ -3002,6 +3233,55 @@
               "width": 124
              },
              "<h4><strong>4<br/>\nDevelopment</strong></h4><p>Our health app developers bring your custom health application concept to life.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "ka90f970939",
+              "prop": "padding-top",
+              "value": "30px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6b76a36bd9",
+              "prop": "transform",
+              "value": "translateX(-80px)",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5ee0251c3d",
+              "prop": "margin",
+              "value": "0 0 50px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kad7f5ec725",
+              "prop": "min-width",
+              "value": "370px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2153209033",
+              "prop": "margin",
+              "value": "0px 50px 30px 0px",
+              "target": ".inline-img--left"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kc6042debb5",
+              "prop": "margin",
+              "value": "0px auto 20px",
+              "target": ".inline-img--left"
+             }
             ]
            },
            "label": "4",
@@ -3044,6 +3324,48 @@
               "width": 124
              },
              "<h4><strong>5<br/>\nTesting</strong></h4><p>First impressions are everything. Testing allows you to make a quality first impression with your application\u2019s end users.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb7f264b01a",
+              "prop": "padding-top",
+              "value": "30px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k172e253a9d",
+              "prop": "transform",
+              "value": "translateX(-80px)",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kb73c2daf0b",
+              "prop": "margin",
+              "value": "0 0 50px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k78deab4b02",
+              "prop": "margin",
+              "value": "0px 50px 30px 0px",
+              "target": ".inline-img--left"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "kca1700ed5b",
+              "prop": "margin",
+              "value": "0px auto 20px",
+              "target": ".inline-img--left"
+             }
             ]
            },
            "label": "5",
@@ -3146,6 +3468,55 @@
               "width": 124
              },
              "<h4><strong>6<br/>\nDeployment</strong></h4><p>Now that your application has gone from concept to reality, it\u2019s time to start using it.</p>"
+            ]
+           },
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k6cdca8418d",
+              "prop": "padding-top",
+              "value": "30px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka790f7583b",
+              "prop": "transform",
+              "value": "translateX(-80px)",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kd4d5198813",
+              "prop": "margin",
+              "value": "0 0 50px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k8dc38f5cff",
+              "prop": "min-width",
+              "value": "370px",
+              "target": "h4:first-of-type"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k559e5a56f2",
+              "prop": "margin",
+              "value": "0px 50px 30px 0px",
+              "target": ".inline-img--left"
+             }
+            ],
+            "cssMobile": [
+             {
+              "_type": "cssRule",
+              "_key": "k315a15b11d",
+              "prop": "margin",
+              "value": "0px auto 20px",
+              "target": ".inline-img--left"
+             }
             ]
            },
            "label": "6",

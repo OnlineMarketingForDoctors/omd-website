@@ -546,3 +546,19 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
     margin-bottom: 20px;
   }
 }
+
+/* Sub-lists inside tick lists: small round bullets, as on the live site. */
+.longform .check-list ul {
+  margin: 10px 0 0;
+}
+.longform .check-list ul > li {
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+.longform .check-list ul > li::before {
+  width: 5px;
+  height: 5px;
+  top: 0.7em;
+  border-radius: 50%;
+  background: currentColor;
+}
