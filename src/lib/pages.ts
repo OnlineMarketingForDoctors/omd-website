@@ -74,6 +74,7 @@ const pageComponents: PortableTextComponents = {
     gbp: ({ children }) => `<span class="cur cur--gbp">${children}</span>`,
     aud: ({ children }) => `<span class="cur cur--aud">${children}</span>`,
     eur: ({ children }) => `<span class="cur cur--eur">${children}</span>`,
+    brKeep: ({ children }) => `<span class="br-keep">${children}</span>`,
   },
   list: {
     check: ({ children }) => `<ul class="check-list">${children}</ul>`,

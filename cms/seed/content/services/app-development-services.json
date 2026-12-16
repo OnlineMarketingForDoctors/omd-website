@@ -1577,7 +1577,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<ul data-list=\"check\">\n<li><strong>Increased patient loyalty by offering valuable experience</strong><br/>People tend to choose those healthcare services that can grant them full and convenient access to all their medical data and the ability to get all the information they need online, make an appointment, or view test results without leaving their homes.</li>\n<li><strong>Increased engagement by building a closer relationship with your patients</strong><br/>Create a mobile application for a medical center that provides regular notifications about news, promotions, special offers, and appointment reminders. That way you will turn one-time clients into regular ones who will use your services for years.</li>\n<li><strong>Better decision making by collecting patient data</strong><br/>An app is the easiest way to gather patient information. Everything is done automatically.</li>\n<li><strong>Attract New Patients</strong><br/>A convenient and useful app that makes your patients\u2019 lives easier can become your competitive advantage.</li>\n<li><strong>Save Staff </strong><strong>Time</strong><br/>If you manage a clinic, you can use an app that will be integrated with its centralized database. Then each doctor can view the patient\u2019s electronic medical record and history, test results, and make a new entry. The time that was spent on paperwork will now be used much more efficiently and improve the quality of services.</li>\n</ul>"
+       "<ul data-list=\"check\">\n<li><strong>Increased patient loyalty by offering valuable experience</strong><span class=\"br-keep\">\u200b</span><br/>People tend to choose those healthcare services that can grant them full and convenient access to all their medical data and the ability to get all the information they need online, make an appointment, or view test results without leaving their homes.</li>\n<li><strong>Increased engagement by building a closer relationship with your patients</strong><span class=\"br-keep\">\u200b</span><br/>Create a mobile application for a medical center that provides regular notifications about news, promotions, special offers, and appointment reminders. That way you will turn one-time clients into regular ones who will use your services for years.</li>\n<li><strong>Better decision making by collecting patient data</strong><span class=\"br-keep\">\u200b</span><br/>An app is the easiest way to gather patient information. Everything is done automatically.</li>\n<li><strong>Attract New Patients</strong><span class=\"br-keep\">\u200b</span><br/>A convenient and useful app that makes your patients\u2019 lives easier can become your competitive advantage.</li>\n<li><strong>Save Staff </strong><strong>Time</strong><span class=\"br-keep\">\u200b</span><br/>If you manage a clinic, you can use an app that will be integrated with its centralized database. Then each doctor can view the patient\u2019s electronic medical record and history, test results, and make a new entry. The time that was spent on paperwork will now be used much more efficiently and improve the quality of services.</li>\n</ul>"
       ]
      },
      "style": {
@@ -3688,7 +3688,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<ol>\n<li><strong>Discovery</strong><br/>Outlining a clear set of features and functionalities aligns our team with yours and places a set direction and scope on project implementation.</li>\n<li><strong>Planning</strong><br/>Establishing a roadmap and order in the design, development, testing and deployment allows clear milestones to be defined and checkpoints to be established between our team and yours.</li>\n<li><strong>Design</strong><br/>Ensuring ease of access to and usability of features and functionalities increases the effectiveness of any custom health application.</li>\n<li><strong>Development</strong><br/>Our health app developers bring your custom health application concept to life.</li>\n<li><strong>Testing</strong><br/>First impressions are everything. Testing allows you to make a quality first impression with your application\u2019s end users.</li>\n<li><strong>Deployment</strong><br/>Now that your application has gone from concept to reality, it\u2019s time to start using it.</li>\n</ol>"
+         "<ol>\n<li><strong>Discovery</strong><span class=\"br-keep\">\u200b</span><br/>Outlining a clear set of features and functionalities aligns our team with yours and places a set direction and scope on project implementation.</li>\n<li><strong>Planning</strong><span class=\"br-keep\">\u200b</span><br/>Establishing a roadmap and order in the design, development, testing and deployment allows clear milestones to be defined and checkpoints to be established between our team and yours.</li>\n<li><strong>Design</strong><span class=\"br-keep\">\u200b</span><br/>Ensuring ease of access to and usability of features and functionalities increases the effectiveness of any custom health application.</li>\n<li><strong>Development</strong><span class=\"br-keep\">\u200b</span><br/>Our health app developers bring your custom health application concept to life.</li>\n<li><strong>Testing</strong><span class=\"br-keep\">\u200b</span><br/>First impressions are everything. Testing allows you to make a quality first impression with your application\u2019s end users.</li>\n<li><strong>Deployment</strong><span class=\"br-keep\">\u200b</span><br/>Now that your application has gone from concept to reality, it\u2019s time to start using it.</li>\n</ol>"
         ]
        },
        "style": {
@@ -3836,6 +3836,12 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k63653673ef",
+        "prop": "background-image",
+        "value": "none"
        }
       ]
      },

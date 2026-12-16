@@ -69,7 +69,7 @@ const blockType = Schema.compile({
           styles: ['normal', 'h2', 'h3', 'h4', 'h5', 'h6', 'h3line', 'h4line', 'blockquote', 'center'].map((value) => ({ title: value, value })),
           lists: ['bullet', 'number', 'check'].map((value) => ({ title: value, value })),
           marks: {
-            decorators: ['strong', 'em', 'underline', 'script', 'scriptXL', 'serif', 'serifMd', 'green', 'large', 'small', 'usd', 'gbp', 'aud', 'eur'].map((value) => ({ title: value, value })),
+            decorators: ['strong', 'em', 'underline', 'script', 'scriptXL', 'serif', 'serifMd', 'green', 'large', 'small', 'usd', 'gbp', 'aud', 'eur', 'brKeep'].map((value) => ({ title: value, value })),
             annotations: [{ name: 'link', type: 'object', fields: [{ name: 'href', type: 'string' }, { name: 'newTab', type: 'boolean' }] }],
           },
         },
@@ -78,7 +78,7 @@ const blockType = Schema.compile({
   ],
 }).get('pageText');
 
-const SPAN_DECOR: Record<string, string> = { usd: 'usd', gbp: 'gbp', aud: 'aud', eur: 'eur', 'script-xl': 'scriptXL', script: 'script', 'desktop-only': 'script', serif: 'serif', 'serif-md': 'serifMd', green: 'green', large: 'large', small: 'small' };
+const SPAN_DECOR: Record<string, string> = { 'br-keep': 'brKeep', usd: 'usd', gbp: 'gbp', aud: 'aud', eur: 'eur', 'script-xl': 'scriptXL', script: 'script', 'desktop-only': 'script', serif: 'serif', 'serif-md': 'serifMd', green: 'green', large: 'large', small: 'small' };
 const rules = [
   {
     deserialize(el: Node, next: (nodes: NodeList) => unknown) {

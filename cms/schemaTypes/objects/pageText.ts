@@ -21,6 +21,7 @@ const marks = {
     { title: 'Price in GBP (currency switcher)', value: 'gbp' },
     { title: 'Price in AUD (currency switcher)', value: 'aud' },
     { title: 'Price in EUR (currency switcher)', value: 'eur' },
+    { title: 'Keep the next line break on phones', value: 'brKeep' },
   ],
   annotations: [
     {
