@@ -181,8 +181,14 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
   .banner__kicker {
     margin: 0 0 20px;
   }
-  .banner__button .btn + .btn {
-    margin-left: 10px;
+  .banner__button {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .banner--left .banner__button {
+    justify-content: flex-start;
   }
   .banner__split {
     display: flex;
@@ -268,9 +274,7 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
     .banner__overlay {
       display: none;
     }
-    .banner__button .btn + .btn {
-      margin: 10px 0 0;
-    }
+
     .banner__video--desktop {
       display: none;
     }
