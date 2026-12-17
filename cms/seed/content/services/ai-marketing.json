@@ -1641,6 +1641,12 @@
           "_key": "k0620669cea",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k365eb836fe",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -1952,6 +1958,18 @@
           "_key": "k6bcf5ff90a",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1dd9794520",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd2b221487b",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -2264,6 +2282,14 @@
           "_key": "kb96e950e4c",
           "prop": "box-shadow",
           "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k24513163bf",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -2615,6 +2641,12 @@
           "_key": "k18ac23e0fc",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1ad98fe8b0",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -2926,6 +2958,18 @@
           "_key": "k89013c9f3a",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7ce266c2bb",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kfdec85b9b6",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -3238,6 +3282,14 @@
           "_key": "kb96e950e4c",
           "prop": "box-shadow",
           "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5f5320a5f2",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -3589,6 +3641,12 @@
           "_key": "k1c42c0a0bb",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2ff149eba2",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -3900,6 +3958,18 @@
           "_key": "k85cc60ecee",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2230cfc0ee",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k678043da64",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -4211,6 +4281,18 @@
           "_key": "kf7278e42c7",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b543cecea",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1b76299b30",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -4848,6 +4930,12 @@
           "_key": "k1a684c70b6",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc2d5630176",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -5129,6 +5217,18 @@
           "_key": "kcbd32aab3c",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9544b15b8f",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd02b614cb6",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -5455,6 +5555,18 @@
           "_key": "k7d74089aef",
           "prop": "padding-bottom",
           "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke00088f4c1",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcb14037406",
+          "prop": "margin-bottom",
+          "value": "30px"
          }
         ]
        }

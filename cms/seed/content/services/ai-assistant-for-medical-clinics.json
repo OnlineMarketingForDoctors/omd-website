@@ -442,6 +442,12 @@
           "_key": "k8e7b53ab29",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k363235dee7",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -634,6 +640,18 @@
           "_key": "k80d46492e5",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k41c9b7470a",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb905eec94f",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -826,6 +844,18 @@
           "_key": "ka0e50502d7",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka777a3bd00",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf5bf0566ad",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
@@ -1018,6 +1048,18 @@
           "_key": "k23c0adf6f0",
           "prop": "width",
           "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb235962e95",
+          "prop": "margin-top",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1f36ae10d2",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        }
