@@ -574,3 +574,9 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
   padding: 15px 15px 30px;
   scroll-padding-inline: 15px;
 }
+
+/* Cards that hold a GoHighLevel form: the form has its own inner padding,
+   so keep the card's side padding small on phones. */
+@media (max-width: 991px) {
+  .lbox:has(> .lhtml .ghl-form) { padding-left: 8px; padding-right: 8px; }
+}
