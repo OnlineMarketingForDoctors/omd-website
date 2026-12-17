@@ -9185,7 +9185,7 @@
       }
      ],
      "layout": {
-      "direction": "row",
+      "direction": "column",
       "gap": 40
      },
      "container": true,
@@ -10111,7 +10111,7 @@
       }
      ],
      "layout": {
-      "direction": "row",
+      "direction": "column",
       "gap": 40
      },
      "container": true,
@@ -18420,7 +18420,7 @@
       }
      ],
      "layout": {
-      "direction": "row",
+      "direction": "column",
       "gap": 40
      },
      "width": 98.246,
@@ -18943,7 +18943,7 @@
       }
      ],
      "layout": {
-      "direction": "row",
+      "direction": "column",
       "gap": 40
      },
      "container": true,

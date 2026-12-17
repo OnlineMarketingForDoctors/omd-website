@@ -395,7 +395,7 @@
     }
    ],
    "layout": {
-    "direction": "row"
+    "direction": "column"
    },
    "container": true,
    "containerWidth": 1140,
@@ -1067,7 +1067,7 @@
       }
      ],
      "layout": {
-      "direction": "row"
+      "direction": "column"
      },
      "style": {
       "_type": "layoutStyle",
@@ -2270,7 +2270,7 @@
       }
      ],
      "layout": {
-      "direction": "row"
+      "direction": "column"
      },
      "style": {
       "_type": "layoutStyle",
@@ -3244,7 +3244,7 @@
       }
      ],
      "layout": {
-      "direction": "row"
+      "direction": "column"
      },
      "style": {
       "_type": "layoutStyle",
@@ -5461,7 +5461,7 @@
       }
      ],
      "layout": {
-      "direction": "row"
+      "direction": "column"
      },
      "style": {
       "_type": "layoutStyle",

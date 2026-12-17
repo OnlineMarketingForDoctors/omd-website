@@ -30,7 +30,8 @@ const breadcrumbSchema = {
     { '@type': 'ListItem', position: 2, name: page.title, item: new URL(`/${page.slug}/`, site.url).href },
   ],
 };
-const needsGhl = page.sections.some((s) => s._type === 'ghlFormSection');
+// GoHighLevel forms (a form section, or a form embedded in custom HTML) need GHL's embed script to size the iframe.
+const needsGhl = page.sections.some((s) => s._type === 'ghlFormSection') || /leadconnectorhq\.com\/widget\/form/.test(JSON.stringify(page.sections));
 ---
 
 <BaseLayout seo={page.seo} headerTheme={page.headerTheme} podcastBar={page.podcastBar} schema={[breadcrumbSchema]} ghlForms={needsGhl}>
