@@ -77,7 +77,8 @@
        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2020/12/reputation-management.mp4",
        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2020/12/reputation-management.mp4",
        "width": 48.276,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "autoplay": true
       }
      ],
      "layout": {
