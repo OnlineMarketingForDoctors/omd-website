@@ -541,6 +541,11 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
     display: block;
     line-height: 1.2;
   }
+  /* the word already has its own line, so the line break after it would only add an empty line */
+  .lsec :is(h1, h2, h3, h4, h5, h6) :is(.script, .script--xl) + br,
+  .lsec :is(h1, h2, h3, h4, h5, h6) :is(.script, .script--xl) + .br-keep + br {
+    display: none;
+  }
 }
 
 /* Breathing room between a video and the text below it on phones. */
