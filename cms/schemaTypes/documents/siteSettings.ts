@@ -16,6 +16,13 @@ export const siteSettings = defineType({
     defineField({ name: 'name', title: 'Site name', type: 'string', group: 'general', validation: (r) => r.required() }),
     defineField({ name: 'url', title: 'Live site URL', type: 'url', group: 'general', validation: (r) => r.required() }),
     defineField({ name: 'phone', title: 'Header "Call" link (mobile)', type: 'link', group: 'general' }),
+    defineField({
+      name: 'whatsapp',
+      title: 'WhatsApp number (header icon)',
+      description: 'International format, e.g. +447466374523. The header icon opens a WhatsApp chat with this number.',
+      type: 'string',
+      group: 'general',
+    }),
 
     defineField({
       name: 'latestPodcast',

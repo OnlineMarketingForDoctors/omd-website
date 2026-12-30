@@ -40,7 +40,7 @@ const HOME_QUERY = `*[_id == "homePage"][0]{
 
 const SETTINGS_QUERY = `{
   "settings": *[_id == "siteSettings"][0]{
-    name, url, phone${LINK}, tracking,
+    name, url, phone${LINK}, whatsapp, tracking,
     latestPodcast{ label, title, "audioUrl": audio.asset->url }, social[]{ network, href },
     offices[]{ name, city, addressLines, phones[]{ label, href, note }, email },
     footerAbout, googlePartner, copyright, legalLinks[]${LINK}
@@ -186,7 +186,7 @@ async function loadSite() {
   const moreNav = (n.moreNav ?? []) as NavItem[];
   const cols = ((n.footerLocationColumns ?? []) as { items: NavItem[] | null }[]).map((c) => c.items ?? []);
   return {
-    site: { name: s.name as string, url: s.url as string, phone: s.phone as Link, searchAction: '/search/', locale: 'en_AU' },
+    site: { name: s.name as string, url: s.url as string, phone: s.phone as Link, whatsapp: ((s.whatsapp as string | undefined) || '+447466374523').replace(/[^+\d]/g, ''), searchAction: '/search/', locale: 'en_AU' },
     podcast: (s.latestPodcast ?? null) as { label?: string; title?: string; audioUrl?: string } | null,
     tracking: (s.tracking ?? {}) as { gtmId?: string; metaPixelId?: string; ghlChatWidgetId?: string },
     mainNav,
