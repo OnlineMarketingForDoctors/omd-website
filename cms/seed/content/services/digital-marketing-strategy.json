@@ -99,7 +99,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Do you want to drive more patients to your practice from dig",

@@ -742,7 +742,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Even if you\u2019re the best medical centre in Australia, it coun",
@@ -1052,7 +1052,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Engage with potential patients. Get more patient referrals.",

@@ -384,7 +384,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Be found in search engines. Get more interested visitors to ",
@@ -694,7 +694,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Engage with potential patients. Get more patient referrals.",

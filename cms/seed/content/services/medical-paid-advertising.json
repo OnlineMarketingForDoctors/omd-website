@@ -99,7 +99,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "For every $1 a business spends on Google Ads, they receive $",
@@ -795,7 +795,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Results are immediate as search engines will show your ad in",

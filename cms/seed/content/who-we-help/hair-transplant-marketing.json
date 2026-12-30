@@ -2317,7 +2317,7 @@
         "align": "center",
         "directionMobile": "column",
         "gap": 80,
-        "gapMobile": 0,
+        "gapMobile": 30,
         "justify": "space-between"
        },
        "style": {

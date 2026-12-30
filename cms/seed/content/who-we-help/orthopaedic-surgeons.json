@@ -395,7 +395,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "The search engine is the first place people head to when the",
@@ -705,7 +705,7 @@
       "align": "center",
       "directionMobile": "column",
       "gap": 40,
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Patients expect their doctors to have a presence and be cont",

@@ -63,10 +63,10 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<p>As they say, “a picture is worth a thousand words” and this is incredibly true with your marketing.</p><p>Images are one of the most valuable tools for getting better results from your website and marketing content.</p><p>Visitors are 80% more likely to engage with content if it’s paired with an image and 64% more likely to remember what they read or heard.</p><p><strong>Today, patients like to see things for themselves before making a decision about a treatment or service.</strong></p>"
+         "<p>As they say, \u201ca picture is worth a thousand words\u201d and this is incredibly true with your marketing.</p><p>Images are one of the most valuable tools for getting better results from your website and marketing content.</p><p>Visitors are 80% more likely to engage with content if it\u2019s paired with an image and 64% more likely to remember what they read or heard.</p><p><strong>Today, patients like to see things for themselves before making a decision about a treatment or service.</strong></p>"
         ]
        },
-       "label": "As they say, “a picture is worth a thousand words” and this ",
+       "label": "As they say, \u201ca picture is worth a thousand words\u201d and this ",
        "width": 35.0,
        "widthMobile": 100
       },
@@ -108,7 +108,7 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "As they say, “a picture is worth a thousand words” and this ",
+     "label": "As they say, \u201ca picture is worth a thousand words\u201d and this ",
      "_type": "layoutBox"
     }
    ],
@@ -186,7 +186,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>WHY DO YOU NEED <strong>MEDICAL PHOTOGRAPHY?</strong></h2><p>You likely have an “About Me” or “About Our Practice” or “About Us” page on your website. And you certainly have a thumbnail image that you use for your social media profiles. Occasionally, you might be asked to be interviewed on a blog, or an article may be written referencing you. In each of these circumstances, you may want a photograph of yourself displayed. </p><p>Using professional photography on your website and marketing gives you, your practice and your staff the unique opportunity to meet new patients in their personal environment, on their home computers or on smartphones. Here are some of the benefits of medical photography that can help bolster your marketing efforts:</p>"
+       "<h2>WHY DO YOU NEED <strong>MEDICAL PHOTOGRAPHY?</strong></h2><p>You likely have an \u201cAbout Me\u201d or \u201cAbout Our Practice\u201d or \u201cAbout Us\u201d page on your website. And you certainly have a thumbnail image that you use for your social media profiles. Occasionally, you might be asked to be interviewed on a blog, or an article may be written referencing you. In each of these circumstances, you may want a photograph of yourself displayed. </p><p>Using professional photography on your website and marketing gives you, your practice and your staff the unique opportunity to meet new patients in their personal environment, on their home computers or on smartphones. Here are some of the benefits of medical photography that can help bolster your marketing efforts:</p>"
       ]
      },
      "style": {
@@ -416,7 +416,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4>Promote Your Services With Professional Photography</h4><p>Professional photography is the best way to promote the medical services that you offer. It’s important to showcase the services you provide so patients will know what to expect before entering your offices. If your equipment and rooms are especially high quality, you might be able to attract more business.</p>"
+             "<h4>Promote Your Services With Professional Photography</h4><p>Professional photography is the best way to promote the medical services that you offer. It\u2019s important to showcase the services you provide so patients will know what to expect before entering your offices. If your equipment and rooms are especially high quality, you might be able to attract more business.</p>"
             ]
            },
            "style": {
@@ -957,7 +957,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4>Increase Your<br/>\nMarketing Potential</h4><p>It’s well known that photos are one of the best ways to increase your online reach. Businesses in the healthcare industry do not always take advantage of this opportunity. However, with the help of professional photography, you will have a whole host of diverse content ideas at your disposal.</p>"
+             "<h4>Increase Your<br/>\nMarketing Potential</h4><p>It\u2019s well known that photos are one of the best ways to increase your online reach. Businesses in the healthcare industry do not always take advantage of this opportunity. However, with the help of professional photography, you will have a whole host of diverse content ideas at your disposal.</p>"
             ]
            },
            "style": {
@@ -1517,7 +1517,7 @@
       "direction": "row",
       "align": "center",
       "directionMobile": "column",
-      "gapMobile": 0,
+      "gapMobile": 30,
       "justify": "space-between"
      },
      "label": "Our approach involves us working with you to understand your",
@@ -2605,7 +2605,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some photos we’ve created for our cosmetic and medical clients</h4>"
+       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some photos we\u2019ve created for our cosmetic and medical clients</h4>"
       ]
      },
      "style": {
@@ -4465,7 +4465,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p><strong><em>“The number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I’ve enjoyed working with both principles.”</em></strong></p>"
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
           ]
          },
          "style": {
@@ -4479,7 +4479,7 @@
            }
           ]
          },
-         "label": "“The number of requests for consultations is at least double"
+         "label": "\u201cThe number of requests for consultations is at least double"
         },
         {
          "_key": "k82af4c4882",
@@ -4612,7 +4612,7 @@
          }
         ]
        },
-       "label": "“The number of requests for consultations is at least double"
+       "label": "\u201cThe number of requests for consultations is at least double"
       },
       {
        "_type": "layoutBox",
@@ -4684,7 +4684,7 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "“The number of requests for consultations is at least double",
+     "label": "\u201cThe number of requests for consultations is at least double",
      "_type": "layoutBox"
     }
    ],
