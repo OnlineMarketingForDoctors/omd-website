@@ -2533,7 +2533,7 @@
        "<h3>Book your call with us to discuss how we can produce<br/>\n<strong>unique photography</strong> that will help you generate more patients</h3>",
        {
         "_type": "buttonLink",
-        "label": "Sounds Interesthing, Let's Talk",
+        "label": "Sounds Interesting? Let's Talk",
         "href": "/discovery-call-booking/",
         "style": "whiteBorder"
        }
