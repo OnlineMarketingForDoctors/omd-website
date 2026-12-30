@@ -1,0 +1,7469 @@
+{
+ "slug": "hair-transplant-sales-funnel",
+ "title": "Automated Sales Funnel for Hair Transplant Clinics By OMD",
+ "pageTitle": "Sales Funnel For \ufeffHair Transplant Clinics",
+ "description": "Increase patient conversions with our proven email follow-up sequence, with 10+ years of helping hair transplant clinics grow. Call us at +61 2 9191 7388.",
+ "banner": {
+  "image": {
+   "__wp": "wp-content/uploads/2020/09/default-banner.jpg",
+   "alt": "Automated Sales Funnel for Hair Transplant Clinics By OMD"
+  },
+  "heading": "DONE-FOR-YOU HAIR **TRANSPLANT\nSALES FUNNEL**",
+  "text": null,
+  "bgVideo": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/11/hero.mp4",
+  "button": {
+   "_type": "link",
+   "label": "BOOK A STRATEGY SESSION",
+   "href": "/discovery-call-booking/"
+  }
+ },
+ "sections": [
+  {
+   "_type": "featuredInSection",
+   "_key": "kdd0d24a481"
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k7aa2349206",
+   "children": [
+    {
+     "_key": "kf361b04d87",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>Unlock the Power of <strong>Sales Funnel</strong> and Double Your <br/>Consultation-to-Surgery Booking Conversion Rate</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2db9a82944",
+        "prop": "font-size",
+        "value": "42px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0455a36ef1",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k370dbcea2a",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf287a07e9d",
+        "prop": "line-height",
+        "value": "50.4px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k759741a64f",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdcabcfd21a",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k59a06477ea",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kf618794b2e",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5c9c5943b3",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kfaa233c040",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "Unlock the Power of Sales Funnel and Double Your"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "ke910659bd5",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k84b79a1049",
+       "children": [
+        {
+         "_key": "k186d339605",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Our system helps you:</strong></p><ul data-list=\"check\"><li>Drive quality prospects to your website</li><li>Warm up lukewarm prospects, getting them more interested in your services and ready to book that first consultation</li><li>Minimise no-show consultations</li><li>Address prospects\u2019 objections effectively</li><li>Establish trust and credibility</li><li>Convert more surgery bookings</li><li>Follow up with cold leads on autopilot</li><li>Implement a sales training system that helps you convert more than 50% of your incoming prospects</li></ul>",
+           {
+            "_type": "buttonLink",
+            "label": "Book a Demo Session",
+            "href": "/discovery-call-booking/",
+            "style": "whiteBorder"
+           }
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5aa43b9356",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k087847d461",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1d481e3f70",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf65bba22db",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd3f10a4d99",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21ae6676e8",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbd058ce0aa",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcca6e8dca6",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0c22a2432f",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4269173df4",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41ba2004c4",
+            "prop": "margin-bottom",
+            "value": "20px",
+            "target": "li"
+           }
+          ]
+         },
+         "label": "Our system helps you:"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 60.0,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5fb579d797",
+          "prop": "padding-top",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k5cb732054c",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k30fe3ecdc1",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2024/05/hair-transplant-sales-funnel.png",
+        "alt": "hair transplant sales funnel"
+       },
+       "displayWidth": 429,
+       "width": 40.0,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k35741ed1c5",
+        "prop": "margin-bottom",
+        "value": "60px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k9acf9f94e8",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "ke536d5bcff",
+       "children": [],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 45.0,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5fb579d797",
+          "prop": "padding-top",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k03571e23dc",
+       "children": [
+        {
+         "_key": "k0896c84ab3",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em><strong>\u201cEnquiries have gone crazy, the number of enquiries has increased by three folds ever since they started.</strong>The team and Huyen have been very responsive to support us along the way with IT problems, they are very thorough and results driven with their work. We would highly recommend them.\u201d</em></p><p><strong>James Nadin</strong><span class=\"br-keep\">\u200b</span><br/>CEO/Owner of Crown Clinic</p>",
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2020/09/James-Nadin.png",
+             "alt": "James Nadin"
+            },
+            "align": "none",
+            "width": 340
+           }
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9b1b6426f0",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfbfe7a1f60",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4bf16992ef",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k00eba31dff",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k479edc7d0c",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1638ca3aef",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "\u201cEnquiries have gone crazy, the number of enquiries has incr"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 55.0,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kaaa4424f21",
+          "prop": "padding-right",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5fb579d797",
+          "prop": "padding-top",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kf94686b8e4",
+        "prop": "margin-top",
+        "value": "-20px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2024/05/grey-splash-bg.svg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k099190162c",
+      "prop": "background-position",
+      "value": "0% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5f7babb3f9",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "kcd3dc8b6cf",
+   "children": [
+    {
+     "_key": "k5258aed0f0",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>Have Your <strong>Hair Transplant Prospects</strong> Gone Cold? <br/>Worried They've Decided to Go to Turkey Instead?</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6c03b6b8e9",
+        "prop": "font-size",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kce594f39f0",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kee91486627",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf9d3f16743",
+        "prop": "line-height",
+        "value": "48px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3bd3651191",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3cb81faa3b",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8ccf87ba2f",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4477e9283a",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc5a7eb4726",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6f537fab68",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "Have Your Hair Transplant Prospects Gone Cold?"
+    },
+    {
+     "_key": "k156f025f0c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>We understand how frustrating it is to send a prospective patient a quotation, only to have them ghost you, making it impossible to reach them or even have them turn up for their consultation.</p><p>The main problem for hair transplant clinics with low conversion rates from enquiry to consultation and procedure booking is the lack of a clear sales process that attracts and turns cold leads into fully engaged patients.</p><p>Recognising this persistent problem, we\u2019ve drawn on our experience working with hair transplant clinics worldwide to create a product that will help you fix this issue once and for all.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9263cfe483",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcd6ead9a36",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k77edadc5ef",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kccf82b20e3",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1ce5e1292e",
+        "prop": "line-height",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3f8524b7ed",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke7916d0d71",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ]
+     },
+     "label": "We understand how frustrating it is to send a prospective pa"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k11c0826db8",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kf86fab68f0",
+       "children": [
+        {
+         "_key": "kb5fae7b0ec",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/05/hair-transplant-sales-funnel-results.png",
+          "alt": "hair transplant sales funnel results"
+         },
+         "displayWidth": 597
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 55.0,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5fb579d797",
+          "prop": "padding-top",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k7a0e3ccdfe",
+       "children": [
+        {
+         "_key": "k97e4be742a",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h3>Crown Clinic</h3>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k64f2a55037",
+            "prop": "font-size",
+            "value": "32px",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6a1879984b",
+            "prop": "font-weight",
+            "value": "500",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k432f7fc076",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kba9cc82e54",
+            "prop": "line-height",
+            "value": "38.4px",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k770906d52c",
+            "prop": "margin-bottom",
+            "value": "40px",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbe0a0c3b1c",
+            "prop": "margin-top",
+            "value": "0px",
+            "target": "h3"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kdd04b7d764",
+            "prop": "font-size",
+            "value": "28px",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf96a68bf7f",
+            "prop": "line-height",
+            "value": "33.6px",
+            "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6b625ac52b",
+            "prop": "margin-bottom",
+            "value": "20px",
+            "target": "h3"
+           }
+          ]
+         },
+         "label": "Crown Clinic"
+        },
+        {
+         "_key": "k620f80cb42",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>Results after an initial 6-month campaign:</strong></p><ul data-list=\"check\"><li>A 75 % increase in total monthly web traffic</li><li>An 89 % increase in organic traffic</li><li>A 314 % increase in social traffic</li><li>A 97 % increase in Google ads traffic</li><li>A 603 % increase in leads</li><li>A 300 % increase in new patient number</li></ul>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k462159b65d",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3204226701",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0bc51cf6e5",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbe1dee03bb",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k31e208a794",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfddf15ab32",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k06c92b409d",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0b71ac8aeb",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka86a027d0e",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke9453b6c59",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc2b00c9260",
+            "prop": "margin-bottom",
+            "value": "20px",
+            "target": "li"
+           }
+          ]
+         },
+         "label": "Results after an initial 6-month campaign:"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 45.0,
+       "widthMobile": 100
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kf94686b8e4",
+        "prop": "margin-top",
+        "value": "-20px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5f3b6705ee",
+      "prop": "background-color",
+      "value": "rgb(245, 245, 245)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k3746b45e9e",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k68a9e49bbc",
+   "children": [
+    {
+     "_key": "kd6ddaeb81f",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>Sales Funnel For <strong>Hair Transplant Clinics</strong>\n</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k546a214419",
+        "prop": "margin-bottom",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e3b3bd6a2",
+        "prop": "font-size",
+        "value": "42px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb5d7cadf73",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf4ede0cdc0",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k83814b7bf6",
+        "prop": "line-height",
+        "value": "50.4px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd017722e7c",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kde2a514d02",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9aa9b51b2d",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc5d47f47ba",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kff0f04e0f1",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k03de1e19c6",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "Sales Funnel For Hair Transplant Clinics"
+    },
+    {
+     "_key": "k0a4d2f635b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><strong>Attract the Right Prospects, Reduce No-Shows, and <br/>Improve Your Procedure Booking Conversion Rate</strong></h4><p>With over a decade of experience helping hair transplant clinics of all sizes become industry leaders in their countries, we\u2019re now offering you the exact formula that helps our clients become busier than ever.</p><p><strong>OUR COMPLETE HAIR TRANSPLANT BOOKING GENERATION SYSTEM INCLUDES:</strong></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke5751c3628",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3a72572634",
+        "prop": "font-size",
+        "value": "24px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8c257daaed",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka5718cfa90",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc9c9367d89",
+        "prop": "line-height",
+        "value": "28.8px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4abb8fe403",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k01d281e856",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcf6ce26525",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kee62551ddb",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0ab0af828b",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2176d9d6cb",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8e1190af70",
+        "prop": "line-height",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8f6d0adc11",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8d5ee826ad",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k0dd7750097",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h4"
+       }
+      ]
+     },
+     "label": "Attract the Right Prospects, Reduce No-Shows, and"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k822ea8fe58",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kc4032e8f70",
+       "children": [
+        {
+         "_key": "ka7fa1c2622",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/High-performing-landing-pages-that-convert-prospects-into-warm-hair-transplant-leads.png",
+          "alt": "High-performing landing pages that convert prospects into warm hair transplant leads"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k65c9780f0e",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>High-performing landing pages that convert prospects into warm hair transplant leads</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kec8ffbc705",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k016768bc85",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5d2351bb63",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka40871dd10",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7fe459dc91",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf6a37ecb74",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb0c1dca473",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "High-performing landing pages that convert prospects into wa"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb3447eeefd",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5c363632f9",
+          "prop": "margin-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5fcabccde0",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k8c38eee845",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k01d96afcdf",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kba26484a5b",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc5f0f21383",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k609cc212f6",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kefca06f129",
+       "children": [
+        {
+         "_key": "ke4ef847c1e",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Exclusive-access-to-our-library-of-top-performing-Google-ad-copy-display-banners-and-social-media-creative-ads-that-attract-prospects-like-magnets.png",
+          "alt": "Exclusive access to our library of top-performing Google ad copy, display banners, and social media creative ads that attract prospects like magnets"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kb98f7207cf",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Exclusive access to our library of top-performing Google ad copy, display banners, and social media creative ads that attract prospects like magnets</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3f16d93c34",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kce384c3c01",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k64e63175c1",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc575022595",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0aacf26ffe",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbcd6ee2cac",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k899ecae0db",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Exclusive access to our library of top-performing Google ad "
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5da941b588",
+          "prop": "margin-left",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kbd1c621275",
+          "prop": "margin-right",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kaea25fa322",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k185119fa91",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k754f1c4c32",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k17b7c312db",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k351e2a96b2",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3e1a04b140",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k467faa6b17",
+       "children": [
+        {
+         "_key": "k4a0acc810a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/A-list-of-lucrative-keywords-essential-for-your-Google-Ads-and-SEO-campaigns-to-generate-high-quality-hair-transplant-leads.png",
+          "alt": "A list of lucrative keywords essential for your Google Ads and SEO campaigns to generate high-quality hair transplant leads"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kbfa4824c8c",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Impress prospects on how professional your organisation is compared to other clinics who have fewer touch points in their sales process</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6d9f5b4e36",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2c04acdbd0",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21c50b0de0",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k07ce69846d",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k27849b4191",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc1311c6df7",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k99fe445909",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Impress prospects on how professional your organisation is c"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka4b08ce329",
+          "prop": "margin-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc6619d38bb",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k566c217502",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k966f8a77bd",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka16be4dbb0",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3042c3c503",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kbccf8858ec",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke8a971de13",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka8892fb7e5",
+        "prop": "margin-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kad45318527",
+        "prop": "margin-top",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k67a212af22",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k49a9cfdbf0",
+       "children": [
+        {
+         "_key": "kcaf4d95b13",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/A-compilation-of-article-topics-proven-to-drive-tens-of-thousands-of-high-quality-visitors-to-our-clients-websites-monthly.png",
+          "alt": "A compilation of article topics proven to drive tens of thousands of high-quality visitors to our clients' websites monthly"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k2cf5e3ccde",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>A compilation of article topics proven to drive tens of thousands of high-quality visitors to our clients\u2019 websites monthly</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k514e98ffcd",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6f18b05d54",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kda4ffcc5c8",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbef0897d4c",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka3a727c8fb",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcdfdcf85e8",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8bad2153ea",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "A compilation of article topics proven to drive tens of thou"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9651448d79",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka8b2d46845",
+          "prop": "margin-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k90695da6e2",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5959f2605a",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9fd2c3f779",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0b9a7318c4",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0787a6b759",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k852334df5a",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k9109773c9f",
+       "children": [
+        {
+         "_key": "k44fcff8ede",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Content-topics-and-lead-magnets-covering-all-3-stages-of-the-prospects-buyer-journey.png",
+          "alt": ""
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k04180c5394",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Content topics and lead magnets covering all 3 stages of the prospect\u2019s buyer journey</p><p>Awareness <span class=\"br-keep\">\u200b</span><br/>Consideration <span class=\"br-keep\">\u200b</span><br/>Conversion</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7ac35982c2",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8cf45c0278",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k31991ad551",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7e19e530f2",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbd895ed1fd",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf883c36d55",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9c6c886683",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Content topics and lead magnets covering all 3 stages of the"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e1c787a",
+          "prop": "margin-left",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1247d567a9",
+          "prop": "margin-right",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k92b3fe94e7",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k2cdaff7bb3",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1e5a214675",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8824f2a485",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7dbba66498",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k89f0b8268f",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k6c421426fd",
+       "children": [
+        {
+         "_key": "k054dad3deb",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Access-to-our-email-templates-for-automated-prospect-follow-up-saving-you-and-your-staff-valuable-time.png",
+          "alt": ""
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kcd8cb2c087",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Access to our email templates for automated prospect follow-up, saving you and your staff valuable time.</p>"
+          ]
+         },
+         "more": {
+          "__parts": [
+           "<ul><li>Email follow-up sequences for all 3 stages of the sales process (discovery, 1st and 2nd follow-up consultation, and closing)</li><li>Follow-up emails and SMS for existing patients and prospects after 3, 6, and 12 months</li><li>Email content options for both doctor-led and technician-led clinics</li><li>Email content sequences for lead magnets (e.g., ebooks, baldness calculators) to nurture prospects and convert them into consultations or bookings</li><li>Ready-to-use emails and SMS messages that you can set up in minutes to automatically nurture and grow your prospective patient list</li></ul>"
+          ]
+         },
+         "moreLabel": "Read More",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd16cd01c74",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9bbb99c593",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k020126980a",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbaa549bc5e",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "keeba432bd8",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdb660ba0c0",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kef234ed8cd",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka5b4dd9e12",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb301f0bc37",
+            "prop": "font-weight",
+            "value": "400",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5f99a06e87",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1de97fd29e",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7ff3c91d78",
+            "prop": "margin-bottom",
+            "value": "15px",
+            "target": "li"
+           }
+          ]
+         },
+         "label": "Access to our email templates for automated prospect follow-"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c19a65a6b",
+          "prop": "margin-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd16702622f",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k59881a3818",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kf48c5f8afa",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc7fe60d47c",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1709791a9f",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc5b9bc32b1",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k23f6ca6397",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka8892fb7e5",
+        "prop": "margin-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kad45318527",
+        "prop": "margin-top",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k195655bca2",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "k5567f6726e",
+       "children": [
+        {
+         "_key": "k7c52897c6a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Answers-to-all-possible-questions-and-objections.png",
+          "alt": "Answers to all possible questions and objections a prospect may have, including critical ones you might not be aware of, making prospects more ready to book and easier for you or your staff to close"
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kf660b021f3",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Answers to all possible questions and objections a prospect may have, including critical ones you might not be aware of, making prospects more ready to book and easier for you or your staff to close</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9f1f4d6d7b",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdaeb8bb42c",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9b020bcedb",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfdaf55e130",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kaae12fd89e",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k77a9c4dbb7",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke841cafe8c",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Answers to all possible questions and objections a prospect "
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k20d8973942",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1d962ec1bc",
+          "prop": "margin-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4d17c6ffce",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ke4281c27a6",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5edd8b372a",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka709bf2674",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb0d6e840ff",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0e42de64f5",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kfca784f93e",
+       "children": [
+        {
+         "_key": "k54569e5602",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Follow-up-processes-that-impress-prospects-with-your-organisations-professionalism-compared-to-clinics-with-fewer-touchpoints.png",
+          "alt": ""
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "k4646bb13b9",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Follow-up processes that impress prospects with your organisation\u2019s professionalism compared to clinics with fewer touchpoints</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb10dff41f2",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0262421bf1",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1b421b448a",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1944db96e7",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k32b70560d2",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3910e4dfba",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8ac92b107e",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Follow-up processes that impress prospects with your organis"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb78e122013",
+          "prop": "margin-left",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1cfe1f86ac",
+          "prop": "margin-right",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ked82fbd127",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd3af78391a",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9b0fcfa2b6",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc809559a6c",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc5f8af4ce3",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5f2e36a8ac",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kadfd646df6",
+       "children": [
+        {
+         "_key": "k147520184a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k7666f2e098",
+            "prop": "margin-top",
+            "value": "-40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Comprehensive-telephone-and-in-person-consultation-sales-training-system-to-help-you-convert-more-than-50-of-your-incoming-prospects.png",
+          "alt": ""
+         },
+         "displayWidth": 160
+        },
+        {
+         "_key": "kcc3004f6c2",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Comprehensive telephone and in-person consultation sales training system to help you convert more than 50% of your incoming prospects</p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8820f9dc67",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfed619b325",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k24e3111d08",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3541ba25cc",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf98befc3de",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4dfa7f7b31",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf97593d449",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Comprehensive telephone and in-person consultation sales tra"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2fa9767fa9",
+          "prop": "background-color",
+          "value": "rgb(255, 255, 255)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb96e950e4c",
+          "prop": "box-shadow",
+          "value": "rgba(0, 0, 0, 0.15) 0px 0px 10px 0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka184e9a36a",
+          "prop": "margin-left",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k660a2f3144",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3ef7212e81",
+          "prop": "width",
+          "value": "calc(100% - 20px)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k1e367af6dc",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9ce6c2415f",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k66c1fc22d7",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8e23026ae5",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka8892fb7e5",
+        "prop": "margin-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k35741ed1c5",
+        "prop": "margin-bottom",
+        "value": "60px"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kad45318527",
+        "prop": "margin-top",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k3b1edb5fe5",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>We provide you with a system to scale your website from under 1,000 visitors to over 22,000 visitors and the sales pipeline to grow from a single-doctor clinic to a team of 10 technicians and doctors.</p><p>Consider the potential: converting even a fraction of these visitors could significantly boost your booking numbers, ensuring a steady stream of new patients/clients.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k1663d870a0",
+        "prop": "padding-right",
+        "value": "91.1875px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc8ae0e1103",
+        "prop": "padding-left",
+        "value": "91.1875px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kfca16ecce0",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf5fabd5fee",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k75f1690c16",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k98a83c7be2",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k75ecf3a349",
+        "prop": "line-height",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k59422aaf49",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k494afc3ec7",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke1c81eb5a5",
+        "prop": "padding-right",
+        "value": "0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k231d0d4b9b",
+        "prop": "padding-left",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "We provide you with a system to scale your website from unde"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k2fa9767fa9",
+      "prop": "background-color",
+      "value": "rgb(255, 255, 255)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k46f5c7da8f",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k7ed21b04c0",
+   "children": [
+    {
+     "_key": "kbf649f0d9c",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>About <strong>Online Marketing For Doctors</strong> - Your <br/>World-Leading Hair Transplant Marketing Expert</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k18bf779720",
+        "prop": "font-size",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kee19dafd51",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3aaf0d5edf",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kad50094d44",
+        "prop": "line-height",
+        "value": "48px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka63b20e746",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k73a885daee",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10651ca242",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc7a516edc4",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k59396ab4b5",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8e6fe70c75",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "About Online Marketing For Doctors - Your"
+    },
+    {
+     "_key": "k764865f41e",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>Online Marketing For Doctors, founded in 2011, has a clear mission: connecting patients with the best hair transplant providers in their countries. We\u2019ve served clients from Australia, New Zealand, UK, US, Canada, Singapore, and India, helping them grow and scale their practices.</p><p>We help hair transplant clinics worldwide generate more new patients through our proven sales funnel, offering you an expert lead generation system for less than the monthly cost of an entry-level employee.</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcf331f7e15",
+        "prop": "padding-right",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6b331e2301",
+        "prop": "padding-left",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0b549558e2",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8acaa3f5ef",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k42d1d6c123",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k65d327e938",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka778b2500f",
+        "prop": "line-height",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3ca5af8f4a",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k83565ae547",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke1c81eb5a5",
+        "prop": "padding-right",
+        "value": "0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k231d0d4b9b",
+        "prop": "padding-left",
+        "value": "0px"
+       }
+      ]
+     },
+     "label": "Online Marketing For Doctors, founded in 2011, has a clear m"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "ka95266c39f",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "ke6d7c7b0f3",
+       "children": [
+        {
+         "_key": "k5c33ca24aa",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/Dr-Malay-Mehta.jpg",
+          "alt": "Dr Malay Mehta"
+         },
+         "displayWidth": 464
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 45.965,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k6b331e2301",
+          "prop": "padding-left",
+          "value": "60px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3d9cf332d0",
+       "children": [
+        {
+         "_key": "kb46311177b",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><em>\u201cReally happy with the service and definitely going to opt for more services from their end.<strong> Have selected them for my clinic marketing before trying 6 agencies in the past. </strong>So I was apprehensive and skeptical about the work but not only they met the expectation but I would say they have <strong>outperformed my expectation</strong>. Thank you\u201d</em></p><p><strong>Dr Malay Mehta</strong><span class=\"br-keep\">\u200b</span><br/>Malay Mehta Aesthetic Clinic</p>",
+           {
+            "_type": "inlineImage",
+            "image": {
+             "__wp": "wp-content/uploads/2020/10/dr-malay-mehta-signature.png",
+             "alt": "dr malay mehta signature"
+            },
+            "align": "none",
+            "width": 410
+           }
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k234059d3f3",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kab1020989e",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1e899c63b9",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf1bd38615e",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke8c442dd9b",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1f8a0b2aa4",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "\u201cReally happy with the service and definitely going to opt f"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 54.035,
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka6963f8aa9",
+          "prop": "padding-top",
+          "value": "50px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdba7b269e6",
+          "prop": "padding-right",
+          "value": "50px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b02726add",
+          "prop": "padding-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kffa7a70f02",
+          "prop": "padding-left",
+          "value": "110px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k07c3dd28dc",
+          "prop": "border-top",
+          "value": "1px solid rgb(191, 190, 190)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5b777413a0",
+          "prop": "border-right",
+          "value": "1px solid rgb(191, 190, 190)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7faf033492",
+          "prop": "border-bottom",
+          "value": "1px solid rgb(191, 190, 190)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k522cc788d4",
+          "prop": "border-left",
+          "value": "1px solid rgb(191, 190, 190)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd16ed30183",
+          "prop": "margin-left",
+          "value": "-60px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9461f5591c",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc2f31dca3c",
+          "prop": "width",
+          "value": "calc(54.035% - -60px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k726c14310e",
+          "prop": "margin-top",
+          "value": "60px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k93c9ae6ada",
+          "prop": "border-top",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kbb703fc3fc",
+          "prop": "border-right",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4baf091262",
+          "prop": "border-bottom",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k02675f076e",
+          "prop": "border-left",
+          "value": "none"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5fb579d797",
+          "prop": "padding-top",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka00e99afce",
+          "prop": "padding-bottom",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdc2bf9f61c",
+          "prop": "margin-left",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k12d287ed46",
+          "prop": "margin-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1a214e7fea",
+          "prop": "width",
+          "value": "calc(100% - 0px)"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd9a7389c05",
+          "prop": "margin-top",
+          "value": "0px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kf94686b8e4",
+        "prop": "margin-top",
+        "value": "-20px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5f3b6705ee",
+      "prop": "background-color",
+      "value": "rgb(245, 245, 245)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k347224c320",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k38de3f7d22",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "kb0f8347522",
+     "children": [],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 50.0,
+     "widthMobile": 100
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k2260ad6cd8",
+     "children": [
+      {
+       "_key": "k9d95d96fdc",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h3>Is This Sales Funnel <strong>For You?</strong></h3>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf6cb1d7cda",
+          "prop": "font-size",
+          "value": "32px",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5f420697e9",
+          "prop": "font-weight",
+          "value": "500",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke82d85acb1",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k12708f77b7",
+          "prop": "line-height",
+          "value": "38.4px",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb191d23f1d",
+          "prop": "margin-bottom",
+          "value": "40px",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf2f273ee17",
+          "prop": "margin-top",
+          "value": "0px",
+          "target": "h3"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1e27bcb4e2",
+          "prop": "font-size",
+          "value": "28px",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5a238c20d4",
+          "prop": "line-height",
+          "value": "33.6px",
+          "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k658dc53ed4",
+          "prop": "margin-bottom",
+          "value": "20px",
+          "target": "h3"
+         }
+        ]
+       },
+       "label": "Is This Sales Funnel For You?"
+      },
+      {
+       "_key": "kc4f5333969",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<p>This Sales Funnel is the product of our accumulated experience over 10 years of helping hair transplant clinics double, or even triple, their yearly sales numbers.</p><p><strong>This sales funnel is for you if:</strong></p><ul data-list=\"check\"><li>You believe in the power of digital marketing but haven\u2019t quite got it working well for you yet</li><li>You want to take shortcuts, skip the trial and error, and see a faster return on your marketing investment</li><li>You have a marketing team that needs more guidance from hair transplant marketing experts to achieve market domination</li><li>You simply want to be the busiest and most profitable clinic in your area</li></ul><p><strong>This sales funnel is not for you if:</strong></p><ul data-list=\"check\"><li>You\u2019re unwilling to follow our process step by step</li><li>You want a quick fix without giving yourself time to properly implement our sales funnel</li></ul>"
+        ]
+       },
+       "label": "This Sales Funnel is the product of our accumulated experien",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka58c476444",
+          "prop": "font-weight",
+          "value": "600",
+          "target": "p strong, li strong"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k55d9d85fc8",
+          "prop": "font-size",
+          "value": "18px",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdb5eb2367a",
+          "prop": "font-weight",
+          "value": "300",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k85bd1dde5c",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4ee5a1706c",
+          "prop": "line-height",
+          "value": "27px",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc9f5d34c1f",
+          "prop": "margin-bottom",
+          "value": "30px",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0e274d9b29",
+          "prop": "font-size",
+          "value": "18px",
+          "target": "li"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k95b4a9eb05",
+          "prop": "font-weight",
+          "value": "300",
+          "target": "li"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k64032e09e9",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)",
+          "target": "li"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6f90ced86c",
+          "prop": "line-height",
+          "value": "27px",
+          "target": "li"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1cd3cc0b86",
+          "prop": "margin-bottom",
+          "value": "20px",
+          "target": "li"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 50.0,
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d74089aef",
+        "prop": "padding-bottom",
+        "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf7ee91544e",
+        "prop": "background-color",
+        "value": "rgba(255, 255, 255, 0.89)"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "row",
+    "directionMobile": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2024/10/candidates-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kde8b87738c",
+      "prop": "background-color",
+      "value": "rgb(51, 51, 51)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5fb579d797",
+      "prop": "padding-top",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka00e99afce",
+      "prop": "padding-bottom",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kefa1bff349",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k72baa9d520",
+   "children": [
+    {
+     "_key": "kd564f34fdb",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>How <strong>OMD Can Help You</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2e47461a4d",
+        "prop": "font-size",
+        "value": "42px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kebe18797a7",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0d47230282",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4a0d59a478",
+        "prop": "line-height",
+        "value": "50.4px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7f1a2d6eb0",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd6becedf8e",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0e55902dcd",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k6ae6cfae45",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kea418e2d02",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k42c87d4be0",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "How OMD Can Help You"
+    },
+    {
+     "_key": "k0158a57348",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4><strong>We offer two ways to help you:</strong></h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0b1262757b",
+        "prop": "font-size",
+        "value": "24px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kebcb9a86cc",
+        "prop": "font-weight",
+        "value": "700",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4a79d305f5",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k99ad16b51c",
+        "prop": "line-height",
+        "value": "28.8px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb29f2e6006",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcfaacb6df8",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb457e52d4e",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h4"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k29090bdf5a",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h4"
+       }
+      ]
+     },
+     "label": "We offer two ways to help you:"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k754ff83cc3",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "kd4a9913780",
+       "children": [
+        {
+         "_key": "k454a7c6e00",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/1.svg",
+          "alt": "1"
+         },
+         "displayWidth": 28
+        },
+        {
+         "_key": "k99db29e640",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>We provide the complete sales funnel with all templates for you to execute yourself</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5ec412dc71",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6d384b06c6",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd7fcf06a51",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5fa1f9a1c6",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6a08277bbb",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfab02abddf",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5ac55b4a84",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "We provide the complete sales funnel with all templates for "
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k1eb0df1ef3",
+          "prop": "padding-top",
+          "value": "60px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k3e665afa8f",
+       "children": [
+        {
+         "_key": "k5f97be8ea4",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<h4><strong>We offer two ways to help you:</strong></h4>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcb19b4eeb7",
+            "prop": "font-size",
+            "value": "24px",
+            "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k31aed05da2",
+            "prop": "font-weight",
+            "value": "700",
+            "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4b6641a522",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5fad14d137",
+            "prop": "line-height",
+            "value": "28.8px",
+            "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd3d55769a2",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6d9d7a560d",
+            "prop": "text-align",
+            "value": "center",
+            "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd30e9e8477",
+            "prop": "margin-top",
+            "value": "0px",
+            "target": "h4"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k3dc206fcca",
+            "prop": "margin-bottom",
+            "value": "20px",
+            "target": "h4"
+           }
+          ]
+         },
+         "label": "We offer two ways to help you:"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcf331f7e15",
+          "prop": "padding-right",
+          "value": "60px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6b331e2301",
+          "prop": "padding-left",
+          "value": "60px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k410f1c0888",
+       "children": [
+        {
+         "_key": "k4b0e873e6a",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/2.svg",
+          "alt": ""
+         },
+         "displayWidth": 42
+        },
+        {
+         "_key": "k7668065c30",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p><strong>You can sign up for our Fast Growth Programme, and we\u2019ll do all the work for you</strong></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1bc0864767",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2f5109c90d",
+            "prop": "font-size",
+            "value": "20px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcea32ca467",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k43b61baa57",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd84ab11d07",
+            "prop": "line-height",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k137606c390",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf3a6088381",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "You can sign up for our Fast Growth Programme, and we\u2019ll do "
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k1eb0df1ef3",
+          "prop": "padding-top",
+          "value": "60px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2a4ff70061",
+          "prop": "padding-right",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "bgImage": {
+       "__wp": "wp-content/uploads/2024/10/two-way-bg.png",
+       "alt": ""
+      },
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k35741ed1c5",
+        "prop": "margin-bottom",
+        "value": "60px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kca17ef8a06",
+        "prop": "background-size",
+        "value": "100% auto"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke70e458807",
+        "prop": "background-position",
+        "value": "50% 50%"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcaac7df210",
+        "prop": "background-repeat",
+        "value": "no-repeat"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k351c5d2527",
+        "prop": "background-image",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    },
+    {
+     "_key": "k4c5fcd1fa3",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p>If these options sound good, book a demo session where one of our digital growth consultants will walk you through our sales funnel product and show you how to accelerate your patient growth this month.</p>",
+       {
+        "_type": "buttonLink",
+        "label": "Sounds Good, Let\u2019s Talk",
+        "href": "/discovery-call-booking/",
+        "style": "whiteBorder"
+       }
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb71fba87ab",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kce61629bb5",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9ce3c629f2",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8a5565b136",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kac7a596184",
+        "prop": "line-height",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5c83287ebc",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd032d3d948",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ]
+     },
+     "label": "If these options sound good, book a demo session where one o"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2024/05/grey-splash-bg.svg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k099190162c",
+      "prop": "background-position",
+      "value": "0% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kf6bc17b532",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "kf38f5bf94e",
+   "children": [
+    {
+     "_key": "k9604bd6f8b",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>Our Successful <strong>Case Studies</strong></h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k021be50507",
+        "prop": "font-size",
+        "value": "42px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d1dfabd80",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf3983622a0",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0e4ff66387",
+        "prop": "line-height",
+        "value": "50.4px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k652e07615f",
+        "prop": "text-transform",
+        "value": "uppercase",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1993baed0b",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5f54cbd457",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84c004b9ef",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka306b80d61",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4bb5612c10",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcd9a80747d",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "OUR SUCCESSFUL CASE STUDIES"
+    },
+    {
+     "_key": "k15466438e9",
+     "_type": "layoutHtml",
+     "html": "<div class=\"videos-slider\"><div>\n\t\t\t\t\t\t<div class=\"video-item\">\n\t\t\t\t\t\t\t<p><a href=\"https://onlinemarketingfordoctors.com/case-studies/crown-clinic/\" data-wpel-link=\"internal\"><img decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/crown-clinic-case-study-thumbnail-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"crown clinic case study\"><noscript><img loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/crown-clinic-case-study-thumbnail-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"crown clinic case study\" /></noscript></a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-title\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/crown-clinic/\" data-wpel-link=\"internal\">How We Helped Crown Clinic Increase the Number of Patients by 300% in 6 Months</a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-link\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/crown-clinic/\" data-wpel-link=\"internal\">Read More<i class=\"fal fa-angle-right\"></i></a></p>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<div>\n\t\t\t\t\t\t<div class=\"video-item\">\n\t\t\t\t\t\t\t<p><a href=\"https://onlinemarketingfordoctors.com/case-studies/dr-malay-mehta/\" data-wpel-link=\"internal\"><img decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2024/02/Dr-Malay-Mehta-case-study-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"Dr Malay Mehta case study\"><noscript><img loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2024/02/Dr-Malay-Mehta-case-study-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"Dr Malay Mehta case study\" /></noscript></a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-title\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/dr-malay-mehta/\" data-wpel-link=\"internal\">How We Helped Dr Malay Mehta Increase The Number Of Patient Enquiries By 168% In 12 Months</a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-link\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/dr-malay-mehta/\" data-wpel-link=\"internal\">Read More<i class=\"fal fa-angle-right\"></i></a></p>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>",
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/12/reviews-important-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "100px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "100px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6f3b0927ad",
+      "prop": "background-size",
+      "value": "cover"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcf331f7e15",
+      "prop": "padding-right",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k6b331e2301",
+      "prop": "padding-left",
+      "value": "60px"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ke1c81eb5a5",
+      "prop": "padding-right",
+      "value": "0px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k231d0d4b9b",
+      "prop": "padding-left",
+      "value": "0px"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k492585e49f",
+   "children": [
+    {
+     "_type": "layoutBox",
+     "_key": "k2244dc5754",
+     "children": [
+      {
+       "_key": "k6475055e25",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h2>See <strong>BEFORE &amp; AFTER</strong> RESULTS</h2>"
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kcc5d9ddcb9",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3b903ec802",
+          "prop": "font-size",
+          "value": "42px",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "keb6817a77b",
+          "prop": "font-weight",
+          "value": "500",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kbb9a61b57f",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k55086d3e93",
+          "prop": "line-height",
+          "value": "50.4px",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc8ec77547e",
+          "prop": "text-transform",
+          "value": "uppercase",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke2df019b60",
+          "prop": "margin-bottom",
+          "value": "40px",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4d6fb46807",
+          "prop": "text-align",
+          "value": "center",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka369ed25bd",
+          "prop": "margin-top",
+          "value": "0px",
+          "target": "h2"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k30fe3ecdc1",
+          "prop": "margin-bottom",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1d1375d6c0",
+          "prop": "font-size",
+          "value": "28px",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb2e4ab4af1",
+          "prop": "line-height",
+          "value": "33.6px",
+          "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5d279a915a",
+          "prop": "margin-bottom",
+          "value": "20px",
+          "target": "h2"
+         }
+        ]
+       },
+       "label": "SEE BEFORE & AFTER RESULTS"
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "kcc4358f014",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k6b96dd378f",
+         "children": [
+          {
+           "_key": "k8b55c315d9",
+           "_type": "layoutHtml",
+           "html": "<video muted=\"\" loop=\"\" autoplay=\"\" width=\"1080\" height=\"1080\" poster=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/lead-gen-video-poster.jpg\" style=\"box-shadow: 0 30px 30px #ccc;\"><source src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/lead-gen-video.mp4\" type=\"video/mp4\"></video>",
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           }
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kc67ab79c34",
+            "prop": "padding-top",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a4ff70061",
+            "prop": "padding-right",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kadca2ee20c",
+            "prop": "padding-left",
+            "value": "10px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "ke1c81eb5a5",
+            "prop": "padding-right",
+            "value": "0px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k231d0d4b9b",
+            "prop": "padding-left",
+            "value": "0px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kd04ecc9aa6",
+         "children": [
+          {
+           "_key": "k2344bc9b97",
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb48581f685",
+              "prop": "font-size",
+              "value": "20px"
+             }
+            ]
+           },
+           "_type": "layoutBox",
+           "label": "Results slider",
+           "slider": true,
+           "layout": {
+            "direction": "row"
+           },
+           "children": [
+            {
+             "_type": "layoutImage",
+             "_key": "k0e656294ce",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
+              "alt": "Increased Number of Enquiries For Crown Clinic"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "k82c1eb455e",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
+              "alt": "Increased Number of Enquiries For Crown Clinic"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "k42b7a779a1",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
+              "alt": "6 month result for Crown Clinic from march to aug 2020"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "ka1f3529256",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
+              "alt": "6 month result for Crown Clinic from march to aug 2020"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "k4d031ef85c",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
+              "alt": "Traffic & Conversion Performance Over The Last 6 Months"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "k76db6b59c0",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
+              "alt": "Traffic & Conversion Performance Over The Last 6 Months"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "k7a021d2439",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
+              "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
+             }
+            },
+            {
+             "_type": "layoutImage",
+             "_key": "k02f89c232b",
+             "image": {
+              "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
+              "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
+             }
+            }
+           ]
+          }
+         ],
+         "layout": {
+          "direction": "column"
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kc67ab79c34",
+            "prop": "padding-top",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7d74089aef",
+            "prop": "padding-bottom",
+            "value": "10px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k065f00b992",
+            "prop": "padding-left",
+            "value": "30px"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "k231d0d4b9b",
+            "prop": "padding-left",
+            "value": "0px"
+           }
+          ]
+         }
+        }
+       ],
+       "layout": {
+        "direction": "row",
+        "directionMobile": "column"
+       }
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ke8d40acc35",
+        "prop": "padding-top",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k97281181ab",
+        "prop": "padding-right",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9b50cd43c1",
+        "prop": "padding-bottom",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k234d597f1f",
+        "prop": "padding-left",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fa9767fa9",
+        "prop": "background-color",
+        "value": "rgb(255, 255, 255)"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "ke838037f0c",
+        "prop": "padding-top",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2a4ff70061",
+        "prop": "padding-right",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4ff2d043f9",
+        "prop": "padding-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k065f00b992",
+        "prop": "padding-left",
+        "value": "30px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k83a4e0b62e",
+      "prop": "padding-bottom",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka0fb8ec7d7",
+      "prop": "background-color",
+      "value": "rgb(244, 246, 247)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4ff2d043f9",
+      "prop": "padding-bottom",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4f849671e9",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   },
+   "anchorId": "ba"
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k3a876e157f",
+   "children": [
+    {
+     "_key": "k1e57d1bcb8",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<p data-align=\"center\"><em>\u201cOver the last 12 months,\u00a0<strong>we have increased the web traffic by over 100%</strong>\u00a0and also increased the conversion by over 100%.\u201d</em></p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc4c3df873e",
+        "prop": "font-size",
+        "value": "24px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc66e08b400",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd749e8661d",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k912d5bd31f",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2fac054305",
+        "prop": "font-size",
+        "value": "24px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4d80dd64e7",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4e0ab46300",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k02fe9ca8d7",
+        "prop": "line-height",
+        "value": "36px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdb074018ba",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd13b9cf5bb",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ]
+     },
+     "label": "\u201cOver the last 12 months,\u00a0we have increased the web traffic "
+    },
+    {
+     "_key": "k844dc021ea",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       {
+        "_type": "inlineImage",
+        "image": {
+         "__wp": "wp-content/uploads/2021/09/dr-naveen-somia.png",
+         "alt": "dr naveen somia"
+        },
+        "align": "none",
+        "width": 80
+       },
+       "<p> Dr. Naveen Somia Dr. Naveen Somia / MBBS, PhD, FRACS Plastic Surgeon</p>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k10bce8d370",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k55e7f8e08b",
+        "prop": "color",
+        "value": "inherit",
+        "target": "h1, h2, h3, h4, h5, h6"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0fbecf3e86",
+        "prop": "font-weight",
+        "value": "600",
+        "target": "p strong, li strong"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke45e328a7b",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbb6ecdd49c",
+        "prop": "font-weight",
+        "value": "300",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kea6e5290a2",
+        "prop": "color",
+        "value": "rgb(255, 255, 255)",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k02acaebe22",
+        "prop": "line-height",
+        "value": "30px",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8b6f3444ae",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "p"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbb8b944571",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       }
+      ]
+     },
+     "label": "Dr. Naveen Somia Dr. Naveen Somia / MBBS, PhD, FRACS Plastic"
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2021/08/quote-bg.jpg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "kf063335ff5",
+      "prop": "padding-top",
+      "value": "115px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcfb6b9b891",
+      "prop": "padding-bottom",
+      "value": "95px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k667f4d6217",
+      "prop": "background-color",
+      "value": "rgb(0, 0, 0)"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k25f2cc9cc5",
+      "prop": "background-position",
+      "value": "50% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kf6cc895513",
+      "prop": "padding-right",
+      "value": "171px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kf9663ad99a",
+      "prop": "padding-left",
+      "value": "171px"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k124e9f6f42",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k1effb78d80",
+   "children": [
+    {
+     "_key": "ka0312b5602",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2>What <strong>Your Investment</strong> In This <br/>Sales Funnel Gets You</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb7943b4db3",
+        "prop": "font-size",
+        "value": "42px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka8f92e9048",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb3bf277c0a",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdccc480838",
+        "prop": "line-height",
+        "value": "50.4px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k07d51ae15b",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke1ef82454a",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka653c93128",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kc6fd1d8767",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kaaedac14f4",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke98b72db54",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "What Your Investment In This"
+    },
+    {
+     "_key": "k5ad30295cd",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h4>All for just <strong>$4,990 USD</strong></h4>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k30fe3ecdc1",
+        "prop": "margin-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k496eeaeac2",
+        "prop": "font-size",
+        "value": "24px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kfcf7a0010f",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k48c0480ed2",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf06304cbd5",
+        "prop": "line-height",
+        "value": "28.8px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k06a93e0624",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k12d46f2c52",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k10287adf99",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h4"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k815abf926f",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h4"
+       }
+      ]
+     },
+     "label": "All for just $4,990 USD"
+    },
+    {
+     "_type": "layoutBox",
+     "_key": "k45c2eca3b9",
+     "children": [
+      {
+       "_type": "layoutBox",
+       "_key": "keb89cbcfc8",
+       "children": [
+        {
+         "_key": "k0c539443e4",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k534f49d638",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/headset.png",
+          "alt": "headset"
+         },
+         "displayWidth": 70
+        },
+        {
+         "_key": "kcd20784c5f",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Need help customising this sales funnel for your clinic? Our technical support team can set you up for an additional $150 USD/hour, including CRM integration, online booking system setup, and implementation on your website or Google and social ad platforms.</p>",
+           {
+            "_type": "buttonLink",
+            "label": "Please Sell It To Me!",
+            "href": "/discovery-call-booking/",
+            "style": "whiteBorder"
+           }
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0a9e119374",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3a07f63543",
+            "prop": "font-size",
+            "value": "18px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0333424de0",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb0bb18cdde",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k473dc2aa41",
+            "prop": "line-height",
+            "value": "27px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbc5ad52c13",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k14f6f37bce",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Need help customising this sales funnel for your clinic? Our"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka6963f8aa9",
+          "prop": "padding-top",
+          "value": "50px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9a61f091e9",
+          "prop": "padding-right",
+          "value": "120px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k065f00b992",
+          "prop": "padding-left",
+          "value": "30px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k231d0d4b9b",
+          "prop": "padding-left",
+          "value": "0px"
+         }
+        ]
+       }
+      },
+      {
+       "_type": "layoutBox",
+       "_key": "k4121b3f9b8",
+       "children": [
+        {
+         "_key": "k8595a4f9ed",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k30fe3ecdc1",
+            "prop": "margin-bottom",
+            "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb48581f685",
+            "prop": "font-size",
+            "value": "20px"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2024/10/sales-funnel-campaign.png",
+          "alt": ""
+         },
+         "displayWidth": 60
+        },
+        {
+         "_key": "kc92d3310d3",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p>Creating a sales funnel campaign is your opportunity to share how your service solves your prospects\u2019 problems and encourage them to book a procedure. A full sales funnel campaign isn\u2019t about being shy\u2014it\u2019s about challenging your clients or patients to take a step towards solving their hair loss problems today!</p><p>Our sales funnel will instantly give you a tool to convert more prospects into surgery bookings on autopilot. Want to see a demo of this trusted and widely-implemented sales funnel?</p><p>Click the button below, and one of our team members will reach out to demonstrate how this sales email sequence can work for your clinic.</p>",
+           {
+            "_type": "buttonLink",
+            "label": "Please Book Me In For a Demo",
+            "href": "/discovery-call-booking/",
+            "style": "whiteBorder"
+           }
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k852035b257",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k62c2113efe",
+            "prop": "font-weight",
+            "value": "600",
+            "target": "p strong, li strong"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k55921250c2",
+            "prop": "font-size",
+            "value": "18px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4e66547037",
+            "prop": "font-weight",
+            "value": "300",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k21674e9992",
+            "prop": "color",
+            "value": "rgb(46, 46, 46)",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0d601623f3",
+            "prop": "line-height",
+            "value": "27px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3fa791d8c7",
+            "prop": "margin-bottom",
+            "value": "30px",
+            "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k05ab0aa7d3",
+            "prop": "text-align",
+            "value": "center",
+            "target": "p"
+           }
+          ]
+         },
+         "label": "Creating a sales funnel campaign is your opportunity to shar"
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka6963f8aa9",
+          "prop": "padding-top",
+          "value": "50px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k28d0a62b86",
+          "prop": "padding-right",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k93958fa624",
+          "prop": "padding-bottom",
+          "value": "30px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kc67ab79c34",
+          "prop": "padding-top",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7d74089aef",
+          "prop": "padding-bottom",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke1c81eb5a5",
+          "prop": "padding-right",
+          "value": "0px"
+         }
+        ]
+       }
+      }
+     ],
+     "layout": {
+      "direction": "row",
+      "directionMobile": "column"
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "bgImage": {
+       "__wp": "wp-content/uploads/2024/10/box-bg.png",
+       "alt": ""
+      },
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k6b02726add",
+        "prop": "padding-bottom",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kca17ef8a06",
+        "prop": "background-size",
+        "value": "100% auto"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k25f2cc9cc5",
+        "prop": "background-position",
+        "value": "50% 0%"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcaac7df210",
+        "prop": "background-repeat",
+        "value": "no-repeat"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k351c5d2527",
+        "prop": "background-image",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka00e99afce",
+        "prop": "padding-bottom",
+        "value": "0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb17006e968",
+        "prop": "margin-bottom",
+        "value": "0px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "bgImage": {
+     "__wp": "wp-content/uploads/2024/05/grey-splash-bg.svg",
+     "alt": ""
+    },
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k84f0a434d9",
+      "prop": "background-size",
+      "value": "auto"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k099190162c",
+      "prop": "background-position",
+      "value": "0% 100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kcaac7df210",
+      "prop": "background-repeat",
+      "value": "no-repeat"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k351c5d2527",
+      "prop": "background-image",
+      "value": "none"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8850db6901",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "layoutSection",
+   "_key": "k30d69ba345",
+   "children": [
+    {
+     "_key": "k3775085792",
+     "_type": "layoutText",
+     "body": {
+      "__parts": [
+       "<h2><strong>Frequently Asked Questions: </strong> <br/>Hair Transplant Sales Funnel</h2>"
+      ]
+     },
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kcc5d9ddcb9",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k852035b257",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k11ea0869e4",
+        "prop": "font-size",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k263e288708",
+        "prop": "font-weight",
+        "value": "500",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k52afb8b5f4",
+        "prop": "color",
+        "value": "rgb(46, 46, 46)",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb17bb85c4e",
+        "prop": "line-height",
+        "value": "48px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc8ca1abe4c",
+        "prop": "margin-bottom",
+        "value": "40px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k44e97ffa21",
+        "prop": "text-align",
+        "value": "center",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kff609b36f0",
+        "prop": "margin-top",
+        "value": "0px",
+        "target": "h2"
+       }
+      ],
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc165de23bf",
+        "prop": "font-size",
+        "value": "28px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k32b3324712",
+        "prop": "line-height",
+        "value": "33.6px",
+        "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k931240a2ac",
+        "prop": "margin-bottom",
+        "value": "20px",
+        "target": "h2"
+       }
+      ]
+     },
+     "label": "Frequently Asked Questions:"
+    },
+    {
+     "_key": "k907a812ac6",
+     "_type": "layoutAccordion",
+     "items": [
+      {
+       "_key": "kf23129d603",
+       "title": "What exactly is included in the sales funnel package?",
+       "body": {
+        "__parts": [
+         "<p>Our comprehensive package includes high-converting landing pages, ad copy for Google and social media, a keyword list for SEO and PPC, content topics for your blog, email templates for follow-ups, a complete consultation process, and sales training materials.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "k8fe6c5c592",
+       "title": "How long does it take to implement this sales funnel?",
+       "body": {
+        "__parts": [
+         "<p>With our step-by-step guide, most clinics can set up the basic funnel within 2-4 weeks. Full implementation, including content creation and ad setup, typically takes 1-3 months.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "kd1c806376d",
+       "title": "Do I need technical skills to use this sales funnel?",
+       "body": {
+        "__parts": [
+         "<p>No special technical skills are required. However, if you need help with implementation, our technical support team is available at $150 USD/hour.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "k7d1cb0d237",
+       "title": "How soon can I expect to see results?",
+       "body": {
+        "__parts": [
+         "<p>While results can vary, many clinics see an improvement in lead quality and conversion rates within the first month of proper implementation. Signific</p>"
+        ]
+       }
+      },
+      {
+       "_key": "k6f30ba7a16",
+       "title": "Is this sales funnel customisable for my specific clinic?",
+       "body": {
+        "__parts": [
+         "<p>Yes, the funnel is designed to be customisable. We provide guidance on how to tailor the content and strategy to your clinic\u2019s unique selling points and target audience.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "ka0604bae36",
+       "title": "What if I already have a marketing team? How can they use this?",
+       "body": {
+        "__parts": [
+         "<p>Your existing marketing team can use our funnel as a proven framework to enhance their efforts. It provides tested strategies and content that can be int</p>"
+        ]
+       }
+      },
+      {
+       "_key": "ke9a501152c",
+       "title": "How does this funnel help with patient education and trust-building?",
+       "body": {
+        "__parts": [
+         "<p>The funnel includes educational content and follow-up sequences designed to address common concerns, showcase your expertise, and build trust throughout the patient journey.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "kec87f99812",
+       "title": "Can this funnel work for both small clinics and large practices?",
+       "body": {
+        "__parts": [
+         "<p>Yes, the funnel is scalable and has been successfully implemented by single-doctor clinics and large practices alike. It can be adjusted based on your clinic\u2019s size and growth goals.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "kc0304cec65",
+       "title": "What kind of support do you offer after purchase?",
+       "body": {
+        "__parts": [
+         "<p>We offer email support to answer your questions about implementation. For hands-on technical support, our team is available at $150 USD/hour.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "kd17f0ac2dc",
+       "title": "Is there a guarantee or refund policy?",
+       "body": {
+        "__parts": [
+         "<p>We offer a 30-day money-back guarantee if you\u2019re not satisfied with the materials provided. However, this is contingent on you not having implemented the sales funnel, as we cannot retract knowledge or strategies once shared.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "k742d1d9e8f",
+       "title": "How often is the funnel updated?",
+       "body": {
+        "__parts": [
+         "<p>We review and update the funnel components quarterly to ensure they align with current best practices in digital marketing and hair transplant industry trends.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "ka52dfb226c",
+       "title": "Can this funnel help me compete against clinics offering lower prices?",
+       "body": {
+        "__parts": [
+         "<p>Yes, the funnel is designed to highlight your clinic\u2019s unique value proposition and build trust, helping you compete on quality and results rather than just price.</p>"
+        ]
+       }
+      }
+     ],
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "kd0548101ac",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb48581f685",
+        "prop": "font-size",
+        "value": "20px"
+       }
+      ]
+     }
+    }
+   ],
+   "layout": {
+    "direction": "column"
+   },
+   "container": true,
+   "containerWidth": 1140,
+   "style": {
+    "_type": "layoutStyle",
+    "css": [
+     {
+      "_type": "cssRule",
+      "_key": "k6e17e0e904",
+      "prop": "padding-top",
+      "value": "90px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8b179b9f98",
+      "prop": "padding-bottom",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k5f3b6705ee",
+      "prop": "background-color",
+      "value": "rgb(245, 245, 245)"
+     }
+    ],
+    "cssMobile": [
+     {
+      "_type": "cssRule",
+      "_key": "ke838037f0c",
+      "prop": "padding-top",
+      "value": "40px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k28d0a62b86",
+      "prop": "padding-right",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k7d74089aef",
+      "prop": "padding-bottom",
+      "value": "10px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k607ae8639b",
+      "prop": "padding-left",
+      "value": "20px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka80ed5609c",
+      "prop": "padding-inline",
+      "value": "0",
+      "target": "> .lbox__container, > .lsec__container"
+     }
+    ]
+   }
+  },
+  {
+   "_type": "linkTilesSection",
+   "_key": "k6e168808a3",
+   "heading": "IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY",
+   "fullWidth": true,
+   "tiles": [
+    {
+     "_key": "k1575e47520",
+     "label": "Resources For Hair Transplant Clinics",
+     "href": "/resource-centre-for-hair-transplant-clinics/",
+     "image": {
+      "__wp": "wp-content/uploads/2020/09/how-we-roll.jpg",
+      "alt": "Resources For Hair Transplant Clinics"
+     }
+    },
+    {
+     "_key": "k8b0343262b",
+     "label": "HAIR TRANSPLANT CLINIC CASE STUDIES",
+     "href": "/case-studies/",
+     "image": {
+      "__wp": "wp-content/uploads/2024/05/success-stories-bg.jpg",
+      "alt": "HAIR TRANSPLANT CLINIC CASE STUDIES"
+     }
+    },
+    {
+     "_key": "k8880aacdcf",
+     "label": "Training Events For Hair Transplant Clinics",
+     "href": "/free-trainings/#tab-hair-transplant",
+     "image": {
+      "__wp": "wp-content/uploads/2024/05/bg.jpg",
+      "alt": "Training Events For Hair Transplant Clinics"
+     }
+    }
+   ]
+  }
+ ]
+}

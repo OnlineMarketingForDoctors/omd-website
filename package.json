@@ -10,7 +10,8 @@
     "check": "astro check",
     "seed": "tsx cms/seed/seed.ts",
     "seed:dry": "tsx cms/seed/seed.ts --dry",
-    "seed:services": "tsx cms/seed/services.ts"
+    "seed:services": "tsx cms/seed/services.ts",
+    "seed:who-we-help": "SEED_SECTION=who-we-help tsx cms/seed/services.ts"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",

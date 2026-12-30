@@ -517,19 +517,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "kae1b4d405c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k1f5a8c6344",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k078f672987",
+              "_key": "kd08b2f127a",
               "prop": "display",
               "value": "none"
              }
@@ -670,19 +658,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "kae1b4d405c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k691f157a0c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k11bb6c64d3",
+              "_key": "k5c24b179dc",
               "prop": "display",
               "value": "none"
              }
@@ -1326,19 +1302,7 @@
           "cssMobile": [
            {
             "_type": "cssRule",
-            "_key": "kae1b4d405c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
-            "_key": "ke78761072c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
-            "_key": "k7d641da78f",
+            "_key": "k531f663978",
             "prop": "display",
             "value": "none"
            }
@@ -1525,19 +1489,7 @@
           "cssMobile": [
            {
             "_type": "cssRule",
-            "_key": "kae1b4d405c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
-            "_key": "k8109dae0bb",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
-            "_key": "kde7166c550",
+            "_key": "kf86a69e86c",
             "prop": "display",
             "value": "none"
            }
@@ -2252,26 +2204,46 @@
      "label": "<img "
     },
     {
-     "_key": "k0116b9c460",
+     "_type": "layoutBox",
+     "_key": "k49be46e3ff",
+     "children": [
+      {
+       "_key": "k0116b9c460",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k1710e6b96a",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/02/Apps-for-Medical-Professionals.png",
+        "alt": "Apps for Medical Professionals"
+       },
+       "displayWidth": 560
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 48.276,
+     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k1710e6b96a",
+        "_key": "kc06037cecf",
         "prop": "display",
         "value": "none"
        }
       ]
-     },
-     "_type": "layoutImage",
-     "image": {
-      "__wp": "wp-content/uploads/2022/02/Apps-for-Medical-Professionals.png",
-      "alt": "Apps for Medical Professionals"
-     },
-     "displayWidth": 560,
-     "width": 48.276,
-     "widthMobile": 100
+     }
     }
    ],
    "layout": {
@@ -2475,26 +2447,46 @@
      "label": "<img "
     },
     {
-     "_key": "kfa4d7dba71",
+     "_type": "layoutBox",
+     "_key": "kfce089eb12",
+     "children": [
+      {
+       "_key": "kfa4d7dba71",
+       "style": {
+        "_type": "layoutStyle",
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k58d7ad7e76",
+          "prop": "display",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/02/Patient-Centered-Apps.png",
+        "alt": "Patient-Centered Apps"
+       },
+       "displayWidth": 540
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 46.552,
+     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k58d7ad7e76",
+        "_key": "kfc6aeaf6b6",
         "prop": "display",
         "value": "none"
        }
       ]
-     },
-     "_type": "layoutImage",
-     "image": {
-      "__wp": "wp-content/uploads/2022/02/Patient-Centered-Apps.png",
-      "alt": "Patient-Centered Apps"
-     },
-     "displayWidth": 540,
-     "width": 46.552,
-     "widthMobile": 100
+     }
     }
    ],
    "layout": {
@@ -3049,7 +3041,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "k3442aca0d5",
+              "_key": "k42a8365090",
               "prop": "display",
               "value": "none"
              }
@@ -3133,7 +3125,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "ka36e4e68a4",
+              "_key": "kd4e5eacc39",
               "prop": "display",
               "value": "none"
              }
@@ -3302,7 +3294,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "k345d292b16",
+              "_key": "k775ac90faa",
               "prop": "display",
               "value": "none"
              }
@@ -3386,19 +3378,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "kae1b4d405c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k24be7e169c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k1177e67b2d",
+              "_key": "k43ec383b17",
               "prop": "display",
               "value": "none"
              }
@@ -3537,19 +3517,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "kae1b4d405c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k04a16ac0c0",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k1ee3164203",
+              "_key": "k1e45a2cc04",
               "prop": "display",
               "value": "none"
              }
@@ -3603,19 +3571,7 @@
             "cssMobile": [
              {
               "_type": "cssRule",
-              "_key": "kae1b4d405c",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "kd463ab0a16",
-              "prop": "display",
-              "value": "none"
-             },
-             {
-              "_type": "cssRule",
-              "_key": "k54dd83c705",
+              "_key": "k2449379240",
               "prop": "display",
               "value": "none"
              }
