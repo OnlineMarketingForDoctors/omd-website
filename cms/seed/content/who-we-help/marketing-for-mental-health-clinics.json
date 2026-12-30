@@ -1195,6 +1195,13 @@
             "_key": "k30fe3ecdc1",
             "prop": "margin-bottom",
             "value": "20px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9744cfc27b",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -1227,6 +1234,13 @@
             "_key": "k15c7cda2ca",
             "prop": "text-align",
             "value": "end"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kecd854651f",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -2089,6 +2103,23 @@
           "label": "Let\u2019s Get Started",
           "href": "/discovery-call-booking/",
           "style": "whiteBorder"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "ka53c39a27e",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k53d15ac1b8",
+          "prop": "margin-top",
+          "value": "auto"
          }
         ]
        }
@@ -7263,6 +7294,23 @@
           "label": "BOOK A FREE STRATEGY CALL",
           "href": "/discovery-call-booking/",
           "style": "whiteBorder"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc9fb64a4f1",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7abd2c15b5",
+          "prop": "margin-top",
+          "value": "auto"
          }
         ]
        }

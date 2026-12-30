@@ -721,6 +721,13 @@
             "_key": "k4657c4b1d0",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kde1a625797",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -905,6 +912,18 @@
             "prop": "margin-bottom",
             "value": "0",
             "target": "> :last-child"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9d43f69ffa",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kebd6f30676",
+            "prop": "margin-top",
+            "value": "auto"
            }
           ]
          },
@@ -968,6 +987,13 @@
             "_key": "k180bf523c9",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k85d691ea8e",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -1152,6 +1178,18 @@
             "prop": "margin-bottom",
             "value": "0",
             "target": "> :last-child"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k848ba73664",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6cdc0fa09c",
+            "prop": "margin-top",
+            "value": "auto"
            }
           ]
          },
@@ -1233,6 +1271,13 @@
             "_key": "k74dffea419",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k839782f874",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -1417,6 +1462,18 @@
             "prop": "margin-bottom",
             "value": "0",
             "target": "> :last-child"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kae15f20ee7",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1ce4fc9e81",
+            "prop": "margin-top",
+            "value": "auto"
            }
           ]
          },
@@ -6168,6 +6225,23 @@
           "style": "whiteBorder"
          }
         ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kbf08b9e398",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kadb20e6d40",
+          "prop": "margin-top",
+          "value": "auto"
+         }
+        ]
        }
       }
      ]
@@ -9368,6 +9442,23 @@
           "style": "whiteBorder"
          }
         ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k780c33f8dc",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0db122c8a9",
+          "prop": "margin-top",
+          "value": "auto"
+         }
+        ]
        }
       }
      ]
@@ -9674,8 +9765,6 @@
         "__wp": "wp-content/uploads/2023/06/My-Cosmetic-Clinic-Google-My-Business-Listing-Castle-Hill.png",
         "alt": "My Cosmetic Clinic Google My Business Listing Castle Hill"
        },
-       "displayWidth": 365,
-       "href": "/wp-content/uploads/2023/06/My-Cosmetic-Clinic-Google-My-Business-Listing-Castle-Hill.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -9684,11 +9773,32 @@
           "_key": "k2e9c0302c0",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9251e86ba8",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1fd83f9083",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9a29496133",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 32.018,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "k8513d1d527",
@@ -9697,8 +9807,6 @@
         "__wp": "wp-content/uploads/2023/06/Jade-Cosmetic-Clinic-Edge-Hill-GMB-Performance.png",
         "alt": "Jade Cosmetic Clinic Edge Hill - GMB Performance"
        },
-       "displayWidth": 167,
-       "href": "/wp-content/uploads/2023/06/Jade-Cosmetic-Clinic-Edge-Hill-GMB-Performance.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -9707,11 +9815,32 @@
           "_key": "k0e59e3e5ef",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0fb6a6faf8",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k1ddbc97e63",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k5aee7ad9d1",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 14.649,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "kaecd61ab9f",
@@ -9720,8 +9849,6 @@
         "__wp": "wp-content/uploads/2023/06/HR-Plastic-Surgery-Hitchin-GMB-Performance.png",
         "alt": ""
        },
-       "displayWidth": 299,
-       "href": "/wp-content/uploads/2023/06/HR-Plastic-Surgery-Hitchin-GMB-Performance.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -9730,11 +9857,32 @@
           "_key": "k897e0dd928",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd9d40ee659",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kec944be2ae",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcbef7c0a75",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 26.228,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "k715300a25e",
@@ -9743,8 +9891,6 @@
         "__wp": "wp-content/uploads/2023/06/HR-Plastic-Surgery-Hatfield-GMB-Review.png",
         "alt": "HR Plastic Surgery Hatfield - GMB Review"
        },
-       "displayWidth": 309,
-       "href": "/wp-content/uploads/2023/06/HR-Plastic-Surgery-Hatfield-GMB-Review.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -9753,11 +9899,32 @@
           "_key": "kba354bb841",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kdd3c91f567",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc4ace44149",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf45e7335e6",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 27.105,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       }
      ],
      "layout": {
@@ -9772,6 +9939,12 @@
         "_key": "k10e1cdb8ff",
         "prop": "margin-bottom",
         "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5536932f01",
+        "prop": "align-items",
+        "value": "center"
        }
       ],
       "cssMobile": [
@@ -9802,8 +9975,6 @@
         "__wp": "wp-content/uploads/2023/06/MCC-cosmetic-clinic-newscastle.png",
         "alt": "MCC - cosmetic clinic newscastle"
        },
-       "displayWidth": 309,
-       "href": "/wp-content/uploads/2023/06/MCC-cosmetic-clinic-newscastle.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -9812,11 +9983,32 @@
           "_key": "k006f9c5106",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k4505d37207",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c39524913",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k66bdde183c",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 30.965,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "k818ddb5b66",
@@ -9834,6 +10026,26 @@
           "_key": "k0ba7017d84",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8d9c7514dc",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kfb132a4daf",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0b994279fd",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
@@ -9842,10 +10054,9 @@
         "__wp": "wp-content/uploads/2023/06/anti-wrinkle-treatment-trinity-beach.png",
         "alt": ""
        },
-       "displayWidth": 427,
-       "href": "/wp-content/uploads/2023/06/anti-wrinkle-treatment-trinity-beach.png",
        "width": 36.842,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "k7a9ca3a32c",
@@ -9854,8 +10065,6 @@
         "__wp": "wp-content/uploads/2023/06/liposuction-sydney.png",
         "alt": "liposuction sydney"
        },
-       "displayWidth": 181,
-       "href": "/wp-content/uploads/2023/06/liposuction-sydney.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -9864,11 +10073,32 @@
           "_key": "k264c55aa31",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc2fc31547c",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2caae00c2b",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7c96b50fbb",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 31.842,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       }
      ],
      "layout": {
@@ -9883,6 +10113,14 @@
         "_key": "ka579922cea",
         "prop": "display",
         "value": "none"
+       }
+      ],
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "ka012ba2221",
+        "prop": "align-items",
+        "value": "center"
        }
       ]
      },
@@ -10227,8 +10465,6 @@
         "__wp": "wp-content/uploads/2023/06/Google-Ads-Non-Surgical-Thread-Lift.png",
         "alt": ""
        },
-       "displayWidth": 389,
-       "href": "/wp-content/uploads/2023/06/Google-Ads-Non-Surgical-Thread-Lift.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10237,11 +10473,32 @@
           "_key": "kc7156113fd",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcf10c57d61",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k882e096c3a",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka9d7aff2b3",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 34.123,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "ke40ad9cba8",
@@ -10250,8 +10507,6 @@
         "__wp": "wp-content/uploads/2023/06/Google-Ads-Liposuction-Sydney.png",
         "alt": "Google Ads Liposuction Sydney"
        },
-       "displayWidth": 371,
-       "href": "/wp-content/uploads/2023/06/Google-Ads-Liposuction-Sydney.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10260,11 +10515,32 @@
           "_key": "k44b332a165",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcefbf215a0",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k38e1a92888",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k81f1be80ee",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 32.544,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "kf117d3f813",
@@ -10273,8 +10549,6 @@
         "__wp": "wp-content/uploads/2023/06/Google-Ads-Hair-Transplant-Cost.png",
         "alt": ""
        },
-       "displayWidth": 376,
-       "href": "/wp-content/uploads/2023/06/Google-Ads-Hair-Transplant-Cost.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10283,11 +10557,32 @@
           "_key": "kde92f382b7",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf7de1f42d2",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k76bc6306cf",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd18149aafc",
+          "prop": "width",
+          "value": "100%",
+          "target": "img"
          }
         ]
        },
        "width": 32.982,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       }
      ],
      "layout": {
@@ -10302,6 +10597,12 @@
         "_key": "k10e1cdb8ff",
         "prop": "margin-bottom",
         "value": "10px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbf3d65b26e",
+        "prop": "align-items",
+        "value": "center"
        }
       ],
       "cssMobile": [
@@ -10333,7 +10634,6 @@
         "alt": "September 2022 Traffic and Conversion Performance"
        },
        "displayWidth": 486,
-       "href": "/wp-content/uploads/2023/06/September-2022-Traffic-and-Conversion-Performance.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10342,11 +10642,19 @@
           "_key": "kc56c36fd80",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k20846fe777",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
          }
         ]
        },
        "width": 47.456,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "kf0369d511e",
@@ -10356,7 +10664,6 @@
         "alt": ""
        },
        "displayWidth": 599,
-       "href": "/wp-content/uploads/2023/06/April-2022-Traffic-Conversion-Performance.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10365,11 +10672,19 @@
           "_key": "kc2c41e64b1",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k334b664efb",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
          }
         ]
        },
        "width": 52.544,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       }
      ],
      "layout": {
@@ -10415,7 +10730,6 @@
         "alt": "February 2022 Traffic & Conversion Performance"
        },
        "displayWidth": 442,
-       "href": "/wp-content/uploads/2023/06/February-2022-Traffic-Conversion-Performance.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10424,11 +10738,19 @@
           "_key": "k7554f27a30",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kbe3146969c",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
          }
         ]
        },
        "width": 39.912,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       },
       {
        "_key": "k0555edaf17",
@@ -10438,7 +10760,6 @@
         "alt": ""
        },
        "displayWidth": 685,
-       "href": "/wp-content/uploads/2023/06/September-2022-Traffic-Conversion-Performance.png",
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -10447,11 +10768,19 @@
           "_key": "k3a3c88ddda",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k871c9d84b5",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
          }
         ]
        },
        "width": 60.088,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "zoom": true
       }
      ],
      "layout": {
@@ -11023,6 +11352,13 @@
           "_key": "k99240572d3",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd012a335a6",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
          }
         ]
        },
@@ -11049,6 +11385,13 @@
             "_key": "kb302a4a3d0",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb028a74ba6",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -11075,6 +11418,13 @@
             "_key": "k5200121c52",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k42189dfa1e",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          }
@@ -11173,6 +11523,13 @@
         "_key": "kd30a5a69e9",
         "prop": "text-align",
         "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kfbd475587a",
+        "prop": "box-shadow",
+        "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+        "target": "img"
        }
       ],
       "cssMobile": [
@@ -11663,6 +12020,13 @@
             "_key": "ke5f2b1e65f",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k35d34b9134",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ],
           "cssMobile": [
@@ -11750,6 +12114,13 @@
             "_key": "k59218b643d",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3b5b812099",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ],
           "cssMobile": [

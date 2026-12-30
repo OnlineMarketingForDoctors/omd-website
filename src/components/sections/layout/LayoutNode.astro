@@ -79,7 +79,7 @@ const safeHtml = (h?: string) =>
 {t === 'layoutHtml' && <div class:list={['lhtml', c]} set:html={safeHtml(node.html)} />}
 {
   t === 'layoutImage' && !node.image && node.imageUrl && (
-    <div class:list={['limg', c]} data-full={node.imageUrl}>
+    <div class:list={['limg', { 'limg--zoom': node.zoom }, c]} data-full={node.imageUrl}>
       <img
         src={node.imageUrl}
         alt={node.imageAlt ?? ''}
@@ -93,7 +93,7 @@ const safeHtml = (h?: string) =>
 }
 {
   t === 'layoutImage' && node.image && (
-    <div class:list={['limg', c]} data-full={isSvg(node.image.src) ? node.image.src : cdnUrl(node.image, 2400)}>
+    <div class:list={['limg', { 'limg--zoom': node.zoom }, c]} data-full={isSvg(node.image.src) ? node.image.src : cdnUrl(node.image, 2400)}>
       {(() => {
         const img = node.image;
         const w = Math.min(node.displayWidth ?? img.width, img.width);
@@ -438,9 +438,20 @@ const safeHtml = (h?: string) =>
     dlg.querySelector('[data-lprev]')?.addEventListener('click', () => show(i - 1));
     dlg.querySelector('[data-lnext]')?.addEventListener('click', () => show(i + 1));
   });
-  // Images in sliders open full size in a lightbox, with arrows through that slider's images.
-  document.querySelectorAll<HTMLElement>('.lbox--slider').forEach((slider) => {
-    const imgs = [...slider.querySelectorAll<HTMLImageElement>('img')].filter((im) => !im.closest('a, button'));
+  // Images in sliders, and images set to open full size, open in a lightbox with arrows through
+  // that slider's images (or through the zoomable images of the same section).
+  const groups: HTMLImageElement[][] = [];
+  document.querySelectorAll<HTMLElement>('.lbox--slider').forEach((slider) =>
+    groups.push([...slider.querySelectorAll<HTMLImageElement>('img')].filter((im) => !im.closest('a, button'))),
+  );
+  const bySection = new Map<Element, HTMLImageElement[]>();
+  document.querySelectorAll<HTMLImageElement>('.limg--zoom img').forEach((im) => {
+    if (im.closest('.lbox--slider, a, button')) return;
+    const sec = im.closest('.lsec') ?? document.body;
+    bySection.set(sec, [...(bySection.get(sec) ?? []), im]);
+  });
+  bySection.forEach((imgs) => groups.push(imgs));
+  groups.forEach((imgs) => {
     if (!imgs.length) return;
     const full = (im: HTMLImageElement) => im.closest<HTMLElement>('[data-full]')?.dataset.full || im.currentSrc || im.src;
     imgs.forEach((im, n) => {
@@ -448,7 +459,11 @@ const safeHtml = (h?: string) =>
       im.tabIndex = 0;
       im.setAttribute('role', 'button');
       im.setAttribute('aria-label', `View full size${im.alt ? `: ${im.alt}` : ''}`);
-      const open = () => openLightbox(imgs.map((x) => ({ src: full(x), alt: x.alt })), n);
+      const open = () => {
+        // only the images showing at this screen size (some rows are desktop- or phone-only)
+        const shown = imgs.filter((x) => x.offsetParent !== null);
+        openLightbox(shown.map((x) => ({ src: full(x), alt: x.alt })), Math.max(0, shown.indexOf(im)));
+      };
       im.addEventListener('click', open);
       im.addEventListener('keydown', (e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), open()));
     });

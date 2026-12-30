@@ -633,7 +633,7 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 }
 
 /* Slider images open in a lightbox */
-.lbox--slider img.lbx-zoomable { cursor: zoom-in; }
+img.lbx-zoomable { cursor: zoom-in; }
 .lbx {
   width: 100vw;
   height: 100vh;

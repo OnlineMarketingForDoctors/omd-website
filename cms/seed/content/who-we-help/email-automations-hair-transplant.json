@@ -1104,6 +1104,13 @@
         "_key": "k32501b4579",
         "prop": "text-align",
         "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7086fe1bf1",
+        "prop": "box-shadow",
+        "value": "0px 0px 20px 0px rgba(0, 0, 0, 0.148)",
+        "target": "img"
        }
       ],
       "cssMobile": [
@@ -4645,6 +4652,13 @@
           "_key": "kb48581f685",
           "prop": "font-size",
           "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k39d4de0a48",
+          "prop": "box-shadow",
+          "value": "0px 0px 20px 0px rgba(0, 0, 0, 0.148)",
+          "target": "img"
          }
         ],
         "cssMobile": [
@@ -5130,6 +5144,13 @@
             "_key": "k89246c1345",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka95650e4ae",
+            "prop": "box-shadow",
+            "value": "0px 20px 20px 0px rgba(0, 0, 0, 0.25)",
+            "target": "img"
            }
           ]
          },

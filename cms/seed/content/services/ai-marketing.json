@@ -245,6 +245,23 @@
            },
            "<p></p>"
           ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kc5bb546a2c",
+            "prop": "text-align",
+            "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9b2bd5c6c6",
+            "prop": "margin-top",
+            "value": "auto"
+           }
+          ]
          }
         }
        ]
@@ -988,6 +1005,13 @@
             "_key": "k6613f7f9fc",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kee8ecb3bdb",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -7321,6 +7345,13 @@
             "_key": "k4a4c39173b",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7359889175",
+            "prop": "box-shadow",
+            "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+            "target": "img"
            }
           ]
          },
@@ -8237,6 +8268,13 @@
           "_key": "kaabc71f818",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7b26b2a266",
+          "prop": "box-shadow",
+          "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
          },
          {
           "_type": "cssRule",

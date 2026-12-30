@@ -153,6 +153,12 @@ export const layoutImage = defineType({
     defineField({ name: 'href', title: 'Link (optional)', type: 'string' }),
     defineField({ name: 'displayWidth', title: 'Display width (px)', type: 'number' }),
     defineField({
+      name: 'zoom',
+      title: 'Open full size when clicked',
+      description: 'Clicking the image opens it full size, with arrows through the other images in this section that have this on.',
+      type: 'boolean',
+    }),
+    defineField({
       name: 'popup',
       title: 'Pop-up gallery (opens on click)',
       type: 'object',
