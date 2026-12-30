@@ -929,9 +929,9 @@
         "css": [
          {
           "_type": "cssRule",
-          "_key": "k594ba23f53",
+          "_key": "kd0c1091f17",
           "prop": "padding-bottom",
-          "value": "100px"
+          "value": "80px"
          }
         ],
         "cssMobile": [
@@ -1694,9 +1694,9 @@
      },
      {
       "_type": "cssRule",
-      "_key": "kfd78b802d3",
+      "_key": "k99eaca061b",
       "prop": "padding-bottom",
-      "value": "140px"
+      "value": "30px"
      }
     ],
     "after": [
@@ -1735,12 +1735,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
      },
      {
       "_type": "cssRule",
@@ -1810,23 +1804,29 @@
      },
      {
       "_type": "cssRule",
-      "_key": "k40daa42871",
-      "prop": "height",
+      "_key": "k4645f64394",
+      "prop": "width",
       "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc1e1802607",
+      "prop": "height",
+      "value": "calc(100% + 2px)"
      }
     ],
     "afterMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "k9a1acc94cf",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k918dbefeab",
+      "_key": "k37aa93aab0",
       "prop": "height",
-      "value": "100%"
+      "value": "calc(100% + 2px)"
      }
     ]
    },
@@ -2122,15 +2122,15 @@
      },
      {
       "_type": "cssRule",
-      "_key": "k4e96857a64",
+      "_key": "ka666424cb4",
       "prop": "padding-top",
-      "value": "130px"
+      "value": "60px"
      },
      {
       "_type": "cssRule",
-      "_key": "kfd78b802d3",
+      "_key": "k99eaca061b",
       "prop": "padding-bottom",
-      "value": "140px"
+      "value": "30px"
      }
     ],
     "before": [
@@ -2169,12 +2169,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
      },
      {
       "_type": "cssRule",
@@ -2244,6 +2238,12 @@
      },
      {
       "_type": "cssRule",
+      "_key": "kfd899d03b7",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
       "_key": "k8436a5dcc2",
       "prop": "height",
       "value": "100%"
@@ -2285,12 +2285,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
      },
      {
       "_type": "cssRule",
@@ -2360,17 +2354,23 @@
      },
      {
       "_type": "cssRule",
-      "_key": "k40daa42871",
-      "prop": "height",
+      "_key": "k4645f64394",
+      "prop": "width",
       "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc1e1802607",
+      "prop": "height",
+      "value": "calc(100% + 2px)"
      }
     ],
     "beforeMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "kc44b966b9c",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
@@ -2382,15 +2382,15 @@
     "afterMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "k9a1acc94cf",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k918dbefeab",
+      "_key": "k37aa93aab0",
       "prop": "height",
-      "value": "100%"
+      "value": "calc(100% + 2px)"
      }
     ]
    },
@@ -2641,15 +2641,15 @@
      },
      {
       "_type": "cssRule",
-      "_key": "k4e96857a64",
+      "_key": "ka666424cb4",
       "prop": "padding-top",
-      "value": "130px"
+      "value": "60px"
      },
      {
       "_type": "cssRule",
-      "_key": "kfd78b802d3",
+      "_key": "k99eaca061b",
       "prop": "padding-bottom",
-      "value": "140px"
+      "value": "30px"
      }
     ],
     "before": [
@@ -2688,12 +2688,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
      },
      {
       "_type": "cssRule",
@@ -2763,6 +2757,12 @@
      },
      {
       "_type": "cssRule",
+      "_key": "kfd899d03b7",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
       "_key": "k8436a5dcc2",
       "prop": "height",
       "value": "100%"
@@ -2804,12 +2804,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
      },
      {
       "_type": "cssRule",
@@ -2879,17 +2873,23 @@
      },
      {
       "_type": "cssRule",
-      "_key": "k40daa42871",
-      "prop": "height",
+      "_key": "k4645f64394",
+      "prop": "width",
       "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc1e1802607",
+      "prop": "height",
+      "value": "calc(100% + 2px)"
      }
     ],
     "beforeMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "kc44b966b9c",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
@@ -2901,15 +2901,15 @@
     "afterMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "k9a1acc94cf",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k918dbefeab",
+      "_key": "k37aa93aab0",
       "prop": "height",
-      "value": "100%"
+      "value": "calc(100% + 2px)"
      }
     ]
    },
