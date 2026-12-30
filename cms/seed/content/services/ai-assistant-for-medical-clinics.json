@@ -5101,7 +5101,7 @@
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "kae1b4d405c",
+        "_key": "k22d6e96c8b",
         "prop": "display",
         "value": "none"
        }
@@ -5112,7 +5112,8 @@
       "__wp": "wp-content/uploads/2025/09/1-2-3-4.png",
       "alt": ""
      },
-     "displayWidth": 1120
+     "displayWidth": 1120,
+     "label": "Desktop only"
     },
     {
      "_type": "layoutBox",
@@ -5141,21 +5142,21 @@
            },
            {
             "_type": "cssRule",
-            "_key": "kae1b4d405c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k0c3078db87",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke12975c641",
+            "prop": "display",
+            "value": "none"
            }
           ],
           "cssMobile": [
            {
             "_type": "cssRule",
-            "_key": "k0cf07275e2",
+            "_key": "k5aa356ddd8",
             "prop": "display",
             "value": "block"
            }
@@ -5288,21 +5289,21 @@
            },
            {
             "_type": "cssRule",
-            "_key": "kae1b4d405c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k9573a9cd64",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka5a9bfd98f",
+            "prop": "display",
+            "value": "none"
            }
           ],
           "cssMobile": [
            {
             "_type": "cssRule",
-            "_key": "k0cf07275e2",
+            "_key": "k6f5d058e60",
             "prop": "display",
             "value": "block"
            }
@@ -5449,21 +5450,21 @@
            },
            {
             "_type": "cssRule",
-            "_key": "kae1b4d405c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
             "_key": "kd5aa2f9b15",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kcdf6a22b6a",
+            "prop": "display",
+            "value": "none"
            }
           ],
           "cssMobile": [
            {
             "_type": "cssRule",
-            "_key": "k0cf07275e2",
+            "_key": "kcf7738ce3a",
             "prop": "display",
             "value": "block"
            }
@@ -5596,21 +5597,21 @@
            },
            {
             "_type": "cssRule",
-            "_key": "kae1b4d405c",
-            "prop": "display",
-            "value": "none"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k4c9e353fc6",
             "prop": "text-align",
             "value": "center"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3c1158e4e2",
+            "prop": "display",
+            "value": "none"
            }
           ],
           "cssMobile": [
            {
             "_type": "cssRule",
-            "_key": "k0cf07275e2",
+            "_key": "k4bad7e9e14",
             "prop": "display",
             "value": "block"
            }
@@ -11177,7 +11178,7 @@
        },
        {
         "_type": "cssRule",
-        "_key": "kae1b4d405c",
+        "_key": "k730035cb4c",
         "prop": "display",
         "value": "none"
        }
@@ -11191,12 +11192,13 @@
        },
        {
         "_type": "cssRule",
-        "_key": "k0cf07275e2",
+        "_key": "k587473bf42",
         "prop": "display",
         "value": "block"
        }
       ]
-     }
+     },
+     "label": "Phones only"
     },
     {
      "_type": "layoutBox",
@@ -19347,18 +19349,13 @@
        },
        {
         "_type": "cssRule",
-        "_key": "kae1b4d405c",
-        "prop": "display",
-        "value": "none"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k8ddb211049",
+        "_key": "k365c4a34fb",
         "prop": "display",
         "value": "none"
        }
       ]
-     }
+     },
+     "label": "Desktop only"
     }
    ],
    "layout": {

@@ -161,10 +161,37 @@
           "prop": "color",
           "value": "inherit",
           "target": "h1, h2, h3, h4, h5, h6"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf40f94439cau1",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf40f94439cau2",
+          "prop": "text-align",
+          "value": "center",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf40f94439cau3",
+          "prop": "display",
+          "value": "block",
+          "target": ".inline-img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kf40f94439cau4",
+          "prop": "margin",
+          "value": "0 auto 15px",
+          "target": ".inline-img"
          }
         ]
        },
-       "label": "Barbara Landsberg / Marketing Director of ArthritisCARE"
+       "label": "Testimonial author"
       }
      ],
      "layout": {

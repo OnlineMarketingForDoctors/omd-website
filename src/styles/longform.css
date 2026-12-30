@@ -689,3 +689,6 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 @media (max-width: 991px) {
   .lsec .ltext:has(> ul > li > a[href^="#"]) + .ltext { margin-top: 0; }
 }
+
+/* Videos inside HTML blocks fill their column */
+.lhtml video { display: block; width: 100%; height: auto; max-width: 100%; }

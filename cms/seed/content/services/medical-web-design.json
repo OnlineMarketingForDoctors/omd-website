@@ -317,10 +317,37 @@
           "prop": "color",
           "value": "inherit",
           "target": "h1, h2, h3, h4, h5, h6"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7f0a993f77au1",
+          "prop": "text-align",
+          "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7f0a993f77au2",
+          "prop": "text-align",
+          "value": "center",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7f0a993f77au3",
+          "prop": "display",
+          "value": "block",
+          "target": ".inline-img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7f0a993f77au4",
+          "prop": "margin",
+          "value": "0 auto 15px",
+          "target": ".inline-img"
          }
         ]
        },
-       "label": "Dr. Naveen Somia / MBBS, PhD, FRACS Plastic Surgeon"
+       "label": "Testimonial author"
       }
      ],
      "layout": {

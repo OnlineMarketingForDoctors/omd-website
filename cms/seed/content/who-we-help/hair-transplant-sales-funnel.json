@@ -1725,6 +1725,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -1774,7 +1776,7 @@
           "_type": "cssRule",
           "_key": "k5fcabccde0",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -1946,6 +1948,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -1995,7 +1999,7 @@
           "_type": "cssRule",
           "_key": "kaea25fa322",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -2167,6 +2171,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -2216,7 +2222,7 @@
           "_type": "cssRule",
           "_key": "k566c217502",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -2429,6 +2435,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -2478,7 +2486,7 @@
           "_type": "cssRule",
           "_key": "k90695da6e2",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -2650,6 +2658,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -2699,7 +2709,7 @@
           "_type": "cssRule",
           "_key": "k92b3fe94e7",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -2912,6 +2922,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -2961,7 +2973,7 @@
           "_type": "cssRule",
           "_key": "k59881a3818",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -3174,6 +3186,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -3223,7 +3237,7 @@
           "_type": "cssRule",
           "_key": "k4d17c6ffce",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -3395,6 +3409,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -3444,7 +3460,7 @@
           "_type": "cssRule",
           "_key": "ked82fbd127",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -3616,6 +3632,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -3665,7 +3683,7 @@
           "_type": "cssRule",
           "_key": "k3ef7212e81",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(33.333% - 20px)"
          }
         ],
         "cssMobile": [
@@ -4554,7 +4572,19 @@
       "justify": "center"
      },
      "width": 50.0,
-     "widthMobile": 100
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "k310d44d551",
+        "prop": "display",
+        "value": "none"
+       }
+      ]
+     },
+     "label": "Desktop only"
     },
     {
      "_type": "layoutBox",
@@ -5093,6 +5123,12 @@
         "prop": "margin-bottom",
         "value": "0",
         "target": "> :last-child"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k632bb49840",
+        "prop": "display",
+        "value": "none"
        }
       ],
       "cssMobile": [
@@ -5108,6 +5144,12 @@
         "_key": "k43cc524133",
         "prop": "margin-bottom",
         "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb4fa1043c8",
+        "prop": "display",
+        "value": "block"
        }
       ]
      },
@@ -5247,6 +5289,8 @@
         "direction": "column",
         "justify": "center"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -5416,6 +5460,8 @@
         "direction": "column",
         "justify": "center"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -5456,9 +5502,16 @@
           "_key": "k231d0d4b9b",
           "prop": "padding-left",
           "value": "0px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k83262128b9",
+          "prop": "display",
+          "value": "none"
          }
         ]
-       }
+       },
+       "label": "Desktop only"
       },
       {
        "_type": "layoutBox",
@@ -5590,6 +5643,8 @@
         "direction": "column",
         "justify": "center"
        },
+       "width": 33.333,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -6275,6 +6330,8 @@
           "direction": "column",
           "justify": "center"
          },
+         "width": 50.0,
+         "widthMobile": 100,
          "style": {
           "_type": "layoutStyle",
           "css": [
@@ -6382,6 +6439,8 @@
           "direction": "column",
           "justify": "center"
          },
+         "width": 50.0,
+         "widthMobile": 100,
          "style": {
           "_type": "layoutStyle",
           "css": [
@@ -6670,7 +6729,7 @@
         "align": "none",
         "width": 80
        },
-       "<p> Dr. Naveen Somia Dr. Naveen Somia / MBBS, PhD, FRACS Plastic Surgeon</p>"
+       "<p>Dr. Naveen Somia / MBBS, PhD, FRACS Plastic Surgeon</p>"
       ]
      },
      "style": {
@@ -6749,6 +6808,33 @@
         "prop": "margin-bottom",
         "value": "0",
         "target": "> :last-child"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k844dc021eaau1",
+        "prop": "text-align",
+        "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k844dc021eaau2",
+        "prop": "text-align",
+        "value": "center",
+        "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k844dc021eaau3",
+        "prop": "display",
+        "value": "block",
+        "target": ".inline-img"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k844dc021eaau4",
+        "prop": "margin",
+        "value": "0 auto 15px",
+        "target": ".inline-img"
        }
       ],
       "cssMobile": [
@@ -6767,7 +6853,7 @@
        }
       ]
      },
-     "label": "Dr. Naveen Somia Dr. Naveen Somia / MBBS, PhD, FRACS Plastic"
+     "label": "Testimonial author"
     }
    ],
    "layout": {
@@ -7231,6 +7317,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 50.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -7416,6 +7504,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 50.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [

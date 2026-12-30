@@ -1682,6 +1682,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -1731,7 +1733,7 @@
           "_type": "cssRule",
           "_key": "k5fcabccde0",
           "prop": "width",
-          "value": "calc(100% - 10px)"
+          "value": "calc(25.0% - 10px)"
          }
         ],
         "cssMobile": [
@@ -1903,6 +1905,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -1952,7 +1956,7 @@
           "_type": "cssRule",
           "_key": "kaea25fa322",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(25.0% - 20px)"
          }
         ],
         "cssMobile": [
@@ -2124,6 +2128,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -2173,7 +2179,7 @@
           "_type": "cssRule",
           "_key": "k566c217502",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(25.0% - 20px)"
          }
         ],
         "cssMobile": [
@@ -2345,6 +2351,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -2394,7 +2402,7 @@
           "_type": "cssRule",
           "_key": "k730179b328",
           "prop": "width",
-          "value": "calc(100% - 10px)"
+          "value": "calc(25.0% - 10px)"
          }
         ],
         "cssMobile": [
@@ -3304,6 +3312,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -3353,7 +3363,7 @@
           "_type": "cssRule",
           "_key": "kb8561f3846",
           "prop": "width",
-          "value": "calc(100% - 10px)"
+          "value": "calc(25.0% - 10px)"
          }
         ],
         "cssMobile": [
@@ -3525,6 +3535,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -3574,7 +3586,7 @@
           "_type": "cssRule",
           "_key": "kb245154157",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(25.0% - 20px)"
          }
         ],
         "cssMobile": [
@@ -3746,6 +3758,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -3795,7 +3809,7 @@
           "_type": "cssRule",
           "_key": "k1df1516d20",
           "prop": "width",
-          "value": "calc(100% - 20px)"
+          "value": "calc(25.0% - 20px)"
          }
         ],
         "cssMobile": [
@@ -3967,6 +3981,8 @@
        "layout": {
         "direction": "column"
        },
+       "width": 25.0,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -4016,7 +4032,7 @@
           "_type": "cssRule",
           "_key": "k6b03655d9f",
           "prop": "width",
-          "value": "calc(100% - 10px)"
+          "value": "calc(25.0% - 10px)"
          }
         ],
         "cssMobile": [

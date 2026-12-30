@@ -7502,18 +7502,13 @@
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "kae1b4d405c",
-        "prop": "display",
-        "value": "none"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k106d07d8f0",
+        "_key": "kc64f414131",
         "prop": "display",
         "value": "none"
        }
       ]
-     }
+     },
+     "label": "Desktop only"
     },
     {
      "_type": "layoutBox",
@@ -8239,21 +8234,21 @@
          },
          {
           "_type": "cssRule",
-          "_key": "kae1b4d405c",
-          "prop": "display",
-          "value": "none"
-         },
-         {
-          "_type": "cssRule",
           "_key": "kaabc71f818",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k7818397e1f",
+          "prop": "display",
+          "value": "none"
          }
         ],
         "cssMobile": [
          {
           "_type": "cssRule",
-          "_key": "k0cf07275e2",
+          "_key": "k6d4674146a",
           "prop": "display",
           "value": "block"
          }
