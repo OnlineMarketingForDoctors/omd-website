@@ -335,7 +335,7 @@ export const footer = {
     'Online Marketing For Doctors is a full-service digital marketing agency focused exclusively on connecting patients around the world with the best medical and healthcare providers in their fields. We help medical practices to grow their practices faster & easier through a proven 7-step marketing framework, giving you an expert patient generation team for less than the cost of an entry-level marketing employee.',
   /** Two columns of locations, as on the live site. */
   locationColumns: [
-    locations.filter((l) => ['Australia', 'UK', 'Scotland', 'Ireland', 'Europe'].includes(l.label)),
+    ['Australia', 'Europe', 'UK', 'Scotland', 'Ireland'].map((n) => locations.find((l) => l.label === n)!),
     locations.filter((l) => ['USA', 'Canada', 'Asia', 'Türkiye'].includes(l.label)),
   ],
   services: services
