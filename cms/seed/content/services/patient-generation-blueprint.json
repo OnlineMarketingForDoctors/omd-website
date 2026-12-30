@@ -1085,6 +1085,20 @@
             "_key": "k065f00b992",
             "prop": "padding-left",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1f63821529",
+            "prop": "display",
+            "value": "block",
+            "target": "h4 > .script"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k057d20e514",
+            "prop": "display",
+            "value": "none",
+            "target": "h4:has(> .script:first-child) > br:first-of-type"
            }
           ]
          },
@@ -1221,6 +1235,20 @@
             "_key": "k065f00b992",
             "prop": "padding-left",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k616c0067ab",
+            "prop": "display",
+            "value": "block",
+            "target": "h4 > .script"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6e96cce020",
+            "prop": "display",
+            "value": "none",
+            "target": "h4:has(> .script:first-child) > br:first-of-type"
            }
           ]
          },
@@ -1357,6 +1385,20 @@
             "_key": "k065f00b992",
             "prop": "padding-left",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k73ca133ffe",
+            "prop": "display",
+            "value": "block",
+            "target": "h4 > .script"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kea3e7686dd",
+            "prop": "display",
+            "value": "none",
+            "target": "h4:has(> .script:first-child) > br:first-of-type"
            }
           ]
          },

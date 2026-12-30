@@ -537,13 +537,13 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 }
 /* Live theme: in h1–h3 the handwritten word sits on its own line on phones. */
 @media (max-width: 991px) {
-  .lsec :is(h1, h2, h3, h4, h5, h6) :is(.script, .script--xl) {
+  .lsec :is(h1, h2, h3) :is(.script, .script--xl) {
     display: block;
     line-height: 1.2;
   }
   /* the word already has its own line, so the line break after it would only add an empty line */
-  .lsec :is(h1, h2, h3, h4, h5, h6) :is(.script, .script--xl) + br,
-  .lsec :is(h1, h2, h3, h4, h5, h6) :is(.script, .script--xl) + .br-keep + br {
+  .lsec :is(h1, h2, h3) :is(.script, .script--xl) + br,
+  .lsec :is(h1, h2, h3) :is(.script, .script--xl) + .br-keep + br {
     display: none;
   }
 }

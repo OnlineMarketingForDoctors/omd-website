@@ -1743,6 +1743,20 @@
             "_key": "k065f00b992",
             "prop": "padding-left",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6f31296bee",
+            "prop": "display",
+            "value": "block",
+            "target": "h4 > .script"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7b67e26e4a",
+            "prop": "display",
+            "value": "none",
+            "target": "h4:has(> .script:first-child) > br:first-of-type"
            }
           ]
          },
@@ -1873,6 +1887,20 @@
             "_key": "k065f00b992",
             "prop": "padding-left",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2480f1a56a",
+            "prop": "display",
+            "value": "block",
+            "target": "h4 > .script"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k44c608f79f",
+            "prop": "display",
+            "value": "none",
+            "target": "h4:has(> .script:first-child) > br:first-of-type"
            }
           ]
          },
@@ -2003,6 +2031,20 @@
             "_key": "k065f00b992",
             "prop": "padding-left",
             "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3e5e122614",
+            "prop": "display",
+            "value": "block",
+            "target": "h4 > .script"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9659407147",
+            "prop": "display",
+            "value": "none",
+            "target": "h4:has(> .script:first-child) > br:first-of-type"
            }
           ]
          },
@@ -2256,6 +2298,20 @@
         "prop": "font-size",
         "value": "20px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kca713a0606",
+        "prop": "display",
+        "value": "block",
+        "target": "h4 > .script"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka58f83630e",
+        "prop": "display",
+        "value": "none",
+        "target": "h4:has(> .script:first-child) > br:first-of-type"
        }
       ]
      },

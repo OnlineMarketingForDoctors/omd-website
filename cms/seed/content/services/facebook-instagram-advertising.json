@@ -1001,6 +1001,20 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6acb741955",
+        "prop": "display",
+        "value": "block",
+        "target": "h4 > .script"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2b1e90bf20",
+        "prop": "display",
+        "value": "none",
+        "target": "h4:has(> .script:first-child) > br:first-of-type"
        }
       ]
      },
