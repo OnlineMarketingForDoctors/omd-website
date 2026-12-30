@@ -25,7 +25,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>GROW YOUR PRACTICE WITH AN <strong>EFFECTIVE<br/>\n﻿VIDEO MARKETING STRATEGY</strong></h2>"
+       "<h2>GROW YOUR PRACTICE WITH AN <strong>EFFECTIVE<br/>\n\ufeffVIDEO MARKETING STRATEGY</strong></h2>"
       ]
      },
      "style": {
@@ -63,10 +63,10 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<p>Picture this — instead of scrolling through a wall of text when they visit your clinic’s website, patients are greeted with a colourful, animated video that walks them through the services you offer and how to access them.</p><p>Doesn’t that sound like a more enjoyable experience? That’s why smart healthcare practitioners, practices, and other healthcare organisations are getting ahead of the game and harnessing the power of video in their marketing tactics.</p>"
+         "<p>Picture this \u2014 instead of scrolling through a wall of text when they visit your clinic\u2019s website, patients are greeted with a colourful, animated video that walks them through the services you offer and how to access them.</p><p>Doesn\u2019t that sound like a more enjoyable experience? That\u2019s why smart healthcare practitioners, practices, and other healthcare organisations are getting ahead of the game and harnessing the power of video in their marketing tactics.</p>"
         ]
        },
-       "label": "Picture this — instead of scrolling through a wall of text w",
+       "label": "Picture this \u2014 instead of scrolling through a wall of text w",
        "width": 47.414,
        "widthMobile": 100
       },
@@ -109,7 +109,7 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "Picture this — instead of scrolling through a wall of text w",
+     "label": "Picture this \u2014 instead of scrolling through a wall of text w",
      "_type": "layoutBox"
     }
    ],
@@ -274,10 +274,10 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<ul data-list=\"check\">\n<li>​Video is the most effective way to market your medical service</li>\n<li>​40% of patients call for an appointment after watching a video</li>\n<li>​Video content enhances your professional image and makes you practice stand out</li>\n<li>​Videos make positive contributions to the patient experience and strengthens outcomes</li>\n<li>​Video content is a great way of informing patients on a variety of topics</li>\n<li>​Videos have 135% more organic reach than images</li>\n</ul>"
+         "<ul data-list=\"check\">\n<li>\u200bVideo is the most effective way to market your medical service</li>\n<li>\u200b40% of patients call for an appointment after watching a video</li>\n<li>\u200bVideo content enhances your professional image and makes you practice stand out</li>\n<li>\u200bVideos make positive contributions to the patient experience and strengthens outcomes</li>\n<li>\u200bVideo content is a great way of informing patients on a variety of topics</li>\n<li>\u200bVideos have 135% more organic reach than images</li>\n</ul>"
         ]
        },
-       "label": "​Video is the most effective way to market your medical serv",
+       "label": "\u200bVideo is the most effective way to market your medical serv",
        "width": 57.931,
        "widthMobile": 100
       }
@@ -398,7 +398,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>WHAT <strong>TYPES OF VIDEOS</strong> SHOULD DOCTORS CREATE?</h2><h4>The possibilities are endless with video — but there’s still some go-to categories that are a good place to start. Here’s a rundown of the main types of healthcare marketing videos.</h4>"
+       "<h2>WHAT <strong>TYPES OF VIDEOS</strong> SHOULD DOCTORS CREATE?</h2><h4>The possibilities are endless with video \u2014 but there\u2019s still some go-to categories that are a good place to start. Here\u2019s a rundown of the main types of healthcare marketing videos.</h4>"
       ]
      },
      "style": {
@@ -1142,7 +1142,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4>Practice Tour<br/>\nVideos</h4><p>Let’s be real. For many, many people, healthcare facilities are places of stress and anxiety. That’s why it can be so powerful to demystify them through video. </p>"
+             "<h4>Practice Tour<br/>\nVideos</h4><p>Let\u2019s be real. For many, many people, healthcare facilities are places of stress and anxiety. That\u2019s why it can be so powerful to demystify them through video. </p>"
             ]
            },
            "style": {
@@ -1300,7 +1300,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4>FAQ<br/>\nVideos</h4><p>Who hasn’t come up with a dozen random, burning questions that they’d love to ask a healthcare professional (maybe at night, while you’re trying to sleep)?! That’s exactly why this video strategy is such a great idea.</p>"
+             "<h4>FAQ<br/>\nVideos</h4><p>Who hasn\u2019t come up with a dozen random, burning questions that they\u2019d love to ask a healthcare professional (maybe at night, while you\u2019re trying to sleep)?! That\u2019s exactly why this video strategy is such a great idea.</p>"
             ]
            },
            "style": {
@@ -1530,54 +1530,40 @@
    "_key": "k9d3e622df9",
    "children": [
     {
-     "_type": "layoutBox",
-     "_key": "k12c7c35db5",
-     "children": [
-      {
-       "_key": "k4b5ccb431a",
-       "style": {
-        "_type": "layoutStyle",
-        "css": [
-         {
-          "_type": "cssRule",
-          "_key": "k6ac3a39529",
-          "prop": "transform",
-          "value": "matrix(1, 0, 0, 1, 0, -60)"
-         }
-        ],
-        "cssMobile": [
-         {
-          "_type": "cssRule",
-          "_key": "k42f74a680f",
-          "prop": "transform",
-          "value": "none"
-         }
-        ]
-       },
-       "_type": "layoutImage",
-       "image": {
-        "__wp": "wp-content/uploads/2022/10/cta-left.png",
-        "alt": "videography for surgeons"
-       },
-       "displayWidth": 260
-      }
-     ],
-     "layout": {
-      "direction": "column"
-     },
-     "width": 22.414,
-     "widthMobile": 100,
+     "_key": "k4b5ccb431a",
      "style": {
       "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k6ac3a39529",
+        "prop": "transform",
+        "value": "matrix(1, 0, 0, 1, 0, -60)"
+       }
+      ],
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "kee9595a613",
+        "_key": "k42f74a680f",
+        "prop": "transform",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4b5ccb431avis",
         "prop": "display",
         "value": "none"
        }
       ]
-     }
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/10/cta-left.png",
+      "alt": "videography for surgeons"
+     },
+     "displayWidth": 260,
+     "width": 22.414,
+     "widthMobile": 100
     },
     {
      "_type": "layoutBox",
@@ -1650,54 +1636,40 @@
      "label": "If You Want To Ensure Your Practice Stands Out From The Crow"
     },
     {
-     "_type": "layoutBox",
-     "_key": "ke0b130cd75",
-     "children": [
-      {
-       "_key": "kf83513b03d",
-       "style": {
-        "_type": "layoutStyle",
-        "css": [
-         {
-          "_type": "cssRule",
-          "_key": "k6ac3a39529",
-          "prop": "transform",
-          "value": "matrix(1, 0, 0, 1, 0, -60)"
-         }
-        ],
-        "cssMobile": [
-         {
-          "_type": "cssRule",
-          "_key": "k42f74a680f",
-          "prop": "transform",
-          "value": "none"
-         }
-        ]
-       },
-       "_type": "layoutImage",
-       "image": {
-        "__wp": "wp-content/uploads/2022/10/cta-right.png",
-        "alt": "videography"
-       },
-       "displayWidth": 260
-      }
-     ],
-     "layout": {
-      "direction": "column"
-     },
-     "width": 22.414,
-     "widthMobile": 100,
+     "_key": "kf83513b03d",
      "style": {
       "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k6ac3a39529",
+        "prop": "transform",
+        "value": "matrix(1, 0, 0, 1, 0, -60)"
+       }
+      ],
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k2591f36d68",
+        "_key": "k42f74a680f",
+        "prop": "transform",
+        "value": "none"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf83513b03dvis",
         "prop": "display",
         "value": "none"
        }
       ]
-     }
+     },
+     "_type": "layoutImage",
+     "image": {
+      "__wp": "wp-content/uploads/2022/10/cta-right.png",
+      "alt": "videography"
+     },
+     "displayWidth": 260,
+     "width": 22.414,
+     "widthMobile": 100
     }
    ],
    "layout": {
@@ -3033,7 +3005,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some videos we’ve produced for our cosmetic and medical clients</h4>"
+       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some videos we\u2019ve produced for our cosmetic and medical clients</h4>"
       ]
      },
      "style": {
@@ -4355,7 +4327,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p><strong><em>“The number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I’ve enjoyed working with both principles.”</em></strong></p>"
+           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
           ]
          },
          "style": {
@@ -4369,7 +4341,7 @@
            }
           ]
          },
-         "label": "“The number of requests for consultations is at least double"
+         "label": "\u201cThe number of requests for consultations is at least double"
         },
         {
          "_key": "k3ba320db1a",
@@ -4502,7 +4474,7 @@
          }
         ]
        },
-       "label": "“The number of requests for consultations is at least double"
+       "label": "\u201cThe number of requests for consultations is at least double"
       },
       {
        "_type": "layoutBox",
@@ -4574,7 +4546,7 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "“The number of requests for consultations is at least double",
+     "label": "\u201cThe number of requests for consultations is at least double",
      "_type": "layoutBox"
     }
    ],
