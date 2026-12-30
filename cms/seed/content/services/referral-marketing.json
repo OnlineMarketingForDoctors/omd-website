@@ -1410,6 +1410,12 @@
         "_key": "k10bce8d370",
         "prop": "color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ctr1",
+        "prop": "text-align",
+        "value": "center"
        }
       ],
       "cssMobile": [
@@ -3986,6 +3992,12 @@
         "_key": "k10bce8d370",
         "prop": "color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ctr1",
+        "prop": "text-align",
+        "value": "center"
        }
       ],
       "cssMobile": [
