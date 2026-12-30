@@ -2005,7 +2005,18 @@
      },
      "label": "2",
      "width": 47.414,
-     "widthMobile": 100
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kc2e41a09d7",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     }
     },
     {
      "_key": "k7a68828f28",
@@ -2522,7 +2533,7 @@
        "<h3>Book your call with us to discuss how we can produce<br/>\n<strong>unique photography</strong> that will help you generate more patients</h3>",
        {
         "_type": "buttonLink",
-        "label": "Sounds Interesthing, Let's Talk",
+        "label": "Sounds Interesting? Let's Talk",
         "href": "/discovery-call-booking/",
         "style": "whiteBorder"
        }
