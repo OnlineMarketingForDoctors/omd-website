@@ -1043,23 +1043,15 @@
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "kcc5d9ddcb9",
-                "prop": "margin-bottom",
-                "value": "40px"
-               },
-               {
-                "_type": "cssRule",
                 "_key": "k9db49ccd55",
                 "prop": "text-align",
                 "value": "center"
-               }
-              ],
-              "cssMobile": [
+               },
                {
                 "_type": "cssRule",
-                "_key": "k93958fa624",
-                "prop": "padding-bottom",
-                "value": "30px"
+                "_key": "kdceac51621",
+                "prop": "margin-bottom",
+                "value": "10px"
                }
               ]
              },
@@ -1121,6 +1113,27 @@
               "_key": "k06581a73e8",
               "prop": "color",
               "value": "rgb(161, 161, 161)"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k9f405e002c",
+              "prop": "font-size",
+              "value": "2em",
+              "target": "p > strong:first-child"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k29f71446ad",
+              "prop": "color",
+              "value": "#00db98",
+              "target": "p > strong:first-child"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k34e9d80d4b",
+              "prop": "line-height",
+              "value": "1.2",
+              "target": "p > strong:first-child"
              }
             ],
             "cssMobile": [
@@ -1129,6 +1142,12 @@
               "_key": "k852035b257",
               "prop": "text-align",
               "value": "center"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kab45f7e05f",
+              "prop": "margin-bottom",
+              "value": "40px"
              }
             ]
            },
@@ -1147,23 +1166,15 @@
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "kcc5d9ddcb9",
-                "prop": "margin-bottom",
-                "value": "40px"
-               },
-               {
-                "_type": "cssRule",
                 "_key": "k12b8cd1fa9",
                 "prop": "text-align",
                 "value": "center"
-               }
-              ],
-              "cssMobile": [
+               },
                {
                 "_type": "cssRule",
-                "_key": "k93958fa624",
-                "prop": "padding-bottom",
-                "value": "30px"
+                "_key": "k2510512e7a",
+                "prop": "margin-bottom",
+                "value": "10px"
                }
               ]
              },
@@ -1225,6 +1236,27 @@
               "_key": "k06581a73e8",
               "prop": "color",
               "value": "rgb(161, 161, 161)"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka1d1e3ec2f",
+              "prop": "font-size",
+              "value": "2em",
+              "target": "p > strong:first-child"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ka1a63ae42e",
+              "prop": "color",
+              "value": "#00db98",
+              "target": "p > strong:first-child"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kde3225353b",
+              "prop": "line-height",
+              "value": "1.2",
+              "target": "p > strong:first-child"
              }
             ],
             "cssMobile": [
@@ -1233,6 +1265,12 @@
               "_key": "k852035b257",
               "prop": "text-align",
               "value": "center"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k6a95429255",
+              "prop": "margin-bottom",
+              "value": "40px"
              }
             ]
            },
