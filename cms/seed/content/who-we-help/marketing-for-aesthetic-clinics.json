@@ -11010,110 +11010,6 @@
     },
     {
      "_key": "k5ad30295cd",
-     "_type": "layoutText",
-     "body": {
-      "__parts": [
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 450,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Antiwrinkle-Injections-Instagram-Story-Ad.gif",
-        "imageAlt": "Antiwrinkle Injections Instagram Story Ad",
-        "imageWidth": 450,
-        "imageHeight": 800
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 366,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Baldndess-Calculator-Facebook-Feed-Ad.gif",
-        "imageAlt": "Baldndess Calculator Facebook Feed Ad",
-        "imageWidth": 366,
-        "imageHeight": 794
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 359,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Clinic-Location-Promotion-Facebook-Feed-Ad.gif",
-        "imageAlt": "Clinic Location Promotion Facebook Feed Ad",
-        "imageWidth": 359,
-        "imageHeight": 780
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 370,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/ECO2-Laser-Facebook-Feed-Ad.gif",
-        "imageAlt": "ECO2 Laser Facebook Feed Ad",
-        "imageWidth": 370,
-        "imageHeight": 801
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 352,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-1.gif",
-        "imageAlt": "Hair Restoration Facebook Feed Ad ",
-        "imageWidth": 352,
-        "imageHeight": 753
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 371,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-2.gif",
-        "imageAlt": "Hair Restoration Facebook Feed Ad",
-        "imageWidth": 371,
-        "imageHeight": 795
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 381,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Led-Therapy-Facebook-Feed-Ad.gif",
-        "imageAlt": "Led Therapy Facebook Feed Ad ",
-        "imageWidth": 381,
-        "imageHeight": 826
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 361,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Product-Promotion-Facebook-Feed-Ad.gif",
-        "imageAlt": "Product Promotion Facebook Feed Ad ",
-        "imageWidth": 361,
-        "imageHeight": 784
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 386,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Secret-RF-Skin-Needling-Facebook-Feed-Ad.gif",
-        "imageAlt": "Secret RF Skin Needling Facebook Feed Ad ",
-        "imageWidth": 386,
-        "imageHeight": 832
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 461,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Spider-Veins-Facebook-Reels-Ad.gif",
-        "imageAlt": "Spider Veins Facebook Reels Ad",
-        "imageWidth": 461,
-        "imageHeight": 818
-       },
-       {
-        "_type": "inlineImage",
-        "align": "none",
-        "width": 367,
-        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Vasectomy-Clinic-Facebook-Feed-Ad-1.gif",
-        "imageAlt": "Vasectomy Clinic Facebook Feed Ad",
-        "imageWidth": 367,
-        "imageHeight": 792
-       }
-      ]
-     },
      "style": {
       "_type": "layoutStyle",
       "css": [
@@ -11150,7 +11046,379 @@
         "value": "0px"
        }
       ]
-     }
+     },
+     "_type": "layoutBox",
+     "label": "Ads slider",
+     "slider": true,
+     "slidesPerView": 2,
+     "layout": {
+      "direction": "row"
+     },
+     "children": [
+      {
+       "_type": "layoutImage",
+       "_key": "ke94621a657",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k3eb4ddecb8",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k3c12397437",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k0ade1c5038",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Antiwrinkle-Injections-Instagram-Story-Ad.gif",
+       "imageAlt": "Antiwrinkle Injections Instagram Story Ad",
+       "imageWidth": 450,
+       "imageHeight": 800
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k427a8925a1",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k87b0329c7a",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd54e9d01d6",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k4ad0945b0c",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Baldndess-Calculator-Facebook-Feed-Ad.gif",
+       "imageAlt": "Baldndess Calculator Facebook Feed Ad",
+       "imageWidth": 366,
+       "imageHeight": 794
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k1995ce71fb",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k543d395738",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke984f52f11",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k8b4a95aa51",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Clinic-Location-Promotion-Facebook-Feed-Ad.gif",
+       "imageAlt": "Clinic Location Promotion Facebook Feed Ad",
+       "imageWidth": 359,
+       "imageHeight": 780
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k9e04ef3d0e",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kbaca6c7c72",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k8a97bcd28c",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k34fff71c06",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/ECO2-Laser-Facebook-Feed-Ad.gif",
+       "imageAlt": "ECO2 Laser Facebook Feed Ad",
+       "imageWidth": 370,
+       "imageHeight": 801
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kf9fe0371c8",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kf66ede6b28",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k59b762916f",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k0e00144ebb",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-1.gif",
+       "imageAlt": "Hair Restoration Facebook Feed Ad",
+       "imageWidth": 352,
+       "imageHeight": 753
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k451be12f61",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k85667474e3",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k566ed3194a",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kbdc6f483d8",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-2.gif",
+       "imageAlt": "Hair Restoration Facebook Feed Ad",
+       "imageWidth": 371,
+       "imageHeight": 795
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "ke44dde31ee",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k6f7494d1b5",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kca6dc9cfbe",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kd9bee1dda3",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Led-Therapy-Facebook-Feed-Ad.gif",
+       "imageAlt": "Led Therapy Facebook Feed Ad",
+       "imageWidth": 381,
+       "imageHeight": 826
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "ke3572ba567",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k320d8c32dc",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9f04fcb95e",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kccb4c31a1b",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Product-Promotion-Facebook-Feed-Ad.gif",
+       "imageAlt": "Product Promotion Facebook Feed Ad",
+       "imageWidth": 361,
+       "imageHeight": 784
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k93f84b3d45",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kce4328a737",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k37baf81c92",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k0da86e9f74",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Secret-RF-Skin-Needling-Facebook-Feed-Ad.gif",
+       "imageAlt": "Secret RF Skin Needling Facebook Feed Ad",
+       "imageWidth": 386,
+       "imageHeight": 832
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k2815d4fa32",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k056fcf4aee",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k08ccf12195",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "kaac3e92125",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Spider-Veins-Facebook-Reels-Ad.gif",
+       "imageAlt": "Spider Veins Facebook Reels Ad",
+       "imageWidth": 461,
+       "imageHeight": 818
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kdf59410bed",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k12a17421a5",
+          "prop": "padding",
+          "value": "10px 30px 0"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd2d36d7327",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k3b62783a76",
+          "prop": "padding",
+          "value": "10px 0 0"
+         }
+        ]
+       },
+       "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Vasectomy-Clinic-Facebook-Feed-Ad-1.gif",
+       "imageAlt": "Vasectomy Clinic Facebook Feed Ad",
+       "imageWidth": 367,
+       "imageHeight": 792
+      }
+     ]
     }
    ],
    "layout": {
