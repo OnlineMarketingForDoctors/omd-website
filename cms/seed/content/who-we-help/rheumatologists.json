@@ -2159,7 +2159,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">C</span> <strong>CUSTOMER<br/>\nSTORY</strong></h4><p><em>\u201cHuyen and the Online Marketing for Doctors team are super responsive and thorough in their consultation process. They have patiently and considerately worked closely with the arthritisCARE team based in Brisbane to build our new website at https://arthritiscare.com.au/ launched this month. </em></p><p><em>We have been so happy with the quality of their consultancy service and expertise, that we have retained them on an ongoing basis to further our SEO and key stakeholder relationship building journey.</em></p><p><em>Their SEO strategies have been super effective in bumping up new patient referrals. Keeping us all busy! Can't recommend them highly enough ... but also don't want to have to share them around too widely!</em></p><p><em>Online Marketing for doctors provides an excellent professional web development service for doctors. They made an extra effort with all aspects of the website and I would thoroughly recommend them to any medical professional looking to create an impactful web presence.\"</em></p>",
+       "<h4><span class=\"script-drop\">C</span> <strong>CUSTOMER<br/>\nSTORY</strong></h4><p><em>\u201cHuyen and the Online Marketing for Doctors team are super responsive and thorough in their consultation process. They have patiently and considerately worked closely with the arthritisCARE team based in Brisbane to build our new website at https://arthritiscare.com.au/ launched this month. </em></p><p><em>We have been so happy with the quality of their consultancy service and expertise, that we have retained them on an ongoing basis to further our SEO and key stakeholder relationship building journey.</em></p><p><em>Their SEO strategies have been super effective in bumping up new patient referrals. Keeping us all busy! Can't recommend them highly enough ... but also don't want to have to share them around too widely!</em></p><p><em>Online Marketing for doctors provides an excellent professional web development service for doctors. They made an extra effort with all aspects of the website and I would thoroughly recommend them to any medical professional looking to create an impactful web presence.\"</em></p>",
        {
         "_type": "inlineImage",
         "image": {
@@ -2204,6 +2204,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k11f91c04d8",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -2230,6 +2237,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6c200f70fb",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },
@@ -2401,7 +2415,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Trust a team of qualified, talented specialists with a proven track record. Our outstanding measurable results speak for themselves when it comes to the field of marketing for medical-based businesses. Take advantage of our experience and benefit from a committed partnership that will steadily grow your patient numbers.</p><p><strong>Our expert marketing team includes:</strong></p><ul data-list=\"check\">\n<li>Digital marketing strategists</li>\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media marketers</li>\n</ul>"
+       "<h4><span class=\"script-drop\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Trust a team of qualified, talented specialists with a proven track record. Our outstanding measurable results speak for themselves when it comes to the field of marketing for medical-based businesses. Take advantage of our experience and benefit from a committed partnership that will steadily grow your patient numbers.</p><p><strong>Our expert marketing team includes:</strong></p><ul data-list=\"check\">\n<li>Digital marketing strategists</li>\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media marketers</li>\n</ul>"
       ]
      },
      "style": {
@@ -2436,6 +2450,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7cc8c8e749",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -2462,6 +2483,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3220c5e41d",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },

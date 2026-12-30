@@ -89,6 +89,111 @@
         "_key": "kb48581f685",
         "prop": "font-size",
         "value": "20px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ked5017c785",
+        "prop": "padding-left",
+        "value": "0",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k92dff9b91b",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc88b26321d",
+        "prop": "text-align",
+        "value": "center",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k95c38ebfd5",
+        "prop": "display",
+        "value": "inline-block",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcbac5aa025",
+        "prop": "margin",
+        "value": "5px",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8d6b322af9",
+        "prop": "padding-left",
+        "value": "0",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8bdbc73401",
+        "prop": "display",
+        "value": "none",
+        "target": "li::before"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9225658858",
+        "prop": "display",
+        "value": "block",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k39cd476126",
+        "prop": "border",
+        "value": "1px solid #000",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kaa51e2c72b",
+        "prop": "padding",
+        "value": "15px 20px",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7c081fafaf",
+        "prop": "text-transform",
+        "value": "uppercase",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbc40b42cb9",
+        "prop": "font-family",
+        "value": "var(--font-button)",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k18b4f26bef",
+        "prop": "color",
+        "value": "#000",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k67e9b1176f",
+        "prop": "text-decoration",
+        "value": "none",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k027f0e4457",
+        "prop": "box-shadow",
+        "value": "none",
+        "target": "li a"
        }
       ],
       "cssMobile": [
@@ -97,10 +202,24 @@
         "_key": "ka00e99afce",
         "prop": "padding-bottom",
         "value": "0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k66435c8611",
+        "prop": "display",
+        "value": "block",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb028140e0d",
+        "prop": "margin",
+        "value": "0 0 10px",
+        "target": "li"
        }
       ]
      },
-     "label": "CLIENT REVIEWS"
+     "label": "Jump links"
     },
     {
      "_key": "k92f524d13f",
@@ -157,6 +276,17 @@
          "_type": "layoutBox",
          "_key": "k0c8a8af773",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k5f8ed9496c",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -164,72 +294,135 @@
          },
          "children": [
           {
-           "_key": "kadc3ed4041",
+           "_type": "layoutBox",
+           "_key": "k352d5e2466",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
+           },
+           "children": [
+            {
+             "_key": "kadc3ed4041",
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/increase.png",
+              "alt": "increase"
+             },
+             "displayWidth": 53
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "k18b8be08d9",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/increase.png",
-            "alt": "increase"
-           },
-           "displayWidth": 53,
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k0583da31d0",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>152%</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kbb68d18942",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
+           "children": [
+            {
+             "_key": "k0583da31d0",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>152%</strong></h4>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "152%"
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "k8fc00ad225",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "label": "152%",
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k8175aefc25",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Increase in monthly<br/>\nweb traffic to website</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k75ce922d3e",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
-             }
-            ]
-           },
-           "label": "Increase in monthly web traffic to website",
+           "children": [
+            {
+             "_key": "k8175aefc25",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Increase in monthly<br/>\nweb traffic to website</p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "Increase in monthly web traffic to website"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3bdff6e530",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         },
@@ -237,6 +430,17 @@
          "_type": "layoutBox",
          "_key": "kd67997ca46",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kf3e69fcb6a",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -244,72 +448,135 @@
          },
          "children": [
           {
-           "_key": "kaa37e56d21",
+           "_type": "layoutBox",
+           "_key": "k2177cb91d1",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
+           },
+           "children": [
+            {
+             "_key": "kaa37e56d21",
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/leads.png",
+              "alt": "leads"
+             },
+             "displayWidth": 65
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "kb736733387",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/leads.png",
-            "alt": "leads"
-           },
-           "displayWidth": 65,
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k4fb4a11c6a",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>113%</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kbf60debd0d",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
+           "children": [
+            {
+             "_key": "k4fb4a11c6a",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>113%</strong></h4>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "113%"
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "k6824378671",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "label": "113%",
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k8ab89df418",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Increase in leads</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k465603e365",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
-             }
-            ]
-           },
-           "label": "Increase in leads",
+           "children": [
+            {
+             "_key": "k8ab89df418",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Increase in leads</p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "Increase in leads"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k9e8e7f81d6",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         },
@@ -317,6 +584,17 @@
          "_type": "layoutBox",
          "_key": "kfc75291a2b",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kf448cfaff4",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -324,72 +602,135 @@
          },
          "children": [
           {
-           "_key": "k49fb36124d",
+           "_type": "layoutBox",
+           "_key": "k5b7fb40919",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
+           },
+           "children": [
+            {
+             "_key": "k49fb36124d",
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/wallet.png",
+              "alt": "wallet"
+             },
+             "displayWidth": 47
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "kd6545e92d1",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/wallet.png",
-            "alt": "wallet"
-           },
-           "displayWidth": 47,
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k8e1a83ab64",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>86%</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k34019dd46e",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
+           "children": [
+            {
+             "_key": "k8e1a83ab64",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>86%</strong></h4>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "86%"
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "k60421862ea",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "label": "86%",
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k464659a243",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Cost per conversion<br/>\nreduction</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kcbfb5ad0db",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
-             }
-            ]
-           },
-           "label": "Cost per conversion reduction",
+           "children": [
+            {
+             "_key": "k464659a243",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Cost per conversion<br/>\nreduction</p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "Cost per conversion reduction"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k853e2a150d",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         },
@@ -397,6 +738,17 @@
          "_type": "layoutBox",
          "_key": "k0167a977be",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k3dc10424b2",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -404,72 +756,135 @@
          },
          "children": [
           {
-           "_key": "k8609ab4743",
+           "_type": "layoutBox",
+           "_key": "kdd243d6342",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
+           },
+           "children": [
+            {
+             "_key": "k8609ab4743",
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/trophy.png",
+              "alt": "trophy"
+             },
+             "displayWidth": 46
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "k7c0aad96ba",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/trophy.png",
-            "alt": "trophy"
-           },
-           "displayWidth": 46,
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "k3352198169",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>1</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k795e36972c",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
+           "children": [
+            {
+             "_key": "k3352198169",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>1</strong></h4>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "1"
+            }
+           ],
+           "width": 16.667,
+           "widthMobile": 16.667,
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
+              "_key": "k34dce9c097",
+              "prop": "padding",
+              "value": "0 15px"
              }
             ]
-           },
-           "label": "1",
-           "width": 16.667,
-           "widthMobile": 16.667
+           }
           },
           {
-           "_key": "kb73f737278",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Top page ranking for<br/>\nhyper-competitive keywords</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k931ef696d3",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "kb48581f685",
-              "prop": "font-size",
-              "value": "20px"
-             }
-            ]
-           },
-           "label": "Top page ranking for hyper-competitive keywords",
+           "children": [
+            {
+             "_key": "kb73f737278",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Top page ranking for<br/>\nhyper-competitive keywords</p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kb48581f685",
+                "prop": "font-size",
+                "value": "20px"
+               }
+              ]
+             },
+             "label": "Top page ranking for hyper-competitive keywords"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k1252230d48",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         }
@@ -1068,85 +1483,37 @@
          "_type": "layoutImage",
          "_key": "kf6ad43b83e",
          "image": {
-          "__wp": "wp-content/uploads/2024/03/Crown-Clinic-Ranks-Number-1-For-Hair-Transplant-Sydney-Marketing-For-Hair-Transplant-Clinics.png",
-          "alt": "Crown Clinic Ranks Number 1 For Hair Transplant Sydney - Marketing For Hair Transplant Clinics"
+          "__wp": "wp-content/uploads/2024/03/Crown-Clinic-Ranks-Number-1-For-Hair-Transplant-Melbourne-Marketing-For-Hair-Transplant-Clinics.png",
+          "alt": "Crown Clinic Ranks Number 1 For Hair Transplant Melbourne - Marketing For Hair Transplant Clinics"
          }
         },
         {
          "_type": "layoutImage",
          "_key": "ka9801fa30a",
          "image": {
-          "__wp": "wp-content/uploads/2024/03/Crown-Clinic-Ranks-Number-1-For-Hair-Transplant-Melbourne-Marketing-For-Hair-Transplant-Clinics.png",
-          "alt": "Crown Clinic Ranks Number 1 For Hair Transplant Melbourne - Marketing For Hair Transplant Clinics"
+          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
+          "alt": "Increased Number of Enquiries For Crown Clinic"
          }
         },
         {
          "_type": "layoutImage",
          "_key": "k4111a2723e",
          "image": {
-          "__wp": "wp-content/uploads/2024/03/Crown-Clinic-Ranks-Number-1-For-Hair-Transplant-Melbourne-Marketing-For-Hair-Transplant-Clinics.png",
-          "alt": "Crown Clinic Ranks Number 1 For Hair Transplant Melbourne - Marketing For Hair Transplant Clinics"
+          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
+          "alt": "6 month result for Crown Clinic from march to aug 2020"
          }
         },
         {
          "_type": "layoutImage",
          "_key": "k011aa2c053",
          "image": {
-          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
-          "alt": "Increased Number of Enquiries For Crown Clinic"
+          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
+          "alt": "Traffic & Conversion Performance Over The Last 6 Months"
          }
         },
         {
          "_type": "layoutImage",
          "_key": "kbcef01d1e5",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/Increased-Number-of-Enquiries-For-Crown-Clinic.png",
-          "alt": "Increased Number of Enquiries For Crown Clinic"
-         }
-        },
-        {
-         "_type": "layoutImage",
-         "_key": "k052b5adc94",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
-          "alt": "6 month result for Crown Clinic from march to aug 2020"
-         }
-        },
-        {
-         "_type": "layoutImage",
-         "_key": "kdfd9f0ec89",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/6-month-result-for-Crown-Clinic-from-march-to-aug-2020.png",
-          "alt": "6 month result for Crown Clinic from march to aug 2020"
-         }
-        },
-        {
-         "_type": "layoutImage",
-         "_key": "k69481b6a52",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
-          "alt": "Traffic & Conversion Performance Over The Last 6 Months"
-         }
-        },
-        {
-         "_type": "layoutImage",
-         "_key": "k8a93316a33",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/Traffic-Conversion-Performance-Over-The-Last-6-Months.png",
-          "alt": "Traffic & Conversion Performance Over The Last 6 Months"
-         }
-        },
-        {
-         "_type": "layoutImage",
-         "_key": "kb5f160a578",
-         "image": {
-          "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
-          "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"
-         }
-        },
-        {
-         "_type": "layoutImage",
-         "_key": "k1081af1d82",
          "image": {
           "__wp": "wp-content/uploads/2021/08/Reduced-Bounced-Rate-Increased-Conversion-Rate-For-Crown-Clinic-.png",
           "alt": "Reduced Bounced Rate Increased Conversion Rate For Crown Clinic"

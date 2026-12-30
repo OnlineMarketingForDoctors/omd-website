@@ -2159,7 +2159,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">C</span> <strong>CUSTOMER<br/>\nSTORY</strong></h4><p><strong>Challenge:</strong><br/>\nDr Siva Chandrasekaran is a highly trained Melbourne Orthopaedic Surgeon with a special interest in the treatment of hip and knee pain. Despite his fantastic reputation, he wanted to bring in digital marketing experts to build and optimize MOATI website to align with best practices and compete better in online search with local competitors.</p><p><strong>Solution:</strong><br/>\nUsing proven strategies and techniques, OMD\u2019s team of digital marketing experts:</p><ul data-list=\"check\">\n<li>Put in place SEO techniques to achieve higher rankings in local search results.</li>\n<li>Design a website that\u2019s not only beautiful but more importantly, able to measurably drive new enquiries and deeper engagement.</li>\n<li>Write copy that\u2019s SEO optimized and speaks to the heart of patients\u2019 motivations.</li>\n<li>Ensure the site is \u201cresponsive,\u201d so it displays properly on any size screen, on any device.</li>\n</ul><p><em>\"The new website built by OMD has significantly improved user engagement and higher conversion rates. By consolidating the call to action (CTAs) on the homepage, users\u2019 attention is now quickly drawn to the primary CTA. OMD was able to quickly optimize the client\u2019s search strategy and increase site conversions. Through a robust link building strategy, OMD was also able to increase the client\u2019s organic rankings for targeted.\"</em></p>",
+       "<h4><span class=\"script-drop\">C</span> <strong>CUSTOMER<br/>\nSTORY</strong></h4><p><strong>Challenge:</strong><br/>\nDr Siva Chandrasekaran is a highly trained Melbourne Orthopaedic Surgeon with a special interest in the treatment of hip and knee pain. Despite his fantastic reputation, he wanted to bring in digital marketing experts to build and optimize MOATI website to align with best practices and compete better in online search with local competitors.</p><p><strong>Solution:</strong><br/>\nUsing proven strategies and techniques, OMD\u2019s team of digital marketing experts:</p><ul data-list=\"check\">\n<li>Put in place SEO techniques to achieve higher rankings in local search results.</li>\n<li>Design a website that\u2019s not only beautiful but more importantly, able to measurably drive new enquiries and deeper engagement.</li>\n<li>Write copy that\u2019s SEO optimized and speaks to the heart of patients\u2019 motivations.</li>\n<li>Ensure the site is \u201cresponsive,\u201d so it displays properly on any size screen, on any device.</li>\n</ul><p><em>\"The new website built by OMD has significantly improved user engagement and higher conversion rates. By consolidating the call to action (CTAs) on the homepage, users\u2019 attention is now quickly drawn to the primary CTA. OMD was able to quickly optimize the client\u2019s search strategy and increase site conversions. Through a robust link building strategy, OMD was also able to increase the client\u2019s organic rankings for targeted.\"</em></p>",
        {
         "_type": "inlineImage",
         "image": {
@@ -2203,6 +2203,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k11f91c04d8",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -2229,6 +2236,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6c200f70fb",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },
@@ -2400,7 +2414,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists have a proven track record of delivering outstanding measurable results. Take advantage of our years of knowledge with a committed partnership that works closely with you to take your business to new heights.</p><p><strong>Our expert marketing team includes:</strong></p><ul data-list=\"check\">\n<li>Digital marketing strategists</li>\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media marketers</li>\n</ul>"
+       "<h4><span class=\"script-drop\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists have a proven track record of delivering outstanding measurable results. Take advantage of our years of knowledge with a committed partnership that works closely with you to take your business to new heights.</p><p><strong>Our expert marketing team includes:</strong></p><ul data-list=\"check\">\n<li>Digital marketing strategists</li>\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media marketers</li>\n</ul>"
       ]
      },
      "style": {
@@ -2435,6 +2449,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7cc8c8e749",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -2461,6 +2482,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3220c5e41d",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },

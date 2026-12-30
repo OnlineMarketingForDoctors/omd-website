@@ -79,7 +79,7 @@ const safeHtml = (h?: string) =>
 {t === 'layoutHtml' && <div class:list={['lhtml', c]} set:html={safeHtml(node.html)} />}
 {
   t === 'layoutImage' && !node.image && node.imageUrl && (
-    <div class:list={['limg', c]}>
+    <div class:list={['limg', c]} data-full={node.imageUrl}>
       <img
         src={node.imageUrl}
         alt={node.imageAlt ?? ''}
@@ -93,7 +93,7 @@ const safeHtml = (h?: string) =>
 }
 {
   t === 'layoutImage' && node.image && (
-    <div class:list={['limg', c]}>
+    <div class:list={['limg', c]} data-full={isSvg(node.image.src) ? node.image.src : cdnUrl(node.image, 2400)}>
       {(() => {
         const img = node.image;
         const w = Math.min(node.displayWidth ?? img.width, img.width);
@@ -399,6 +399,66 @@ const safeHtml = (h?: string) =>
     dlg.querySelector('[data-lprev]')?.addEventListener('click', () => show(i - 1));
     dlg.querySelector('[data-lnext]')?.addEventListener('click', () => show(i + 1));
   });
+  // Images in sliders open full size in a lightbox, with arrows through that slider's images.
+  document.querySelectorAll<HTMLElement>('.lbox--slider').forEach((slider) => {
+    const imgs = [...slider.querySelectorAll<HTMLImageElement>('img')].filter((im) => !im.closest('a, button'));
+    if (!imgs.length) return;
+    const full = (im: HTMLImageElement) => im.closest<HTMLElement>('[data-full]')?.dataset.full || im.currentSrc || im.src;
+    imgs.forEach((im, n) => {
+      im.classList.add('lbx-zoomable');
+      im.tabIndex = 0;
+      im.setAttribute('role', 'button');
+      im.setAttribute('aria-label', `View full size${im.alt ? `: ${im.alt}` : ''}`);
+      const open = () => openLightbox(imgs.map((x) => ({ src: full(x), alt: x.alt })), n);
+      im.addEventListener('click', open);
+      im.addEventListener('keydown', (e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), open()));
+    });
+  });
+  function openLightbox(items: { src: string; alt: string }[], start: number) {
+    let dlg = document.getElementById('lbx') as HTMLDialogElement | null;
+    if (!dlg) {
+      dlg = document.createElement('dialog');
+      dlg.id = 'lbx';
+      dlg.className = 'lbx';
+      dlg.setAttribute('aria-label', 'Image viewer');
+      dlg.innerHTML =
+        '<button type="button" class="lbx__close" aria-label="Close">×</button>' +
+        '<button type="button" class="lbx__nav lbx__nav--prev" aria-label="Previous image"><svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '<img class="lbx__img" alt="">' +
+        '<button type="button" class="lbx__nav lbx__nav--next" aria-label="Next image"><svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '<p class="lbx__count" aria-live="polite"></p>';
+      document.body.appendChild(dlg);
+      dlg.addEventListener('click', (e) => e.target === dlg && dlg!.close());
+      dlg.querySelector('.lbx__close')!.addEventListener('click', () => dlg!.close());
+    }
+    const d = dlg;
+    const img = d.querySelector<HTMLImageElement>('.lbx__img')!;
+    const count = d.querySelector<HTMLElement>('.lbx__count')!;
+    let i = start;
+    const show = (n: number) => {
+      i = (n + items.length) % items.length;
+      img.src = items[i].src;
+      img.alt = items[i].alt;
+      count.textContent = items.length > 1 ? `${i + 1} / ${items.length}` : '';
+    };
+    const prev = d.querySelector<HTMLButtonElement>('.lbx__nav--prev')!;
+    const next = d.querySelector<HTMLButtonElement>('.lbx__nav--next')!;
+    prev.hidden = next.hidden = items.length < 2;
+    prev.onclick = () => show(i - 1);
+    next.onclick = () => show(i + 1);
+    d.onkeydown = (e) => {
+      if (e.key === 'ArrowLeft') show(i - 1);
+      if (e.key === 'ArrowRight') show(i + 1);
+    };
+    let x0 = 0;
+    d.ontouchstart = (e) => (x0 = e.touches[0].clientX);
+    d.ontouchend = (e) => {
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1));
+    };
+    show(i);
+    d.showModal();
+  }
   document.querySelectorAll<HTMLElement>('[data-ltabs]').forEach((root) => {
     const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-ltab]')];
     tabs.forEach((tab) =>

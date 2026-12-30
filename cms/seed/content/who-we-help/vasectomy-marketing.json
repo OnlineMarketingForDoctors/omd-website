@@ -42,6 +42,111 @@
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf87a228fc2",
+        "prop": "padding-left",
+        "value": "0",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5087add965",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka48da1ba8d",
+        "prop": "text-align",
+        "value": "center",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbe069dce4d",
+        "prop": "display",
+        "value": "inline-block",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka7e6be506d",
+        "prop": "margin",
+        "value": "5px",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k79ae3ead61",
+        "prop": "padding-left",
+        "value": "0",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k24196df96d",
+        "prop": "display",
+        "value": "none",
+        "target": "li::before"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc9ad0da268",
+        "prop": "display",
+        "value": "block",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbcf57fa39d",
+        "prop": "border",
+        "value": "1px solid #000",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k08e1399a1b",
+        "prop": "padding",
+        "value": "15px 20px",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc97384476b",
+        "prop": "text-transform",
+        "value": "uppercase",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb3ed65c880",
+        "prop": "font-family",
+        "value": "var(--font-button)",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka80afbdce4",
+        "prop": "color",
+        "value": "#000",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4775e2826b",
+        "prop": "text-decoration",
+        "value": "none",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc1c8253b7f",
+        "prop": "box-shadow",
+        "value": "none",
+        "target": "li a"
        }
       ],
       "cssMobile": [
@@ -50,10 +155,24 @@
         "_key": "ka00e99afce",
         "prop": "padding-bottom",
         "value": "0px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kfa9a5120dc",
+        "prop": "display",
+        "value": "block",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke478d8c672",
+        "prop": "margin",
+        "value": "0 0 10px",
+        "target": "li"
        }
       ]
      },
-     "label": "CLIENT REVIEWS"
+     "label": "Jump links"
     },
     {
      "_key": "kd004a9a654",
@@ -101,6 +220,17 @@
          "_type": "layoutBox",
          "_key": "kd2d9fa832d",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kfaff148863",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -108,39 +238,102 @@
          },
          "children": [
           {
-           "_key": "k9663bc37fc",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/increase.png",
-            "alt": "increase"
+           "_type": "layoutBox",
+           "_key": "k020bdca7d4",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "displayWidth": 53,
+           "children": [
+            {
+             "_key": "k9663bc37fc",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/increase.png",
+              "alt": "increase"
+             },
+             "displayWidth": 53
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k1a860b4f96",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "k0972bfce5e",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>503%</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kacd25524bd",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "503%",
+           "children": [
+            {
+             "_key": "k0972bfce5e",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>503%</strong></h4>"
+              ]
+             },
+             "label": "503%"
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k790d6c2705",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "k5a0fb089ed",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Increase in<br/>\norganic traffic</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k99860c12bd",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "Increase in organic traffic",
+           "children": [
+            {
+             "_key": "k5a0fb089ed",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Increase in<br/>\norganic traffic</p>"
+              ]
+             },
+             "label": "Increase in organic traffic"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "keaf32ab7df",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         },
@@ -148,6 +341,17 @@
          "_type": "layoutBox",
          "_key": "k97c9013214",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k8333f69411",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -155,39 +359,102 @@
          },
          "children": [
           {
-           "_key": "kb4f51dda0a",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/leads.png",
-            "alt": "leads"
+           "_type": "layoutBox",
+           "_key": "k910e89f6d0",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "displayWidth": 65,
+           "children": [
+            {
+             "_key": "kb4f51dda0a",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/leads.png",
+              "alt": "leads"
+             },
+             "displayWidth": 65
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k013dec214f",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "kb90f7fe2cd",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>100%</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kf8939a2b2a",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "100%",
+           "children": [
+            {
+             "_key": "kb90f7fe2cd",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>100%</strong></h4>"
+              ]
+             },
+             "label": "100%"
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k25a54cc19d",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "kde9ad7e7c3",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Increase in number<br/>\nof new patients</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kef83554c31",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "Increase in number of new patients",
+           "children": [
+            {
+             "_key": "kde9ad7e7c3",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Increase in number<br/>\nof new patients</p>"
+              ]
+             },
+             "label": "Increase in number of new patients"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kcec5c69bfa",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         },
@@ -195,6 +462,17 @@
          "_type": "layoutBox",
          "_key": "kd319862d28",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kdf1dfee193",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -202,39 +480,102 @@
          },
          "children": [
           {
-           "_key": "k42b521f669",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/wallet.png",
-            "alt": "wallet"
+           "_type": "layoutBox",
+           "_key": "k948abadd41",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "displayWidth": 47,
+           "children": [
+            {
+             "_key": "k42b521f669",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/wallet.png",
+              "alt": "wallet"
+             },
+             "displayWidth": 47
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k3d449b6b75",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "k8c5c069bea",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>300%</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k31dae32347",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "300%",
+           "children": [
+            {
+             "_key": "k8c5c069bea",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>300%</strong></h4>"
+              ]
+             },
+             "label": "300%"
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k85714cb955",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "k7e1e60ccdb",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>Savings on Google<br/>\nAds budget</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "kfd69938c25",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "Savings on Google Ads budget",
+           "children": [
+            {
+             "_key": "k7e1e60ccdb",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>Savings on Google<br/>\nAds budget</p>"
+              ]
+             },
+             "label": "Savings on Google Ads budget"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k8fa09199c6",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         },
@@ -242,6 +583,17 @@
          "_type": "layoutBox",
          "_key": "k111815e92a",
          "label": "Row",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ke5771b6d23",
+            "prop": "margin",
+            "value": "0 -15px"
+           }
+          ]
+         },
          "layout": {
           "direction": "row",
           "directionMobile": "row",
@@ -249,39 +601,102 @@
          },
          "children": [
           {
-           "_key": "kd64de73578",
-           "_type": "layoutImage",
-           "image": {
-            "__wp": "wp-content/uploads/2023/03/trophy.png",
-            "alt": "trophy"
+           "_type": "layoutBox",
+           "_key": "kff206dbad2",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "displayWidth": 46,
+           "children": [
+            {
+             "_key": "kd64de73578",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/trophy.png",
+              "alt": "trophy"
+             },
+             "displayWidth": 46
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k91c2ca68df",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "kb19d33418b",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<h4><strong>1</strong></h4>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k5b87b208ed",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "1",
+           "children": [
+            {
+             "_key": "kb19d33418b",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<h4><strong>1</strong></h4>"
+              ]
+             },
+             "label": "1"
+            }
+           ],
            "width": 16.667,
-           "widthMobile": 16.667
+           "widthMobile": 16.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k4788711f67",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           },
           {
-           "_key": "ka6ec5df697",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>SEO strategy ranking<br/>\n#1 in most markets</p>"
-            ]
+           "_type": "layoutBox",
+           "_key": "k11503b7b43",
+           "layout": {
+            "direction": "column",
+            "justify": "center"
            },
-           "label": "SEO strategy ranking #1 in most markets",
+           "children": [
+            {
+             "_key": "ka6ec5df697",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>SEO strategy ranking<br/>\n#1 in most markets</p>"
+              ]
+             },
+             "label": "SEO strategy ranking #1 in most markets"
+            }
+           ],
            "width": 66.667,
-           "widthMobile": 66.667
+           "widthMobile": 66.667,
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k48a79a9f08",
+              "prop": "padding",
+              "value": "0 15px"
+             }
+            ]
+           }
           }
          ]
         }
@@ -385,7 +800,7 @@
      }
     ]
    },
-   "label": "CLIENT REVIEWS",
+   "label": "Jump links",
    "_type": "layoutSection",
    "anchorId": "reasons"
   },
@@ -1022,7 +1437,7 @@
        "_type": "layoutImage",
        "_key": "kf6ad43b83e",
        "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-wollongong-ranks-1st-28102020.png",
+        "__wp": "wp-content/uploads/2020/11/vasectomy-central-coast-ranks-1st-28102020.png",
         "alt": "vasectomy wollongong ranks 1st - 28102020"
        }
       },
@@ -1030,77 +1445,29 @@
        "_type": "layoutImage",
        "_key": "ka9801fa30a",
        "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-central-coast-ranks-1st-28102020.png",
-        "alt": "vasectomy wollongong ranks 1st - 28102020"
+        "__wp": "wp-content/uploads/2020/11/vasectomy-melbourne-ranks-3rd-28102020.png",
+        "alt": "vasectomy melbourne ranks 3rd - 28102020"
        }
       },
       {
        "_type": "layoutImage",
        "_key": "k4111a2723e",
        "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-central-coast-ranks-1st-28102020.png",
-        "alt": "vasectomy wollongong ranks 1st - 28102020"
+        "__wp": "wp-content/uploads/2020/11/vasectomy-newscastle-ranks-1st-28102020.png",
+        "alt": "vasectomy melbourne ranks 3rd - 28102020"
        }
       },
       {
        "_type": "layoutImage",
        "_key": "k011aa2c053",
        "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-melbourne-ranks-3rd-28102020.png",
-        "alt": "vasectomy melbourne ranks 3rd - 28102020"
+        "__wp": "wp-content/uploads/2020/11/vasectomy-rockhampton-ranks-1st-28102020.png",
+        "alt": "vasectomy rockhampton ranks 1st - 28102020"
        }
       },
       {
        "_type": "layoutImage",
        "_key": "kbcef01d1e5",
-       "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-melbourne-ranks-3rd-28102020.png",
-        "alt": "vasectomy melbourne ranks 3rd - 28102020"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "k052b5adc94",
-       "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-newscastle-ranks-1st-28102020.png",
-        "alt": "vasectomy melbourne ranks 3rd - 28102020"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "kdfd9f0ec89",
-       "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-newscastle-ranks-1st-28102020.png",
-        "alt": "vasectomy melbourne ranks 3rd - 28102020"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "k69481b6a52",
-       "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-rockhampton-ranks-1st-28102020.png",
-        "alt": "vasectomy rockhampton ranks 1st - 28102020"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "k8a93316a33",
-       "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-rockhampton-ranks-1st-28102020.png",
-        "alt": "vasectomy rockhampton ranks 1st - 28102020"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "kb5f160a578",
-       "image": {
-        "__wp": "wp-content/uploads/2020/11/vasectomy-sydney-ranks-1st-28102020.png",
-        "alt": "vasectomy rockhampton ranks 1st - 28102020"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "k1081af1d82",
        "image": {
         "__wp": "wp-content/uploads/2020/11/vasectomy-sydney-ranks-1st-28102020.png",
         "alt": "vasectomy rockhampton ranks 1st - 28102020"

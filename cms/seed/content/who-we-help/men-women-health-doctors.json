@@ -2148,7 +2148,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">C</span> <strong>CUSTOMER STORY</strong></h4><p>\"Marketing shouldn't cost you anything. If they get the results your increase in sales should easily pay their fees and the PPC costs. This is exactly what has happened in the approx 9 months I have been a client of OMD. </p><p>They have methodically transformed my digital presence with: </p><ul data-list=\"check\">\n<li>A new conversion based website </li>\n<li>SEO strategy that has me ranking No 1 in most of my markets </li>\n<li>Saving me about 300% on my PPC so my budget goes about 3x as far as it did before </li>\n<li>Created a new video with a Facebook marketing strategy </li>\n<li>Helped me quickly create a new business during COVID lockdown when I couldn't operate with a full suite of digital marketing strategies</li>\n</ul><p>And my sales have gone through the roof! </p><p>I have not been disappointed and to be honest, they have exceeded my expectations.\"</p><p><strong>Dr Geoff Cashion</strong><br/>\nOwner of Vasectomy Australia</p>",
+       "<h4><span class=\"script-drop\">C</span> <strong>CUSTOMER STORY</strong></h4><p>\"Marketing shouldn't cost you anything. If they get the results your increase in sales should easily pay their fees and the PPC costs. This is exactly what has happened in the approx 9 months I have been a client of OMD. </p><p>They have methodically transformed my digital presence with: </p><ul data-list=\"check\">\n<li>A new conversion based website </li>\n<li>SEO strategy that has me ranking No 1 in most of my markets </li>\n<li>Saving me about 300% on my PPC so my budget goes about 3x as far as it did before </li>\n<li>Created a new video with a Facebook marketing strategy </li>\n<li>Helped me quickly create a new business during COVID lockdown when I couldn't operate with a full suite of digital marketing strategies</li>\n</ul><p>And my sales have gone through the roof! </p><p>I have not been disappointed and to be honest, they have exceeded my expectations.\"</p><p><strong>Dr Geoff Cashion</strong><br/>\nOwner of Vasectomy Australia</p>",
        {
         "_type": "inlineImage",
         "image": {
@@ -2389,7 +2389,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists is determined to deliver outstanding measurable results. You will get direct access to years of knowledge, an impressive record of success, and an enthusiastic, committed partnership for online marketing.</p><p><strong>You get access to the OMD expert marketing team comprised of:</strong></p><ul data-list=\"check\">\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media strategists</li>\n</ul>"
+       "<h4><span class=\"script-drop\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists is determined to deliver outstanding measurable results. You will get direct access to years of knowledge, an impressive record of success, and an enthusiastic, committed partnership for online marketing.</p><p><strong>You get access to the OMD expert marketing team comprised of:</strong></p><ul data-list=\"check\">\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media strategists</li>\n</ul>"
       ]
      },
      "style": {
@@ -2424,6 +2424,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7cc8c8e749",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -2450,6 +2457,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3220c5e41d",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },

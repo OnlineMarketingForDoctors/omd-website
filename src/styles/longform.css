@@ -593,3 +593,94 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
   .lsec .ltext:has(> p:first-child > .serif-num:only-child),
   .lsec .ltext:has(> p:first-child > .serif-num:only-child) :is(p, h2, h3, h4) { text-align: center !important; }
 }
+
+/* Big handwritten initial floated beside a heading ("W  WHY PARTNER WITH…"); hidden on phones as on live */
+.longform .script-drop {
+  float: left;
+  margin-right: 30px;
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: 120px;
+  line-height: 60px;
+}
+.longform .script-drop--sm {
+  font-size: 60px;
+  line-height: 30px;
+}
+@media (max-width: 991px) {
+  .longform .script-drop { display: none; }
+}
+/* Big handwritten first letter of a heading ("W" + "e Don't Offer…") */
+.longform .script-initial {
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: 120px;
+  line-height: 60px;
+}
+
+/* Slider arrows in layout sections: bold green chevrons as on the old site */
+.lbox.lbox--slider .carousel__arrow,
+.lbox.lbox--slider .carousel__arrow:hover {
+  color: var(--color-green);
+  width: 50px;
+  height: 50px;
+}
+.lbox.lbox--slider .carousel__arrow svg {
+  width: 32px;
+  height: 32px;
+}
+.lbox.lbox--slider .carousel__arrow path {
+  stroke-width: 3.5;
+}
+
+/* Slider images open in a lightbox */
+.lbox--slider img.lbx-zoomable { cursor: zoom-in; }
+.lbx {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 50px 70px;
+  border: 0;
+  background: rgba(0, 0, 0, 0.92);
+  overflow: hidden;
+}
+.lbx[open] { display: flex; align-items: center; justify-content: center; }
+.lbx::backdrop { background: rgba(0, 0, 0, 0.9); }
+.lbx__img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; background: #fff; }
+.lbx__close {
+  all: unset;
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  color: #fff;
+  font-size: 44px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lbx__nav {
+  all: unset;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  color: var(--color-green);
+  cursor: pointer;
+}
+.lbx__nav[hidden] { display: none; }
+.lbx__nav--prev { left: 8px; }
+.lbx__nav--next { right: 8px; }
+.lbx__count { position: absolute; bottom: 14px; left: 0; right: 0; margin: 0; text-align: center; color: #fff; font-size: 15px; }
+.lbx__close:focus-visible, .lbx__nav:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 767px) {
+  .lbx { padding: 50px 10px; }
+  .lbx__nav { width: 44px; height: 44px; background: rgba(0, 0, 0, 0.45); border-radius: 50%; }
+}
+
+/* Slides: centre the image and keep the next slide out of view */
+.lbox--slider .carousel__slide .limg { text-align: center; }
+.lbox--slider .carousel__slide .limg img { margin-inline: auto; }

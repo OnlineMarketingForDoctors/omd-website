@@ -7053,97 +7053,118 @@
          "_type": "layoutBox",
          "_key": "k0913d0ea64",
          "layout": {
-          "direction": "row",
-          "directionMobile": "column"
+          "direction": "column"
          },
          "children": [
           {
            "_type": "layoutBox",
-           "_key": "k293697f42b",
-           "layout": {
-            "direction": "column",
-            "justify": "center"
-           },
-           "children": [
-            {
-             "_key": "k07e79237ee",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<ul data-list=\"check\"><li><a href=\"/plastic-surgeon-marketing/\">Plastic Surgeons</a></li><li><a href=\"/hair-transplant-marketing/\">Hair Transplant Clinics</a></li><li><a href=\"/marketing-for-aesthetic-clinics/\">Aesthetic Clinics</a></li><li><a href=\"/dermatologists/\">Rheumatologists</a></li><li><a href=\"/marketing-for-weight-loss-surgery-clinics/\">Weight Loss Surgery Clinics</a></li><li><a href=\"/marketing-for-mental-health-clinics/\">Mental Health Clinics</a></li><li><a href=\"/dermatologists/\">Dermatologists</a></li><li><a href=\"/vein-surgeons/\">Vascular Surgeons</a></li><li><a href=\"/vasectomy-marketing/\">Vasectomy Clinics</a></li></ul>"
-              ]
-             },
-             "style": {
-              "_type": "layoutStyle",
-              "css": [
-               {
-                "_type": "cssRule",
-                "_key": "k03e4082b11",
-                "prop": "font-size",
-                "value": "16px"
-               }
-              ]
-             },
-             "label": "Plastic Surgeons Hair Transplant Clinics Aesthetic Clinics R"
-            }
-           ],
-           "width": 50.0,
-           "widthMobile": 100,
+           "_key": "k14f64df6df",
+           "label": "Row",
            "style": {
             "_type": "layoutStyle",
             "css": [
              {
               "_type": "cssRule",
-              "_key": "k3d794c2f1a",
-              "prop": "padding",
-              "value": "0 15px"
+              "_key": "k89d357afce",
+              "prop": "margin",
+              "value": "0 -15px"
              }
             ]
-           }
-          },
-          {
-           "_type": "layoutBox",
-           "_key": "k67667588ed",
+           },
            "layout": {
-            "direction": "column",
-            "justify": "center"
+            "direction": "row",
+            "directionMobile": "column"
            },
            "children": [
             {
-             "_key": "kae6b6b4f77",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<ul data-list=\"check\"><li><a href=\"/ophthalmology-marketing/\">Ophthalmologists</a></li><li><a href=\"/chiropractors/\">Chiropractors</a></li><li><a href=\"/men-women-health-doctors/\">Men\u2019s and Women\u2019s Health</a></li><li><a href=\"/dental-marketing/\">Dentists</a></li><li><a href=\"/veterinary-seo/\">Veterinary Practices</a></li><li><a href=\"/gp-practice-marketing/\">GP Practice</a>s</li><li>Pharmaceutical Companies</li><li>Allied Health Professionals</li><li>Medical Device Companies</li></ul>"
-              ]
+             "_type": "layoutBox",
+             "_key": "k293697f42b",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
+             "children": [
+              {
+               "_key": "k07e79237ee",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<ul data-list=\"check\"><li><a href=\"/plastic-surgeon-marketing/\">Plastic Surgeons</a></li><li><a href=\"/hair-transplant-marketing/\">Hair Transplant Clinics</a></li><li><a href=\"/marketing-for-aesthetic-clinics/\">Aesthetic Clinics</a></li><li><a href=\"/dermatologists/\">Rheumatologists</a></li><li><a href=\"/marketing-for-weight-loss-surgery-clinics/\">Weight Loss Surgery Clinics</a></li><li><a href=\"/marketing-for-mental-health-clinics/\">Mental Health Clinics</a></li><li><a href=\"/dermatologists/\">Dermatologists</a></li><li><a href=\"/vein-surgeons/\">Vascular Surgeons</a></li><li><a href=\"/vasectomy-marketing/\">Vasectomy Clinics</a></li></ul>"
+                ]
+               },
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k03e4082b11",
+                  "prop": "font-size",
+                  "value": "16px"
+                 }
+                ]
+               },
+               "label": "Plastic Surgeons Hair Transplant Clinics Aesthetic Clinics R"
+              }
+             ],
+             "width": 50.0,
+             "widthMobile": 100,
              "style": {
               "_type": "layoutStyle",
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "k03e4082b11",
-                "prop": "font-size",
-                "value": "16px"
+                "_key": "k3d794c2f1a",
+                "prop": "padding",
+                "value": "0 15px"
                }
               ]
-             },
-             "label": "Ophthalmologists Chiropractors Men\u2019s and Women\u2019s Health Dent"
-            }
-           ],
-           "width": 50.0,
-           "widthMobile": 100,
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "k61ba955375",
-              "prop": "padding",
-              "value": "0 15px"
              }
-            ]
-           }
+            },
+            {
+             "_type": "layoutBox",
+             "_key": "k67667588ed",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
+             },
+             "children": [
+              {
+               "_key": "kae6b6b4f77",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<ul data-list=\"check\"><li><a href=\"/ophthalmology-marketing/\">Ophthalmologists</a></li><li><a href=\"/chiropractors/\">Chiropractors</a></li><li><a href=\"/men-women-health-doctors/\">Men\u2019s and Women\u2019s Health</a></li><li><a href=\"/dental-marketing/\">Dentists</a></li><li><a href=\"/veterinary-seo/\">Veterinary Practices</a></li><li><a href=\"/gp-practice-marketing/\">GP Practice</a>s</li><li>Pharmaceutical Companies</li><li>Allied Health Professionals</li><li>Medical Device Companies</li></ul>"
+                ]
+               },
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k03e4082b11",
+                  "prop": "font-size",
+                  "value": "16px"
+                 }
+                ]
+               },
+               "label": "Ophthalmologists Chiropractors Men\u2019s and Women\u2019s Health Dent"
+              }
+             ],
+             "width": 50.0,
+             "widthMobile": 100,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k61ba955375",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
+            }
+           ]
           }
          ],
          "style": {

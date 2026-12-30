@@ -3497,7 +3497,19 @@
      "children": [
       {
        "_type": "layoutBox",
-       "_key": "k535b6520df",
+       "_key": "kaccb55231e",
+       "label": "Row",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k9c6e7f7f26",
+          "prop": "margin",
+          "value": "0 -15px"
+         }
+        ]
+       },
        "layout": {
         "direction": "row",
         "directionMobile": "column",
@@ -3589,7 +3601,19 @@
       },
       {
        "_type": "layoutBox",
-       "_key": "k4f9da95b49",
+       "_key": "k0ab17a66c7",
+       "label": "Row",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k4efb849fdb",
+          "prop": "margin",
+          "value": "0 -15px"
+         }
+        ]
+       },
        "layout": {
         "direction": "row",
         "directionMobile": "column",
@@ -3790,7 +3814,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists is determined to deliver outstanding measurable results. You will get direct access to years of knowledge, an impressive record of success, and an enthusiastic, committed partnership for online marketing.</p><p><strong>You get access to the OMD expert marketing team comprised of:</strong></p><ul data-list=\"check\">\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media strategists</li>\n</ul>"
+       "<h4><span class=\"script-drop\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists is determined to deliver outstanding measurable results. You will get direct access to years of knowledge, an impressive record of success, and an enthusiastic, committed partnership for online marketing.</p><p><strong>You get access to the OMD expert marketing team comprised of:</strong></p><ul data-list=\"check\">\n<li>Technical SEO experts</li>\n<li>Web designers &amp; developers</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media strategists</li>\n</ul>"
       ]
      },
      "style": {
@@ -3825,6 +3849,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8d1068f2e3",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -3851,6 +3882,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb6129c76fa",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },

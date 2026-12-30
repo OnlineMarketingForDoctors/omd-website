@@ -2192,7 +2192,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h4><span class=\"script-xl desktop-only\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists is determined to deliver outstanding measurable results. You will get direct access to years of knowledge, an impressive record of success, and an enthusiastic, committed partnership for online marketing.</p><p><strong>You get access to the OMD expert marketing team comprised of:</strong></p><ul data-list=\"check\">\n<li>Technical SEO experts</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media strategists</li>\n<li>Analytics professionals</li>\n<li>Web designers &amp; developers</li>\n</ul>"
+       "<h4><span class=\"script-drop\">W</span> <strong>WHY PARTNER WITH ONLINE<br/>\nMARKETING FOR DOCTORS?</strong></h4><p>Our team of qualified, talented specialists is determined to deliver outstanding measurable results. You will get direct access to years of knowledge, an impressive record of success, and an enthusiastic, committed partnership for online marketing.</p><p><strong>You get access to the OMD expert marketing team comprised of:</strong></p><ul data-list=\"check\">\n<li>Technical SEO experts</li>\n<li>PPC managers</li>\n<li>Creative content marketers</li>\n<li>Social media strategists</li>\n<li>Analytics professionals</li>\n<li>Web designers &amp; developers</li>\n</ul>"
       ]
      },
      "style": {
@@ -2227,6 +2227,13 @@
         "_key": "k2fa9767fa9",
         "prop": "background-color",
         "value": "rgb(255, 255, 255)"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7edd2d8d23",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ],
       "cssMobile": [
@@ -2253,6 +2260,13 @@
         "_key": "k065f00b992",
         "prop": "padding-left",
         "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke096c6e9b4",
+        "prop": "font-size",
+        "value": "20px",
+        "target": "h4"
        }
       ]
      },

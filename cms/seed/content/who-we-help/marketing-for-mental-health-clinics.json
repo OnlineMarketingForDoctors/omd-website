@@ -470,6 +470,17 @@
            "_type": "layoutBox",
            "_key": "ka8e5d89443",
            "label": "Row",
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k7c45c25670",
+              "prop": "margin",
+              "value": "0 -15px"
+             }
+            ]
+           },
            "layout": {
             "direction": "row",
             "directionMobile": "row",
@@ -477,61 +488,124 @@
            },
            "children": [
             {
-             "_key": "kbbe69d2f4a",
-             "_type": "layoutImage",
-             "image": {
-              "__wp": "wp-content/uploads/2024/09/new-conversion-focussed-website.png",
-              "alt": "new conversion-focussed website"
+             "_type": "layoutBox",
+             "_key": "kb77f86cbc9",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "displayWidth": 41,
-             "style": {
-              "_type": "layoutStyle",
-              "css": [
-               {
-                "_type": "cssRule",
-                "_key": "k19595725c3",
-                "prop": "text-align",
-                "value": "center"
+             "children": [
+              {
+               "_key": "kbbe69d2f4a",
+               "_type": "layoutImage",
+               "image": {
+                "__wp": "wp-content/uploads/2024/09/new-conversion-focussed-website.png",
+                "alt": "new conversion-focussed website"
+               },
+               "displayWidth": 41,
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k19595725c3",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
                }
-              ]
-             },
+              }
+             ],
              "width": 16.667,
-             "widthMobile": 16.667
-            },
-            {
-             "_key": "k34f22da0aa",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p data-align=\"center\"><strong>1</strong></p>"
-              ]
-             },
+             "widthMobile": 16.667,
              "style": {
               "_type": "layoutStyle",
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "k7f17f9617a",
-                "prop": "text-align",
-                "value": "center"
+                "_key": "kb627e06349",
+                "prop": "padding",
+                "value": "0 15px"
                }
               ]
-             },
-             "label": "1",
-             "width": 25.0,
-             "widthMobile": 25.0
+             }
             },
             {
-             "_key": "kaec9856530",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p>new conversion-focussed website</p>"
-              ]
+             "_type": "layoutBox",
+             "_key": "k911f385f45",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "label": "new conversion-focussed website",
+             "children": [
+              {
+               "_key": "k34f22da0aa",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p data-align=\"center\"><strong>1</strong></p>"
+                ]
+               },
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k7f17f9617a",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
+               },
+               "label": "1"
+              }
+             ],
+             "width": 25.0,
+             "widthMobile": 25.0,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kec3d27e15d",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
+            },
+            {
+             "_type": "layoutBox",
+             "_key": "k85c9a99611",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
+             },
+             "children": [
+              {
+               "_key": "kaec9856530",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p>new conversion-focussed website</p>"
+                ]
+               },
+               "label": "new conversion-focussed website"
+              }
+             ],
              "width": 58.333,
-             "widthMobile": 58.333
+             "widthMobile": 58.333,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kafc1dcba1b",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
             }
            ]
           },
@@ -539,6 +613,17 @@
            "_type": "layoutBox",
            "_key": "k1057dc2b83",
            "label": "Row",
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kb7777fbda5",
+              "prop": "margin",
+              "value": "0 -15px"
+             }
+            ]
+           },
            "layout": {
             "direction": "row",
             "directionMobile": "row",
@@ -546,61 +631,124 @@
            },
            "children": [
             {
-             "_key": "k8c3d7b5e2b",
-             "_type": "layoutImage",
-             "image": {
-              "__wp": "wp-content/uploads/2023/03/increase.png",
-              "alt": "increase"
+             "_type": "layoutBox",
+             "_key": "k0c744ee528",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "displayWidth": 53,
-             "style": {
-              "_type": "layoutStyle",
-              "css": [
-               {
-                "_type": "cssRule",
-                "_key": "k0f777e81f5",
-                "prop": "text-align",
-                "value": "center"
+             "children": [
+              {
+               "_key": "k8c3d7b5e2b",
+               "_type": "layoutImage",
+               "image": {
+                "__wp": "wp-content/uploads/2023/03/increase.png",
+                "alt": "increase"
+               },
+               "displayWidth": 53,
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k0f777e81f5",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
                }
-              ]
-             },
+              }
+             ],
              "width": 16.667,
-             "widthMobile": 16.667
-            },
-            {
-             "_key": "k5bc6bf504f",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p data-align=\"center\"><strong>2000%</strong></p>"
-              ]
-             },
+             "widthMobile": 16.667,
              "style": {
               "_type": "layoutStyle",
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "kfbfa887acd",
-                "prop": "text-align",
-                "value": "center"
+                "_key": "k04a6fc11e2",
+                "prop": "padding",
+                "value": "0 15px"
                }
               ]
-             },
-             "label": "2000%",
-             "width": 25.0,
-             "widthMobile": 25.0
+             }
             },
             {
-             "_key": "k0226db34eb",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p>increase in organic web traffic from our SEO initiative</p>"
-              ]
+             "_type": "layoutBox",
+             "_key": "kc6221cae1e",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "label": "increase in organic web traffic from our SEO initiative",
+             "children": [
+              {
+               "_key": "k5bc6bf504f",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p data-align=\"center\"><strong>2000%</strong></p>"
+                ]
+               },
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "kfbfa887acd",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
+               },
+               "label": "2000%"
+              }
+             ],
+             "width": 25.0,
+             "widthMobile": 25.0,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k50698e7f0c",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
+            },
+            {
+             "_type": "layoutBox",
+             "_key": "kbb69226d19",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
+             },
+             "children": [
+              {
+               "_key": "k0226db34eb",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p>increase in organic web traffic from our SEO initiative</p>"
+                ]
+               },
+               "label": "increase in organic web traffic from our SEO initiative"
+              }
+             ],
              "width": 58.333,
-             "widthMobile": 58.333
+             "widthMobile": 58.333,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k37563e47d4",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
             }
            ]
           },
@@ -608,6 +756,17 @@
            "_type": "layoutBox",
            "_key": "k2620cf8355",
            "label": "Row",
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "k9809fc2e7e",
+              "prop": "margin",
+              "value": "0 -15px"
+             }
+            ]
+           },
            "layout": {
             "direction": "row",
             "directionMobile": "row",
@@ -615,61 +774,124 @@
            },
            "children": [
             {
-             "_key": "k90ab6d3ace",
-             "_type": "layoutImage",
-             "image": {
-              "__wp": "wp-content/uploads/2023/03/leads.png",
-              "alt": "leads"
+             "_type": "layoutBox",
+             "_key": "ka90a8726a6",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "displayWidth": 65,
-             "style": {
-              "_type": "layoutStyle",
-              "css": [
-               {
-                "_type": "cssRule",
-                "_key": "k90ad52109b",
-                "prop": "text-align",
-                "value": "center"
+             "children": [
+              {
+               "_key": "k90ab6d3ace",
+               "_type": "layoutImage",
+               "image": {
+                "__wp": "wp-content/uploads/2023/03/leads.png",
+                "alt": "leads"
+               },
+               "displayWidth": 65,
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k90ad52109b",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
                }
-              ]
-             },
+              }
+             ],
              "width": 16.667,
-             "widthMobile": 16.667
-            },
-            {
-             "_key": "k79ff859576",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p data-align=\"center\"><strong>31%</strong></p>"
-              ]
-             },
+             "widthMobile": 16.667,
              "style": {
               "_type": "layoutStyle",
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "kc83a88f29b",
-                "prop": "text-align",
-                "value": "center"
+                "_key": "k2e3b175ce8",
+                "prop": "padding",
+                "value": "0 15px"
                }
               ]
-             },
-             "label": "31%",
-             "width": 25.0,
-             "widthMobile": 25.0
+             }
             },
             {
-             "_key": "k5bfa6dac95",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p>increase in leads from our online advertising campaigns</p>"
-              ]
+             "_type": "layoutBox",
+             "_key": "keb97b9cee8",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "label": "increase in leads from our online advertising campaigns",
+             "children": [
+              {
+               "_key": "k79ff859576",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p data-align=\"center\"><strong>31%</strong></p>"
+                ]
+               },
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "kc83a88f29b",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
+               },
+               "label": "31%"
+              }
+             ],
+             "width": 25.0,
+             "widthMobile": 25.0,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kbd3b250e7f",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
+            },
+            {
+             "_type": "layoutBox",
+             "_key": "kf560f577ce",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
+             },
+             "children": [
+              {
+               "_key": "k5bfa6dac95",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p>increase in leads from our online advertising campaigns</p>"
+                ]
+               },
+               "label": "increase in leads from our online advertising campaigns"
+              }
+             ],
              "width": 58.333,
-             "widthMobile": 58.333
+             "widthMobile": 58.333,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kdaa7cf9e98",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
             }
            ]
           },
@@ -677,6 +899,17 @@
            "_type": "layoutBox",
            "_key": "k9119ae7b5f",
            "label": "Row",
+           "style": {
+            "_type": "layoutStyle",
+            "css": [
+             {
+              "_type": "cssRule",
+              "_key": "kf3456ee791",
+              "prop": "margin",
+              "value": "0 -15px"
+             }
+            ]
+           },
            "layout": {
             "direction": "row",
             "directionMobile": "row",
@@ -684,61 +917,124 @@
            },
            "children": [
             {
-             "_key": "k01e4faa3d9",
-             "_type": "layoutImage",
-             "image": {
-              "__wp": "wp-content/uploads/2023/03/wallet.png",
-              "alt": "wallet"
+             "_type": "layoutBox",
+             "_key": "k29f37b4413",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "displayWidth": 47,
-             "style": {
-              "_type": "layoutStyle",
-              "css": [
-               {
-                "_type": "cssRule",
-                "_key": "kcd622b5712",
-                "prop": "text-align",
-                "value": "center"
+             "children": [
+              {
+               "_key": "k01e4faa3d9",
+               "_type": "layoutImage",
+               "image": {
+                "__wp": "wp-content/uploads/2023/03/wallet.png",
+                "alt": "wallet"
+               },
+               "displayWidth": 47,
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "kcd622b5712",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
                }
-              ]
-             },
+              }
+             ],
              "width": 16.667,
-             "widthMobile": 16.667
-            },
-            {
-             "_key": "ka3b28e1c1c",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p data-align=\"center\"><strong>135%</strong></p>"
-              ]
-             },
+             "widthMobile": 16.667,
              "style": {
               "_type": "layoutStyle",
               "css": [
                {
                 "_type": "cssRule",
-                "_key": "k90f45844ad",
-                "prop": "text-align",
-                "value": "center"
+                "_key": "k5f45dc4b8f",
+                "prop": "padding",
+                "value": "0 15px"
                }
               ]
-             },
-             "label": "135%",
-             "width": 25.0,
-             "widthMobile": 25.0
+             }
             },
             {
-             "_key": "k0a0006ab98",
-             "_type": "layoutText",
-             "body": {
-              "__parts": [
-               "<p>total increase in patient leads across all marketing channels</p>"
-              ]
+             "_type": "layoutBox",
+             "_key": "k67997878d3",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
              },
-             "label": "total increase in patient leads across all marketing channel",
+             "children": [
+              {
+               "_key": "ka3b28e1c1c",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p data-align=\"center\"><strong>135%</strong></p>"
+                ]
+               },
+               "style": {
+                "_type": "layoutStyle",
+                "css": [
+                 {
+                  "_type": "cssRule",
+                  "_key": "k90f45844ad",
+                  "prop": "text-align",
+                  "value": "center"
+                 }
+                ]
+               },
+               "label": "135%"
+              }
+             ],
+             "width": 25.0,
+             "widthMobile": 25.0,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k92b649ff27",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
+            },
+            {
+             "_type": "layoutBox",
+             "_key": "kbaf75d0697",
+             "layout": {
+              "direction": "column",
+              "justify": "center"
+             },
+             "children": [
+              {
+               "_key": "k0a0006ab98",
+               "_type": "layoutText",
+               "body": {
+                "__parts": [
+                 "<p>total increase in patient leads across all marketing channels</p>"
+                ]
+               },
+               "label": "total increase in patient leads across all marketing channel"
+              }
+             ],
              "width": 58.333,
-             "widthMobile": 58.333
+             "widthMobile": 58.333,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k6bac3b98ac",
+                "prop": "padding",
+                "value": "0 15px"
+               }
+              ]
+             }
             }
            ]
           },
