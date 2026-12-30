@@ -2329,7 +2329,7 @@
       "_type": "cssRule",
       "_key": "k84f0a434d9",
       "prop": "background-size",
-      "value": "auto"
+      "value": "cover"
      },
      {
       "_type": "cssRule",
@@ -2542,7 +2542,7 @@
       "_type": "cssRule",
       "_key": "k84f0a434d9",
       "prop": "background-size",
-      "value": "auto"
+      "value": "cover"
      },
      {
       "_type": "cssRule",
