@@ -10,12 +10,12 @@ import { toHTML, type PortableTextComponents } from '@portabletext/to-html';
 import type { PortableTextBlock } from '@portabletext/types';
 import { ptComponents } from './sanity';
 import { projectId, dataset } from '../../cms/env';
-import type { Img, SeoMeta } from './types';
+import type { GhlForm, Img, SeoMeta } from './types';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 const PAGES_QUERY = `*[_type == "page" && defined(slug.current)]{
-  _id, title, "slug": slug.current, headerTheme, podcastBar, banner,
+  _id, title, "slug": slug.current, headerTheme, podcastBar, banner, popupForm,
   "seo": seo{ title, description, "ogImage": ogImage.asset->url },
   sections[]{
     ...,
@@ -148,6 +148,12 @@ export interface PageBanner {
   heading?: string;
   bigHighlight?: boolean;
   text?: string;
+  /** Line with an award icon under the heading. */
+  tagline?: string;
+  /** Highlighted words in green without the underline. */
+  plainHighlight?: boolean;
+  /** Image beside the text (two-column banner). */
+  sideImage?: Img;
   badge?: Img;
   button?: { label: string; href: string };
   button2?: { label: string; href: string };
@@ -165,6 +171,8 @@ export interface PageData {
   headerTheme: 'light' | 'dark';
   podcastBar: boolean;
   banner: PageBanner;
+  /** Form opened by buttons linking to #popup-form. */
+  popupForm?: GhlForm;
   seo: SeoMeta;
   sections: (Record<string, any> & { _type: string; _key: string })[];
 }
@@ -182,6 +190,7 @@ async function loadPages(): Promise<PageData[]> {
       headerTheme: d.headerTheme === 'dark' ? 'dark' : 'light',
       podcastBar: d.podcastBar !== false,
       banner: resolve(d.banner ?? {}),
+      popupForm: d.popupForm?.formId ? { id: d.popupForm.formId, name: d.popupForm.name, height: d.popupForm.height ?? 600 } : undefined,
       seo: { title: d.seo?.title || d.title, description: d.seo?.description ?? '', ogImage: d.seo?.ogImage },
       sections: resolve(d.sections ?? []),
     }));

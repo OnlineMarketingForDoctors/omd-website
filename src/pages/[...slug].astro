@@ -4,6 +4,7 @@
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageBanner from '@/components/page/PageBanner.astro';
+import PopupForm from '@/components/page/PopupForm.astro';
 import Sections from '@/components/sections/Sections.astro';
 import { getPages, headingHtml, type PageData } from '@/lib/pages';
 import { getSite } from '@/lib/sanity';
@@ -31,7 +32,7 @@ const breadcrumbSchema = {
   ],
 };
 // GoHighLevel forms (a form section, or a form embedded in custom HTML) need GHL's embed script to size the iframe.
-const needsGhl = page.sections.some((s) => s._type === 'ghlFormSection') || /leadconnectorhq\.com\/widget\/form/.test(JSON.stringify(page.sections));
+const needsGhl = !!page.popupForm || page.sections.some((s) => s._type === 'ghlFormSection') || /leadconnectorhq\.com\/widget\/form/.test(JSON.stringify(page.sections));
 ---
 
 <BaseLayout seo={page.seo} headerTheme={page.headerTheme} podcastBar={page.podcastBar} schema={[breadcrumbSchema]} ghlForms={needsGhl}>
@@ -40,6 +41,9 @@ const needsGhl = page.sections.some((s) => s._type === 'ghlFormSection') || /lea
     scriptWord={b.scriptWord}
     heading={headingHtml(b.heading)}
     text={text ? `<p>${text}</p>` : undefined}
+    tagline={b.tagline}
+    plainHighlight={b.plainHighlight}
+    sideImage={b.sideImage}
     badge={b.badge}
     button={b.button}
     button2={b.button2}
@@ -54,4 +58,5 @@ const needsGhl = page.sections.some((s) => s._type === 'ghlFormSection') || /lea
     contentTop={b.contentTop}
   />
   <Sections sections={page.sections} />
+  {page.popupForm && <PopupForm form={page.popupForm} />}
 </BaseLayout>

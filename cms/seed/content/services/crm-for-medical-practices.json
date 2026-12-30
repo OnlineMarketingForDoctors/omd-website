@@ -9,11 +9,18 @@
    "alt": "Medical CRM for Doctors, Surgeons & Healthcare"
   },
   "heading": "**Generate More Patients and Scale Your Practice With GoHighLevel CRM and Marketing Automation**",
-  "text": null,
+  "text": "Pay the regular GHL subscription price and get complete CRM implementation, management and support included.",
   "button": {
    "_type": "link",
    "label": "BOOK A DEMO TODAY!",
-   "href": ""
+   "href": "#popup-form"
+  },
+  "align": "left",
+  "plainHighlight": true,
+  "tagline": "WE ARE OFFICIAL GoHighLevel CRM PROVIDER",
+  "sideImage": {
+   "__wp": "wp-content/uploads/2023/05/gohighlevel-crm.png",
+   "alt": "GoHighLevel CRM"
   }
  },
  "sections": [
@@ -769,7 +776,7 @@
        {
         "_type": "buttonLink",
         "label": "BOOK A DEMO TODAY!",
-        "href": "#",
+        "href": "#popup-form",
         "style": "whiteBorder"
        }
       ]
@@ -1325,7 +1332,7 @@
            {
             "_type": "buttonLink",
             "label": "SOUNDS GOOD, PLEASE SHOW ME MORE",
-            "href": "#",
+            "href": "#popup-form",
             "style": "whiteBorder"
            }
           ]
@@ -1466,7 +1473,7 @@
        {
         "_type": "buttonLink",
         "label": "BOOK A DEMO TODAY!",
-        "href": "#",
+        "href": "#popup-form",
         "style": "whiteBorder"
        }
       ]
@@ -1578,5 +1585,11 @@
     }
    ]
   }
- ]
+ ],
+ "popupForm": {
+  "_type": "ghlForm",
+  "name": "Contact GHL",
+  "formId": "ZIibfFjDH47PgQw1xiue",
+  "height": 935
+ }
 }

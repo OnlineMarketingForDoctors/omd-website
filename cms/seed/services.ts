@@ -195,6 +195,7 @@ async function main() {
       headerTheme: src.headerTheme ?? 'light',
       podcastBar: true,
       banner: src.banner,
+      popupForm: src.popupForm,
       seo: { _type: 'seo', title: src.seoTitle ?? src.title, description: src.description },
       sections: src.sections,
     })) as Record<string, unknown>;

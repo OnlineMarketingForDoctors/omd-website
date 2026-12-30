@@ -5,6 +5,7 @@
  */
 import { Image } from 'astro:assets';
 import { bgImage, imgProps } from '@/lib/image';
+import Icon from '@/components/ui/Icon.astro';
 import type { Img } from '@/lib/types';
 
 interface Props {
@@ -14,6 +15,12 @@ interface Props {
   heading?: string;
   /** Paragraph HTML below the heading. */
   text?: string;
+  /** Line with an award icon under the heading. */
+  tagline?: string;
+  /** Highlighted words in green without the underline. */
+  plainHighlight?: boolean;
+  /** Optional image beside the text (two-column banner). */
+  sideImage?: Img;
   badge?: Img;
   button?: { label: string; href: string };
   button2?: { label: string; href: string };
@@ -33,7 +40,7 @@ interface Props {
   /** Vertical position of the text block, % from top (live default 50). */
   contentTop?: number;
 }
-const { image, scriptWord, heading, text, badge, button, button2, kicker, bgVideo, video, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
+const { image, scriptWord, heading, text, tagline, plainHighlight = false, sideImage, badge, button, button2, kicker, bgVideo, video, bigHighlight = false, breadcrumb, align = 'center', fit = 'cover', hideText = false, contentTop = 50 } = Astro.props;
 const bg = await bgImage(image, 1920);
 const vSrc = video?.file || video?.url;
 const vMob = video?.mobileFile || video?.mobileUrl;
@@ -42,17 +49,23 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
 ---
 
 <div
-  class:list={['banner', `banner--${align}`, `banner--${fit}`, { 'banner--big-highlight': bigHighlight, 'banner--video': bgVideo }]}
+  class:list={['banner', `banner--${align}`, `banner--${fit}`, { 'banner--big-highlight': bigHighlight, 'banner--plain-highlight': plainHighlight, 'banner--side-image': sideImage, 'banner--video': bgVideo }]}
   style={`background-image:url(${bg});--content-top:${bgVideo && contentTop === 50 ? 60 : contentTop}%`}
   role="img"
   aria-label={image.alt || undefined}
 >
   <div class:list={['banner__content', { 'visually-hidden': hideText }]}>
-    <div class:list={['container', 'banner__inner', { 'banner__split': vSrc }]}>
+    <div class:list={['container', 'banner__inner', { 'banner__split': vSrc || sideImage }]}>
       <div class="banner__main">
         {kicker && <p class="banner__kicker" set:html={kicker.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>')} />}
         {scriptWord && <p class="banner__script">{scriptWord}</p>}
         {heading && <h1 set:html={heading} />}
+        {tagline && (
+          <p class="banner__tagline">
+            <Icon name="award" size={28} />
+            {tagline}
+          </p>
+        )}
         {text && <div class="banner__text" set:html={text} />}
         {badge && <Image {...imgProps(badge)} class="banner__badge" />}
         {
@@ -67,6 +80,11 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
           )
         }
       </div>
+      {sideImage && !vSrc && (
+        <div class="banner__media">
+          <Image {...imgProps(sideImage)} class="banner__side" loading="eager" />
+        </div>
+      )}
       {
         vSrc && (
           <div class="banner__media">
@@ -157,6 +175,38 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
   }
   .banner--big-highlight h1 :global(strong) {
     font-size: 130%;
+  }
+  .banner--plain-highlight h1 :global(strong) {
+    text-decoration: none;
+  }
+  .banner__tagline {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 30px;
+  }
+  .banner__tagline :global(.icon) {
+    color: var(--color-green);
+    display: inline-block;
+    vertical-align: -4px;
+    margin-right: 4px;
+  }
+  /* Two columns, 7/5, as on the live site. */
+  .banner--side-image .banner__main {
+    flex: 7 1 0;
+  }
+  .banner--side-image .banner__media {
+    flex: 5 1 0;
+  }
+  .banner--side-image .banner__text {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .banner :global(.banner__side) {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   .banner__script {
     font-family: var(--font-script);
@@ -269,6 +319,15 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
     }
     .banner__split {
       flex-direction: column;
+    }
+    .banner--side-image .banner__main,
+    .banner--side-image .banner__media {
+      flex: none;
+      width: 100%;
+    }
+    .banner__tagline,
+    .banner--side-image .banner__text {
+      font-size: 20px;
     }
     .banner__bgvideo,
     .banner__overlay {
