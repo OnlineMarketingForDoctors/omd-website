@@ -63,10 +63,10 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<p>As they say, \u201ca picture is worth a thousand words\u201d and this is incredibly true with your marketing.</p><p>Images are one of the most valuable tools for getting better results from your website and marketing content.</p><p>Visitors are 80% more likely to engage with content if it\u2019s paired with an image and 64% more likely to remember what they read or heard.</p><p><strong>Today, patients like to see things for themselves before making a decision about a treatment or service.</strong></p>"
+         "<p>As they say, “a picture is worth a thousand words” and this is incredibly true with your marketing.</p><p>Images are one of the most valuable tools for getting better results from your website and marketing content.</p><p>Visitors are 80% more likely to engage with content if it’s paired with an image and 64% more likely to remember what they read or heard.</p><p><strong>Today, patients like to see things for themselves before making a decision about a treatment or service.</strong></p>"
         ]
        },
-       "label": "As they say, \u201ca picture is worth a thousand words\u201d and this ",
+       "label": "As they say, “a picture is worth a thousand words” and this ",
        "width": 35.0,
        "widthMobile": 100
       },
@@ -108,7 +108,7 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "As they say, \u201ca picture is worth a thousand words\u201d and this ",
+     "label": "As they say, “a picture is worth a thousand words” and this ",
      "_type": "layoutBox"
     }
    ],
@@ -186,7 +186,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>WHY DO YOU NEED <strong>MEDICAL PHOTOGRAPHY?</strong></h2><p>You likely have an \u201cAbout Me\u201d or \u201cAbout Our Practice\u201d or \u201cAbout Us\u201d page on your website. And you certainly have a thumbnail image that you use for your social media profiles. Occasionally, you might be asked to be interviewed on a blog, or an article may be written referencing you. In each of these circumstances, you may want a photograph of yourself displayed. </p><p>Using professional photography on your website and marketing gives you, your practice and your staff the unique opportunity to meet new patients in their personal environment, on their home computers or on smartphones. Here are some of the benefits of medical photography that can help bolster your marketing efforts:</p>"
+       "<h2>WHY DO YOU NEED <strong>MEDICAL PHOTOGRAPHY?</strong></h2><p>You likely have an “About Me” or “About Our Practice” or “About Us” page on your website. And you certainly have a thumbnail image that you use for your social media profiles. Occasionally, you might be asked to be interviewed on a blog, or an article may be written referencing you. In each of these circumstances, you may want a photograph of yourself displayed. </p><p>Using professional photography on your website and marketing gives you, your practice and your staff the unique opportunity to meet new patients in their personal environment, on their home computers or on smartphones. Here are some of the benefits of medical photography that can help bolster your marketing efforts:</p>"
       ]
      },
      "style": {
@@ -416,7 +416,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4>Promote Your Services With Professional Photography</h4><p>Professional photography is the best way to promote the medical services that you offer. It\u2019s important to showcase the services you provide so patients will know what to expect before entering your offices. If your equipment and rooms are especially high quality, you might be able to attract more business.</p>"
+             "<h4>Promote Your Services With Professional Photography</h4><p>Professional photography is the best way to promote the medical services that you offer. It’s important to showcase the services you provide so patients will know what to expect before entering your offices. If your equipment and rooms are especially high quality, you might be able to attract more business.</p>"
             ]
            },
            "style": {
@@ -711,7 +711,15 @@
         "css": [
          {
           "_type": "cssRule",
-          "_key": "k4ff2d043f9",
+          "_key": "kd0c1091f17",
+          "prop": "padding-bottom",
+          "value": "80px"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5c67b380c1",
           "prop": "padding-bottom",
           "value": "40px"
          }
@@ -949,7 +957,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4>Increase Your<br/>\nMarketing Potential</h4><p>It\u2019s well known that photos are one of the best ways to increase your online reach. Businesses in the healthcare industry do not always take advantage of this opportunity. However, with the help of professional photography, you will have a whole host of diverse content ideas at your disposal.</p>"
+             "<h4>Increase Your<br/>\nMarketing Potential</h4><p>It’s well known that photos are one of the best ways to increase your online reach. Businesses in the healthcare industry do not always take advantage of this opportunity. However, with the help of professional photography, you will have a whole host of diverse content ideas at your disposal.</p>"
             ]
            },
            "style": {
@@ -1303,7 +1311,7 @@
      },
      {
       "_type": "cssRule",
-      "_key": "k93958fa624",
+      "_key": "k99eaca061b",
       "prop": "padding-bottom",
       "value": "30px"
      }
@@ -1344,18 +1352,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "kdadeae34a8",
-      "prop": "height",
-      "value": "502.781px"
      },
      {
       "_type": "cssRule",
@@ -1422,20 +1418,32 @@
       "_key": "k3c4835ed9c",
       "prop": "z-index",
       "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4645f64394",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc1e1802607",
+      "prop": "height",
+      "value": "calc(100% + 2px)"
      }
     ],
     "afterMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "k9a1acc94cf",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k1836e846ff",
+      "_key": "k37aa93aab0",
       "prop": "height",
-      "value": "90px"
+      "value": "calc(100% + 2px)"
      }
     ]
    },
@@ -1712,18 +1720,6 @@
     "cssMobile": [
      {
       "_type": "cssRule",
-      "_key": "k1eb0df1ef3",
-      "prop": "padding-top",
-      "value": "60px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k93958fa624",
-      "prop": "padding-bottom",
-      "value": "30px"
-     },
-     {
-      "_type": "cssRule",
       "_key": "kdae5d8c990",
       "prop": "background-color",
       "value": "rgb(34, 34, 34)"
@@ -1739,6 +1735,18 @@
       "_key": "k7c2da418ce",
       "prop": "background-position",
       "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka666424cb4",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k99eaca061b",
+      "prop": "padding-bottom",
+      "value": "30px"
      }
     ],
     "before": [
@@ -1777,18 +1785,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k18ea212d6d",
-      "prop": "height",
-      "value": "672.391px"
      },
      {
       "_type": "cssRule",
@@ -1855,6 +1851,18 @@
       "_key": "k3c4835ed9c",
       "prop": "z-index",
       "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfd899d03b7",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8436a5dcc2",
+      "prop": "height",
+      "value": "100%"
      }
     ],
     "after": [
@@ -1893,18 +1901,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k18ea212d6d",
-      "prop": "height",
-      "value": "672.391px"
      },
      {
       "_type": "cssRule",
@@ -1971,34 +1967,46 @@
       "_key": "k3c4835ed9c",
       "prop": "z-index",
       "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4645f64394",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc1e1802607",
+      "prop": "height",
+      "value": "calc(100% + 2px)"
      }
     ],
     "beforeMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "kc44b966b9c",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k0f0eac1d3b",
+      "_key": "kdbbfbaaa38",
       "prop": "height",
-      "value": "421.594px"
+      "value": "100%"
      }
     ],
     "afterMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "k9a1acc94cf",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k0f0eac1d3b",
+      "_key": "k37aa93aab0",
       "prop": "height",
-      "value": "421.594px"
+      "value": "calc(100% + 2px)"
      }
     ]
    },
@@ -2231,18 +2239,6 @@
     "cssMobile": [
      {
       "_type": "cssRule",
-      "_key": "k1eb0df1ef3",
-      "prop": "padding-top",
-      "value": "60px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k93958fa624",
-      "prop": "padding-bottom",
-      "value": "30px"
-     },
-     {
-      "_type": "cssRule",
       "_key": "kdae5d8c990",
       "prop": "background-color",
       "value": "rgb(34, 34, 34)"
@@ -2258,6 +2254,18 @@
       "_key": "k7c2da418ce",
       "prop": "background-position",
       "value": "0% 0%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "ka666424cb4",
+      "prop": "padding-top",
+      "value": "60px"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k99eaca061b",
+      "prop": "padding-bottom",
+      "value": "30px"
      }
     ],
     "before": [
@@ -2296,18 +2304,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k7f5476a84c",
-      "prop": "height",
-      "value": "699.391px"
      },
      {
       "_type": "cssRule",
@@ -2374,6 +2370,18 @@
       "_key": "k3c4835ed9c",
       "prop": "z-index",
       "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kfd899d03b7",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k8436a5dcc2",
+      "prop": "height",
+      "value": "100%"
      }
     ],
     "after": [
@@ -2412,18 +2420,6 @@
       "_key": "ka4fc523484",
       "prop": "left",
       "value": "0px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k97ec27ddd3",
-      "prop": "width",
-      "value": "3160px"
-     },
-     {
-      "_type": "cssRule",
-      "_key": "k7f5476a84c",
-      "prop": "height",
-      "value": "699.391px"
      },
      {
       "_type": "cssRule",
@@ -2490,34 +2486,46 @@
       "_key": "k3c4835ed9c",
       "prop": "z-index",
       "value": "1"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "k4645f64394",
+      "prop": "width",
+      "value": "100%"
+     },
+     {
+      "_type": "cssRule",
+      "_key": "kc1e1802607",
+      "prop": "height",
+      "value": "calc(100% + 2px)"
      }
     ],
     "beforeMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "kc44b966b9c",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k4c6b7ea292",
+      "_key": "kdbbfbaaa38",
       "prop": "height",
-      "value": "448.594px"
+      "value": "100%"
      }
     ],
     "afterMobile": [
      {
       "_type": "cssRule",
-      "_key": "ka9bd831f69",
+      "_key": "k9a1acc94cf",
       "prop": "width",
-      "value": "2360px"
+      "value": "100%"
      },
      {
       "_type": "cssRule",
-      "_key": "k4c6b7ea292",
+      "_key": "k37aa93aab0",
       "prop": "height",
-      "value": "448.594px"
+      "value": "calc(100% + 2px)"
      }
     ]
    },
@@ -2607,7 +2615,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some photos we\u2019ve created for our cosmetic and medical clients</h4>"
+       "<h2>VIEW <strong>OUR WORK</strong></h2><h4>Some photos we’ve created for our cosmetic and medical clients</h4>"
       ]
      },
      "style": {
@@ -4483,7 +4491,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p><strong><em>\u201cThe number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I\u2019ve enjoyed working with both principles.\u201d</em></strong></p>"
+           "<p><strong><em>“The number of requests for consultations is at least doubled from the last 5 months, which is a very good sign. I’ve enjoyed working with both principles.”</em></strong></p>"
           ]
          },
          "style": {
@@ -4497,7 +4505,7 @@
            }
           ]
          },
-         "label": "\u201cThe number of requests for consultations is at least double"
+         "label": "“The number of requests for consultations is at least double"
         },
         {
          "_key": "k82af4c4882",
@@ -4630,7 +4638,7 @@
          }
         ]
        },
-       "label": "\u201cThe number of requests for consultations is at least double"
+       "label": "“The number of requests for consultations is at least double"
       },
       {
        "_type": "layoutBox",
@@ -4702,7 +4710,7 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "\u201cThe number of requests for consultations is at least double",
+     "label": "“The number of requests for consultations is at least double",
      "_type": "layoutBox"
     }
    ],
