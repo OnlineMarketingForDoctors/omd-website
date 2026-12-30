@@ -162,26 +162,46 @@
    "_key": "k7c92cf1eee",
    "children": [
     {
-     "_key": "k5a889abe43",
-     "_type": "layoutImage",
-     "image": {
-      "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-retain-patients.png",
-      "alt": "gohighlevel crm retain patients"
+     "_type": "layoutBox",
+     "_key": "k8f89d7759f",
+     "children": [
+      {
+       "_key": "k5a889abe43",
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-retain-patients.png",
+        "alt": "gohighlevel crm retain patients"
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k3b8d3927f5",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
+       "displayWidth": 540
+      }
+     ],
+     "layout": {
+      "direction": "column"
      },
+     "width": 46.552,
+     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
-      "css": [
+      "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k3b8d3927f5",
-        "prop": "text-align",
-        "value": "center"
+        "_key": "k02ebc8f8db",
+        "prop": "display",
+        "value": "none"
        }
       ]
-     },
-     "displayWidth": 540,
-     "width": 46.552,
-     "widthMobile": 100
+     }
     },
     {
      "_type": "layoutBox",
@@ -444,32 +464,52 @@
    "_key": "k9d3e622df9",
    "children": [
     {
-     "_key": "k1993f81a3a",
+     "_type": "layoutBox",
+     "_key": "k98368b27c5",
+     "children": [
+      {
+       "_key": "k1993f81a3a",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kd0548101ac",
+          "prop": "margin-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k62fc65b290",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-re-engagement-campaigns.png",
+        "alt": "gohighlevel crm re-engagement campaigns"
+       },
+       "displayWidth": 540
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 46.552,
+     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
-      "css": [
+      "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k62fc65b290",
-        "prop": "text-align",
-        "value": "center"
+        "_key": "k09b331d474",
+        "prop": "display",
+        "value": "none"
        }
       ]
-     },
-     "_type": "layoutImage",
-     "image": {
-      "__wp": "wp-content/uploads/2023/05/gohighlevel-crm-re-engagement-campaigns.png",
-      "alt": "gohighlevel crm re-engagement campaigns"
-     },
-     "displayWidth": 540,
-     "width": 46.552,
-     "widthMobile": 100
+     }
     },
     {
      "_type": "layoutBox",
@@ -1285,32 +1325,52 @@
      "_key": "k998de98455",
      "children": [
       {
-       "_key": "k3fb7423c91",
+       "_type": "layoutBox",
+       "_key": "kdf8fc9bf0f",
+       "children": [
+        {
+         "_key": "k3fb7423c91",
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "kd0548101ac",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k119a211a0f",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         },
+         "_type": "layoutImage",
+         "image": {
+          "__wp": "wp-content/uploads/2023/05/get-complete-crm-implementation-gohighlevel.png",
+          "alt": "get complete crm implementation gohighlevel"
+         },
+         "displayWidth": 602
+        }
+       ],
+       "layout": {
+        "direction": "column"
+       },
+       "width": 51.897,
+       "widthMobile": 100,
        "style": {
         "_type": "layoutStyle",
-        "css": [
+        "cssMobile": [
          {
           "_type": "cssRule",
-          "_key": "kd0548101ac",
-          "prop": "margin-bottom",
-          "value": "30px"
-         },
-         {
-          "_type": "cssRule",
-          "_key": "k119a211a0f",
-          "prop": "text-align",
-          "value": "center"
+          "_key": "ke69f02de4e",
+          "prop": "display",
+          "value": "none"
          }
         ]
-       },
-       "_type": "layoutImage",
-       "image": {
-        "__wp": "wp-content/uploads/2023/05/get-complete-crm-implementation-gohighlevel.png",
-        "alt": "get complete crm implementation gohighlevel"
-       },
-       "displayWidth": 602,
-       "width": 51.897,
-       "widthMobile": 100
+       }
       },
       {
        "_type": "layoutBox",

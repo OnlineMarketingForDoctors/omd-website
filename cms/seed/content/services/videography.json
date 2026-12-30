@@ -1522,34 +1522,54 @@
    "_key": "k9d3e622df9",
    "children": [
     {
-     "_key": "k4b5ccb431a",
+     "_type": "layoutBox",
+     "_key": "k12c7c35db5",
+     "children": [
+      {
+       "_key": "k4b5ccb431a",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k6ac3a39529",
+          "prop": "transform",
+          "value": "matrix(1, 0, 0, 1, 0, -60)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k42f74a680f",
+          "prop": "transform",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/cta-left.png",
+        "alt": "videography for surgeons"
+       },
+       "displayWidth": 260
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 22.414,
+     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k6ac3a39529",
-        "prop": "transform",
-        "value": "matrix(1, 0, 0, 1, 0, -60)"
-       }
-      ],
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k42f74a680f",
-        "prop": "transform",
+        "_key": "kee9595a613",
+        "prop": "display",
         "value": "none"
        }
       ]
-     },
-     "_type": "layoutImage",
-     "image": {
-      "__wp": "wp-content/uploads/2022/10/cta-left.png",
-      "alt": "videography for surgeons"
-     },
-     "displayWidth": 260,
-     "width": 22.414,
-     "widthMobile": 100
+     }
     },
     {
      "_type": "layoutBox",
@@ -1622,34 +1642,54 @@
      "label": "If You Want To Ensure Your Practice Stands Out From The Crow"
     },
     {
-     "_key": "kf83513b03d",
+     "_type": "layoutBox",
+     "_key": "ke0b130cd75",
+     "children": [
+      {
+       "_key": "kf83513b03d",
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "k6ac3a39529",
+          "prop": "transform",
+          "value": "matrix(1, 0, 0, 1, 0, -60)"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k42f74a680f",
+          "prop": "transform",
+          "value": "none"
+         }
+        ]
+       },
+       "_type": "layoutImage",
+       "image": {
+        "__wp": "wp-content/uploads/2022/10/cta-right.png",
+        "alt": "videography"
+       },
+       "displayWidth": 260
+      }
+     ],
+     "layout": {
+      "direction": "column"
+     },
+     "width": 22.414,
+     "widthMobile": 100,
      "style": {
       "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k6ac3a39529",
-        "prop": "transform",
-        "value": "matrix(1, 0, 0, 1, 0, -60)"
-       }
-      ],
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k42f74a680f",
-        "prop": "transform",
+        "_key": "k2591f36d68",
+        "prop": "display",
         "value": "none"
        }
       ]
-     },
-     "_type": "layoutImage",
-     "image": {
-      "__wp": "wp-content/uploads/2022/10/cta-right.png",
-      "alt": "videography"
-     },
-     "displayWidth": 260,
-     "width": 22.414,
-     "widthMobile": 100
+     }
     }
    ],
    "layout": {

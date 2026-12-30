@@ -1212,41 +1212,62 @@
    "_key": "kd279186428",
    "children": [
     {
-     "_key": "kb7833fc2fc",
-     "_type": "layoutText",
-     "body": {
-      "__parts": [
-       "<h2>Let Us Help You Produce the Imagery that<br/>\n<strong>Will Make You Stand Out</strong></h2>",
-       {
-        "_type": "buttonLink",
-        "label": "Book Your Call With Us",
-        "href": "/discovery-call-booking/",
-        "style": "whiteBorder"
-       }
-      ]
+     "_type": "layoutBox",
+     "_key": "k11946164ea",
+     "children": [
+      {
+       "_key": "kb7833fc2fc",
+       "_type": "layoutText",
+       "body": {
+        "__parts": [
+         "<h2>Let Us Help You Produce the Imagery that<br/>\n<strong>Will Make You Stand Out</strong></h2>",
+         {
+          "_type": "buttonLink",
+          "label": "Book Your Call With Us",
+          "href": "/discovery-call-booking/",
+          "style": "whiteBorder"
+         }
+        ]
+       },
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "keea45ad9e3",
+          "prop": "padding-top",
+          "value": "120px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k852035b257",
+          "prop": "text-align",
+          "value": "center"
+         }
+        ],
+        "cssMobile": [
+         {
+          "_type": "cssRule",
+          "_key": "k5fb579d797",
+          "prop": "padding-top",
+          "value": "0px"
+         }
+        ]
+       },
+       "label": "Let Us Help You Produce the Imagery that"
+      }
+     ],
+     "layout": {
+      "direction": "column"
      },
      "style": {
       "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "keea45ad9e3",
-        "prop": "padding-top",
-        "value": "120px"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k852035b257",
-        "prop": "text-align",
-        "value": "center"
-       }
-      ],
       "cssMobile": [
        {
         "_type": "cssRule",
-        "_key": "k5fb579d797",
-        "prop": "padding-top",
-        "value": "0px"
+        "_key": "k683619ae94",
+        "prop": "display",
+        "value": "none"
        }
       ]
      },
@@ -4110,6 +4131,14 @@
             "prop": "background-repeat",
             "value": "repeat"
            }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kbaa177c9e4",
+            "prop": "background-image",
+            "value": "none"
+           }
           ]
          }
         },
@@ -4326,6 +4355,14 @@
             "_key": "ka8b72b3d8f",
             "prop": "background-repeat",
             "value": "repeat"
+           }
+          ],
+          "cssMobile": [
+           {
+            "_type": "cssRule",
+            "_key": "kd8e48692a8",
+            "prop": "background-image",
+            "value": "none"
            }
           ]
          }

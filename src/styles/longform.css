@@ -587,3 +587,9 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 .gbadge strong { font-weight: 700; }
 .gbadge__stars { color: #f6bb06; font-size: 19px; letter-spacing: 1px; }
 .gbadge:hover strong { text-decoration: underline; }
+
+/* Numbered step cards (big serif number + heading + text): centred on phones */
+@media (max-width: 991px) {
+  .lsec .ltext:has(> p:first-child > .serif-num:only-child),
+  .lsec .ltext:has(> p:first-child > .serif-num:only-child) :is(p, h2, h3, h4) { text-align: center !important; }
+}

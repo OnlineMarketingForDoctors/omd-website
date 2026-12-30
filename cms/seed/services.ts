@@ -1,9 +1,10 @@
 /**
- * One-off import of the Services pages (flexible layout sections).
+ * One-off import of layout-builder pages (Services, Who We Help, …).
  *
  *   SEED_WP_MIRROR=/path/to/wp-mirror npx tsx cms/seed/services.ts [--dry] [slug ...]
+ *   SEED_SECTION=who-we-help SEED_WP_MIRROR=… npx tsx cms/seed/services.ts
  *
- * Content comes from cms/seed/content/services/<slug>.json, generated from the
+ * Content comes from cms/seed/content/<SEED_SECTION, default services>/<slug>.json, generated from the
  * live pages (layout + computed styles). Images referenced as { __wp: "wp-content/…" }
  * are read from a local copy of the old site's uploads (SEED_WP_MIRROR) and
  * uploaded to Sanity; identical files are de-duplicated by Sanity.
@@ -20,7 +21,8 @@ import { apiVersion, dataset, projectId } from '../env';
 const DRY = process.argv.includes('--dry');
 const ONLY = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const HERE = dirname(fileURLToPath(import.meta.url));
-const CONTENT = join(HERE, 'content/services');
+const SECTION = process.env.SEED_SECTION || 'services';
+const CONTENT = join(HERE, 'content', SECTION);
 const MIRROR = process.env.SEED_WP_MIRROR ?? '';
 
 const client = createClient({ projectId, dataset, apiVersion, useCdn: false, token: process.env.SANITY_WRITE_TOKEN || 'proxy-injected' });
@@ -184,7 +186,7 @@ async function main() {
   if (!MIRROR || !existsSync(MIRROR)) throw new Error('Set SEED_WP_MIRROR to the folder holding the old site’s wp-content.');
   if (process.argv.includes('--shared')) await seedShared();
   const files = readdirSync(CONTENT).filter((f) => f.endsWith('.json') && !f.startsWith('_') && (!ONLY.length || ONLY.includes(f.replace(/\.json$/, ''))));
-  console.log(`Seeding ${files.length} Services pages into ${projectId}/${dataset}${DRY ? ' (dry run)' : ''}`);
+  console.log(`Seeding ${files.length} ${SECTION} pages into ${projectId}/${dataset}${DRY ? ' (dry run)' : ''}`);
   for (const f of files) {
     const src = JSON.parse(readFileSync(join(CONTENT, f), 'utf8'));
     const doc = (await resolve({
