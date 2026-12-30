@@ -57,8 +57,8 @@
        },
        "_type": "layoutImage",
        "image": {
-        "__wp": "wp-content/uploads/2025/02/AU-2500-UP-\ufeff-GUARANTEED-PUBLICITY.jpg",
-        "alt": "$AU 2,500 & UP \ufeff GUARANTEED PUBLICITY"
+        "__wp": "wp-content/uploads/2025/02/AU-2500-UP-﻿-GUARANTEED-PUBLICITY.jpg",
+        "alt": "$AU 2,500 & UP ﻿ GUARANTEED PUBLICITY"
        },
        "displayWidth": 530
       }
@@ -141,7 +141,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h2>$AU 2,500 &amp; UP \ufeff <strong>GUARANTEED PUBLICITY</strong></h2>"
+         "<h2>$AU 2,500 &amp; UP ﻿ <strong>GUARANTEED PUBLICITY</strong></h2>"
         ]
        },
        "style": {
@@ -219,7 +219,7 @@
          }
         ]
        },
-       "label": "$AU 2,500 & UP \ufeff GUARANTEED PUBLICITY"
+       "label": "$AU 2,500 & UP ﻿ GUARANTEED PUBLICITY"
       },
       {
        "_key": "k69361e2237",
@@ -429,7 +429,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2><strong>Global Leader in Public Relations</strong> For \ufeff<br/>Medical &amp; Healthcare Clinics\n</h2>"
+       "<h2><strong>Global Leader in Public Relations</strong> For ﻿<br/>Medical &amp; Healthcare Clinics\n</h2>"
       ]
      },
      "style": {
@@ -520,7 +520,7 @@
        }
       ]
      },
-     "label": "Global Leader in Public Relations For \ufeff"
+     "label": "Global Leader in Public Relations For ﻿"
     },
     {
      "_type": "layoutBox",
@@ -644,7 +644,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>\u201cGuaranteed media placements without the hassle of pitching journalists.\u201d</p>"
+           "<p>“Guaranteed media placements without the hassle of pitching journalists.”</p>"
           ]
          },
          "style": {
@@ -719,7 +719,7 @@
            }
           ]
          },
-         "label": "\u201cGuaranteed media placements without the hassle of pitching "
+         "label": "“Guaranteed media placements without the hassle of pitching "
         }
        ],
        "layout": {
@@ -943,7 +943,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>\u201cBaden Bower continues to rewrite the rules of PR\u201d</p>"
+           "<p>“Baden Bower continues to rewrite the rules of PR”</p>"
           ]
          },
          "style": {
@@ -1018,7 +1018,7 @@
            }
           ]
          },
-         "label": "\u201cBaden Bower continues to rewrite the rules of PR\u201d"
+         "label": "“Baden Bower continues to rewrite the rules of PR”"
         }
        ],
        "layout": {
@@ -1242,7 +1242,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>\u201cInside the PR Rebellion: How Baden Bower Guarantees Coverage\u201d</p>"
+           "<p>“Inside the PR Rebellion: How Baden Bower Guarantees Coverage”</p>"
           ]
          },
          "style": {
@@ -1317,7 +1317,7 @@
            }
           ]
          },
-         "label": "\u201cInside the PR Rebellion: How Baden Bower Guarantees Coverag"
+         "label": "“Inside the PR Rebellion: How Baden Bower Guarantees Coverag"
         }
        ],
        "layout": {
@@ -1541,7 +1541,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>\u201cBaden Bower is the global leader in public relations\u201d</p>"
+           "<p>“Baden Bower is the global leader in public relations”</p>"
           ]
          },
          "style": {
@@ -1616,7 +1616,7 @@
            }
           ]
          },
-         "label": "\u201cBaden Bower is the global leader in public relations\u201d"
+         "label": "“Baden Bower is the global leader in public relations”"
         }
        ],
        "layout": {
@@ -1852,7 +1852,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>\u201cCoverage within 72 hours, facilitating faster client results\u201d</p>"
+           "<p>“Coverage within 72 hours, facilitating faster client results”</p>"
           ]
          },
          "style": {
@@ -1927,7 +1927,7 @@
            }
           ]
          },
-         "label": "\u201cCoverage within 72 hours, facilitating faster client result"
+         "label": "“Coverage within 72 hours, facilitating faster client result"
         }
        ],
        "layout": {
@@ -2087,7 +2087,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p><strong>L\u2019Officiel</strong></p>"
+           "<p><strong>L’Officiel</strong></p>"
           ]
          },
          "style": {
@@ -2156,14 +2156,14 @@
            }
           ]
          },
-         "label": "L\u2019Officiel"
+         "label": "L’Officiel"
         },
         {
          "_key": "kc7f27d17cf",
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>\u201cPremier public relations agency for brands seeking global publicity\u201d</p>"
+           "<p>“Premier public relations agency for brands seeking global publicity”</p>"
           ]
          },
          "style": {
@@ -2238,7 +2238,7 @@
            }
           ]
          },
-         "label": "\u201cPremier public relations agency for brands seeking global p"
+         "label": "“Premier public relations agency for brands seeking global p"
         }
        ],
        "layout": {
@@ -2472,7 +2472,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<p><strong>Our guaranteed news stories are immediately <br/>published on the world\u2019s leading news sites.</strong></p>"
+       "<p><strong>Our guaranteed news stories are immediately <br/>published on the world’s leading news sites.</strong></p>"
       ]
      },
      "style": {
@@ -6218,7 +6218,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p><strong>L\u2019Officiel</strong></p>"
+           "<p><strong>L’Officiel</strong></p>"
           ]
          },
          "style": {
@@ -6287,7 +6287,7 @@
            }
           ]
          },
-         "label": "L\u2019Officiel"
+         "label": "L’Officiel"
         }
        ],
        "layout": {
@@ -7353,7 +7353,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<p><strong>It\u2019s time to grow your medical practice online!</strong></p>"
+       "<p><strong>It’s time to grow your medical practice online!</strong></p>"
       ]
      },
      "style": {
@@ -7422,13 +7422,13 @@
        }
       ]
      },
-     "label": "It\u2019s time to grow your medical practice online!"
+     "label": "It’s time to grow your medical practice online!"
     },
     {
      "_key": "k01d2654bcfgb",
      "_type": "layoutHtml",
      "label": "Google reviews badge",
-     "html": "<a class=\"gbadge\" href=\"https://search.google.com/local/reviews?placeid=ChIJB-t1-S-uEmsREUDc6O_msIs\" target=\"_blank\" rel=\"noopener nofollow\"><img src=\"/images/google-logo.svg\" alt=\"Google\" width=\"64\" height=\"20\"><strong>5.0</strong><span class=\"gbadge__stars\" aria-label=\"5.0 out of 5 stars\">\u2605\u2605\u2605\u2605\u2605</span><strong>27 reviews</strong></a>"
+     "html": "<a class=\"gbadge\" href=\"https://search.google.com/local/reviews?placeid=ChIJB-t1-S-uEmsREUDc6O_msIs\" target=\"_blank\" rel=\"noopener nofollow\"><img src=\"/images/google-logo.svg\" alt=\"Google\" width=\"64\" height=\"20\"><strong>5.0</strong><span class=\"gbadge__stars\" aria-label=\"5.0 out of 5 stars\">★★★★★</span><strong>27 reviews</strong></a>"
     }
    ],
    "layout": {
@@ -7532,7 +7532,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<p><a href=\"/\">Online Marketing for Doctors</a> is a <a href=\"/about-us/\">specialist medical marketing agency</a> that helps healthcare professionals, specialists, and medical clinics establish their reputation as trusted experts in the medical field.</p><p>Whether you\u2019re in Australia, the UK, the USA, or anywhere else in the world, our tailored healthcare and medical PR and digital media services will strengthen your brand, drive patient engagement, and ensure your practice stands out in a competitive healthcare industry.</p><p>With over 50 million health-related Google searches conducted in the UK in 2023 alone, 70,000 health-related searches on Google each minute in Australia, and 61% of adults in the USA having looked for health or medical information online, it\u2019s clear that patients rely heavily on online sources for healthcare information. A strong digital presence and media strategy are no longer optional for medical specialists and healthcare companies \u2014 they\u2019re a critical tool for growing your practice, expanding your patient base, and building patient trust.</p>"
+         "<p><a href=\"/\">Online Marketing for Doctors</a> is a <a href=\"/about-us/\">specialist medical marketing agency</a> that helps healthcare professionals, specialists, and medical clinics establish their reputation as trusted experts in the medical field.</p><p>Whether you’re in Australia, the UK, the USA, or anywhere else in the world, our tailored healthcare and medical PR and digital media services will strengthen your brand, drive patient engagement, and ensure your practice stands out in a competitive healthcare industry.</p><p>With over 50 million health-related Google searches conducted in the UK in 2023 alone, 70,000 health-related searches on Google each minute in Australia, and 61% of adults in the USA having looked for health or medical information online, it’s clear that patients rely heavily on online sources for healthcare information. A strong digital presence and media strategy are no longer optional for medical specialists and healthcare companies — they’re a critical tool for growing your practice, expanding your patient base, and building patient trust.</p>"
         ]
        },
        "label": "Online Marketing for Doctors is a specialist medical marketi",
@@ -9695,7 +9695,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<h2><strong>How We Help</strong> Build Your Medical Clinic\u2019s Brand</h2>"
+       "<h2><strong>How We Help</strong> Build Your Medical Clinic’s Brand</h2>"
       ]
      },
      "style": {
@@ -9786,14 +9786,14 @@
        }
       ]
      },
-     "label": "How We Help Build Your Medical Clinic\u2019s Brand"
+     "label": "How We Help Build Your Medical Clinic’s Brand"
     },
     {
      "_key": "kcc4358f014",
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<p>At Online Marketing for Doctors, we provide a comprehensive suite of <a href=\"/services/\">PR and digital marketing services</a> designed to establish and enhance your clinic\u2019s brand. By combining media expertise with proven digital strategies, we help you stand out in a competitive healthcare landscape, connect with new patients, and grow your practice.</p><p><strong>Here\u2019s how we build your brand:</strong></p>"
+       "<p>At Online Marketing for Doctors, we provide a comprehensive suite of <a href=\"/services/\">PR and digital marketing services</a> designed to establish and enhance your clinic’s brand. By combining media expertise with proven digital strategies, we help you stand out in a competitive healthcare landscape, connect with new patients, and grow your practice.</p><p><strong>Here’s how we build your brand:</strong></p>"
       ]
      },
      "style": {
@@ -9906,7 +9906,7 @@
          "_type": "layoutImage",
          "image": {
           "__wp": "wp-content/uploads/2025/02/Proactive-Media-Outreach.png",
-          "alt": "\u00a0Proactive Media Outreach"
+          "alt": " Proactive Media Outreach"
          },
          "displayWidth": 180
         },
@@ -9915,7 +9915,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h4><strong>\u00a0Proactive Media Outreach</strong></h4>"
+           "<h4><strong> Proactive Media Outreach</strong></h4>"
           ]
          },
          "style": {
@@ -10353,7 +10353,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>In the digital age, a strong online presence is essential for meaningful marketing success and attracting new patients. Our SEO strategies ensure your website ranks higher on Google by:</p><ul data-list=\"check\"><li>Securing backlinks from authoritative publications to increase domain authority.</li><li>Optimising your website content for search engines while maintaining a patient-friendly tone.</li><li>Analysing search trends to target the most relevant keywords for your practice.</li></ul><p>This improves your clinic\u2019s visibility and makes it easier for potential patients to find you online.</p>"
+           "<p>In the digital age, a strong online presence is essential for meaningful marketing success and attracting new patients. Our SEO strategies ensure your website ranks higher on Google by:</p><ul data-list=\"check\"><li>Securing backlinks from authoritative publications to increase domain authority.</li><li>Optimising your website content for search engines while maintaining a patient-friendly tone.</li><li>Analysing search trends to target the most relevant keywords for your practice.</li></ul><p>This improves your clinic’s visibility and makes it easier for potential patients to find you online.</p>"
           ]
          },
          "style": {
@@ -10641,7 +10641,7 @@
          "_type": "layoutImage",
          "image": {
           "__wp": "wp-content/uploads/2025/02/Expanding-Your-Digital-Footprint.png",
-          "alt": "\u00a0Expanding Your Digital Footprint"
+          "alt": " Expanding Your Digital Footprint"
          },
          "displayWidth": 180
         },
@@ -11375,8 +11375,8 @@
          },
          "_type": "layoutImage",
          "image": {
-          "__wp": "wp-content/uploads/2025/02/Developing-a-\ufeffHigh-Performing-Website.png",
-          "alt": "Developing a \ufeffHigh-Performing Website"
+          "__wp": "wp-content/uploads/2025/02/Developing-a-﻿High-Performing-Website.png",
+          "alt": "Developing a ﻿High-Performing Website"
          },
          "displayWidth": 180
         },
@@ -11476,7 +11476,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>Your website is the cornerstone of your brand\u2019s online presence. We design and optimise websites to:</p><ul data-list=\"check\"><li>Provide a seamless user experience with intuitive navigation and fast loading speeds.</li><li>Convert visitors into patients through clear calls-to-action and easy appointment booking systems.</li><li>Highlight media features, patient testimonials, and your clinic\u2019s expertise to build trust and credibility.</li></ul><p>A well-designed website not only attracts patients but also converts them into loyal clients.</p>"
+           "<p>Your website is the cornerstone of your brand’s online presence. We design and optimise websites to:</p><ul data-list=\"check\"><li>Provide a seamless user experience with intuitive navigation and fast loading speeds.</li><li>Convert visitors into patients through clear calls-to-action and easy appointment booking systems.</li><li>Highlight media features, patient testimonials, and your clinic’s expertise to build trust and credibility.</li></ul><p>A well-designed website not only attracts patients but also converts them into loyal clients.</p>"
           ]
          },
          "style": {
@@ -11573,7 +11573,7 @@
            }
           ]
          },
-         "label": "Your website is the cornerstone of your brand\u2019s online prese"
+         "label": "Your website is the cornerstone of your brand’s online prese"
         }
        ],
        "layout": {
@@ -11823,7 +11823,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>Your clinic\u2019s internal data can be a powerful branding tool. We analyse your data to uncover newsworthy insights for targeted content marketing, such as:</p><ul data-list=\"check\"><li>Increases in patient inquiries for specific procedures.</li><li>Trends in patient satisfaction or treatment outcomes.</li><li>These insights are transformed into compelling stories and shared with the media to enhance your clinic\u2019s credibility and authority.</li></ul>"
+           "<p>Your clinic’s internal data can be a powerful branding tool. We analyse your data to uncover newsworthy insights for targeted content marketing, such as:</p><ul data-list=\"check\"><li>Increases in patient inquiries for specific procedures.</li><li>Trends in patient satisfaction or treatment outcomes.</li><li>These insights are transformed into compelling stories and shared with the media to enhance your clinic’s credibility and authority.</li></ul>"
           ]
          },
          "style": {
@@ -11920,7 +11920,7 @@
            }
           ]
          },
-         "label": "Your clinic\u2019s internal data can be a powerful branding tool."
+         "label": "Your clinic’s internal data can be a powerful branding tool."
         }
        ],
        "layout": {
@@ -12558,7 +12558,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>We conduct detailed audits to assess your clinic\u2019s digital strengths and opportunities, including:</p><ul data-list=\"check\"><li>Website performance.</li><li>SEO rankings.</li><li>Social media engagement.</li><li>Online reputation and reviews.</li></ul><p>This analysis helps us identify areas for improvement and craft a strategy that aligns with your brand goals.</p>"
+           "<p>We conduct detailed audits to assess your clinic’s digital strengths and opportunities, including:</p><ul data-list=\"check\"><li>Website performance.</li><li>SEO rankings.</li><li>Social media engagement.</li><li>Online reputation and reviews.</li></ul><p>This analysis helps us identify areas for improvement and craft a strategy that aligns with your brand goals.</p>"
           ]
          },
          "style": {
@@ -12655,7 +12655,7 @@
            }
           ]
          },
-         "label": "We conduct detailed audits to assess your clinic\u2019s digital s"
+         "label": "We conduct detailed audits to assess your clinic’s digital s"
         }
        ],
        "layout": {
@@ -14305,7 +14305,7 @@
            "_type": "layoutText",
            "body": {
             "__parts": [
-             "<h4><strong>Improve SEO and Online Visibility</strong></h4><p>Every backlink from an authoritative website strengthens your site\u2019s domain authority. Over time, this improves your search engine rankings, making it easier for potential patients to find your clinic online.</p>"
+             "<h4><strong>Improve SEO and Online Visibility</strong></h4><p>Every backlink from an authoritative website strengthens your site’s domain authority. Over time, this improves your search engine rankings, making it easier for potential patients to find your clinic online.</p>"
             ]
            },
            "style": {
@@ -14768,7 +14768,7 @@
      "_type": "layoutText",
      "body": {
       "__parts": [
-       "<p><strong>At Online Marketing for Doctors, we craft comprehensive digital marketing strategies tailored to the unique needs of healthcare professionals. By leveraging proven tactics and advanced tools, we help your clinic stand out in the online healthcare space, attract more patients, and build lasting trust. Here\u2019s how we approach your digital success:</strong></p>"
+       "<p><strong>At Online Marketing for Doctors, we craft comprehensive digital marketing strategies tailored to the unique needs of healthcare professionals. By leveraging proven tactics and advanced tools, we help your clinic stand out in the online healthcare space, attract more patients, and build lasting trust. Here’s how we approach your digital success:</strong></p>"
       ]
      },
      "style": {
@@ -14965,8 +14965,8 @@
        },
        "_type": "layoutImage",
        "image": {
-        "__wp": "wp-content/uploads/2025/02/Understanding-Your-Goals-\ufeffand-Business-Objectives.jpg",
-        "alt": "Understanding Your Goals \ufeffand Business Objectives"
+        "__wp": "wp-content/uploads/2025/02/Understanding-Your-Goals-﻿and-Business-Objectives.jpg",
+        "alt": "Understanding Your Goals ﻿and Business Objectives"
        },
        "displayWidth": 330
       },
@@ -15023,8 +15023,8 @@
        },
        "_type": "layoutImage",
        "image": {
-        "__wp": "wp-content/uploads/2025/02/Analysing-and-Optimising-\ufeffDigital-Media-Performance.jpg",
-        "alt": "Analysing and Optimising \ufeffDigital Media Performance"
+        "__wp": "wp-content/uploads/2025/02/Analysing-and-Optimising-﻿Digital-Media-Performance.jpg",
+        "alt": "Analysing and Optimising ﻿Digital Media Performance"
        },
        "displayWidth": 330
       }
@@ -15182,7 +15182,7 @@
        "_type": "layoutText",
        "body": {
         "__parts": [
-         "<h4><strong>Building a Multi-Channel Digital Marketing Plan</strong></h4><p>A successful digital marketing strategy integrates multiple channels to ensure consistent messaging and maximum reach. We focus on:</p><ul data-list=\"check\"><li><a href=\"/medical-seo-services/\">SEO Optimisation</a>: Ensuring your website ranks high on search engines with relevant keywords and authoritative backlinks.</li><li><a href=\"/facebook-instagram-advertising/\">Social Media Campaigns</a>: Targeting local patients with engaging content and ads on platforms like Facebook, Instagram, and LinkedIn.</li><li><a href=\"/medical-email-marketing/\">Email Marketing</a>: Crafting personalised email campaigns to nurture patient relationships and promote your services.</li><li><a href=\"/medical-web-design/\">Website Enhancement</a>: Creating user-friendly, optimised websites designed to convert visitors into loyal, return patients.</li><li><a href=\"/reputation-building/\">Proactive Reputation Management</a>: We monitor, address, and mitigate social media mentions, reviews, and search engine results in order to enhance your practice\u2019s online positive image.</li><li><a href=\"/referral-marketing/\">Referral Marketing</a>: We create a strategy to convert potential referring doctors into loyal long-term partners</li></ul>"
+         "<h4><strong>Building a Multi-Channel Digital Marketing Plan</strong></h4><p>A successful digital marketing strategy integrates multiple channels to ensure consistent messaging and maximum reach. We focus on:</p><ul data-list=\"check\"><li><a href=\"/medical-seo-services/\">SEO Optimisation</a>: Ensuring your website ranks high on search engines with relevant keywords and authoritative backlinks.</li><li><a href=\"/facebook-instagram-advertising/\">Social Media Campaigns</a>: Targeting local patients with engaging content and ads on platforms like Facebook, Instagram, and LinkedIn.</li><li><a href=\"/medical-email-marketing/\">Email Marketing</a>: Crafting personalised email campaigns to nurture patient relationships and promote your services.</li><li><a href=\"/medical-web-design/\">Website Enhancement</a>: Creating user-friendly, optimised websites designed to convert visitors into loyal, return patients.</li><li><a href=\"/reputation-building/\">Proactive Reputation Management</a>: We monitor, address, and mitigate social media mentions, reviews, and search engine results in order to enhance your practice’s online positive image.</li><li><a href=\"/referral-marketing/\">Referral Marketing</a>: We create a strategy to convert potential referring doctors into loyal long-term partners</li></ul>"
         ]
        },
        "style": {
@@ -15743,8 +15743,8 @@
        },
        "_type": "layoutImage",
        "image": {
-        "__wp": "wp-content/uploads/2025/02/Delivering-Measurable-\ufeffDigital-Campaign-Results.jpg",
-        "alt": "Delivering Measurable \ufeffDigital Campaign Results"
+        "__wp": "wp-content/uploads/2025/02/Delivering-Measurable-﻿Digital-Campaign-Results.jpg",
+        "alt": "Delivering Measurable ﻿Digital Campaign Results"
        },
        "displayWidth": 355
       }
@@ -16015,7 +16015,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<ul data-list=\"check\"><li><a href=\"/plastic-surgeon-marketing/\">Plastic Surgeons</a></li><li><a href=\"/hair-transplant-marketing/\">Hair Transplant Clinics</a></li><li><a href=\"/marketing-for-aesthetic-clinics/\">Aesthetic Clinics</a></li><li><a href=\"/dermatologists/\">Rheumatologists</a></li><li><a href=\"/marketing-for-weight-loss-surgery-clinics/\">Weight Loss Surgery Clinics</a></li><li><a href=\"/marketing-for-mental-health-clinics/\">Mental Health Clinics</a></li><li><a href=\"/dermatologists/\">Dermatologists</a></li><li><a href=\"/vein-surgeons/\">Vascular Surgeons</a></li><li><a href=\"/vasectomy-marketing/\">Vasectomy Clinics</a></li></ul><ul data-list=\"check\"><li><a href=\"/ophthalmology-marketing/\">Ophthalmologists</a></li><li><a href=\"/chiropractors/\">Chiropractors</a></li><li><a href=\"/men-women-health-doctors/\">Men\u2019s and Women\u2019s Health</a></li><li><a href=\"/dental-marketing/\">Dentists</a></li><li><a href=\"/veterinary-seo/\">Veterinary Practices</a></li><li><a href=\"/gp-practice-marketing/\">GP Practices</a></li><li>Pharmaceutical Companies</li><li>Allied Health Professionals</li><li>Medical Device Companies</li></ul>"
+           "<ul data-list=\"check\"><li><a href=\"/plastic-surgeon-marketing/\">Plastic Surgeons</a></li><li><a href=\"/hair-transplant-marketing/\">Hair Transplant Clinics</a></li><li><a href=\"/marketing-for-aesthetic-clinics/\">Aesthetic Clinics</a></li><li><a href=\"/dermatologists/\">Rheumatologists</a></li><li><a href=\"/marketing-for-weight-loss-surgery-clinics/\">Weight Loss Surgery Clinics</a></li><li><a href=\"/marketing-for-mental-health-clinics/\">Mental Health Clinics</a></li><li><a href=\"/dermatologists/\">Dermatologists</a></li><li><a href=\"/vein-surgeons/\">Vascular Surgeons</a></li><li><a href=\"/vasectomy-marketing/\">Vasectomy Clinics</a></li></ul><ul data-list=\"check\"><li><a href=\"/ophthalmology-marketing/\">Ophthalmologists</a></li><li><a href=\"/chiropractors/\">Chiropractors</a></li><li><a href=\"/men-women-health-doctors/\">Men’s and Women’s Health</a></li><li><a href=\"/dental-marketing/\">Dentists</a></li><li><a href=\"/veterinary-seo/\">Veterinary Practices</a></li><li><a href=\"/gp-practice-marketing/\">GP Practices</a></li><li>Pharmaceutical Companies</li><li>Allied Health Professionals</li><li>Medical Device Companies</li></ul>"
           ]
          },
          "style": {
@@ -16096,7 +16096,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h4><strong><a href=\"/medical-web-design/\">Medical Website Design &amp; Development</a> \u2013<br/>Your Practice\u2019s Digital Front Door</strong></h4><p>A well-designed website is the foundation of your practice\u2019s success. We create fast, modern, and mobile-friendly medical websites that attract, engage, and convert visitors into booked patients. With seamless navigation, intuitive scheduling systems, and high-performance functionality, your website works around the clock to support your practice\u2019s growth.</p>"
+           "<h4><strong><a href=\"/medical-web-design/\">Medical Website Design &amp; Development</a> –<br/>Your Practice’s Digital Front Door</strong></h4><p>A well-designed website is the foundation of your practice’s success. We create fast, modern, and mobile-friendly medical websites that attract, engage, and convert visitors into booked patients. With seamless navigation, intuitive scheduling systems, and high-performance functionality, your website works around the clock to support your practice’s growth.</p>"
           ]
          },
          "style": {
@@ -16242,14 +16242,14 @@
            }
           ]
          },
-         "label": "MEDICAL WEBSITE DESIGN & DEVELOPMENT \u2013"
+         "label": "MEDICAL WEBSITE DESIGN & DEVELOPMENT –"
         },
         {
          "_key": "ka643466cee",
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<h4><strong><a href=\"/medical-web-design/\">Medical Website Design &amp; Development</a> \u2013<br/>Your Practice\u2019s Digital Front Door</strong></h4><p>A well-designed website is the foundation of your practice\u2019s success. We create fast, modern, and mobile-friendly medical websites that attract, engage, and convert visitors into booked patients. With seamless navigation, intuitive scheduling systems, and high-performance functionality, your website works around the clock to support your practice\u2019s growth.</p>"
+           "<h4><strong><a href=\"/medical-web-design/\">Medical Website Design &amp; Development</a> –<br/>Your Practice’s Digital Front Door</strong></h4><p>A well-designed website is the foundation of your practice’s success. We create fast, modern, and mobile-friendly medical websites that attract, engage, and convert visitors into booked patients. With seamless navigation, intuitive scheduling systems, and high-performance functionality, your website works around the clock to support your practice’s growth.</p>"
           ]
          },
          "style": {
@@ -16389,7 +16389,7 @@
            }
           ]
          },
-         "label": "MEDICAL WEBSITE DESIGN & DEVELOPMENT \u2013"
+         "label": "MEDICAL WEBSITE DESIGN & DEVELOPMENT –"
         }
        ],
        "layout": {
@@ -16561,8 +16561,11 @@
    "style": {
     "_type": "layoutStyle",
     "bgImage": {
-     "__wp": "wp-content/uploads/2025/02/Medical-Practices-and-Healthcare-Specialists-We-Help-bg.jpg",
-     "alt": ""
+     "_type": "imageWithAlt",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-2d11e0e478395e9d6fe6c58fe84a8c6e0d6c852b-1920x1319-jpg"
+     }
     },
     "css": [
      {
@@ -17218,7 +17221,7 @@
          "_type": "layoutText",
          "body": {
           "__parts": [
-           "<p>From small clinics to large healthcare organisations, we\u2019ve helped clients achieve significant media coverage and business growth through a <a href=\"/services/\">full suite of digital media services</a> covering everything from website design and website development to PPC ads, social media marketing, content marketing, and online reputation management. Check out <a href=\"/case-studies/\">our case studies</a> and success stories to see how we help medical clinics grow.</p>"
+           "<p>From small clinics to large healthcare organisations, we’ve helped clients achieve significant media coverage and business growth through a <a href=\"/services/\">full suite of digital media services</a> covering everything from website design and website development to PPC ads, social media marketing, content marketing, and online reputation management. Check out <a href=\"/case-studies/\">our case studies</a> and success stories to see how we help medical clinics grow.</p>"
           ]
          },
          "style": {
@@ -17293,7 +17296,7 @@
            }
           ]
          },
-         "label": "From small clinics to large healthcare organisations, we\u2019ve "
+         "label": "From small clinics to large healthcare organisations, we’ve "
         }
        ],
        "layout": {
