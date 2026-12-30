@@ -125,113 +125,128 @@
      "label": "Revolutionising Your Medical Marketing with"
     },
     {
-     "_key": "ke910659bd5",
-     "style": {
-      "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k852035b257",
-        "prop": "text-align",
-        "value": "center"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "kb48581f685",
-        "prop": "font-size",
-        "value": "20px"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k70cbe2e4f0",
-        "prop": "font-weight",
-        "value": "600",
-        "target": "p strong, li strong"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k9020867a97",
-        "prop": "font-size",
-        "value": "20px",
-        "target": "p"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "kcdd51ae03e",
-        "prop": "font-weight",
-        "value": "300",
-        "target": "p"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "kd816fc9bf4",
-        "prop": "color",
-        "value": "rgb(46, 46, 46)",
-        "target": "p"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k561ed7dcfb",
-        "prop": "line-height",
-        "value": "30px",
-        "target": "p"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "ke34f18a430",
-        "prop": "margin-bottom",
-        "value": "30px",
-        "target": "p"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "kd83ae1526b",
-        "prop": "text-align",
-        "value": "center",
-        "target": "p"
-       }
-      ]
-     },
-     "label": "Let\u2019s supercharge your practice growth!",
      "_type": "layoutBox",
+     "_key": "kcc0f7bbb9d",
      "layout": {
       "direction": "column"
      },
      "children": [
       {
-       "_key": "kc793f99ab3",
-       "_type": "layoutText",
-       "body": {
-        "__parts": [
-         "<p data-align=\"center\"><b>Let\u2019s supercharge your practice growth!<br/></b></p>"
-        ]
-       },
+       "_key": "ke910659bd5",
        "style": {
         "_type": "layoutStyle",
         "css": [
          {
           "_type": "cssRule",
-          "_key": "ka6b8eb6209",
+          "_key": "k852035b257",
           "prop": "text-align",
           "value": "center"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kb48581f685",
+          "prop": "font-size",
+          "value": "20px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k70cbe2e4f0",
+          "prop": "font-weight",
+          "value": "600",
+          "target": "p strong, li strong"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k9020867a97",
+          "prop": "font-size",
+          "value": "20px",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kcdd51ae03e",
+          "prop": "font-weight",
+          "value": "300",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd816fc9bf4",
+          "prop": "color",
+          "value": "rgb(46, 46, 46)",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k561ed7dcfb",
+          "prop": "line-height",
+          "value": "30px",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke34f18a430",
+          "prop": "margin-bottom",
+          "value": "30px",
+          "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kd83ae1526b",
+          "prop": "text-align",
+          "value": "center",
+          "target": "p"
          }
         ]
-       }
+       },
+       "label": "Let\u2019s supercharge your practice growth!",
+       "_type": "layoutBox",
+       "layout": {
+        "direction": "column"
+       },
+       "children": [
+        {
+         "_key": "kc793f99ab3",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           "<p data-align=\"center\"><b>Let\u2019s supercharge your practice growth!<br/></b></p>"
+          ]
+         },
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka6b8eb6209",
+            "prop": "text-align",
+            "value": "center"
+           }
+          ]
+         }
+        },
+        {
+         "_key": "k84a35f065b",
+         "_type": "layoutText",
+         "body": {
+          "__parts": [
+           {
+            "_type": "buttonLink",
+            "label": "See How",
+            "href": "/discovery-call-booking/",
+            "style": "whiteBorder"
+           },
+           "<p></p>"
+          ]
+         }
+        }
+       ]
       },
       {
-       "_key": "k84a35f065b",
-       "_type": "layoutText",
-       "body": {
-        "__parts": [
-         {
-          "_type": "buttonLink",
-          "label": "See How",
-          "href": "/discovery-call-booking/",
-          "style": "whiteBorder"
-         },
-         "<pre>\n</pre><p></p>"
-        ]
-       }
+       "_key": "ke910659bd5gb",
+       "_type": "layoutHtml",
+       "label": "Google reviews badge",
+       "html": "<a class=\"gbadge\" href=\"https://search.google.com/local/reviews?placeid=ChIJB-t1-S-uEmsREUDc6O_msIs\" target=\"_blank\" rel=\"noopener nofollow\"><img src=\"/images/google-logo.svg\" alt=\"Google\" width=\"64\" height=\"20\"><strong>5.0</strong><span class=\"gbadge__stars\" aria-label=\"5.0 out of 5 stars\">\u2605\u2605\u2605\u2605\u2605</span><strong>27 reviews</strong></a>"
       }
      ]
     }

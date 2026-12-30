@@ -7425,10 +7425,10 @@
      "label": "It\u2019s time to grow your medical practice online!"
     },
     {
-     "_key": "k01d2654bcf",
+     "_key": "k01d2654bcfgb",
      "_type": "layoutHtml",
-     "label": "Google reviews (Trustindex)",
-     "html": "<div class=\"ti-reviews-placeholder\"></div>"
+     "label": "Google reviews badge",
+     "html": "<a class=\"gbadge\" href=\"https://search.google.com/local/reviews?placeid=ChIJB-t1-S-uEmsREUDc6O_msIs\" target=\"_blank\" rel=\"noopener nofollow\"><img src=\"/images/google-logo.svg\" alt=\"Google\" width=\"64\" height=\"20\"><strong>5.0</strong><span class=\"gbadge__stars\" aria-label=\"5.0 out of 5 stars\">\u2605\u2605\u2605\u2605\u2605</span><strong>27 reviews</strong></a>"
     }
    ],
    "layout": {

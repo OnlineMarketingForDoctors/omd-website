@@ -580,3 +580,10 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 @media (max-width: 991px) {
   .lbox:has(> .lhtml .ghl-form) { padding-left: 8px; padding-right: 8px; }
 }
+
+/* Google reviews badge */
+.gbadge { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 40px auto 50px; color: #222; text-decoration: none; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1; }
+.gbadge img { width: 64px; height: auto; display: block; }
+.gbadge strong { font-weight: 700; }
+.gbadge__stars { color: #f6bb06; font-size: 19px; letter-spacing: 1px; }
+.gbadge:hover strong { text-decoration: underline; }
