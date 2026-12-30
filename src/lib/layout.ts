@@ -16,6 +16,8 @@ export interface CssRule {
 export interface LayoutStyle {
   bgImage?: Img;
   bgImageMobile?: Img;
+  /** Colour laid over the background image (e.g. rgba(0,0,0,.7)). */
+  overlay?: string;
   css?: CssRule[];
   cssMobile?: CssRule[];
   before?: CssRule[];
@@ -74,8 +76,9 @@ export function nodeCss(node: any): string {
   }
   if (node.width != null) base.push(`width:${node.width}%`, 'flex:0 0 auto');
   if (node.widthMobile != null) mob.push(`width:${node.widthMobile}%`);
-  if (s.bgImage?.src) base.push(`background-image:url(${bgUrl(s.bgImage)})`);
-  if (s.bgImageMobile?.src) mob.push(`background-image:url(${bgUrl(s.bgImageMobile, 1000)})`);
+  const ov = s.overlay && /^(rgba?\([\d.,\s%]+\)|#[0-9a-f]{3,8})$/i.test(s.overlay) ? `linear-gradient(${s.overlay},${s.overlay}),` : '';
+  if (s.bgImage?.src) base.push(`background-image:${ov}url(${bgUrl(s.bgImage)})`);
+  if (s.bgImageMobile?.src) mob.push(`background-image:${ov}url(${bgUrl(s.bgImageMobile, 1000)})`);
 
   const d = [base.join(';'), decl(s.css)].filter(Boolean).join(';');
   if (d) out.push(`${c}{${d}}`);

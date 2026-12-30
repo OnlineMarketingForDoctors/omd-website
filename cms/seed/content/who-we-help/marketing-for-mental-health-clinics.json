@@ -7712,7 +7712,8 @@
       "prop": "padding-left",
       "value": "30px"
      }
-    ]
+    ],
+    "overlay": "rgba(0, 0, 0, 0.7)"
    }
   },
   {

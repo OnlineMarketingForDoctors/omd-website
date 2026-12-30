@@ -34,6 +34,13 @@ export const layoutStyle = defineType({
   fields: [
     defineField({ name: 'bgImage', title: 'Background image', type: 'image', options: { hotspot: true } }),
     defineField({ name: 'bgImageMobile', title: 'Background image on phones', type: 'image', description: 'Optional: replaces the background image on phones.' }),
+    defineField({
+      name: 'overlay',
+      title: 'Overlay over the background image',
+      description: 'A see-through colour laid over the background image so text stays readable, e.g. rgba(0, 0, 0, 0.7) for 70% black.',
+      type: 'string',
+      validation: (r) => r.regex(/^(rgba?\([\d.,\s%]+\)|#[0-9a-f]{3,8})$/i, { name: 'colour' }),
+    }),
     rules('css', 'Desktop styles'),
     rules('cssMobile', 'Phone styles (≤ 991px)', 'Only what changes on phones.'),
     rules('before', 'Decoration before (advanced)', 'Styles for a decorative ::before layer (e.g. a large faint number).'),
