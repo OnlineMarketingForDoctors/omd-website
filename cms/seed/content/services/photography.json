@@ -2005,7 +2005,18 @@
      },
      "label": "2",
      "width": 47.414,
-     "widthMobile": 100
+     "widthMobile": 100,
+     "style": {
+      "_type": "layoutStyle",
+      "cssMobile": [
+       {
+        "_type": "cssRule",
+        "_key": "kc2e41a09d7",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     }
     },
     {
      "_key": "k7a68828f28",
