@@ -327,16 +327,13 @@ const socialLabel: Record<string, string> = {
     .footer-bottom {
       padding: 60px 0 20px;
     }
-    /* Live phones: everything in one column; social icons after the last office */
+    /* Phones: one column, except the locations, which sit in two columns side by side */
     .footer-top__grid {
-      grid-template-columns: 1fr;
-      gap: 30px;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px 20px;
     }
-    .footer-top__grid .footer-col:has(> h2[aria-hidden='true']) {
-      margin-top: -30px;
-    }
-    .footer-top__grid .footer-col > h2[aria-hidden='true'] {
-      display: none;
+    .footer-top__grid > :not(.footer-col:has(> .footer-locations)) {
+      grid-column: 1 / -1;
     }
     .footer-bottom__grid {
       grid-template-columns: 1fr;
