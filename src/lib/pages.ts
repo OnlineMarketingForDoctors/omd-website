@@ -116,7 +116,7 @@ const pageComponents: PortableTextComponents = {
         return `<div class="yt-embed" data-yt-embed="${esc(value.youtubeId)}"><button type="button" class="yt-embed__btn" aria-label="Play video"><img src="https://i.ytimg.com/vi/${esc(value.youtubeId)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></button></div>`;
       const src = value.file?.asset?._ref ? fileFromRef(value.file.asset._ref) : value.url;
       const poster = value.poster?.asset?._ref ? imageFromRef(value.poster.asset._ref) : undefined;
-      return src ? `<video class="inline-video" src="${esc(src)}" controls preload="none" playsinline${poster ? ` poster="${cdnUrl(poster, 1200)}"` : ''}></video>` : '';
+      return src ? `<video class="inline-video" src="${esc(src)}" controls preload="${poster ? 'none' : 'metadata'}" playsinline${poster ? ` poster="${cdnUrl(poster, 1200)}"` : ''}></video>` : '';
     },
     buttonLink: ({ value }) => {
       const style = value.style === 'greenBorder' ? 'green-border' : (value.style ?? 'dark');

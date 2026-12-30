@@ -135,7 +135,7 @@ const safeHtml = (h?: string) =>
             </div>
           )}
           {(node.popup.videos ?? []).map((v: any) =>
-            v.youtubeId ? <YouTubeEmbed id={v.youtubeId} /> : <video src={v.file ?? v.url} controls preload="none" playsinline controlslist="nodownload" />,
+            v.youtubeId ? <YouTubeEmbed id={v.youtubeId} /> : <video src={v.file ?? v.url} controls preload="metadata" playsinline controlslist="nodownload" />,
           )}
         </dialog>
       )}
@@ -151,7 +151,7 @@ const safeHtml = (h?: string) =>
         node.autoplay ? (
           <video src={node.file ?? node.url} autoplay muted loop playsinline poster={node.poster ? cdnUrl(node.poster, 1200) : undefined} />
         ) : (
-          <video src={node.file ?? node.url} controls preload="none" playsinline poster={node.poster ? cdnUrl(node.poster, 1200) : undefined} />
+          <video src={node.file ?? node.url} controls preload={node.poster ? 'none' : 'metadata'} playsinline poster={node.poster ? cdnUrl(node.poster, 1200) : undefined} />
         )
       )}
     </div>

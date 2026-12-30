@@ -88,8 +88,8 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
       {
         vSrc && (
           <div class="banner__media">
-            <video class:list={['banner__video', { 'banner__video--desktop': vMob }]} src={vSrc} poster={poster(video?.poster)} controls preload="none" playsinline />
-            {vMob && <video class="banner__video banner__video--mobile" src={vMob} poster={poster(video?.mobilePoster, 700)} controls preload="none" playsinline />}
+            <video class:list={['banner__video', { 'banner__video--desktop': vMob }]} src={vSrc} poster={poster(video?.poster)} controls preload={video?.poster ? 'none' : 'metadata'} playsinline />
+            {vMob && <video class="banner__video banner__video--mobile" src={vMob} poster={poster(video?.mobilePoster, 700)} controls preload={video?.mobilePoster ? 'none' : 'metadata'} playsinline />}
             {video?.caption && <p class="banner__caption" set:html={video.caption.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>')} />}
           </div>
         )
