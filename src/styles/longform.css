@@ -684,3 +684,8 @@ html[data-cur='eur'] .cur:not(.cur--eur) {
 /* Slides: centre the image and keep the next slide out of view */
 .lbox--slider .carousel__slide .limg { text-align: center; }
 .lbox--slider .carousel__slide .limg img { margin-inline: auto; }
+
+/* Jump-link buttons: keep clear space under them on phones even if the next block is pulled up */
+@media (max-width: 991px) {
+  .lsec .ltext:has(> ul > li > a[href^="#"]) + .ltext { margin-top: 0; }
+}

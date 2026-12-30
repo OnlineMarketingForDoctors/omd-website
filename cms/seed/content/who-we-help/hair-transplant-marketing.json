@@ -216,6 +216,13 @@
         "prop": "margin",
         "value": "0 0 10px",
         "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kf4fe7bc3bc",
+        "prop": "margin-bottom",
+        "value": "30px",
+        "target": "ul, > ul:last-child"
        }
       ]
      },
