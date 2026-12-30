@@ -11611,7 +11611,6 @@
         "__wp": "wp-content/uploads/2023/06/ghl-1.jpg",
         "alt": "ghl"
        },
-       "displayWidth": 319,
        "style": {
         "_type": "layoutStyle",
         "css": [
@@ -11626,6 +11625,19 @@
           "_key": "kd012a335a6",
           "prop": "box-shadow",
           "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
+          "target": "img"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k880e9fb771",
+          "prop": "padding",
+          "value": "10px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k700c60a6a5",
+          "prop": "width",
+          "value": "100%",
           "target": "img"
          }
         ]
@@ -11660,6 +11672,13 @@
             "prop": "box-shadow",
             "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
             "target": "img"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k90d7f55766",
+            "prop": "width",
+            "value": "100%",
+            "target": "img"
            }
           ]
          },
@@ -11667,8 +11686,7 @@
          "image": {
           "__wp": "wp-content/uploads/2023/06/ghl-2.jpg",
           "alt": "ghl"
-         },
-         "displayWidth": 479
+         }
         },
         {
          "_key": "k8f595c3280",
@@ -11677,7 +11695,6 @@
           "__wp": "wp-content/uploads/2023/06/ghl-3.jpg",
           "alt": "ghl"
          },
-         "displayWidth": 479,
          "style": {
           "_type": "layoutStyle",
           "css": [
@@ -11693,6 +11710,13 @@
             "prop": "box-shadow",
             "value": "0px 0px 10px 0px rgba(0, 0, 0, 0.15)",
             "target": "img"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9aa1e40c82",
+            "prop": "width",
+            "value": "100%",
+            "target": "img"
            }
           ]
          }
@@ -11703,12 +11727,24 @@
         "justify": "center"
        },
        "width": 60.025,
-       "widthMobile": 100
+       "widthMobile": 100,
+       "style": {
+        "_type": "layoutStyle",
+        "css": [
+         {
+          "_type": "cssRule",
+          "_key": "kc0dd6cf8cb",
+          "prop": "padding",
+          "value": "10px"
+         }
+        ]
+       }
       }
      ],
      "layout": {
       "direction": "row",
-      "directionMobile": "column"
+      "directionMobile": "column",
+      "align": "center"
      },
      "container": true,
      "containerWidth": 798,
@@ -11761,7 +11797,8 @@
         "target": "> .lbox__container, > .lsec__container"
        }
       ]
-     }
+     },
+     "label": "Image collage"
     },
     {
      "_key": "k75b7da691b",
@@ -11826,7 +11863,7 @@
       "__wp": "wp-content/uploads/2023/06/ghl-4.jpg",
       "alt": ""
      },
-     "displayWidth": 778
+     "displayWidth": 738
     },
     {
      "_key": "ka64e592fd4",
