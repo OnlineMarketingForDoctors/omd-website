@@ -194,7 +194,18 @@
       "__wp": "wp-content/uploads/2020/10/7-key-ingredients.png",
       "alt": "7 key ingredients"
      },
-     "displayWidth": 760
+     "displayWidth": 760,
+     "style": {
+      "_type": "layoutStyle",
+      "css": [
+       {
+        "_type": "cssRule",
+        "_key": "k017901dbf7ctr",
+        "prop": "text-align",
+        "value": "center"
+       }
+      ]
+     }
     }
    ],
    "layout": {
