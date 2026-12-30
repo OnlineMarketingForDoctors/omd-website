@@ -342,6 +342,15 @@ const buttons = [button, button2].filter((x): x is { label: string; href: string
       max-width: 360px;
       margin: 0 auto;
     }
+    /* breadcrumb flows under the content so a two-line trail never runs into the button */
+    .banner:not(.banner--contain) {
+      padding-bottom: 20px;
+    }
+    .banner:not(.banner--contain) .breadcrumb {
+      position: relative;
+      bottom: auto;
+      margin-top: 30px;
+    }
     .banner--contain {
       min-height: calc(56vw + 150px);
       padding: 0;
