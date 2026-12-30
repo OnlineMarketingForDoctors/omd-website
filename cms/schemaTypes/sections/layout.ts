@@ -62,7 +62,10 @@ const blockMembers = [
 const boxFields = [
   defineField({ name: 'label', type: 'string', description: 'Only shown in the Studio, to find this part quickly.' }),
   defineField({ name: 'container', title: 'Keep content within the page width', type: 'boolean', initialValue: false }),
-  defineField({ name: 'slider', title: 'Show the parts as a slider (one at a time, with arrows)', type: 'boolean', initialValue: false }),
+  defineField({ name: 'slider', title: 'Show the parts as a slider (with arrows)', type: 'boolean', initialValue: false }),
+  defineField({ name: 'slidesPerView', title: 'Slides shown at once on desktop', type: 'number', initialValue: 1, validation: (r) => r.min(1).max(6), hidden: ({ parent }) => !parent?.slider }),
+  defineField({ name: 'slideGap', title: 'Gap between slides (px)', type: 'number', hidden: ({ parent }) => !parent?.slider }),
+  defineField({ name: 'autoplay', title: 'Move to the next slide every … seconds (0 = off)', type: 'number', hidden: ({ parent }) => !parent?.slider }),
   defineField({ name: 'containerWidth', title: 'Content width (px)', type: 'number', description: 'Optional: content width when kept within the page width (default 1160).', hidden: ({ parent }) => !parent?.container }),
   defineField({
     name: 'layout',
@@ -138,6 +141,15 @@ export const layoutImage = defineType({
   fields: [
     ...common,
     defineField({ name: 'image', type: 'imageWithAlt' }),
+    defineField({
+      name: 'imageUrl',
+      title: 'or image address',
+      type: 'url',
+      description: 'For very large animated GIFs kept on another server. Used only when no image is uploaded above.',
+    }),
+    defineField({ name: 'imageAlt', title: 'Alternative text (for the image address)', type: 'string', hidden: ({ parent }) => !parent?.imageUrl }),
+    defineField({ name: 'imageWidth', title: 'Width of the image at the address (px)', type: 'number', hidden: ({ parent }) => !parent?.imageUrl }),
+    defineField({ name: 'imageHeight', title: 'Height of the image at the address (px)', type: 'number', hidden: ({ parent }) => !parent?.imageUrl }),
     defineField({ name: 'href', title: 'Link (optional)', type: 'string' }),
     defineField({ name: 'displayWidth', title: 'Display width (px)', type: 'number' }),
     defineField({

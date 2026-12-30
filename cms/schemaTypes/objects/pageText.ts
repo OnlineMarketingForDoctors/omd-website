@@ -100,7 +100,18 @@ export const inlineImage = defineType({
   title: 'Image',
   type: 'object',
   fields: [
-    defineField({ name: 'image', type: 'imageWithAlt', validation: (r) => r.required() }),
+    defineField({
+      name: 'image',
+      type: 'imageWithAlt',
+      validation: (r) => r.custom((v, ctx) => (v || (ctx.parent as { imageUrl?: string })?.imageUrl ? true : 'Upload an image or give an image address')),
+    }),
+    defineField({
+      name: 'imageUrl',
+      title: 'or image address',
+      type: 'url',
+      description: 'For very large animated GIFs kept on another server. Used only when no image is uploaded above.',
+    }),
+    defineField({ name: 'imageAlt', title: 'Alternative text (for the image address)', type: 'string', hidden: ({ parent }) => !parent?.imageUrl }),
     defineField({
       name: 'align',
       type: 'string',

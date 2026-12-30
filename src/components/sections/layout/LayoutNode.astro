@@ -26,7 +26,13 @@ const safeHtml = (h?: string) =>
 {
   t === 'layoutBox' && node.slider && (
     <div class:list={['lbox', 'lbox--slider', c]}>
-      <Carousel label={node.label ?? 'Slides'} perView={{ desktop: 1, tablet: 1, mobile: 1 }} gap={0} pageScroll={false}>
+      <Carousel
+        label={node.label ?? 'Slides'}
+        perView={{ desktop: node.slidesPerView ?? 1, tablet: Math.min(2, node.slidesPerView ?? 1), mobile: 1 }}
+        gap={node.slideGap ?? 0}
+        autoplay={(node.autoplay ?? 0) * 1000}
+        pageScroll={false}
+      >
         {(node.children ?? []).map((ch: any) => (
           <div class="carousel__slide">
             <Astro.self node={ch} />
@@ -71,6 +77,20 @@ const safeHtml = (h?: string) =>
     ))
 }
 {t === 'layoutHtml' && <div class:list={['lhtml', c]} set:html={safeHtml(node.html)} />}
+{
+  t === 'layoutImage' && !node.image && node.imageUrl && (
+    <div class:list={['limg', c]}>
+      <img
+        src={node.imageUrl}
+        alt={node.imageAlt ?? ''}
+        width={node.displayWidth ?? node.imageWidth}
+        height={node.imageWidth && node.imageHeight && node.displayWidth ? Math.round((node.imageHeight * node.displayWidth) / node.imageWidth) : node.imageHeight}
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
 {
   t === 'layoutImage' && node.image && (
     <div class:list={['limg', c]}>

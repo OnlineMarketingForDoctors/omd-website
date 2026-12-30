@@ -39,12 +39,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "kb48581f685",
         "prop": "font-size",
         "value": "20px"
@@ -103,6 +97,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbaefd7f151",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k626f0b5ab9",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -119,12 +126,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k1c851836bd",
-        "prop": "margin-bottom",
-        "value": "80px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -179,25 +180,157 @@
         "prop": "text-align",
         "value": "center",
         "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdcc6dee6e6",
+        "prop": "margin-bottom",
+        "value": "80px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k41e130da33",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbfe04e571e",
+        "prop": "padding-left",
+        "value": "0",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k993310ec6f",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbccf975760",
+        "prop": "text-align",
+        "value": "center",
+        "target": "ul"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd8321b67a2",
+        "prop": "display",
+        "value": "inline-block",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k12673833b0",
+        "prop": "margin",
+        "value": "5px",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3c9f68908a",
+        "prop": "padding-left",
+        "value": "0",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7bf9f5bd84",
+        "prop": "display",
+        "value": "none",
+        "target": "li::before"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k50336dd216",
+        "prop": "display",
+        "value": "block",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka085dbf5ec",
+        "prop": "border",
+        "value": "1px solid #000",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k362ce3dbec",
+        "prop": "padding",
+        "value": "15px 20px",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd70eb0a586",
+        "prop": "text-transform",
+        "value": "uppercase",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd291f52565",
+        "prop": "font-family",
+        "value": "var(--font-button)",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k90902ce727",
+        "prop": "color",
+        "value": "#000",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb2c04fffe0",
+        "prop": "text-decoration",
+        "value": "none",
+        "target": "li a"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb708201bd2",
+        "prop": "box-shadow",
+        "value": "none",
+        "target": "li a"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k05b070e2dd",
         "prop": "margin-bottom",
         "value": "10px",
         "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kdbb43123d9",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5e6006f65e",
+        "prop": "display",
+        "value": "block",
+        "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k143c5b0cc1",
+        "prop": "margin",
+        "value": "0 0 10px",
+        "target": "li"
        }
       ]
      },
-     "label": "CLIENT REVIEWS"
+     "label": "Jump links"
     },
     {
      "_key": "k9acf9f94e8",
@@ -210,12 +343,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -277,6 +404,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1902f3938f",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k220ca4ae0c",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -320,7 +460,303 @@
        "_key": "k26532e12e6",
        "children": [
         {
-         "_key": "ka697c955e0",
+         "_type": "layoutBox",
+         "_key": "k41e742e33f",
+         "layout": {
+          "direction": "column"
+         },
+         "children": [
+          {
+           "_type": "layoutBox",
+           "_key": "ka8e5d89443",
+           "label": "Row",
+           "layout": {
+            "direction": "row",
+            "directionMobile": "row",
+            "align": "center"
+           },
+           "children": [
+            {
+             "_key": "kbbe69d2f4a",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2024/09/new-conversion-focussed-website.png",
+              "alt": "new conversion-focussed website"
+             },
+             "displayWidth": 41,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k19595725c3",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "width": 16.667,
+             "widthMobile": 16.667
+            },
+            {
+             "_key": "k34f22da0aa",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p data-align=\"center\"><strong>1</strong></p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k7f17f9617a",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "label": "1",
+             "width": 25.0,
+             "widthMobile": 25.0
+            },
+            {
+             "_key": "kaec9856530",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>new conversion-focussed website</p>"
+              ]
+             },
+             "label": "new conversion-focussed website",
+             "width": 58.333,
+             "widthMobile": 58.333
+            }
+           ]
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k1057dc2b83",
+           "label": "Row",
+           "layout": {
+            "direction": "row",
+            "directionMobile": "row",
+            "align": "center"
+           },
+           "children": [
+            {
+             "_key": "k8c3d7b5e2b",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/increase.png",
+              "alt": "increase"
+             },
+             "displayWidth": 53,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k0f777e81f5",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "width": 16.667,
+             "widthMobile": 16.667
+            },
+            {
+             "_key": "k5bc6bf504f",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p data-align=\"center\"><strong>2000%</strong></p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kfbfa887acd",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "label": "2000%",
+             "width": 25.0,
+             "widthMobile": 25.0
+            },
+            {
+             "_key": "k0226db34eb",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>increase in organic web traffic from our SEO initiative</p>"
+              ]
+             },
+             "label": "increase in organic web traffic from our SEO initiative",
+             "width": 58.333,
+             "widthMobile": 58.333
+            }
+           ]
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k2620cf8355",
+           "label": "Row",
+           "layout": {
+            "direction": "row",
+            "directionMobile": "row",
+            "align": "center"
+           },
+           "children": [
+            {
+             "_key": "k90ab6d3ace",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/leads.png",
+              "alt": "leads"
+             },
+             "displayWidth": 65,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k90ad52109b",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "width": 16.667,
+             "widthMobile": 16.667
+            },
+            {
+             "_key": "k79ff859576",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p data-align=\"center\"><strong>31%</strong></p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kc83a88f29b",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "label": "31%",
+             "width": 25.0,
+             "widthMobile": 25.0
+            },
+            {
+             "_key": "k5bfa6dac95",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>increase in leads from our online advertising campaigns</p>"
+              ]
+             },
+             "label": "increase in leads from our online advertising campaigns",
+             "width": 58.333,
+             "widthMobile": 58.333
+            }
+           ]
+          },
+          {
+           "_type": "layoutBox",
+           "_key": "k9119ae7b5f",
+           "label": "Row",
+           "layout": {
+            "direction": "row",
+            "directionMobile": "row",
+            "align": "center"
+           },
+           "children": [
+            {
+             "_key": "k01e4faa3d9",
+             "_type": "layoutImage",
+             "image": {
+              "__wp": "wp-content/uploads/2023/03/wallet.png",
+              "alt": "wallet"
+             },
+             "displayWidth": 47,
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "kcd622b5712",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "width": 16.667,
+             "widthMobile": 16.667
+            },
+            {
+             "_key": "ka3b28e1c1c",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p data-align=\"center\"><strong>135%</strong></p>"
+              ]
+             },
+             "style": {
+              "_type": "layoutStyle",
+              "css": [
+               {
+                "_type": "cssRule",
+                "_key": "k90f45844ad",
+                "prop": "text-align",
+                "value": "center"
+               }
+              ]
+             },
+             "label": "135%",
+             "width": 25.0,
+             "widthMobile": 25.0
+            },
+            {
+             "_key": "k0a0006ab98",
+             "_type": "layoutText",
+             "body": {
+              "__parts": [
+               "<p>total increase in patient leads across all marketing channels</p>"
+              ]
+             },
+             "label": "total increase in patient leads across all marketing channel",
+             "width": 58.333,
+             "widthMobile": 58.333
+            }
+           ]
+          },
+          {
+           "_key": "k8c877d9f88",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "buttonLink",
+              "label": "BOOK A FREE STRATEGY SESSION TODAY",
+              "href": "/discovery-call-booking/",
+              "style": "whiteBorder"
+             }
+            ]
+           }
+          }
+         ],
          "style": {
           "_type": "layoutStyle",
           "cssMobile": [
@@ -389,180 +825,7 @@
             "target": "p"
            }
           ]
-         },
-         "label": "1",
-         "_type": "layoutBox",
-         "layout": {
-          "direction": "column"
-         },
-         "children": [
-          {
-           "_key": "k9463d8866d",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             {
-              "_type": "inlineImage",
-              "image": {
-               "__wp": "wp-content/uploads/2024/09/new-conversion-focussed-website.png",
-               "alt": "new conversion-focussed website"
-              },
-              "align": "center",
-              "width": 41
-             }
-            ]
-           }
-          },
-          {
-           "_key": "kfb127ce56d",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p data-align=\"center\"><strong>1</strong></p>"
-            ]
-           },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "k657579e904",
-              "prop": "text-align",
-              "value": "center"
-             }
-            ]
-           }
-          },
-          {
-           "_key": "k6bcee2f8e8",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>new conversion-focussed website</p>",
-             {
-              "_type": "inlineImage",
-              "image": {
-               "__wp": "wp-content/uploads/2023/03/increase.png",
-               "alt": "increase"
-              },
-              "align": "center",
-              "width": 53
-             }
-            ]
-           }
-          },
-          {
-           "_key": "k5001871686",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p data-align=\"center\"><strong>2000%</strong></p>"
-            ]
-           },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "k99c48c484b",
-              "prop": "text-align",
-              "value": "center"
-             }
-            ]
-           }
-          },
-          {
-           "_key": "k853d892e6c",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>increase in organic web traffic from our SEO initiative</p>",
-             {
-              "_type": "inlineImage",
-              "image": {
-               "__wp": "wp-content/uploads/2023/03/leads.png",
-               "alt": "leads"
-              },
-              "align": "center",
-              "width": 65
-             }
-            ]
-           }
-          },
-          {
-           "_key": "k9ddd206893",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p data-align=\"center\"><strong>31%</strong></p>"
-            ]
-           },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "kab5ebae409",
-              "prop": "text-align",
-              "value": "center"
-             }
-            ]
-           }
-          },
-          {
-           "_key": "kb260592d46",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>increase in leads from our online advertising campaigns</p>",
-             {
-              "_type": "inlineImage",
-              "image": {
-               "__wp": "wp-content/uploads/2023/03/wallet.png",
-               "alt": "wallet"
-              },
-              "align": "center",
-              "width": 47
-             }
-            ]
-           }
-          },
-          {
-           "_key": "k1b711be172",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p data-align=\"center\"><strong>135%</strong></p>"
-            ]
-           },
-           "style": {
-            "_type": "layoutStyle",
-            "css": [
-             {
-              "_type": "cssRule",
-              "_key": "kf2d16541c5",
-              "prop": "text-align",
-              "value": "center"
-             }
-            ]
-           }
-          },
-          {
-           "_key": "k74b286570d",
-           "_type": "layoutText",
-           "body": {
-            "__parts": [
-             "<p>total increase in patient leads across all marketing channels</p>",
-             {
-              "_type": "buttonLink",
-              "label": "BOOK A FREE STRATEGY SESSION TODAY",
-              "href": "/discovery-call-booking/",
-              "style": "whiteBorder"
-             }
-            ]
-           }
-          }
-         ]
+         }
         }
        ],
        "layout": {
@@ -936,7 +1199,7 @@
           "align": "center",
           "width": 120
          },
-         "<p>DR HUGH STEPHEN WINTERS<span class=\"br-keep\">\u200b</span><br/>MBChB (Auckland) FRACP (Neurology), CCINR (Neurology)<span class=\"br-keep\">\u200b</span><br/>Neurologist and Owner of Cura Medical Specialists<span class=\"br-keep\">\u200b</span><br/><a href=\"https://curaspecialists.com.au/\">www.curaspecialists.com.au</a></p>"
+         "<p><span class=\"green\">DR HUGH STEPHEN WINTERS</span><span class=\"br-keep\">\u200b</span><br/>MBChB (Auckland) FRACP (Neurology), CCINR (Neurology)<span class=\"br-keep\">\u200b</span><br/>Neurologist and Owner of Cura Medical Specialists<span class=\"br-keep\">\u200b</span><br/><a href=\"https://curaspecialists.com.au/\">www.curaspecialists.com.au</a></p>"
         ]
        }
       }
@@ -1063,12 +1326,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -1128,6 +1385,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k978eb9d10c",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcede3209d4",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -1266,6 +1536,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kae799c69a1",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k34512773e1",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -1612,12 +1895,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -1677,15 +1954,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5bf6894977",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k03ff8f54fd",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "kc7a516edc4",
@@ -1706,6 +1990,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kba5267baa1",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -1722,12 +2012,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -1788,6 +2072,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4737f8c751",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7c587eb610",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -1795,83 +2092,138 @@
     },
     {
      "_key": "ka95266c39f",
-     "_type": "layoutText",
-     "body": {
-      "__parts": [
-       "Step 1Step 2Step 3Step 4Step 5Step 6Step 7Step 1<p> </p><h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks\u2026 When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-1-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p></p>Step 2<p> </p><h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-2-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p></p>Step 3<p> </p><h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit.</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-3-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p>And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p><p></p>Step 4<p> </p><h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work.</p><p>The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-4-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p><p></p>Step 5<p> </p><h4><strong>Step 5:</strong>\u00a0Active Community Outreach</h4><p>Who are your dream customers and where do they spend their time? What other types of businesses and services do they use? Where do they hang-out socially, both online and in person? Consider the tribes they\u2019re already in and the communities they\u2019re a part of. Who are the leaders, the tastemakers, the influencers?</p><p>Knowing how to get into and communicate to those tribes and communities will separate you from everybody else passively marketing. It will take your ideal buyer from \u201cNever heard of it.\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time?!</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-5-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p></p>Step 6<p> </p><h4><strong>Step 6:</strong>\u00a0Generate rapturous patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates.</p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-6-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p></p>Step 7<p> </p><h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate.</p>",
-       {
-        "_type": "videoEmbed",
-        "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
-        "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
-        "poster": {
-         "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-7-poster.jpg",
-         "alt": ""
-        }
-       },
-       "<p>This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p><p></p>"
-      ]
-     },
-     "label": "Step 1"
+     "_type": "layoutTabs",
+     "tabs": [
+      {
+       "_key": "k0b72f3f8b6",
+       "title": "Step 1",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 1:</strong>\u00a0Define your \u201cone thing\u201d</h4><p>Work out which key procedure or service generates the most revenue or that you want to be known for and who your target patient profile is?</p><p>When you think of the most successful brands globally like McDonalds, KFC, Apple, Google, Starbucks\u2026 When you think about them, what is the first thing that comes to your mind? Definitely not for 20 different products!</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-1.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-1-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k360dc3044e",
+       "title": "Step 2",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 2:\u00a0</strong>Work out the \u201cWhy\u201d patients should choose you</h4><p>At this step, you need to identify the top 3 to 5 reasons why patients should come to you versus your competitors.</p><p>Your key differences have to be compelling and irresistible. Saying that you are \u201cexperienced\u201d or \u201cexpert\u201d in this procedure will not cut through in this noisy, distraction-filled world that your prospects are living in, you have to demonstrate the key differences.</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-2.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-2-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k20e4974e2d",
+       "title": "Step 3",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 3:</strong>\u00a0Create a killer lead magnet for it</h4><p>Enquiring about your core services immediately can sometimes be a big commitment for prospects. A long hard decision depending on your core service, especially if it has something to do with their health or appearance.</p><p>If you can take a portion off of your core service and narrow it down to give them a mini commitment to that smaller portion of your core service, it will be a lot easier for them to commit.</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-3.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-3-poster.jpg",
+           "alt": ""
+          }
+         },
+         "<p>And then, once they have had a taste of your services, you can build trust and authority with them, and then you can go from there moving forward with your larger total service offerings.</p><p>A lead magnet is that ethical bribe, a free offer that you put up on your lead generation page to incentivise prospective patients to give you their email, name, phone number or whatever detail you ask for.</p><p>The lead magnet has to be irresistible; the lead magnet has to target the pain of your patients. What do they hope to get from your service? What are the things that cause them pain or discomfort, and what can you do to relieve them? it should speak directly to your potential patients and be impossible for them to resist.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "k77b23e4636",
+       "title": "Step 4",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 4:</strong>\u00a0Create a high converting landing page for the procedure with the lead magnet</h4><p>A website is where people see your credentials, qualifications, contact information and your before and after work.</p><p>The problem is there are so many calls to actions on the website that distract your prospective patients. If you want a converting machine, you need a focused or tailored landing page that targets your core audience to communicate why they should choose you for a particular procedure.</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-4.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-4-poster.jpg",
+           "alt": ""
+          }
+         },
+         "<p>Landing page is where your prospects land on from different traffic channels, it\u2019s like the front view of your shop. If that\u2019s not inviting, people will walk past and don\u2019t even want to check out what you got to offer.</p><p>You need to have a high converting landing page that warms up cold prospects, converting them to itchy-to-buy prospective patients.</p>"
+        ]
+       }
+      },
+      {
+       "_key": "k265a3f4bfc",
+       "title": "Step 5",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 5:</strong>\u00a0Active Community Outreach</h4><p>Who are your dream customers and where do they spend their time? What other types of businesses and services do they use? Where do they hang-out socially, both online and in person? Consider the tribes they\u2019re already in and the communities they\u2019re a part of. Who are the leaders, the tastemakers, the influencers?</p><p>Knowing how to get into and communicate to those tribes and communities will separate you from everybody else passively marketing. It will take your ideal buyer from \u201cNever heard of it.\u201d to \u201cWhat is this clinic I keep hearing about or seeing all the time?!</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-5.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-5-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "kf60717bf17",
+       "title": "Step 6",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 6:</strong>\u00a0Generate rapturous patient reviews</h4><p>Getting patient reviews is one of the key challenges in improving medical clinics\u2019 online reputation and increasing new patient conversion rates.</p><p>84% of people trust online reviews as much as a personal recommendation, so to increase the conversion rate of new patient enquiries, you need to get more positive reviews for the procedure you want to promote.</p><p>If you need help in generating positive reviews in a short amount of time, we\u2019ll provide you with a simple and effective plan to generate at least 20 patient reviews for your clinic in a month.</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-6.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-6-poster.jpg",
+           "alt": ""
+          }
+         }
+        ]
+       }
+      },
+      {
+       "_key": "k153facaf23",
+       "title": "Step 7",
+       "body": {
+        "__parts": [
+         "<h4><strong>Step 7:</strong>\u00a0Refine Sales Process and Optimise Conversion Rate</h4><p>In order to increase the new patient conversion rate, you need to have a proven sales process in place to help your staff deal with incoming enquiries and their objections and do 70% of the convincing work before seeing the doctor or surgeon for in-person consultation.</p><p>If you haven\u2019t got one yet, we can help review your sales process and give you our proven new patient conversion system and training to improve your new patient conversion rate.</p>",
+         {
+          "_type": "videoEmbed",
+          "url": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
+          "__videoSrc": "https://onlinemarketingfordoctors.com/wp-content/uploads/2021/08/patient-generation-blueprint-step-7.mp4",
+          "poster": {
+           "__wp": "wp-content/uploads/2021/09/patient-generation-blueprint-step-7-poster.jpg",
+           "alt": ""
+          }
+         },
+         "<p>This is inclusive of how to screen out prospects over the phone, qualify them and address all the objections in their minds.</p><p>We\u2019ll do this before they come up in the conversations and effective follow up system for your staff. This will help you convert more enquiries to booking and save time on chasing prospects that keep ghosting you.</p>"
+        ]
+       }
+      }
+     ]
     }
    ],
    "layout": {
@@ -1982,12 +2334,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -2047,6 +2393,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcfa99a2130",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8b9a06409b",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -2148,6 +2507,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k49960c231f",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6052685b9d",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2157,6 +2529,12 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k03f5e094f5",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -2398,6 +2776,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd3d07ca4a2",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k602845dc00",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2648,6 +3039,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4e3dc4a2ec",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k73f8c9e86e",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2881,6 +3285,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k25fc71350d",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k541fae6327",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -2998,12 +3415,6 @@
         "css": [
          {
           "_type": "cssRule",
-          "_key": "k30fe3ecdc1",
-          "prop": "margin-bottom",
-          "value": "20px"
-         },
-         {
-          "_type": "cssRule",
           "_key": "k852035b257",
           "prop": "text-align",
           "value": "center"
@@ -3063,6 +3474,19 @@
           "prop": "margin-top",
           "value": "0px",
           "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc3c8acf7e5",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k2135b8e413",
+          "prop": "margin-bottom",
+          "value": "0",
+          "target": "> :last-child"
          }
         ],
         "cssMobile": [
@@ -3071,12 +3495,6 @@
           "_key": "kc7f2ac010c",
           "prop": "margin-top",
           "value": "-50px"
-         },
-         {
-          "_type": "cssRule",
-          "_key": "k35741ed1c5",
-          "prop": "margin-bottom",
-          "value": "60px"
          },
          {
           "_type": "cssRule",
@@ -3098,6 +3516,12 @@
           "prop": "margin-bottom",
           "value": "20px",
           "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k06a3a91454",
+          "prop": "margin-bottom",
+          "value": "60px"
          }
         ]
        },
@@ -3119,12 +3543,6 @@
           "_key": "kf94686b8e4",
           "prop": "margin-top",
           "value": "-20px"
-         },
-         {
-          "_type": "cssRule",
-          "_key": "k30fe3ecdc1",
-          "prop": "margin-bottom",
-          "value": "20px"
          },
          {
           "_type": "cssRule",
@@ -3186,6 +3604,19 @@
           "prop": "text-align",
           "value": "center",
           "target": "p"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc63e03a208",
+          "prop": "margin-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0688090448",
+          "prop": "margin-bottom",
+          "value": "0",
+          "target": "> :last-child"
          }
         ]
        },
@@ -3313,6 +3744,19 @@
               "prop": "text-align",
               "value": "center",
               "target": "p"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc299a3eb04",
+              "prop": "margin-bottom",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kee61416ad1",
+              "prop": "margin-bottom",
+              "value": "0",
+              "target": "> :last-child"
              }
             ],
             "cssMobile": [
@@ -3563,6 +4007,19 @@
               "prop": "text-align",
               "value": "center",
               "target": "p"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kc0d6d71264",
+              "prop": "margin-bottom",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k2a1c0a7141",
+              "prop": "margin-bottom",
+              "value": "0",
+              "target": "> :last-child"
              }
             ],
             "cssMobile": [
@@ -3813,6 +4270,19 @@
               "prop": "text-align",
               "value": "center",
               "target": "p"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4906c09838",
+              "prop": "margin-bottom",
+              "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k335581ff05",
+              "prop": "margin-bottom",
+              "value": "0",
+              "target": "> :last-child"
              }
             ],
             "cssMobile": [
@@ -4100,12 +4570,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -4165,15 +4629,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5f7fddeb08",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3085cbd222",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "ka306b80d61",
@@ -4194,6 +4665,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6160e5163b",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -4210,12 +4687,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -4276,6 +4747,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84716349c0",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k007cb6373d",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -4400,6 +4884,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6a29b62425",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3076def2a6",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -4649,6 +5146,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9de6342abf",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbe7e129ee6",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4871,6 +5381,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4bba1a6cf1",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke1fe6900f7",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5099,6 +5622,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc5bd5154fd",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k87a0b8b655",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5356,6 +5892,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k78abb8671c",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc85f84ed41",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5584,6 +6133,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k607365d541",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka95fdadb13",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5812,6 +6374,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb8ddd6f065",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf59879ad58",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -6040,6 +6615,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k579a1e5113",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5ce52913a9",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -6377,12 +6965,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -6442,15 +7024,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke9bf6a997e",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6a277f92ca",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
        {
         "_type": "cssRule",
         "_key": "k1d1375d6c0",
@@ -6471,6 +7060,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0130ed8707",
+        "prop": "margin-bottom",
+        "value": "30px"
        }
       ]
      },
@@ -6566,6 +7161,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k76f1a3b3af",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd6c3bb43b7",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },

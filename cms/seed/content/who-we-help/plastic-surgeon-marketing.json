@@ -3489,43 +3489,195 @@
       ]
      },
      "_type": "layoutBox",
-     "label": "Results slider",
+     "label": "Case study slider",
      "slider": true,
      "layout": {
       "direction": "row"
      },
      "children": [
       {
-       "_type": "layoutImage",
-       "_key": "kc0620cec42",
-       "image": {
-        "__wp": "wp-content/uploads/2024/03/UK-London-Huyen-Truong-With-Dr-Hyder-Ridha-Plastic-Surgeon.jpg",
-        "alt": "UK, London - Huyen Truong With Dr Hyder Ridha Plastic Surgeon"
-       }
+       "_type": "layoutBox",
+       "_key": "k535b6520df",
+       "layout": {
+        "direction": "row",
+        "directionMobile": "column",
+        "align": "center"
+       },
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "ka823dd6624",
+         "layout": {
+          "direction": "column",
+          "justify": "center"
+         },
+         "children": [
+          {
+           "_key": "k1850226c0f",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><strong>HR Plastic Surgery Clinic UK</strong></h4><p>Client With OMD Since 2022</p><p><b>SITUATION</b></p><ul>\n<li>One of the top-rated plastic surgeons in London, UK</li>\n<li>Insignificant results with previous local agencies</li>\n<li>Low online visibility for any main keywords</li>\n<li>Underperforming website traffic (less than 200 organic visits/month)</li>\n<li>Low converting website</li>\n<li>Few number of patient bookings</li>\n</ul><p><b>RESULTS\u00a0</b></p><p><b>Results after an initial 18-month campaign;</b></p><ul>\n<li>A new conversion-driven website</li>\n<li>A 771 % increase in total traffic</li>\n<li>A 2,098 % increase in organic traffic</li>\n<li>A 410 % increase in patient enquiries from organic traffic</li>\n<li>247 % increase in total patient enquiries</li>\n</ul>"
+            ]
+           },
+           "label": "HR Plastic Surgery Clinic UK Client With OMD Since 2022 SITU"
+          }
+         ],
+         "width": 58.333,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ke2a376a2f1",
+            "prop": "padding",
+            "value": "0 15px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kb2dcbac5fe",
+         "layout": {
+          "direction": "column",
+          "justify": "center"
+         },
+         "children": [
+          {
+           "_key": "kf86792ecd4",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2024/03/UK-London-Huyen-Truong-With-Dr-Hyder-Ridha-Plastic-Surgeon.jpg",
+               "alt": "UK, London - Huyen Truong With Dr Hyder Ridha Plastic Surgeon"
+              },
+              "align": "center",
+              "width": 460
+             },
+             "<p><em>Over the past 18 months, we are thrilled with the outcomes. <strong>OMD successfully secured our ranking for highly competitive keywords, driving over 16,000 monthly visitors to our website. The conversion numbers witnessed an impressive surge of 400% across all traffic channels.</strong> In comparison to the initial state of my website, OMD not only met but exceeded my expectations.</em></p><p><strong>Mr Hyder Ridha</strong><span class=\"br-keep\">\u200b</span><br/>Plastic Surgeon/Owner of HR Plastic Surgery</p>"
+            ]
+           },
+           "more": {
+            "__parts": [
+             "<p><em>\u201cThe key challenges for my website arose from a history of limited marketing efforts. While my website had minimal traffic, many competing clinics have been actively engaged in digital marketing for years, some even exceeding a decade. OMD devised a comprehensive plan to overhaul my entire website, repositioning it as the go-to Mummy Makeover expert.</em></p><p><em>They initiated a Google Ads campaign to swiftly generate traffic, and the results became notably significant after the first 6 months, especially when SEO traffic started gaining traction.</em></p><p><em>The OMD team, especially the Account Manager Michael, demonstrates exceptional thoroughness and proactivity in managing my account, overcoming the time difference between the UK and Australia by adapting to my schedule. I\u2019d highly recommend Online Marketing For Doctors as the <a href=\"/\">medical marketing</a> agency for any clinics in need of digital marketing assistance.\u201d</em></p>"
+            ]
+           },
+           "moreLabel": "Read More",
+           "label": "Over the past 18 months, we are thrilled with the outcomes. "
+          }
+         ],
+         "width": 41.667,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k8424353d9d",
+            "prop": "padding",
+            "value": "0 15px"
+           }
+          ]
+         }
+        }
+       ]
       },
       {
-       "_type": "layoutImage",
-       "_key": "k309f214640",
-       "image": {
-        "__wp": "wp-content/uploads/2024/03/UK-London-Huyen-Truong-With-Dr-Hyder-Ridha-Plastic-Surgeon.jpg",
-        "alt": "UK, London - Huyen Truong With Dr Hyder Ridha Plastic Surgeon"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "k7518c40f5c",
-       "image": {
-        "__wp": "wp-content/uploads/2023/12/Huyen-Truong-Meeting-With-Dr-Aftab-From-Breast-and-Body-Clinic-in-UK-1-1.jpeg",
-        "alt": "Huyen Truong Meeting With Dr Aftab From Breast and Body Clinic in UK"
-       }
-      },
-      {
-       "_type": "layoutImage",
-       "_key": "k886832bc46",
-       "image": {
-        "__wp": "wp-content/uploads/2023/12/Huyen-Truong-Meeting-With-Dr-Aftab-From-Breast-and-Body-Clinic-in-UK-1-1.jpeg",
-        "alt": "Huyen Truong Meeting With Dr Aftab From Breast and Body Clinic in UK"
-       }
+       "_type": "layoutBox",
+       "_key": "k4f9da95b49",
+       "layout": {
+        "direction": "row",
+        "directionMobile": "column",
+        "align": "center"
+       },
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "k2697060e87",
+         "layout": {
+          "direction": "column",
+          "justify": "center"
+         },
+         "children": [
+          {
+           "_key": "k4cb8913090",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><strong>Breast and Body Clinic UK</strong></h4><p>Client With OMD Since 2022</p><p><b>SITUATION </b></p><ul>\n<li>One of the top-rated plastic surgeons in Manchester, UK</li>\n<li>Insignificant results with previous local agencies</li>\n<li>Low online visibility for any main keywords</li>\n<li>Very low website traffic (less than 200 visits/month)</li>\n<li>Low converting website</li>\n<li>Few number of patient bookings</li>\n</ul><p><b>RESULTS\u00a0</b></p><p><b>Results after an initial 18-month campaign;</b></p><ul>\n<li>A new conversion-driven website</li>\n<li>A 1,068% increase in total traffic</li>\n<li>A 2,936 % increase in organic traffic</li>\n<li>A 800 % increase in patient enquiries from organic traffic</li>\n<li>706% increase in total patient enquiries</li>\n</ul>"
+            ]
+           },
+           "label": "Breast and Body Clinic UK Client With OMD Since 2022 SITUATI"
+          }
+         ],
+         "width": 58.333,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "k8961f0b590",
+            "prop": "padding",
+            "value": "0 15px"
+           }
+          ]
+         }
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k6cba8d2269",
+         "layout": {
+          "direction": "column",
+          "justify": "center"
+         },
+         "children": [
+          {
+           "_key": "k2ca633e6b1",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             {
+              "_type": "inlineImage",
+              "image": {
+               "__wp": "wp-content/uploads/2023/12/Huyen-Truong-Meeting-With-Dr-Aftab-From-Breast-and-Body-Clinic-in-UK-1-1.jpeg",
+               "alt": "Huyen Truong Meeting With Dr Aftab From Breast and Body Clinic in UK"
+              },
+              "align": "center",
+              "width": 460
+             },
+             "<p><em>\u201cSince working with Online Marketing for Doctors my website has gone from 300 impressions a day to 4,270 a day. I wasn\u2019t on the first page for any of my main keywords and now I\u2019m on the first page for all of them. The website conversion number has gone up by 618% compared to the same time last year.</em></p><p><strong>Mr Aftab Siddiqui</strong><br/>Plastic Surgeon/Owner of Breast and Body Clinic</p>"
+            ]
+           },
+           "more": {
+            "__parts": [
+             "<p><em>My website has been redesigned, I have lead magnets such as interesting eBooks, client testimonials, fantastic blogs, detailed new content AND they set up a CRM which enables me to track and monitor how my website performs.</em></p><p><em>The presence of team members in the UK and Europe has greatly facilitated communication, alleviating my concerns.</em></p><p><em>I have weekly meetings with my account manager who cares about how my business performs and really listens to any suggestions or ideas I have. We work closely together on a weekly basis to improve my visibility and rankings and also on my future plans for the business. They truly are a partner in building my business, not just another digital marketing company.</em></p><p><em>I would highly recommend OMD to any medical practitioner who wants to increase their patient numbers and take their business to the next level.\u201d</em></p>"
+            ]
+           },
+           "moreLabel": "Read More",
+           "label": "\u201cSince working with Online Marketing for Doctors my website "
+          }
+         ],
+         "width": 41.667,
+         "widthMobile": 100,
+         "style": {
+          "_type": "layoutStyle",
+          "css": [
+           {
+            "_type": "cssRule",
+            "_key": "ka7f111112d",
+            "prop": "padding",
+            "value": "0 15px"
+           }
+          ]
+         }
+        }
+       ]
       }
      ]
     }

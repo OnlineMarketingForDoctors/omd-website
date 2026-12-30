@@ -123,12 +123,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "kda14a279a3",
             "prop": "font-size",
             "value": "42px",
@@ -175,6 +169,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h2"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka578eda164",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kecb96aaacd",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -183,12 +190,6 @@
             "_key": "k852035b257",
             "prop": "text-align",
             "value": "center"
-           },
-           {
-            "_type": "cssRule",
-            "_key": "kb17006e968",
-            "prop": "margin-bottom",
-            "value": "0px"
            },
            {
             "_type": "cssRule",
@@ -217,6 +218,12 @@
             "prop": "text-align",
             "value": "center",
             "target": "h2"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k95112124e6",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -489,12 +496,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -554,15 +555,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcab1fcc325",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke487d70070",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k4477e9283a",
@@ -583,6 +591,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d32a3b78d",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -599,12 +613,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "kb48581f685",
@@ -665,6 +673,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1060917498",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2b9e3f765d",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -709,12 +730,6 @@
          "style": {
           "_type": "layoutStyle",
           "css": [
-           {
-            "_type": "cssRule",
-            "_key": "k546a214419",
-            "prop": "margin-bottom",
-            "value": "50px"
-           },
            {
             "_type": "cssRule",
             "_key": "k852035b257",
@@ -769,21 +784,34 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9b1a4c0dc4",
+            "prop": "margin-bottom",
+            "value": "50px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6091952aec",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
-           {
-            "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
            {
             "_type": "cssRule",
             "_key": "k1d1a3a5c9e",
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5c846a0ada",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -852,6 +880,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5ced6bd59a",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbc34da71d1",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -930,12 +971,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k852035b257",
             "prop": "text-align",
             "value": "center"
@@ -988,6 +1023,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc1b46568f4",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd6ad75be52",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -997,6 +1045,12 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke2e29b2b0e",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -1065,6 +1119,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9a3d9bcbd1",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k65ce5abe38",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -1161,12 +1228,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k852035b257",
             "prop": "text-align",
             "value": "center"
@@ -1219,6 +1280,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kce532a2c7d",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k624cbd36c8",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -1228,6 +1302,12 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k51f297a8ef",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -1296,6 +1376,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k002bb26f1a",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k07402394c9",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -1462,12 +1555,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -1527,15 +1614,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k978eb9d10c",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcede3209d4",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "kc5d47f47ba",
@@ -1556,6 +1650,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k34143f042f",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -1794,6 +1894,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k606c63dec1",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd519770a7a",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2044,6 +2157,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k24427f5948",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k0f47a9ac5c",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2294,6 +2420,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6983d84b3a",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf85cf9d44c",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2573,6 +2712,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kddc60cda91",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdf054a4c1f",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -2823,6 +2975,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9ae0f0b875",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kad8dbf89a8",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -3073,6 +3238,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke2a3b33893",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k14a9a44886",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -3319,12 +3497,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -3377,6 +3549,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5bf6894977",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k03ff8f54fd",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -3402,12 +3587,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -3469,6 +3648,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4737f8c751",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7c587eb610",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -3573,6 +3765,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5b59a957fd",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1a0af80057",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -3698,12 +3903,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -3763,15 +3962,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcfa99a2130",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k8b9a06409b",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "kfdd3e5b8e5",
@@ -3792,6 +3998,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k502299da77",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -3808,12 +4020,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -3874,6 +4080,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k39d8431807",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k9bdd396a81",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -3997,6 +4216,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8f71b0f0a6",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kb364925ade",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4206,6 +4438,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka3b5f40029",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k19e10f5e5c",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4415,6 +4660,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k510a5dd126",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8d764b23e7",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4624,6 +4882,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4dd4552364",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf6d4bd0d72",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4874,6 +5145,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd075f891f5",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbd7371e066",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5083,6 +5367,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kde5e20fd0a",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5c02596500",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5292,6 +5589,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kecbc3acd77",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k52f823b764",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5501,6 +5811,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3f30b3f3a4",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbdff90f538",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5823,12 +6146,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -5888,6 +6205,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc3c8acf7e5",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2135b8e413",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -5989,6 +6319,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k23a7653e3c",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7a4cc33698",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -6172,12 +6515,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -6230,6 +6567,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6ae4e65ba7",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb41cdc1ec5",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -6407,6 +6757,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k469b598cab",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k642a2b66f0",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -6628,6 +6991,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k776885303a",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd8f0408eab",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -6878,6 +7254,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k251e7e3661",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k38ab5e0032",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -7105,6 +7494,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kfd3aa56bdc",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc8ca35bf09",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -7319,7 +7721,7 @@
           "align": "none",
           "width": 40
          },
-         "<p><picture>\u00a0</picture><strong>It also comes with 90 days money-back guarantee!</strong></p>"
+         "<p><picture>\u00a0</picture><span class=\"green\"><strong>It also comes with 90 days money-back guarantee!</strong></span></p>"
         ]
        }
       }
@@ -7445,12 +7847,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -7510,6 +7906,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5f7fddeb08",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3085cbd222",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -7559,12 +7968,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "kd0548101ac",
-            "prop": "margin-bottom",
-            "value": "30px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k5bbcb85657",
             "prop": "font-size",
             "value": "24px",
@@ -7604,21 +8007,34 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k6916b5c861",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke67ce70f66",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
-           {
-            "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
            {
             "_type": "cssRule",
             "_key": "k80f1d71caa",
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k338f1c1bbf",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -7670,6 +8086,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf31d9000af",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k8f73caebac",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          }
@@ -7881,12 +8310,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "kd0548101ac",
-            "prop": "margin-bottom",
-            "value": "30px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k0867d578cd",
             "prop": "font-size",
             "value": "24px",
@@ -7926,21 +8349,34 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k63b4efb77e",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4e3127e3cc",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
-           {
-            "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
            {
             "_type": "cssRule",
             "_key": "kce62b0fac9",
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k3a707e0e1e",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -7992,6 +8428,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9de6342abf",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbe7e129ee6",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          }
@@ -8059,12 +8508,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "kd0548101ac",
-            "prop": "margin-bottom",
-            "value": "30px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k34ed392818",
             "prop": "font-size",
             "value": "24px",
@@ -8104,21 +8547,34 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf094acf6ee",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k19a00f7993",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
-           {
-            "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
            {
             "_type": "cssRule",
             "_key": "kcb540d316c",
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k53e29d351e",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -8170,6 +8626,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k78abb8671c",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc85f84ed41",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          }
@@ -8397,12 +8866,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "kd0548101ac",
-            "prop": "margin-bottom",
-            "value": "30px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k5e4dc86a60",
             "prop": "font-size",
             "value": "24px",
@@ -8442,21 +8905,34 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k17e26ab225",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc6a664d42f",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
-           {
-            "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
            {
             "_type": "cssRule",
             "_key": "k85e27569ed",
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k29a5d041f5",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -8508,6 +8984,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kafa6681817",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k13a2cd8d6d",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          }
@@ -8785,12 +9274,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -8850,6 +9333,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke9bf6a997e",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6a277f92ca",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -8880,93 +9376,73 @@
     },
     {
      "_key": "kcc4358f014",
-     "_type": "layoutText",
-     "body": {
-      "__parts": [
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/liposuction-sydney.png",
-         "alt": "liposuction sydney"
-        },
-        "align": "none",
-        "width": 181,
-        "href": "/wp-content/uploads/2023/06/liposuction-sydney.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/anti-wrinkle-treatment-trinity-beach.png",
-         "alt": "anti-wrinkle treatment trinity beach"
-        },
-        "align": "none",
-        "width": 334,
-        "href": "/wp-content/uploads/2023/06/anti-wrinkle-treatment-trinity-beach.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/MCC-cosmetic-clinic-newscastle.png",
-         "alt": "MCC - cosmetic clinic newscastle"
-        },
-        "align": "none",
-        "width": 309,
-        "href": "/wp-content/uploads/2023/06/MCC-cosmetic-clinic-newscastle.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/HR-Plastic-Surgery-Hatfield-GMB-Review.png",
-         "alt": "HR Plastic Surgery Hatfield - GMB Review"
-        },
-        "align": "none",
-        "width": 754,
-        "href": "/wp-content/uploads/2023/06/HR-Plastic-Surgery-Hatfield-GMB-Review.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/HR-Plastic-Surgery-Hitchin-GMB-Performance.png",
-         "alt": "HR Plastic Surgery Hitchin - GMB Performance"
-        },
-        "align": "none",
-        "width": 492,
-        "href": "/wp-content/uploads/2023/06/HR-Plastic-Surgery-Hitchin-GMB-Performance.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Jade-Cosmetic-Clinic-Edge-Hill-GMB-Performance.png",
-         "alt": "Jade Cosmetic Clinic Edge Hill - GMB Performance"
-        },
-        "align": "none",
-        "width": 491,
-        "href": "/wp-content/uploads/2023/06/Jade-Cosmetic-Clinic-Edge-Hill-GMB-Performance.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/My-Cosmetic-Clinic-Google-My-Business-Listing-Castle-Hill.png",
-         "alt": "My Cosmetic Clinic Google My Business Listing Castle Hill"
-        },
-        "align": "none",
-        "width": 525,
-        "href": "/wp-content/uploads/2023/06/My-Cosmetic-Clinic-Google-My-Business-Listing-Castle-Hill.png"
-       },
-       "<i></i><i></i>"
-      ]
+     "_type": "layoutBox",
+     "label": "Image carousel",
+     "slider": true,
+     "layout": {
+      "direction": "row"
      },
-     "style": {
-      "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
+     "slidesPerView": 3,
+     "children": [
+      {
+       "_type": "layoutImage",
+       "_key": "k932aff9964",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/liposuction-sydney.png",
+        "alt": "liposuction sydney"
        }
-      ]
-     }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k20b6606c44",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/anti-wrinkle-treatment-trinity-beach.png",
+        "alt": "anti-wrinkle treatment trinity beach"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kd339668d41",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/MCC-cosmetic-clinic-newscastle.png",
+        "alt": "MCC - cosmetic clinic newscastle"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kd6f039d666",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/HR-Plastic-Surgery-Hatfield-GMB-Review.png",
+        "alt": "HR Plastic Surgery Hatfield - GMB Review"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k04f87180c5",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/HR-Plastic-Surgery-Hitchin-GMB-Performance.png",
+        "alt": "HR Plastic Surgery Hitchin - GMB Performance"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kb21cda98db",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/Jade-Cosmetic-Clinic-Edge-Hill-GMB-Performance.png",
+        "alt": "Jade Cosmetic Clinic Edge Hill - GMB Performance"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k4ea47f7990",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/My-Cosmetic-Clinic-Google-My-Business-Listing-Castle-Hill.png",
+        "alt": "My Cosmetic Clinic Google My Business Listing Castle Hill"
+       }
+      }
+     ],
+     "slideGap": 30,
+     "autoplay": 5
     },
     {
      "_type": "layoutBox",
@@ -9248,12 +9724,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -9313,15 +9783,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd8dd72c1fa",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84d669e53e",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k154eb6a764",
@@ -9342,6 +9819,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2e474b4fa6",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -9349,93 +9832,72 @@
     },
     {
      "_key": "k943cbbf824",
-     "_type": "layoutText",
-     "body": {
-      "__parts": [
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Google-Ads-Non-Surgical-Thread-Lift.png",
-         "alt": "Google Ads Non Surgical Thread Lift"
-        },
-        "align": "none",
-        "width": 625,
-        "href": "/wp-content/uploads/2023/06/Google-Ads-Non-Surgical-Thread-Lift.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/February-2022-Traffic-Conversion-Performance.png",
-         "alt": "February 2022 Traffic & Conversion Performance"
-        },
-        "align": "none",
-        "width": 442,
-        "href": "/wp-content/uploads/2023/06/February-2022-Traffic-Conversion-Performance.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/April-2022-Traffic-Conversion-Performance.png",
-         "alt": "April 2022 Traffic & Conversion Performance"
-        },
-        "align": "none",
-        "width": 403,
-        "href": "/wp-content/uploads/2023/06/April-2022-Traffic-Conversion-Performance.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/September-2022-Traffic-Conversion-Performance.png",
-         "alt": "September 2022 Traffic & Conversion Performance"
-        },
-        "align": "none",
-        "width": 463,
-        "href": "/wp-content/uploads/2023/06/September-2022-Traffic-Conversion-Performance.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/September-2022-Traffic-and-Conversion-Performance.png",
-         "alt": "September 2022 Traffic and Conversion Performance"
-        },
-        "align": "none",
-        "width": 486,
-        "href": "/wp-content/uploads/2023/06/September-2022-Traffic-and-Conversion-Performance.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Google-Ads-Hair-Transplant-Cost.png",
-         "alt": "Google Ads Hair Transplant Cost"
-        },
-        "align": "none",
-        "width": 623,
-        "href": "/wp-content/uploads/2023/06/Google-Ads-Hair-Transplant-Cost.png"
-       },
-       {
-        "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Google-Ads-Liposuction-Sydney.png",
-         "alt": "Google Ads Liposuction Sydney"
-        },
-        "align": "none",
-        "width": 815,
-        "href": "/wp-content/uploads/2023/06/Google-Ads-Liposuction-Sydney.png"
-       },
-       "<i></i><i></i>"
-      ]
+     "_type": "layoutBox",
+     "label": "Image carousel",
+     "slider": true,
+     "layout": {
+      "direction": "row"
      },
-     "style": {
-      "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
+     "slidesPerView": 1,
+     "children": [
+      {
+       "_type": "layoutImage",
+       "_key": "kc37c5985dc",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/Google-Ads-Non-Surgical-Thread-Lift.png",
+        "alt": "Google Ads Non Surgical Thread Lift"
        }
-      ]
-     }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k2099307ede",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/February-2022-Traffic-Conversion-Performance.png",
+        "alt": "February 2022 Traffic & Conversion Performance"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kda97ad0717",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/April-2022-Traffic-Conversion-Performance.png",
+        "alt": "April 2022 Traffic & Conversion Performance"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k25a29b0b9e",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/September-2022-Traffic-Conversion-Performance.png",
+        "alt": "September 2022 Traffic & Conversion Performance"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "kf7f26aa247",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/September-2022-Traffic-and-Conversion-Performance.png",
+        "alt": "September 2022 Traffic and Conversion Performance"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k94907b0657",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/Google-Ads-Hair-Transplant-Cost.png",
+        "alt": "Google Ads Hair Transplant Cost"
+       }
+      },
+      {
+       "_type": "layoutImage",
+       "_key": "k8f9597acb6",
+       "image": {
+        "__wp": "wp-content/uploads/2023/06/Google-Ads-Liposuction-Sydney.png",
+        "alt": "Google Ads Liposuction Sydney"
+       }
+      }
+     ],
+     "autoplay": 5
     },
     {
      "_type": "layoutBox",
@@ -9712,12 +10174,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -9777,15 +10233,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7e1809c137",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2cdee07f86",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "kc6fd1d8767",
@@ -9806,6 +10269,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb087cafe69",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -9818,102 +10287,102 @@
       "__parts": [
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Antiwrinkle-Injections-Instagram-Story-Ad.gif",
-         "alt": "Antiwrinkle Injections Instagram Story Ad"
-        },
         "align": "none",
-        "width": 450
+        "width": 450,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Antiwrinkle-Injections-Instagram-Story-Ad.gif",
+        "imageAlt": "Antiwrinkle Injections Instagram Story Ad",
+        "imageWidth": 450,
+        "imageHeight": 800
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Baldndess-Calculator-Facebook-Feed-Ad.gif",
-         "alt": "Baldndess Calculator Facebook Feed Ad"
-        },
         "align": "none",
-        "width": 366
+        "width": 366,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Baldndess-Calculator-Facebook-Feed-Ad.gif",
+        "imageAlt": "Baldndess Calculator Facebook Feed Ad",
+        "imageWidth": 366,
+        "imageHeight": 794
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Clinic-Location-Promotion-Facebook-Feed-Ad.gif",
-         "alt": "Clinic Location Promotion Facebook Feed Ad"
-        },
         "align": "none",
-        "width": 359
+        "width": 359,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Clinic-Location-Promotion-Facebook-Feed-Ad.gif",
+        "imageAlt": "Clinic Location Promotion Facebook Feed Ad",
+        "imageWidth": 359,
+        "imageHeight": 780
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/ECO2-Laser-Facebook-Feed-Ad.gif",
-         "alt": "ECO2 Laser Facebook Feed Ad"
-        },
         "align": "none",
-        "width": 370
+        "width": 370,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/ECO2-Laser-Facebook-Feed-Ad.gif",
+        "imageAlt": "ECO2 Laser Facebook Feed Ad",
+        "imageWidth": 370,
+        "imageHeight": 801
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-1.gif",
-         "alt": "Hair Restoration Facebook Feed Ad "
-        },
         "align": "none",
-        "width": 352
+        "width": 352,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-1.gif",
+        "imageAlt": "Hair Restoration Facebook Feed Ad ",
+        "imageWidth": 352,
+        "imageHeight": 753
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-2.gif",
-         "alt": "Hair Restoration Facebook Feed Ad"
-        },
         "align": "none",
-        "width": 371
+        "width": 371,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Hair-Restoration-Facebook-Feed-Ad-2.gif",
+        "imageAlt": "Hair Restoration Facebook Feed Ad",
+        "imageWidth": 371,
+        "imageHeight": 795
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Led-Therapy-Facebook-Feed-Ad.gif",
-         "alt": "Led Therapy Facebook Feed Ad "
-        },
         "align": "none",
-        "width": 381
+        "width": 381,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Led-Therapy-Facebook-Feed-Ad.gif",
+        "imageAlt": "Led Therapy Facebook Feed Ad ",
+        "imageWidth": 381,
+        "imageHeight": 826
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Product-Promotion-Facebook-Feed-Ad.gif",
-         "alt": "Product Promotion Facebook Feed Ad "
-        },
         "align": "none",
-        "width": 361
+        "width": 361,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Product-Promotion-Facebook-Feed-Ad.gif",
+        "imageAlt": "Product Promotion Facebook Feed Ad ",
+        "imageWidth": 361,
+        "imageHeight": 784
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Secret-RF-Skin-Needling-Facebook-Feed-Ad.gif",
-         "alt": "Secret RF Skin Needling Facebook Feed Ad "
-        },
         "align": "none",
-        "width": 386
+        "width": 386,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Secret-RF-Skin-Needling-Facebook-Feed-Ad.gif",
+        "imageAlt": "Secret RF Skin Needling Facebook Feed Ad ",
+        "imageWidth": 386,
+        "imageHeight": 832
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Spider-Veins-Facebook-Reels-Ad.gif",
-         "alt": "Spider Veins Facebook Reels Ad"
-        },
         "align": "none",
-        "width": 461
+        "width": 461,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Spider-Veins-Facebook-Reels-Ad.gif",
+        "imageAlt": "Spider Veins Facebook Reels Ad",
+        "imageWidth": 461,
+        "imageHeight": 818
        },
        {
         "_type": "inlineImage",
-        "image": {
-         "__wp": "wp-content/uploads/2023/06/Vasectomy-Clinic-Facebook-Feed-Ad-1.gif",
-         "alt": "Vasectomy Clinic Facebook Feed Ad"
-        },
         "align": "none",
-        "width": 367
+        "width": 367,
+        "imageUrl": "https://onlinemarketingfordoctors.com/wp-content/uploads/2023/06/Vasectomy-Clinic-Facebook-Feed-Ad-1.gif",
+        "imageAlt": "Vasectomy Clinic Facebook Feed Ad",
+        "imageWidth": 367,
+        "imageHeight": 792
        }
       ]
      },
@@ -10035,12 +10504,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -10100,6 +10563,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0c856b8544",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k85960df007",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -10442,12 +10918,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "kcc5d9ddcb9",
-            "prop": "margin-bottom",
-            "value": "40px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k61e5649af9",
             "prop": "font-size",
             "value": "36px",
@@ -10494,6 +10964,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h2"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k43a7ecc9f7",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kdfa4561e96",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -10535,12 +11018,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "kd3390ba326",
             "prop": "font-weight",
             "value": "600",
@@ -10580,6 +11057,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd6ec6da37d",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k26aea61f7c",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -10656,6 +11146,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbe146a6e44",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke7db947646",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -10884,12 +11387,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "kcc5d9ddcb9",
-            "prop": "margin-bottom",
-            "value": "40px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "k438b07a0fe",
             "prop": "font-size",
             "value": "36px",
@@ -10936,6 +11433,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h2"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2140ef8a6f",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k55eec47247",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -11052,6 +11562,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k1d4bd6b720",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka1fde74e52",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          }
@@ -11200,12 +11723,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -11258,6 +11775,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3891bd8d08",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kde4bd1387a",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -11283,12 +11813,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -11350,6 +11874,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k390cf9ad5b",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k716b5f5c53",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -11467,6 +12004,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k43eb69bde6",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcf20f39a08",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -11728,6 +12278,19 @@
         "prop": "margin-bottom",
         "value": "15px",
         "target": "li"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2d476b6d7d",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k6ee6f003d3",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [

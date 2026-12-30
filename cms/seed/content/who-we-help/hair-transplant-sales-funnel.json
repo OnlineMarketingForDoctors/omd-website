@@ -39,12 +39,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -103,6 +97,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kbaefd7f151",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k626f0b5ab9",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -238,6 +245,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf4ec90f8aa",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k998dc1d4eb",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -367,7 +387,17 @@
       {
        "_type": "layoutBox",
        "_key": "ke536d5bcff",
-       "children": [],
+       "children": [
+        {
+         "_key": "k0b49c29890",
+         "_type": "layoutVideo",
+         "youtubeId": "4NMDRYg8IF4",
+         "poster": {
+          "__wp": "wp-content/uploads/2021/11/Testimonial-For-Online-Marketing-For-Doctors-From-James-Nadin-CEO-of-Crown-Clinic.png",
+          "alt": ""
+         }
+        }
+       ],
        "layout": {
         "direction": "column"
        },
@@ -488,6 +518,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k089dd00522",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9e5b9fdf21",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -674,12 +717,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -738,15 +775,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcab1fcc325",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ke487d70070",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
        {
         "_type": "cssRule",
         "_key": "k4477e9283a",
@@ -767,6 +811,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7d32a3b78d",
+        "prop": "margin-bottom",
+        "value": "30px"
        }
       ]
      },
@@ -783,12 +833,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -849,6 +893,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k1060917498",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2b9e3f765d",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -955,12 +1012,6 @@
           "css": [
            {
             "_type": "cssRule",
-            "_key": "k30fe3ecdc1",
-            "prop": "margin-bottom",
-            "value": "20px"
-           },
-           {
-            "_type": "cssRule",
             "_key": "kb48581f685",
             "prop": "font-size",
             "value": "20px"
@@ -1006,6 +1057,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k16c42f7682",
+            "prop": "margin-bottom",
+            "value": "40px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ke375e19a38",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -1029,6 +1093,12 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h3"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k47667dd513",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -1127,6 +1197,19 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc1b46568f4",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd6ad75be52",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -1236,12 +1319,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "k546a214419",
-        "prop": "margin-bottom",
-        "value": "50px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -1300,15 +1377,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k978eb9d10c",
+        "prop": "margin-bottom",
+        "value": "50px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcede3209d4",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
        {
         "_type": "cssRule",
         "_key": "kc5d47f47ba",
@@ -1329,6 +1413,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k34143f042f",
+        "prop": "margin-bottom",
+        "value": "30px"
        }
       ]
      },
@@ -1345,12 +1435,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -1460,6 +1544,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k794c96b377",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kaf93a198ac",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -1585,6 +1682,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kbbb4d41c97",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k79973082ac",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -1787,6 +1897,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k11b5959743",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k61f17d1170",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -1989,6 +2112,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc968f0a16f",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kde765efdd1",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -2232,6 +2368,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2d834ecf21",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k7fb5df02fa",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -2434,6 +2583,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k41fad6743d",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k67df46fefa",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -2677,6 +2839,19 @@
             "prop": "margin-bottom",
             "value": "15px",
             "target": "li"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k38ee83d433",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k15de08fe68",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -2920,6 +3095,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k48ac293a0c",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kad8c3da303",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -3122,6 +3310,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k973b0130d9",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9c91c18ce8",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -3324,6 +3525,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k4f57137bdf",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka9bffaeb12",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -3533,6 +3747,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k96e6a16fd7",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k377d64fee1",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -3632,12 +3859,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -3696,15 +3917,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5bf6894977",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k03ff8f54fd",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
        {
         "_type": "cssRule",
         "_key": "kc7a516edc4",
@@ -3725,6 +3953,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kba5267baa1",
+        "prop": "margin-bottom",
+        "value": "30px"
        }
       ]
      },
@@ -3752,12 +3986,6 @@
         "_key": "k6b331e2301",
         "prop": "padding-left",
         "value": "60px"
-       },
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
        },
        {
         "_type": "cssRule",
@@ -3819,6 +4047,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4737f8c751",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7c587eb610",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -3969,6 +4210,19 @@
             "prop": "margin-bottom",
             "value": "30px",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k61aba181a8",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd91df50415",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4243,12 +4497,6 @@
         "css": [
          {
           "_type": "cssRule",
-          "_key": "kcc5d9ddcb9",
-          "prop": "margin-bottom",
-          "value": "40px"
-         },
-         {
-          "_type": "cssRule",
           "_key": "kb48581f685",
           "prop": "font-size",
           "value": "20px"
@@ -4294,15 +4542,22 @@
           "prop": "margin-top",
           "value": "0px",
           "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k871a5a509f",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k227120bcf9",
+          "prop": "margin-bottom",
+          "value": "0",
+          "target": "> :last-child"
          }
         ],
         "cssMobile": [
-         {
-          "_type": "cssRule",
-          "_key": "kd0548101ac",
-          "prop": "margin-bottom",
-          "value": "30px"
-         },
          {
           "_type": "cssRule",
           "_key": "k1e27bcb4e2",
@@ -4323,6 +4578,12 @@
           "prop": "margin-bottom",
           "value": "20px",
           "target": "h3"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ka05203980d",
+          "prop": "margin-bottom",
+          "value": "30px"
          }
         ]
        },
@@ -4416,6 +4677,19 @@
           "prop": "margin-bottom",
           "value": "20px",
           "target": "li"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "kc932df91c6",
+          "prop": "margin-bottom",
+          "value": "30px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k08964212d6",
+          "prop": "margin-bottom",
+          "value": "0",
+          "target": "> :last-child"
          }
         ]
        }
@@ -4559,12 +4833,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -4623,6 +4891,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc3c8acf7e5",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2135b8e413",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -4662,12 +4943,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -4728,6 +5003,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kc63e03a208",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0688090448",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -4737,6 +5025,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k43cc524133",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -4847,6 +5141,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k02d5811b2f",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k5130b0ec45",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -4987,6 +5294,19 @@
             "prop": "margin-top",
             "value": "0px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc0d6d71264",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k2a1c0a7141",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ],
           "cssMobile": [
@@ -4996,6 +5316,12 @@
             "prop": "margin-bottom",
             "value": "20px",
             "target": "h4"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc499c173dc",
+            "prop": "margin-bottom",
+            "value": "20px"
            }
           ]
          },
@@ -5150,6 +5476,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kd75e75eefd",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "ka6adf0c0df",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -5345,6 +5684,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k81a3df1c7e",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kca4d6e77a3",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -5452,12 +5804,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -5523,6 +5869,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k5f7fddeb08",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k3085cbd222",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -5565,19 +5924,8 @@
     },
     {
      "_key": "k15466438e9",
-     "_type": "layoutHtml",
-     "html": "<div class=\"videos-slider\"><div>\n\t\t\t\t\t\t<div class=\"video-item\">\n\t\t\t\t\t\t\t<p><a href=\"https://onlinemarketingfordoctors.com/case-studies/crown-clinic/\" data-wpel-link=\"internal\"><img decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/crown-clinic-case-study-thumbnail-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"crown clinic case study\"><noscript><img loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2020/11/crown-clinic-case-study-thumbnail-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"crown clinic case study\" /></noscript></a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-title\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/crown-clinic/\" data-wpel-link=\"internal\">How We Helped Crown Clinic Increase the Number of Patients by 300% in 6 Months</a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-link\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/crown-clinic/\" data-wpel-link=\"internal\">Read More<i class=\"fal fa-angle-right\"></i></a></p>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<div>\n\t\t\t\t\t\t<div class=\"video-item\">\n\t\t\t\t\t\t\t<p><a href=\"https://onlinemarketingfordoctors.com/case-studies/dr-malay-mehta/\" data-wpel-link=\"internal\"><img decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2024/02/Dr-Malay-Mehta-case-study-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"Dr Malay Mehta case study\"><noscript><img loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"210\" src=\"https://onlinemarketingfordoctors.com/wp-content/uploads/2024/02/Dr-Malay-Mehta-case-study-370x210.jpg\" class=\"attachment-video size-video wp-post-image\" alt=\"Dr Malay Mehta case study\" /></noscript></a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-title\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/dr-malay-mehta/\" data-wpel-link=\"internal\">How We Helped Dr Malay Mehta Increase The Number Of Patient Enquiries By 168% In 12 Months</a></p>\n\t\t\t\t\t\t\t<p class=\"video-item-link\"><a href=\"https://onlinemarketingfordoctors.com/case-studies/dr-malay-mehta/\" data-wpel-link=\"internal\">Read More<i class=\"fal fa-angle-right\"></i></a></p>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t</div>",
-     "style": {
-      "_type": "layoutStyle",
-      "css": [
-       {
-        "_type": "cssRule",
-        "_key": "kb48581f685",
-        "prop": "font-size",
-        "value": "20px"
-       }
-      ]
-     }
+     "_type": "layoutShared",
+     "which": "caseStudies"
     }
    ],
    "layout": {
@@ -5694,12 +6042,6 @@
         "css": [
          {
           "_type": "cssRule",
-          "_key": "kcc5d9ddcb9",
-          "prop": "margin-bottom",
-          "value": "40px"
-         },
-         {
-          "_type": "cssRule",
           "_key": "k852035b257",
           "prop": "text-align",
           "value": "center"
@@ -5765,15 +6107,22 @@
           "prop": "margin-top",
           "value": "0px",
           "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "ke9bf6a997e",
+          "prop": "margin-bottom",
+          "value": "40px"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k6a277f92ca",
+          "prop": "margin-bottom",
+          "value": "0",
+          "target": "> :last-child"
          }
         ],
         "cssMobile": [
-         {
-          "_type": "cssRule",
-          "_key": "k30fe3ecdc1",
-          "prop": "margin-bottom",
-          "value": "20px"
-         },
          {
           "_type": "cssRule",
           "_key": "k1d1375d6c0",
@@ -5794,6 +6143,12 @@
           "prop": "margin-bottom",
           "value": "20px",
           "target": "h2"
+         },
+         {
+          "_type": "cssRule",
+          "_key": "k0130ed8707",
+          "prop": "margin-bottom",
+          "value": "20px"
          }
         ]
        },
@@ -6150,12 +6505,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k10bce8d370",
         "prop": "color",
         "value": "rgb(255, 255, 255)"
@@ -6227,6 +6576,19 @@
         "prop": "text-align",
         "value": "center",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kb1fdd615fe",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k718278938e",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ]
      },
@@ -6312,6 +6674,19 @@
         "prop": "margin-bottom",
         "value": "30px",
         "target": "p"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kd8dd72c1fa",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k84d669e53e",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -6452,12 +6827,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -6516,6 +6885,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k7e1809c137",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k2cdee07f86",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -6555,12 +6937,6 @@
      "style": {
       "_type": "layoutStyle",
       "css": [
-       {
-        "_type": "cssRule",
-        "_key": "k30fe3ecdc1",
-        "prop": "margin-bottom",
-        "value": "20px"
-       },
        {
         "_type": "cssRule",
         "_key": "k852035b257",
@@ -6621,6 +6997,19 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "kcf04a0859f",
+        "prop": "margin-bottom",
+        "value": "30px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "ka5e526626f",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
@@ -6630,6 +7019,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h4"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k757d5f24a3",
+        "prop": "margin-bottom",
+        "value": "20px"
        }
       ]
      },
@@ -6752,6 +7147,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "k9423ea57b8",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf3d4f8aefa",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -6918,6 +7326,19 @@
             "prop": "text-align",
             "value": "center",
             "target": "p"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kf49e5c0f62",
+            "prop": "margin-bottom",
+            "value": "30px"
+           },
+           {
+            "_type": "cssRule",
+            "_key": "kc0e263715d",
+            "prop": "margin-bottom",
+            "value": "0",
+            "target": "> :last-child"
            }
           ]
          },
@@ -7138,12 +7559,6 @@
       "css": [
        {
         "_type": "cssRule",
-        "_key": "kcc5d9ddcb9",
-        "prop": "margin-bottom",
-        "value": "40px"
-       },
-       {
-        "_type": "cssRule",
         "_key": "k852035b257",
         "prop": "text-align",
         "value": "center"
@@ -7202,15 +7617,22 @@
         "prop": "margin-top",
         "value": "0px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k0c856b8544",
+        "prop": "margin-bottom",
+        "value": "40px"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k85960df007",
+        "prop": "margin-bottom",
+        "value": "0",
+        "target": "> :last-child"
        }
       ],
       "cssMobile": [
-       {
-        "_type": "cssRule",
-        "_key": "kd0548101ac",
-        "prop": "margin-bottom",
-        "value": "30px"
-       },
        {
         "_type": "cssRule",
         "_key": "kc165de23bf",
@@ -7231,6 +7653,12 @@
         "prop": "margin-bottom",
         "value": "20px",
         "target": "h2"
+       },
+       {
+        "_type": "cssRule",
+        "_key": "k4350283c63",
+        "prop": "margin-bottom",
+        "value": "30px"
        }
       ]
      },

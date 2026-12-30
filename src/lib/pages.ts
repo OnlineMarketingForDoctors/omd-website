@@ -99,6 +99,10 @@ const pageComponents: PortableTextComponents = {
     },
     inlineImage: ({ value }) => {
       const img = value.image?.asset?._ref ? imageFromRef(value.image.asset._ref, value.image.alt ?? '') : undefined;
+      if (!img && value.imageUrl) {
+        const tag = `<img src="${esc(value.imageUrl)}" alt="${esc(value.imageAlt ?? '')}"${value.width ? ` width="${value.width}"` : ''} loading="lazy" decoding="async" class="inline-img inline-img--${value.align ?? 'none'}">`;
+        return value.href ? `<a href="${esc(value.href)}" class="inline-img-link">${tag}</a>` : tag;
+      }
       if (!img) return '';
       const w = value.width ? Math.min(value.width, img.width) : Math.min(img.width, 1200);
       const tag = imgTag(img, w, `inline-img inline-img--${value.align ?? 'none'}`);

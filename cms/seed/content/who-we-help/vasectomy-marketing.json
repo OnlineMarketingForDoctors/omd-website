@@ -94,53 +94,201 @@
      "_key": "k45ecd8e278",
      "children": [
       {
-       "_key": "k1be73d3f82",
-       "_type": "layoutText",
-       "body": {
-        "__parts": [
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2023/03/increase.png",
-           "alt": "increase"
-          },
-          "align": "none",
-          "width": 53
+       "_type": "layoutBox",
+       "_key": "kab1b69c110",
+       "children": [
+        {
+         "_type": "layoutBox",
+         "_key": "kd2d9fa832d",
+         "label": "Row",
+         "layout": {
+          "direction": "row",
+          "directionMobile": "row",
+          "align": "center"
          },
-         "<h4><strong>503%</strong></h4><p>Increase in<br/>\norganic traffic</p>",
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2023/03/leads.png",
-           "alt": "leads"
+         "children": [
+          {
+           "_key": "k9663bc37fc",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2023/03/increase.png",
+            "alt": "increase"
+           },
+           "displayWidth": 53,
+           "width": 16.667,
+           "widthMobile": 16.667
           },
-          "align": "none",
-          "width": 65
-         },
-         "<h4><strong>100%</strong></h4><p>Increase in number<br/>\nof new patients</p>",
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2023/03/wallet.png",
-           "alt": "wallet"
+          {
+           "_key": "k0972bfce5e",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><strong>503%</strong></h4>"
+            ]
+           },
+           "label": "503%",
+           "width": 16.667,
+           "widthMobile": 16.667
           },
-          "align": "none",
-          "width": 47
+          {
+           "_key": "k5a0fb089ed",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p>Increase in<br/>\norganic traffic</p>"
+            ]
+           },
+           "label": "Increase in organic traffic",
+           "width": 66.667,
+           "widthMobile": 66.667
+          }
+         ]
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k97c9013214",
+         "label": "Row",
+         "layout": {
+          "direction": "row",
+          "directionMobile": "row",
+          "align": "center"
          },
-         "<h4><strong>300%</strong></h4><p>Savings on Google<br/>\nAds budget</p>",
-         {
-          "_type": "inlineImage",
-          "image": {
-           "__wp": "wp-content/uploads/2023/03/trophy.png",
-           "alt": "trophy"
+         "children": [
+          {
+           "_key": "kb4f51dda0a",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2023/03/leads.png",
+            "alt": "leads"
+           },
+           "displayWidth": 65,
+           "width": 16.667,
+           "widthMobile": 16.667
           },
-          "align": "none",
-          "width": 46
+          {
+           "_key": "kb90f7fe2cd",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><strong>100%</strong></h4>"
+            ]
+           },
+           "label": "100%",
+           "width": 16.667,
+           "widthMobile": 16.667
+          },
+          {
+           "_key": "kde9ad7e7c3",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p>Increase in number<br/>\nof new patients</p>"
+            ]
+           },
+           "label": "Increase in number of new patients",
+           "width": 66.667,
+           "widthMobile": 66.667
+          }
+         ]
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "kd319862d28",
+         "label": "Row",
+         "layout": {
+          "direction": "row",
+          "directionMobile": "row",
+          "align": "center"
          },
-         "<h4><strong>1</strong></h4><p>SEO strategy ranking<br/>\n#1 in most markets</p>"
-        ]
+         "children": [
+          {
+           "_key": "k42b521f669",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2023/03/wallet.png",
+            "alt": "wallet"
+           },
+           "displayWidth": 47,
+           "width": 16.667,
+           "widthMobile": 16.667
+          },
+          {
+           "_key": "k8c5c069bea",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><strong>300%</strong></h4>"
+            ]
+           },
+           "label": "300%",
+           "width": 16.667,
+           "widthMobile": 16.667
+          },
+          {
+           "_key": "k7e1e60ccdb",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p>Savings on Google<br/>\nAds budget</p>"
+            ]
+           },
+           "label": "Savings on Google Ads budget",
+           "width": 66.667,
+           "widthMobile": 66.667
+          }
+         ]
+        },
+        {
+         "_type": "layoutBox",
+         "_key": "k111815e92a",
+         "label": "Row",
+         "layout": {
+          "direction": "row",
+          "directionMobile": "row",
+          "align": "center"
+         },
+         "children": [
+          {
+           "_key": "kd64de73578",
+           "_type": "layoutImage",
+           "image": {
+            "__wp": "wp-content/uploads/2023/03/trophy.png",
+            "alt": "trophy"
+           },
+           "displayWidth": 46,
+           "width": 16.667,
+           "widthMobile": 16.667
+          },
+          {
+           "_key": "kb19d33418b",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<h4><strong>1</strong></h4>"
+            ]
+           },
+           "label": "1",
+           "width": 16.667,
+           "widthMobile": 16.667
+          },
+          {
+           "_key": "ka6ec5df697",
+           "_type": "layoutText",
+           "body": {
+            "__parts": [
+             "<p>SEO strategy ranking<br/>\n#1 in most markets</p>"
+            ]
+           },
+           "label": "SEO strategy ranking #1 in most markets",
+           "width": 66.667,
+           "widthMobile": 66.667
+          }
+         ]
+        }
+       ],
+       "layout": {
+        "direction": "column"
        },
-       "label": "503%",
        "width": 48.276,
        "widthMobile": 100
       },
@@ -171,7 +319,6 @@
       "gapMobile": 0,
       "justify": "space-between"
      },
-     "label": "503%",
      "_type": "layoutBox"
     }
    ],
@@ -260,7 +407,7 @@
         "align": "none",
         "width": 121
        },
-       "<p>DR. GEOFF CASHION<span class=\"br-keep\">\u200b</span><br/>Owner of Vasectomy Australia</p>"
+       "<p><span class=\"green\">DR. GEOFF CASHION</span><span class=\"br-keep\">\u200b</span><br/>Owner of Vasectomy Australia</p>"
       ]
      },
      "style": {

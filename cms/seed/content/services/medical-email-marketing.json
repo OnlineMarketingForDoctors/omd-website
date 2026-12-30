@@ -258,6 +258,13 @@
               "_key": "k5e1025e8f3",
               "prop": "padding-left",
               "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k24fe1e1966",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ],
             "cssMobile": [
@@ -284,6 +291,13 @@
               "_key": "k065f00b992",
               "prop": "padding-left",
               "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k8b388a7eb8",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ]
            },
@@ -361,6 +375,13 @@
               "_key": "k5e1025e8f3",
               "prop": "padding-left",
               "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5c042b2f8b",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ],
             "cssMobile": [
@@ -387,6 +408,13 @@
               "_key": "k065f00b992",
               "prop": "padding-left",
               "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kfcae860260",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ]
            },
@@ -472,6 +500,13 @@
               "_key": "k5e1025e8f3",
               "prop": "padding-left",
               "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kcbe33ea759",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ],
             "cssMobile": [
@@ -498,6 +533,13 @@
               "_key": "k065f00b992",
               "prop": "padding-left",
               "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k1509d2fa93",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ]
            },
@@ -617,6 +659,13 @@
               "_key": "k5e1025e8f3",
               "prop": "padding-left",
               "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "kf9c3ee0f46",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ],
             "cssMobile": [
@@ -643,6 +692,13 @@
               "_key": "k065f00b992",
               "prop": "padding-left",
               "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "ke49dd8862a",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ]
            },
@@ -720,6 +776,13 @@
               "_key": "k5e1025e8f3",
               "prop": "padding-left",
               "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k0152009cda",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ],
             "cssMobile": [
@@ -746,6 +809,13 @@
               "_key": "k065f00b992",
               "prop": "padding-left",
               "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k989bdb2d26",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ]
            },
@@ -831,6 +901,13 @@
               "_key": "k5e1025e8f3",
               "prop": "padding-left",
               "value": "50px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k5fe37aff27",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ],
             "cssMobile": [
@@ -857,6 +934,13 @@
               "_key": "k065f00b992",
               "prop": "padding-left",
               "value": "30px"
+             },
+             {
+              "_type": "cssRule",
+              "_key": "k4a20aaaf9b",
+              "prop": "margin",
+              "value": "0px 10px 30px 0px",
+              "target": ".inline-img--left"
              }
             ]
            },
